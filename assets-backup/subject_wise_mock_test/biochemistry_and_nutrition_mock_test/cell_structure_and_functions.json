@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23501,
+    "question": "A client with cyanide poisoning experiences cellular hypoxia despite normal arterial oxygen saturation because cyanide inhibits which cellular organelle's electron transport chain?",
+    "options": [
+      "Mitochondria (cytochrome c oxidase / Complex IV)",
+      "Smooth endoplasmic reticulum",
+      "Golgi apparatus",
+      "Peroxisomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mitochondria are the site of oxidative phosphorylation and ATP production via the electron transport chain. Cyanide binds tightly to ferric iron (Fe3+) in cytochrome c oxidase (Complex IV), halting mitochondrial ATP synthesis.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23502,
+    "question": "Which organelle is primarily responsible for sorting, modifying, packaging, and dispatching proteins and lipids into secretory vesicles or lysosomes?",
+    "options": [
+      "Golgi apparatus",
+      "Nucleolus",
+      "Centrosome",
+      "Ribosome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Golgi apparatus receives proteins and lipids from the endoplasmic reticulum at its cis face, modifies carbohydrate/sulfate groups, and packages them at its trans face for secretion, plasma membrane delivery, or lysosomal sorting (via mannose-6-phosphate tagging).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23503,
+    "question": "A child with Tay-Sachs disease has progressive neurodegeneration and a cherry-red spot on the macula due to accumulation of GM2 ganglioside. Which organelle contains defective hydrolytic enzymes in lysosomal storage diseases?",
+    "options": [
+      "Lysosome",
+      "Smooth endoplasmic reticulum",
+      "Ribosome",
+      "Microtubule Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 1 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lysosomes contain acid hydrolases (active at an acidic pH ~4.5–5.0 maintained by proton pumps) that degrade macromolecules, cellular debris, and phagocytosed pathogens. Deficiency of hexosaminidase A in Tay-Sachs disease causes GM2 ganglioside buildup in neuronal lysosomes.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23504,
+    "question": "Hepatocytes contain abundant smooth endoplasmic reticulum (SER). Which functions are performed by the smooth endoplasmic reticulum? Select all that apply.",
+    "options": [
+      "Synthesis of phospholipids, cholesterol, and steroid hormones",
+      "Detoxification of drugs and xenobiotics via cytochrome P450 enzymes",
+      "Calcium ion (Ca2+) storage and release (sarcoplasmic reticulum in muscle)",
+      "Synthesis of secretory and integral membrane proteins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The smooth endoplasmic reticulum lacks ribosomes and synthesizes lipids/steroids, detoxifies drugs, and sequesters calcium ions. Protein synthesis occurs on ribosomes attached to the rough endoplasmic reticulum (RER).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23505,
+    "question": "Which organelle contains catalase and oxidases that break down very-long-chain fatty acids by beta-oxidation and detoxify hydrogen peroxide (H2O2) into water and oxygen?",
+    "options": [
+      "Peroxisome",
+      "Lysosome",
+      "Nucleolus",
+      "Centriole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peroxisomes oxidize very-long-chain fatty acids and branched-chain fatty acids, generate hydrogen peroxide via oxidases, and immediately decompose H2O2 via catalase (as seen in Zellweger syndrome when peroxisome biogenesis fails).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23506,
+    "question": "The sodium-potassium pump (Na+/K+ -ATPase) in the plasma membrane transports ions against their electrochemical gradients. How many ions of each are moved per molecule of ATP hydrolyzed?",
+    "options": [
+      "3 Na+ pumped out of the cell and 2 K+ pumped into the cell",
+      "2 Na+ pumped into the cell and 3 K+ pumped out of the cell",
+      "1 Na+ pumped out and 1 K+ pumped in",
+      "4 Na+ pumped out and 2 K+ pumped in Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 2 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Na+/K+ -ATPase is a primary active transport pump that expels 3 Na+ ions and imports 2 K+ ions per ATP split, maintaining low intracellular Na+ , high intracellular K+ , resting membrane potential, and cell volume.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23507,
+    "question": "A nurse infuses a hypotonic intravenous solution (such as 0.45% sodium chloride) into a dehydrated client. What happens to red blood cells exposed to a hypotonic extracellular environment?",
+    "options": [
+      "Water moves into the cells by osmosis, causing them to swell and potentially lyse (hemolysis)",
+      "Water moves out of the cells, causing them to shrink (crenation)",
+      "There is no net movement of water across the membrane",
+      "Sodium pumps reverse direction and expel water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In a hypotonic solution, extracellular solute osmolarity is lower than intracellular osmolarity; water moves down its osmotic gradient into the cell, causing swelling and possible lysis if excessive.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23508,
+    "question": "Which component of the eukaryotic plasma membrane primarily determines membrane fluidity at physiological body temperature?",
+    "options": [
+      "Cholesterol interspersed between phospholipid tails",
+      "Peripheral glycoproteins on the outer surface only",
+      "Ribosomal RNA",
+      "Histone proteins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholesterol acts as a bidirectional fluidity buffer in the phospholipid bilayer: at high temperatures it restricts excessive phospholipid motion, and at low temperatures it prevents tight packing and solidification.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23509,
+    "question": "Glucose absorption across intestinal enterocytes occurs via secondary active transport coupled with sodium influx. What is this transport mechanism called?",
+    "options": [
+      "Symport (co-transport via SGLT1)",
+      "Simple diffusion",
+      "Group translocation",
+      "Exocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "SGLT1 moves Na+ down its electrochemical gradient (established by basolateral Na+/K+ - ATPase) in the same direction as glucose against its concentration gradient—an example of secondary active symport. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 3 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23510,
+    "question": "Which structure within the cell nucleus is the site of ribosomal RNA (rRNA) transcription and assembly of ribosomal subunits?",
+    "options": [
+      "Nucleolus",
+      "Smooth endoplasmic reticulum",
+      "Centrosome",
+      "Peroxisome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The nucleolus is a dense non-membrane-bound region inside the nucleus where rRNA genes are transcribed and combined with ribosomal proteins imported from the cytoplasm to form large and small ribosomal subunits.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23511,
+    "question": "Which cytoskeletal element forms the mitotic spindle fibers and tracks for axonal vesicular transport?",
+    "options": [
+      "Microtubules (alpha- and beta-tubulin dimers)",
+      "Microfilaments (actin)",
+      "Intermediate filaments (keratin/vimentin)",
+      "Phospholipid bilayers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Microtubules (~25 nm diameter) are hollow polymers of alpha- and beta-tubulin that organize chromosome separation during mitosis and serve as tracks for motor proteins (kinesin and dynein). Actin microfilaments (~7 nm) drive cell motility and muscle contraction, while intermediate filaments (~10 nm) provide mechanical tensile strength.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23512,
+    "question": "A client with cystic fibrosis has thick, dehydrated mucus secretions due to a defective CFTR protein. Which cellular transport function is impaired by a dysfunctional CFTR channel?",
+    "options": [
+      "cAMP-regulated chloride (Cl−) ion transport across epithelial membranes",
+      "Mitochondrial citric acid cycle oxidation",
+      "Nuclear DNA replication",
+      "Lysosomal acid phosphatase secretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The cystic fibrosis transmembrane conductance regulator (CFTR) is an apical epithelial chloride channel; impaired Cl− transport and altered fluid/bicarbonate balance lead to thick, viscous secretions in airways, pancreas, and sweat glands. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 4 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23513,
+    "question": "Which process describes the engulfment of large particulate matter, bacteria, or dead cells by neutrophils and macrophages into a phagosome?",
+    "options": [
+      "Phagocytosis",
+      "Pinocytosis",
+      "Facilitated diffusion",
+      "Osmosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phagocytosis (\"cell eating\") is an actin-dependent endocytic process in which specialized phagocytes extend pseudopodia to engulf large particles into a phagosome, which fuses with a lysosome to form a phagolysosome.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23514,
+    "question": "Why is mitochondrial DNA (mtDNA) inherited almost exclusively through the maternal line in humans?",
+    "options": [
+      "Sperm mitochondria are typically eliminated after fertilization via ubiquitin/autophagy pathways, whereas the oocyte contributes cytoplasm and mitochondria",
+      "Oocytes lack nuclear chromosomes",
+      "Sperm cells do not contain mitochondria",
+      "Mitochondrial DNA is located on the Y chromosome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Although sperm carry mitochondria in the midpiece to power motility, paternal mitochondria are tagged and degraded after fertilization, resulting in maternal inheritance of mitochondrial disorders.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23515,
+    "question": "Programmed cell death that occurs cleanly without releasing intracellular contents or triggering a surrounding inflammatory response is known as:",
+    "options": [
+      "Apoptosis",
+      "Necrosis",
+      "Autolysis",
+      "Hemolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Apoptosis is ATP-dependent, regulated programmed cell death mediated by caspases, characterized by cell shrinkage, chromatin condensation, and formation of apoptotic bodies phagocytosed without inflammation. Necrosis involves membrane rupture and inflammation. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 5 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23516,
+    "question": "Which intercellular junctions allow rapid electrical and metabolic coupling between adjacent cardiac myocytes by permitting small ions and signaling molecules to pass directly between cytoplasms?",
+    "options": [
+      "Gap junctions (connexons)",
+      "Tight junctions (zonula occludens)",
+      "Desmosomes (macula adherens)",
+      "Hemidesmosomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gap junctions are channels formed by connexin proteins connecting adjacent cells, enabling rapid action potential propagation in cardiac muscle and smooth muscle. Tight junctions seal paracellular spaces, and desmosomes anchor cells mechanically.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23517,
+    "question": "Which structure forms the selective permeability barrier between adjacent epithelial cells in the blood-brain barrier and intestinal lining?",
+    "options": [
+      "Tight junctions",
+      "Gap junctions",
+      "Centrioles",
+      "Nucleoli"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tight junctions (occluding junctions composed of claudins and occludins) fuse outer leaflets of adjacent plasma membranes to restrict paracellular movement of solutes and maintain apical-basolateral polarity.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23518,
+    "question": "Where are proteins destined for export outside the cell, insertion into the plasma membrane, or delivery to lysosomes primarily synthesized?",
+    "options": [
+      "Ribosomes bound to the rough endoplasmic reticulum (RER)",
+      "Free ribosomes floating in the cytosol exclusively",
+      "Smooth endoplasmic reticulum",
+      "Peroxisomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proteins bearing an N-terminal signal peptide are directed to the rough endoplasmic reticulum during translation, where they enter or embed in the membrane for transport via the ER-Golgi secretory pathway. Free cytosolic ribosomes mainly synthesize resident cytosolic, mitochondrial, or nuclear proteins. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 6 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23519,
+    "question": "Which phase of the eukaryotic cell cycle is characterized by semi-conservative DNA replication?",
+    "options": [
+      "S (Synthesis) phase",
+      "G1 phase",
+      "G2 phase",
+      "M phase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "During the S phase of interphase, each chromosome is replicated so that sister chromatids are produced prior to mitosis (M phase). G1 is first gap/growth, and G2 is second gap/preparation for mitosis.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23520,
+    "question": "A client with a severe burn injury has rapid cell turnover and tissue repair. Which nucleic acid and protein synthesis structures are heavily active in regenerating cells?",
+    "options": [
+      "Nucleus, nucleolus, rough endoplasmic reticulum, and ribosomes",
+      "Mature erythrocytes lacking nuclei",
+      "Dead stratum corneum keratinocytes",
+      "Storage lipid droplets only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Active tissue regeneration requires gene transcription in the nucleus, ribosome assembly in the nucleolus, and protein synthesis (e.g., collagen, growth factors, structural proteins) on RER-bound and free ribosomes.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23521,
+    "question": "Which characteristic distinguishes eukaryotic cells from prokaryotic cells?",
+    "options": [
+      "Presence of a membrane-bound nucleus and membrane-enclosed organelles such as mitochondria and endoplasmic reticulum",
+      "Absence of a plasma membrane",
+      "Circular DNA located free in the cytoplasm without a nuclear envelope",
+      "Lack of ribosomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Eukaryotic cells possess a true membrane-enclosed nucleus, linear chromosomes associated with histones, and compartmentalized membrane-bound organelles (80S ribosomes), whereas prokaryotes lack a membrane-bound nucleus and membrane-bound organelles (70S ribosomes).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23522,
+    "question": "Which cellular organelle breaks down worn-out organelles and misfolded proteins during nutrient starvation to recycle amino acids and fatty acids? Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 7 of 16",
+    "options": [
+      "Autophagosome fusing with lysosome (autophagy)",
+      "Centrosome",
+      "Nuclear pore complex",
+      "Glycocalyx"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Autophagy encloses damaged organelles or cytosolic components in a double-membraned autophagosome that fuses with a lysosome (autolysosome), degrading macromolecules into reusable building blocks during cellular stress or fasting.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23523,
+    "question": "What is the function of the glycocalyx (cell coat) located on the extracellular surface of the plasma membrane?",
+    "options": [
+      "Cell-cell recognition, adhesion, immune signaling (e.g., ABO blood group antigens), and mechanical/chemical protection",
+      "ATP generation via oxidative phosphorylation",
+      "DNA helicase unwinding",
+      "Calcium sequestration in skeletal muscle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The glycocalyx consists of carbohydrate chains attached to membrane glycoproteins and glycolipids (glycoproteins/glycolipids) on the outer leaflet, mediating cell recognition, receptor binding, blood group antigenicity, and surface protection.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23524,
+    "question": "A client is prescribed ouabain or digoxin, which inhibits the Na+/K+ -ATPase pump in cardiac myocytes. How does this ultimately increase cardiac contractility (positive inotropy)?",
+    "options": [
+      "Increased intracellular Na+ reduces the driving force for the Na+/Ca2+ exchanger, raising intracellular Ca2+ stored in the sarcoplasmic reticulum for stronger contraction",
+      "Direct destruction of actin filaments",
+      "Hyperpolarization of the cell membrane to zero millivolts",
+      "Inhibition of mitochondrial oxygen consumption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inhibiting Na+/K+ -ATPase raises intracellular [Na+], decreasing Ca2+ extrusion via the Na+/Ca2+ exchanger; more Ca2+ enters the sarcoplasmic reticulum and is released during excitation- contraction coupling, enhancing contractility. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 8 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23525,
+    "question": "Which statement about facilitated diffusion across the cell membrane is true?",
+    "options": [
+      "It moves solutes down their concentration gradient via carrier or channel proteins without requiring ATP hydrolysis and exhibits saturation kinetics",
+      "It requires direct ATP hydrolysis to pump ions against a gradient",
+      "It occurs exclusively through the lipid bilayer without proteins",
+      "It is only used for large protein macromolecules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Facilitated diffusion (such as glucose entry via GLUT transporters) is passive (no ATP needed), follows a concentration/electrochemical gradient, uses membrane transport proteins, and plateaus (saturates) when all carrier sites are occupied.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23526,
+    "question": "Which structure regulates molecular traffic (such as mRNA export and transcription factor import) between the nucleus and the cytoplasm?",
+    "options": [
+      "Nuclear pore complexes",
+      "Smooth endoplasmic reticulum",
+      "Lysosomal membrane",
+      "Desmosomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nuclear pore complexes span the double-layered nuclear envelope and selectively control transport of ions, small molecules, RNAs, and proteins (via nuclear localization and export signals).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23527,
+    "question": "Which organelle is abundant in steroid-producing endocrine cells such as Leydig cells of the testes and adrenal cortical cells?",
+    "options": [
+      "Smooth endoplasmic reticulum (and mitochondria with tubular cristae)",
+      "Lysosomes containing melanin",
+      "Centrioles only",
+      "Peroxisomes lacking catalase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Steroidogenesis begins with cholesterol conversion to pregnenolone in mitochondria and continues across enzymes in the smooth endoplasmic reticulum and mitochondria; thus steroid-secreting cells have prominent SER.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23528,
+    "question": "A client with Zellweger syndrome has absent or nonfunctional peroxisomes. Which biochemical abnormality is expected? Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 9 of 16",
+    "options": [
+      "Accumulation of very-long-chain fatty acids (VLCFAs) and impaired plasmalogen synthesis",
+      "Excessive glycogen storage in skeletal muscle",
+      "Overproduction of insulin by pancreatic beta cells",
+      "Defective hemoglobin iron binding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peroxisomes initiate beta-oxidation of very-long-chain fatty acids (≥ 22 carbons) and synthesize plasmalogens (important ether phospholipids in myelin); peroxisomal absence leads to VLCFA accumulation and severe neurologic, hepatic, and renal abnormalities.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23529,
+    "question": "Which molecules can cross the lipid bilayer most readily by simple diffusion?",
+    "options": [
+      "Small nonpolar, hydrophobic molecules such as O2, CO2, and steroid hormones",
+      "Large uncharged polar molecules like glucose without a transporter",
+      "Charged ions such as Na+ , K+ , and Ca2+",
+      "Large macromolecules like albumin and polysaccharides"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The hydrophobic interior of the phospholipid bilayer permits rapid simple diffusion of small nonpolar gases (O2, CO2, N2) and lipophilic molecules, whereas ions and large/polar molecules require channels, carriers, or vesicular transport.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23530,
+    "question": "Which cytoskeletal component forms the core of microvilli in intestinal brush- border cells to increase surface area for nutrient absorption?",
+    "options": [
+      "Actin microfilaments",
+      "Microtubules",
+      "Intermediate filaments",
+      "Nuclear lamins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Microvilli are finger-like projections of the plasma membrane supported by cross-linked bundles of actin microfilaments anchored to the terminal web, greatly expanding absorptive surface area in the small intestine and renal proximal tubules.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23531,
+    "question": "Cilia on respiratory epithelial cells sweep mucus and trapped particles upward toward the pharynx. Which structural protein and motor protein drive ciliary beating?",
+    "options": [
+      "Microtubules arranged in a \"9 + 2\" axoneme powered by dynein arms",
+      "Actin and tropomyosin",
+      "Keratin intermediate filaments",
+      "Collagen fibrils Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 10 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Motile cilia and flagella feature nine outer microtubule doublets surrounding two central microtubules (\"9 + 2\" arrangement) with ATP-dependent dynein motor proteins driving sliding and bending (defective in primary ciliary dyskinesia / Kartagener syndrome).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23532,
+    "question": "Which cellular event occurs during metaphase of mitosis?",
+    "options": [
+      "Condensed chromosomes align along the equatorial metaphase plate attached to spindle microtubules via kinetochores",
+      "Sister chromatids separate and move toward opposite poles",
+      "DNA replication takes place",
+      "The nuclear envelope reforms around two daughter nuclei"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In metaphase, chromosomes align at the cell equator on the metaphase spindle. Separation of sister chromatids occurs in anaphase, and nuclear envelope reassembly occurs in telophase.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23533,
+    "question": "Which statement describes receptor-mediated endocytosis?",
+    "options": [
+      "Specific ligands bind to cell-surface receptors clustered in clathrin-coated pits, internalizing targeted molecules such as LDL cholesterol",
+      "Non-specific bulk ingestion of extracellular fluid without receptor binding",
+      "Passive movement of water from high to low water concentration",
+      "Fusion of secretory granules with the plasma membrane to release neurotransmitters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Receptor-mediated endocytosis selectively concentrates and internalizes specific ligands (e.g., LDL via LDL receptors, iron via transferrin) through clathrin-coated vesicles; defects in LDL receptors cause familial hypercholesterolemia.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23534,
+    "question": "Which proteins form the structural meshwork lining the inner aspect of the nuclear envelope and help maintain nuclear shape and chromatin organization?",
+    "options": [
+      "Nuclear lamins (type V intermediate filaments)",
+      "Myosin heavy chains",
+      "Aquaporins",
+      "Connexins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The nuclear lamina is a dense fibrous network of lamin intermediate filaments beneath the inner nuclear membrane that provides structural support and regulates chromatin organization and nuclear envelope disassembly/reassembly during mitosis. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 11 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23535,
+    "question": "A client is administered a hypertonic solution (such as 3% sodium chloride) for severe hyponatremia. What osmotic effect occurs across cell membranes?",
+    "options": [
+      "Water moves out of cells into the hypertonic extracellular fluid, causing cellular shrinkage",
+      "Water rushes into cells, causing cerebral edema and cell lysis",
+      "Solutes move out of cells while water stays inside",
+      "No osmotic gradient is created"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypertonic fluid has a higher concentration of impermeant solutes than intracellular fluid, drawing water osmotically out of cells; rapid overcorrection of chronic hyponatremia can shrink pontine neurons and cause osmotic demyelination syndrome.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23536,
+    "question": "Which intracellular organelle contains its own circular/double-stranded DNA and 70S-like ribosomes, supporting the endosymbiotic theory?",
+    "options": [
+      "Mitochondrion",
+      "Golgi apparatus",
+      "Smooth endoplasmic reticulum",
+      "Lysosome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mitochondria have a double membrane, their own circular DNA encoding key respiratory chain subunits, and their own protein synthesis machinery—supporting their origin from ancestral aerobic prokaryotes engulfed by a host cell.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23537,
+    "question": "Which enzyme inside lysosomes maintains their acidic internal pH (~4.5–5.0) required for optimal acid hydrolase activity?",
+    "options": [
+      "Vacuolar H+ -ATPase (proton pump)",
+      "Na+/K+ -ATPase",
+      "DNA polymerase III",
+      "Hexokinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lysosomal membranes contain a vacuolar H+ -ATPase proton pump that actively pumps H+ ions from the cytosol into the lysosomal lumen, keeping the interior acidic so hydrolytic enzymes function safely inside the organelle and remain inactive if leaked into the neutral cytosol. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 12 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23538,
+    "question": "Which transmembrane proteins form water channels that facilitate rapid osmotic movement of water across cell membranes, such as in renal collecting ducts?",
+    "options": [
+      "Aquaporins",
+      "Integrins",
+      "Cadherins",
+      "Histones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aquaporins are specialized integral membrane water channels; in the renal collecting duct, antidiuretic hormone (ADH/vasopressin) promotes insertion of aquaporin-2 channels into the apical membrane to increase water reabsorption.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23539,
+    "question": "Which type of cell adhesion molecule links intracellular intermediate filaments of adjacent cells to provide strong mechanical resistance to shear stress in epidermis and myocardium?",
+    "options": [
+      "Desmosomes (cadherins linked to intermediate filaments via plaque proteins)",
+      "Gap junctions",
+      "Aquaporin channels",
+      "Clathrin coats"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Desmosomes (spot welds) use cadherin adhesion proteins attached to intracellular plaque proteins and intermediate filaments (such as keratin in skin or desmin in cardiac muscle) to hold mechanically stressed cells together.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23540,
+    "question": "Which macromolecule is the primary structural backbone of the eukaryotic cell membrane?",
+    "options": [
+      "Amphipathic phospholipid bilayer",
+      "Single-stranded RNA",
+      "Glycogen granules",
+      "Free amino acid pool"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phospholipids are amphipathic molecules with a hydrophilic polar head group and hydrophobic fatty acid tails that spontaneously organize into a bilayer in aqueous environments, forming the fundamental matrix of cellular membranes. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 13 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23541,
+    "question": "Which organelle is responsible for post-translational glycosylation (such as mannose-6-phosphate tagging for lysosomal enzymes) and sorting of newly synthesized proteins?",
+    "options": [
+      "Golgi apparatus",
+      "Centrosome",
+      "Ribosome",
+      "Nucleolus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Core glycosylation begins in the rough ER and is modified/completed in the Golgi apparatus, where mannose-6-phosphate residues are added to direct enzymes to lysosomes (defective in I-cell disease / mucolipidosis II).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23542,
+    "question": "In skeletal and cardiac muscle cells, what is the specialized smooth endoplasmic reticulum called that regulates calcium release for contraction?",
+    "options": [
+      "Sarcoplasmic reticulum",
+      "Rough endoplasmic reticulum",
+      "Peroxisome",
+      "Golgi vesicle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The sarcoplasmic reticulum is a specialized form of smooth endoplasmic reticulum in myocytes that stores Ca2+ and releases it into the sarcoplasm upon depolarization to bind troponin C and initiate muscle contraction.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23543,
+    "question": "Which process moves substances out of a cell when a secretory vesicle fuses with the plasma membrane and discharges its contents into the extracellular space?",
+    "options": [
+      "Exocytosis",
+      "Phagocytosis",
+      "Simple diffusion",
+      "Osmosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Exocytosis releases hormones, neurotransmitters, digestive enzymes, and extracellular matrix proteins from membrane-bound vesicles to the exterior while adding vesicle membrane lipids and proteins to the plasma membrane. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 14 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23544,
+    "question": "Which statement about chromatin and chromosomes in the eukaryotic nucleus is correct?",
+    "options": [
+      "DNA is wound around octamers of basic histone proteins to form nucleosomes, condensing into chromatin and tightly packed chromosomes during cell division",
+      "Histones are negatively charged carbohydrates that repel DNA",
+      "Chromatin is visible only during interphase and disappears during mitosis",
+      "Each human somatic cell normally contains 23 total chromosomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Negatively charged DNA wraps around positively charged histone proteins (H2A, H2B, H3, H4) to form nucleosomes (\"beads on a string\"), allowing efficient packaging and gene regulation. Normal human somatic cells are diploid (46 chromosomes / 23 pairs).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23545,
+    "question": "Which enzyme family degrades unneeded, damaged, or misfolded cytosolic proteins tagged with ubiquitin molecules?",
+    "options": [
+      "Proteasome (ubiquitin-proteasome system)",
+      "Amylase",
+      "Lipase",
+      "Catalase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The ATP-dependent ubiquitin-proteasome pathway tags short-lived, regulatory, or misfolded proteins with polyubiquitin chains and degrades them into small peptides in the cytosol and nucleus.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23546,
+    "question": "A client has a genetic mutation affecting dynein arms in cilia and sperm flagella. Which clinical manifestations should the nurse expect?",
+    "options": [
+      "Chronic sinusitis, bronchiectasis, male infertility due to immotile sperm, and situs inversus (Kartagener syndrome)",
+      "Macrocytic anemia and glossitis",
+      "Rickets and hypocalcemia",
+      "Hyperthyroidism and exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dynein motor proteins power ciliary and flagellar motility and nodal cilia during embryogenesis; dynein defects impair mucociliary airway clearance, sperm motility, and left-right organ asymmetry. Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 15 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23547,
+    "question": "Which membrane transport process is driven directly by ATP hydrolysis to move solutes against their electrochemical gradient?",
+    "options": [
+      "Primary active transport (e.g., Na+/K+ -ATPase, Ca2+ -ATPase)",
+      "Facilitated diffusion",
+      "Osmosis",
+      "Simple diffusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primary active transport pumps use energy directly from ATP dephosphorylation to move ions or solutes uphill against a concentration or electrical gradient.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23548,
+    "question": "Which statement best describes the fluid mosaic model of the cell membrane?",
+    "options": [
+      "A dynamic phospholipid bilayer (\"fluid\") in which integral and peripheral proteins, cholesterol, and glycolipids/glycoproteins are embedded and can move laterally (\"mosaic\")",
+      "A rigid, static wall of cellulose and calcium carbonate",
+      "A single layer of proteins with no lipids",
+      "An impermeable barrier that blocks all gases and water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proposed by Singer and Nicolson, the fluid mosaic model describes a flexible lipid bilayer containing a mosaic of proteins that perform transport, enzymatic, receptor, and structural roles.",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23549,
+    "question": "Which phase of the cell cycle involves cellular growth, organelle duplication, and normal metabolic activity prior to DNA replication?",
+    "options": [
+      "G1 (Gap 1) phase",
+      "Anaphase",
+      "Telophase",
+      "Cytokinesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "During G1, the cell grows in size, synthesizes RNA and proteins, duplicates organelles, and prepares for DNA synthesis in S phase (or enters a resting/quiescent G0 state).",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  },
+  {
+    "id": 23550,
+    "question": "Which intracellular site is primarily responsible for ATP synthesis via oxidative phosphorylation in aerobic human cells?",
+    "options": [
+      "Inner mitochondrial membrane (electron transport chain and ATP synthase)",
+      "Golgi cisterna",
+      "Nuclear envelope",
+      "Plasma membrane glycocalyx"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NADH and FADH2 generated from glycolysis, fatty acid oxidation, and the citric acid cycle donate electrons to complexes on the inner mitochondrial membrane, pumping protons into the intermembrane space to drive ATP synthesis via ATP synthase (chemiosmosis). Biochemistry & Nutrition — Cell-Structure and Functions (50 MCQs) Page 16 of 16",
+    "tags": [
+      "subject_biochem_cell_structure"
+    ]
+  }
+]

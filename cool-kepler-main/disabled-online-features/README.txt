@@ -1,0 +1,1 @@
+These files were taken out of the Android build for the offline-only first release. Restore them (and the AUTH/AI_ASSISTANT screens, INTERNET permission, ExamViewModel.online.kt) to bring online login and the AI assistant back. The backend/ server folder is untouched.

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8415,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which type of diabetes mellitus is most commonly associated with Hyperosmolar Hyperglycemic State (HHS / hyperosmolar nonketotic coma)?",
+    "options": [
+      "Type 2 diabetes mellitus (especially in older adults or those with impaired fluid intake/access)",
+      "Type 1 diabetes only in infants",
+      "Gestational diabetes only",
+      "Diabetes insipidus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type 2 diabetes mellitus (especially in older adults or those with impaired fluid intake/access)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8416,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a key clinical and laboratory hallmark that distinguishes HHS from DKA?",
+    "options": [
+      "Extreme hyperglycemia and marked serum hyperosmolality with severe dehydration and minimal or absent ketoacidosis (pH typically > 7.30 and HCO3− generally > 15–18 mEq/L)",
+      "Severe metabolic acidosis with pH 7.05 and massive ketones in all cases",
+      "Low blood glucose of 35 mg/dL",
+      "Absence of dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Extreme hyperglycemia and marked serum hyperosmolality with severe dehydration and minimal or absent ketoacidosis (pH typically > 7.30 and HCO3− generally > 15–18 mEq/L)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8417,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 74-year-old with Type 2 diabetes has had a urinary infection and poor fluid intake for 4 days and arrives lethargic/stuporous with blood glucose 790 mg/dL, effective serum osmolality 352 mOsm/kg, dry tongue, poor skin turgor, arterial pH 7.37, HCO3− 21 mEq/L, and negative ketones. Which diagnosis fits best?",
+    "options": [
+      "Hyperosmolar Hyperglycemic State (HHS / hyperosmolar coma)",
+      "Diabetic Ketoacidosis (DKA)",
+      "Hypoglycemia",
+      "SIADH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperosmolar Hyperglycemic State (HHS / hyperosmolar coma)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8418,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does altered mental status or coma tend to be prominent in HHS?",
+    "options": [
+      "Marked serum hyperosmolality and severe cellular/intravascular dehydration draw water out of brain cells and impair cerebral perfusion",
+      "Because blood sugar is 20 mg/dL",
+      "Because of Kussmaul breathing alone",
+      "Because of high serum potassium alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked serum hyperosmolality and severe cellular/intravascular dehydration draw water out of brain cells and impair cerebral perfusion\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8419,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a profound fluid deficit estimated over several days and has heart failure history. Why is careful, monitored IV fluid resuscitation critical in HHS?",
+    "options": [
+      "To restore intravascular volume, blood pressure, and renal perfusion while monitoring cardiopulmonary/volume status to avoid fluid overload or pulmonary edema and prevent overly rapid osmolality shifts",
+      "To infuse 10 liters in 15 minutes regardless of cardiac/renal status",
+      "To withhold all fluids despite severe dehydration",
+      "Fluids are contraindicated in HHS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To restore intravascular volume, blood pressure, and renal perfusion while monitoring cardiopulmonary/volume status to avoid fluid overload or pulmonary edema and prevent overly rapid osmolality shifts\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8420,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Compared with DKA, how quickly does HHS typically develop?",
+    "options": [
+      "More gradually/insidiously over days (often several days to a week or more), allowing extreme hyperglycemia and dehydration to accumulate",
+      "In 30 seconds",
+      "Over 5 years without symptoms",
+      "Only after eating 1 gram of sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"More gradually/insidiously over days (often several days to a week or more), allowing extreme hyperglycemia and dehydration to accumulate\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8421,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS is stuporous and has blood glucose of 720 mg/dL. Why is initial IV fluid resuscitation often started before or alongside IV insulin per protocol?",
+    "options": [
+      "Restoring intravascular volume and perfusion helps lower blood glucose and osmolality and supports safe insulin delivery without sudden intravascular volume shifts",
+      "Insulin cures dehydration without fluids",
+      "Fluids raise blood glucose to 1,500 mg/dL",
+      "Blood glucose never drops with IV fluids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Restoring intravascular volume and perfusion helps lower blood glucose and osmolality and supports safe insulin delivery without sudden intravascular volume shifts\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8422,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Are Kussmaul respirations and fruity acetone breath typically prominent in uncomplicated HHS?",
+    "options": [
+      "No—because significant ketoacidosis is typically absent in HHS, Kussmaul breathing and fruity ketone breath are generally absent",
+      "Yes—they are always present in every HHS patient",
+      "Yes—HHS always causes pH 6.8",
+      "No—HHS causes respiratory alkalosis only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"No—because significant ketoacidosis is typically absent in HHS, Kussmaul breathing and fruity ketone breath are generally absent\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8423,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 680 mg/dL and is receiving IV fluids and insulin. When blood glucose drops to ~250–300 mg/dL per HHS protocol, what fluid change is typically ordered?",
+    "options": [
+      "Adding dextrose to the IV fluid (per protocol) to help prevent hypoglycemia while maintaining controlled glycemic/osmolality correction",
+      "Stopping all IV fluids and vital signs",
+      "Giving a massive bolus of regular insulin",
+      "Discharging home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adding dextrose to the IV fluid (per protocol) to help prevent hypoglycemia while maintaining controlled glycemic/osmolality correction\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8424,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which group of patients is at especially high risk for HHS when ill or dehydrated?",
+    "options": [
+      "Older adults with Type 2 diabetes, or patients with impaired thirst, cognitive impairment, immobility, or limited access to fluids",
+      "Healthy marathon runners without diabetes",
+      "Patients with low blood sugar",
+      "Patients with diabetes insipidus only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Older adults with Type 2 diabetes, or patients with impaired thirst, cognitive impairment, immobility, or limited access to fluids\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8425,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS is obtunded/comatose. Which nursing safety and airway measures are essential?",
+    "options": [
+      "Maintain airway patency, oxygenation/SpO2 monitoring, aspiration precautions (NPO, side/appropriate positioning, suction ready), seizure/fall precautions, and frequent neurological/vital sign checks",
+      "Give oral fluids to a comatose patient",
+      "Leave the patient unattended in a high bed",
+      "Stop neurological checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain airway patency, oxygenation/SpO2 monitoring, aspiration precautions (NPO, side/appropriate positioning, suction ready), seizure/fall precautions, and frequent neurological/vital sign checks\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8426,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is gradual reduction of blood glucose and serum osmolality emphasized in HHS?",
+    "options": [
+      "Overly rapid drops in serum osmolality or blood glucose can provoke neurological complications (such as cerebral edema) or hypoglycemia",
+      "Rapid drops cure HHS in 30 seconds with zero risk",
+      "Osmolality never changes during HHS treatment",
+      "Gradual reduction causes high blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Overly rapid drops in serum osmolality or blood glucose can provoke neurological complications (such as cerebral edema) or hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8427,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a measured serum sodium of 146 mEq/L and a blood glucose of 820 mg/dL. Why does marked hyperglycemia affect sodium interpretation?",
+    "options": [
+      "High extracellular glucose draws water out of cells osmotically, diluting measured serum sodium (\"translocational\" effect), so corrected sodium and osmolality help assess true sodium/water status",
+      "Glucose has no osmotic effect on water or sodium",
+      "High glucose lowers measured sodium to 90 mEq/L in everyone",
+      "Sodium is not measured in HHS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High extracellular glucose draws water out of cells osmotically, diluting measured serum sodium (\"translocational\" effect), so corrected sodium and osmolality help assess true sodium/water status\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8428,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical manifestation can occur in HHS alongside generalized confusion or coma?",
+    "options": [
+      "Focal neurological deficits (such as hemiparesis or visual/speech changes) or seizures, which can mimic stroke",
+      "Fruity breath with Kussmaul breathing in all cases",
+      "Exophthalmos with lid lag",
+      "Bulging fontanelle in a 75-year-old"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Focal neurological deficits (such as hemiparesis or visual/speech changes) or seizures, which can mimic stroke\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8429,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient admitted with HHS is found to have pneumonia as the precipitating illness. Why is identifying and treating the underlying trigger vital?",
+    "options": [
+      "Unresolved infection, sepsis, or acute vascular events (like MI or stroke) drive ongoing stress hormones, dehydration, and high mortality in HHS",
+      "Infections never affect blood glucose or fluid balance",
+      "Treating pneumonia is unnecessary once glucose drops",
+      "HHS is caused only by eating fruit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unresolved infection, sepsis, or acute vascular events (like MI or stroke) drive ongoing stress hormones, dehydration, and high mortality in HHS\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8430,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which complication requires vigilance in immobilized or severely dehydrated patients with HHS?",
+    "options": [
+      "Thromboembolism (such as deep vein thrombosis or pulmonary embolism) due to hemoconcentration/hyperviscosity and immobility",
+      "Low blood glucose of 30 mg/dL at admission",
+      "High urine specific gravity from excess ADH alone",
+      "Gingival hyperplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thromboembolism (such as deep vein thrombosis or pulmonary embolism) due to hemoconcentration/hyperviscosity and immobility\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8431,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During HHS treatment, a patient's serum potassium drops from 4.0 to 3.0 mEq/L. What nursing and medical actions are required?",
+    "options": [
+      "Notify the provider promptly, monitor ECG/cardiac rhythm and neuromuscular status, and administer prescribed potassium replacement per protocol",
+      "Ignore potassium of 3.0 mEq/L",
+      "Give a large bolus of insulin",
+      "Stop checking electrolytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the provider promptly, monitor ECG/cardiac rhythm and neuromuscular status, and administer prescribed potassium replacement per protocol\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8432,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does HHS generally have a higher mortality rate than uncomplicated DKA?",
+    "options": [
+      "HHS typically affects older adults with more comorbidities, severe dehydration/hyperosmolality, delayed presentation, and serious precipitating illnesses",
+      "HHS is less severe than a mild cold",
+      "HHS never causes dehydration",
+      "HHS occurs only in healthy children"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HHS typically affects older adults with more comorbidities, severe dehydration/hyperosmolality, delayed presentation, and serious precipitating illnesses\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8433,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is monitoring a patient with HHS who has a history of congestive heart failure and is receiving IV fluids. Which clinical signs suggest possible fluid overload during resuscitation?",
+    "options": [
+      "Increasing dyspnea/tachypnea, new or worsening crackles/rales on lung auscultation, jugular venous distension, or falling SpO2",
+      "Dry tongue and sunken eyes",
+      "Blood glucose of 750 mg/dL",
+      "Normal quiet breathing with clear lungs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increasing dyspnea/tachypnea, new or worsening crackles/rales on lung auscultation, jugular venous distension, or falling SpO2\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8434,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a typical effective serum osmolality threshold associated with HHS?",
+    "options": [
+      "Markedly elevated effective serum osmolality (commonly > 320 mOsm/kg, with normal generally around ~275–295 mOsm/kg)",
+      "Low serum osmolality of 220 mOsm/kg",
+      "Serum osmolality of 50 mOsm/kg",
+      "Zero mOsm/kg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Markedly elevated effective serum osmolality (commonly > 320 mOsm/kg, with normal generally around ~275–295 mOsm/kg)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8435,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes has had a 3-day illness with poor oral fluids, blood glucose 690 mg/dL, and lethargy. How can caregivers/family help prevent HHS in high-risk patients during illness?",
+    "options": [
+      "Check blood glucose more frequently during illness, encourage prescribed hydration if able to drink safely, watch for confusion/lethargy or dehydration, and contact the healthcare provider early when glucose stays elevated or intake is poor",
+      "Restrict all fluids during a feverish illness",
+      "Wait until the patient is comatose before calling for help",
+      "Stop checking blood glucose during illness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check blood glucose more frequently during illness, encourage prescribed hydration if able to drink safely, watch for confusion/lethargy or dehydration, and contact the healthcare provider early when glucose stays elevated or intake is poor\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8436,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing assessment helps track volume restoration in HHS?",
+    "options": [
+      "Strict hourly urine output, blood pressure/heart rate trends, mucous membranes/skin turgor, daily weights, and cardiopulmonary/neurological status",
+      "Measuring hair growth",
+      "Checking pupil size once a week",
+      "Checking stool guaiac once a month"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strict hourly urine output, blood pressure/heart rate trends, mucous membranes/skin turgor, daily weights, and cardiopulmonary/neurological status\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8437,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 760 mg/dL and is alert enough to speak slowly, with dry mucous membranes and BP 94/58 mmHg. What is an early nursing priority?",
+    "options": [
+      "Monitor vital signs, mental status, blood glucose, and strict I&O closely, ensure patent IV access for ordered fluid/electrolyte/insulin therapy, and notify the provider promptly",
+      "Have the patient walk briskly around the unit",
+      "Give oral glucose tablets when glucose is already 760 mg/dL",
+      "Delay care until the next day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor vital signs, mental status, blood glucose, and strict I&O closely, ensure patent IV access for ordered fluid/electrolyte/insulin therapy, and notify the provider promptly\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8438,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is ketoacidosis typically minimal or absent in HHS?",
+    "options": [
+      "Residual endogenous insulin in Type 2 diabetes is generally sufficient to restrain major adipose lipolysis and ketone production (or free fatty acid mobilization is less extreme than in absolute insulin deficiency)",
+      "Because the liver cannot make ketones in Type 2 diabetes ever",
+      "Because blood glucose is too low in HHS",
+      "Because insulin is given in large excess before admission"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Residual endogenous insulin in Type 2 diabetes is generally sufficient to restrain major adipose lipolysis and ketone production (or free fatty acid mobilization is less extreme than in absolute insulin deficiency)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8439,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS had a blood glucose of 740 mg/dL on admission. Four hours into treatment, blood glucose is 480 mg/dL, urine output is 75 mL/hr, and the patient is more awake. What does this suggest?",
+    "options": [
+      "Favorable response to volume resuscitation and glycemic therapy with improved perfusion and alertness; continue close monitoring per protocol",
+      "Worsening shock and coma",
+      "Hypoglycemic crisis",
+      "Complete absence of response"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Favorable response to volume resuscitation and glycemic therapy with improved perfusion and alertness; continue close monitoring per protocol\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8440,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neurological finding may be seen in severe hyperosmolar coma?",
+    "options": [
+      "Profound lethargy, stupor, or coma (and occasionally seizures or focal deficits)",
+      "Kussmaul respirations with pH 7.10 in every case",
+      "Fruity breath odor",
+      "Exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Profound lethargy, stupor, or coma (and occasionally seizures or focal deficits)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8441,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is preparing discharge education for an older adult with Type 2 diabetes who recovered from HHS. Which point is vital for preventing recurrence?",
+    "options": [
+      "Follow prescribed diabetes medications and sick-day monitoring, ensure adequate hydration during illness/hot weather per provider advice, and have caregivers/family know warning signs of severe hyperglycemia/dehydration and confusion",
+      "Stop all blood glucose checks after discharge",
+      "Avoid fluids during fever and illness",
+      "Ignore confusion or lethargy in an older patient with diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow prescribed diabetes medications and sick-day monitoring, ensure adequate hydration during illness/hot weather per provider advice, and have caregivers/family know warning signs of severe hyperglycemia/dehydration and confusion\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8442,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte must be closely monitored and replaced as indicated during HHS treatment just as in DKA?",
+    "options": [
+      "Serum potassium (along with sodium and renal/electrolyte status)",
+      "Serum amylase only",
+      "Bleeding time only",
+      "TSH only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum potassium (along with sodium and renal/electrolyte status)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8443,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 810 mg/dL. Why is checking serum osmolality and electrolytes alongside blood glucose important?",
+    "options": [
+      "To quantify the degree of hyperosmolality and electrolyte disturbance and guide safe, controlled correction",
+      "Blood glucose alone measures serum potassium",
+      "Osmolality is never elevated in HHS",
+      "Electrolytes do not change in HHS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To quantify the degree of hyperosmolality and electrolyte disturbance and guide safe, controlled correction\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8444,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical sign is a classic indicator of dehydration in HHS?",
+    "options": [
+      "Dry mucous membranes, poor skin turgor, orthostasis/hypotension, tachycardia, and concentrated/decreased urine output after osmotic diuresis",
+      "Bounding slow pulse of 38/min with hypothermia",
+      "Fruity breath with deep rapid Kussmaul breathing",
+      "High urine specific gravity of 1.001 with 8 L output from ADH deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dry mucous membranes, poor skin turgor, orthostasis/hypotension, tachycardia, and concentrated/decreased urine output after osmotic diuresis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8445,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS is confused and restless. Which nursing action helps prevent falls and injury while awaiting medical orders?",
+    "options": [
+      "Keep the bed low, use appropriate fall safety measures and calm reorientation, maintain close observation, and avoid leaving the confused patient unattended",
+      "Leave the patient alone in a high bed",
+      "Give oral fluids to a confused patient without checking swallowing",
+      "Restrain the patient forcefully without clinical indication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep the bed low, use appropriate fall safety measures and calm reorientation, maintain close observation, and avoid leaving the confused patient unattended\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8446,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What happens to total body water in HHS?",
+    "options": [
+      "Marked total body water and extracellular fluid deficit (often several liters) due to prolonged osmotic diuresis and insufficient replacement",
+      "Marked fluid overload of +15 liters in all cases",
+      "No change in body water",
+      "Water shifts only into hair and nails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked total body water and extracellular fluid deficit (often several liters) due to prolonged osmotic diuresis and insufficient replacement\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8447,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 660 mg/dL, pH 7.36, and negative ketones. Why is it still important to verify that ketoacidosis is absent rather than assuming?",
+    "options": [
+      "Checking pH/bicarbonate and ketones confirms HHS rather than DKA or mixed acid-base/metabolic conditions and guides accurate care",
+      "Ketones never appear in any patient with blood glucose above 600 mg/dL",
+      "pH is always 7.40 in diabetes",
+      "Lab confirmation is never needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Checking pH/bicarbonate and ketones confirms HHS rather than DKA or mixed acid-base/metabolic conditions and guides accurate care\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8448,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which medication can sometimes contribute to severe hyperglycemia or HHS in vulnerable patients with Type 2 diabetes?",
+    "options": [
+      "Systemic corticosteroids, thiazide/loop diuretics (via dehydration/electrolyte effects), certain antipsychotics, or missed glucose-lowering therapy during illness",
+      "Vitamin B12",
+      "Plain saline",
+      "Oral rehydration salts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Systemic corticosteroids, thiazide/loop diuretics (via dehydration/electrolyte effects), certain antipsychotics, or missed glucose-lowering therapy during illness\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8449,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS is on an insulin infusion and blood glucose drops from 620 mg/dL to 410 mg/dL in 2 hours. What should the nurse continue to monitor closely?",
+    "options": [
+      "Hourly blood glucose, vital signs/perfusion, neurological status/GCS, strict I&O, and scheduled serum electrolytes/potassium and osmolality",
+      "Only once-daily temperature",
+      "Only fingernail length",
+      "Stop glucose checks now that glucose is below 600 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hourly blood glucose, vital signs/perfusion, neurological status/GCS, strict I&O, and scheduled serum electrolytes/potassium and osmolality\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8450,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which arterial pH and serum bicarbonate pattern is more typical of HHS than DKA?",
+    "options": [
+      "pH generally > 7.30 and serum HCO3− generally > 15–18 mEq/L without high-anion-gap ketoacidosis",
+      "pH of 7.02 and HCO3− of 5 mEq/L with large ketones in every case",
+      "pH of 7.80 with HCO3− of 50 mEq/L",
+      "Low blood glucose of 35 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"pH generally > 7.30 and serum HCO3− generally > 15–18 mEq/L without high-anion-gap ketoacidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8451,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient with HHS who has a urinary catheter in place. Why is hourly urine output measurement important?",
+    "options": [
+      "It tracks renal perfusion and response to fluid resuscitation while helping guide safe electrolyte replacement",
+      "It measures blood sugar directly",
+      "It replaces vital signs",
+      "Urine output is irrelevant in HHS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It tracks renal perfusion and response to fluid resuscitation while helping guide safe electrolyte replacement\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8452,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom often precedes full hyperosmolar coma in HHS if recognized early?",
+    "options": [
+      "Increasing lethargy, confusion, weakness, polyuria, polydipsia, and signs of dehydration over days",
+      "Sudden fruity breath with Kussmaul breathing in 10 minutes",
+      "Cold intolerance with bradycardia",
+      "Exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increasing lethargy, confusion, weakness, polyuria, polydipsia, and signs of dehydration over days\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8453,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 700 mg/dL and is receiving insulin and IV fluids. Why must the nurse watch for hypoglycemia as blood glucose falls toward normal?",
+    "options": [
+      "Continued insulin and improving renal clearance/rehydration can lower blood glucose into the hypoglycemic range (< 70 mg/dL) if not monitored closely and supplemented with dextrose per protocol",
+      "Blood glucose can never drop below 200 mg/dL during HHS treatment",
+      "Insulin stops working below 500 mg/dL",
+      "Hypoglycemia is harmless in older adults"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continued insulin and improving renal clearance/rehydration can lower blood glucose into the hypoglycemic range (< 70 mg/dL) if not monitored closely and supplemented with dextrose per protocol\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8454,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"hyperosmolar\" mean in Hyperosmolar Hyperglycemic State?",
+    "options": [
+      "Abnormally high concentration/osmolality of solutes (such as glucose and sodium) in the blood plasma due to severe hyperglycemia and water loss",
+      "Abnormally low blood sugar",
+      "Excessive water in urine from low ADH alone",
+      "High thyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abnormally high concentration/osmolality of solutes (such as glucose and sodium) in the blood plasma due to severe hyperglycemia and water loss\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8455,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 730 mg/dL and is being transferred from the emergency department to an inpatient/critical care unit. What information is essential in the nursing handoff?",
+    "options": [
+      "Admission/current blood glucose, serum osmolality, pH/bicarbonate/ketones, electrolytes (especially potassium and sodium), fluid resuscitation and insulin infusion details, urine output, neurological status/GCS, and suspected precipitating cause",
+      "Only the patient's room number",
+      "Only dietary likes and dislikes",
+      "No handoff needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Admission/current blood glucose, serum osmolality, pH/bicarbonate/ketones, electrolytes (especially potassium and sodium), fluid resuscitation and insulin infusion details, urine output, neurological status/GCS, and suspected precipitating cause\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8456,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which comparison correctly contrasts DKA and HHS?",
+    "options": [
+      "DKA features prominent ketoacidosis (acidemia, low HCO3−, ketones) often in Type 1 diabetes; HHS features extreme hyperglycemia, marked hyperosmolality, and severe dehydration with minimal/absent ketoacidosis often in Type 2 diabetes",
+      "DKA has no ketones and HHS has pH 6.9 in all cases",
+      "Both are caused by lack of ADH",
+      "HHS is treated with orange juice at blood glucose 800 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DKA features prominent ketoacidosis (acidemia, low HCO3−, ketones) often in Type 1 diabetes; HHS features extreme hyperglycemia, marked hyperosmolality, and severe dehydration with minimal/absent ketoacidosis often in Type 2 diabetes\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8457,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS is recovering and alert, with blood glucose 175 mg/dL and normal electrolytes. Why should the nurse review the patient's home diabetes medication list with the provider before discharge?",
+    "options": [
+      "To ensure appropriate ongoing glucose management (such as insulin or oral/injectable agents), review sick-day adjustments, and prevent recurrent severe hyperglycemia or hypoglycemia",
+      "Because medications never need review after a hyperglycemic coma",
+      "To stop all diabetes care permanently",
+      "To double doses without provider input"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To ensure appropriate ongoing glucose management (such as insulin or oral/injectable agents), review sick-day adjustments, and prevent recurrent severe hyperglycemia or hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8458,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is assessing skin integrity and pressure-injury risk important in a stuporous or comatose HHS patient?",
+    "options": [
+      "Dehydration, poor peripheral perfusion, and reduced mobility/altered consciousness increase vulnerability to skin breakdown and pressure injuries",
+      "Dehydration makes skin tougher than steel",
+      "Comatose patients cannot develop pressure injuries",
+      "Skin care is unrelated to immobility"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dehydration, poor peripheral perfusion, and reduced mobility/altered consciousness increase vulnerability to skin breakdown and pressure injuries\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8459,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS has a blood glucose of 650 mg/dL and has been vomiting for 2 days. What does persistent vomiting contribute to in HHS?",
+    "options": [
+      "Further fluid and electrolyte loss and inability to maintain oral hydration, worsening dehydration and hyperosmolality",
+      "Improved hydration",
+      "Lowered blood glucose to normal",
+      "Increased ADH secretion only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Further fluid and electrolyte loss and inability to maintain oral hydration, worsening dehydration and hyperosmolality\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8460,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which laboratory finding is typically absent or minimal in HHS compared with DKA?",
+    "options": [
+      "Significant ketonemia/ketonuria and high-anion-gap ketoacidosis",
+      "High blood glucose",
+      "Dehydration",
+      "Elevated serum osmolality"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Significant ketonemia/ketonuria and high-anion-gap ketoacidosis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8461,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient with HHS who has a GCS of 8 (stuporous). Which nursing action helps protect the patient from aspiration if secretions accumulate?",
+    "options": [
+      "Keep the patient NPO, maintain appropriate airway/side positioning per orders/protocol, keep functional suction and oxygen ready, and notify the provider/respiratory team promptly for airway concerns",
+      "Give water by mouth to test alertness",
+      "Place the patient flat supine with head pushed forward",
+      "Leave suction turned off"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep the patient NPO, maintain appropriate airway/side positioning per orders/protocol, keep functional suction and oxygen ready, and notify the provider/respiratory team promptly for airway concerns\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8462,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing action is essential whenever administering continuous IV insulin in either DKA or HHS?",
+    "options": [
+      "Frequent blood glucose monitoring per protocol, accurate infusion pump rate verification, close potassium/electrolyte monitoring, and timely dextrose addition when glucose falls to the protocol threshold",
+      "Checking blood glucose once every 8 hours",
+      "Giving IV insulin without a pump",
+      "Ignoring serum potassium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Frequent blood glucose monitoring per protocol, accurate infusion pump rate verification, close potassium/electrolyte monitoring, and timely dextrose addition when glucose falls to the protocol threshold\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8463,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes has a blood glucose of 710 mg/dL, serum osmolality 342 mOsm/kg, and is confused. Why is evaluating both glucose and osmolality/neurological trend essential during treatment?",
+    "options": [
+      "To verify gradual, safe correction of hyperosmolality and monitor neurological recovery without sudden osmolality shifts or hypoglycemia",
+      "Because glucose never changes in HHS",
+      "Because osmolality is measured in urine only",
+      "Neurological checks are unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To verify gradual, safe correction of hyperosmolality and monitor neurological recovery without sudden osmolality shifts or hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8464,
+    "examTags": [
+      "MSN_HHS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which statement best summarizes Hyperosmolar Hyperglycemic State (HHS / hyperosmolar coma)?",
+    "options": [
+      "A life-threatening hyperglycemic emergency marked by extreme hyperglycemia, marked hyperosmolality, severe dehydration, and altered consciousness/coma with minimal or absent ketoacidosis",
+      "A low blood sugar crisis caused by excess insulin alone",
+      "A thyroid storm with fever above 40°C and exophthalmos",
+      "An excess ADH condition causing hyponatremia and concentrated urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A life-threatening hyperglycemic emergency marked by extreme hyperglycemia, marked hyperosmolality, severe dehydration, and altered consciousness/coma with minimal or absent ketoacidosis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  }
+]

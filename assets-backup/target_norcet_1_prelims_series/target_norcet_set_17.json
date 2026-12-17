@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 27547,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A 59-year-old patient with chronic heart failure is taking spironolactone (a potassium- sparing diuretic / aldosterone antagonist). Why must potassium levels and kidney function be monitored?",
+    "options": [
+      "Potassium-sparing diuretics can cause hyperkalemia (especially with renal impairment, ACE inhibitors/ARBs, NSAIDs, or potassium supplements), risking dangerous cardiac arrhythmias",
+      "Spironolactone causes severe hypokalemia in every patient",
+      "Potassium never affects heart rhythm",
+      "Kidney function has no relation to diuretics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spironolactone can cause hyperkalemia, especially with reduced renal function or interacting drugs.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27548,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient has a thoracentesis performed to drain pleural effusion fluid. Which post- procedure observation is essential?",
+    "options": [
+      "Assess breath sounds and respiratory status/SpO2 over the affected lung field, monitor vital signs and puncture site for bleeding/air leak, and observe for signs of pneumothorax or re-expansion pulmonary edema",
+      "Never listen to lung sounds after thoracentesis",
+      "Leave a large open hole without dressing",
+      "Walk the patient immediately while dizzy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "After thoracentesis, assess breath sounds, respiratory status, vital signs, and puncture site for pneumothorax or bleeding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27549,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with acromegaly (excess growth hormone in adulthood) has enlargement of hands, feet, jaw/prognathism, supraorbital ridges, coarse facial features, headaches/visual field changes (pituitary macroadenoma), and hypertension/diabetes risk. What is a common metabolic risk?",
+    "options": [
+      "Impaired glucose tolerance / diabetes mellitus (due to growth hormone insulin antagonism), alongside hypertension and sleep apnea/cardiovascular risks",
+      "Hypoglycemia of 15 mg/dL in all patients",
+      "Shrinking of hands and feet",
+      "Zero cardiovascular risk"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acromegaly carries elevated risk of impaired glucose tolerance/diabetes and cardiovascular/sleep comorbidities.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27550,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with esophageal varices secondary to portal hypertension/cirrhosis has hematemesis and melena. Why is avoiding blind/forceful NG tube insertion or aggressive trauma important?",
+    "options": [
+      "Thin-walled dilated esophageal varices can rupture easily and cause catastrophic, life-threatening hemorrhage",
+      "Esophageal varices are made of solid bone",
+      "Varices do not bleed in cirrhosis",
+      "Forceful probing heals varices"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Esophageal varices are fragile and can hemorrhage severely if traumatized.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27551,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with peritonitis has severe diffuse abdominal pain, involuntary guarding/rigidity, rebound tenderness, fever, tachycardia, and absent/hypoactive bowel sounds. What is a key nursing priority?",
+    "options": [
+      "Keep NPO, establish IV access for fluid/electrolyte resuscitation and broad-spectrum antibiotics, administer ordered analgesia safely per protocol, monitor vital signs/hemodynamics/pain, and prepare for potential surgical/source control",
+      "Give oral laxatives and a hot pack",
+      "Ignore fever and abdominal rigidity",
+      "Serve a heavy meal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peritonitis requires NPO, IV fluids/antibiotics, safe pain management, hemodynamic monitoring, and source evaluation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27552,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with acute kidney injury in the diuretic recovery phase passes large volumes of dilute urine. Which risk must the nurse watch for?",
+    "options": [
+      "Dehydration, hypovolemia, and electrolyte depletion (such as hypokalemia or hyponatremia) as tubular concentrating capacity is still recovering—monitor I&O, daily weight, vital signs, and electrolytes closely",
+      "Complete absence of urine for 5 days",
+      "Zero fluid loss",
+      "Normal potassium without checking labs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The diuretic phase of AKI can cause fluid/electrolyte loss requiring close I&O, weight, and electrolyte monitoring.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27553,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with amyotrophic lateral sclerosis (ALS) has progressive degeneration of upper and lower motor neurons causing muscle weakness/atrophy, fasciculations, dysarthria, and dysphagia without sensory loss or primary cognitive dementia in most cases. What supports dignity and safety?",
+    "options": [
+      "Aspiration precautions and swallowing/nutrition support, respiratory monitoring/assistive devices, mobility/skin care, augmentative/alternative communication tools as speech declines, and respectful adult communication recognizing intact intellect",
+      "Speak to the adult patient like a 2-year-old when speech slows",
+      "Ignore choking or coughing during meals",
+      "Omit airway and communication planning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ALS care supports airway/swallowing, mobility/skin, communication, and respectful care honoring intact cognition in most patients.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27554,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with osteoarthritis (OA) of the knees has joint pain that worsens with weight- bearing/activity and improves with rest, brief morning stiffness (<30 minutes), crepitus, and bony enlargement. Which non-pharmacologic measures help?",
+    "options": [
+      "Low-impact exercise (such as walking, cycling, or aquatic exercise) and quadriceps/joint-supporting strengthening, weight management if overweight to reduce joint load, heat/cold packs, and assistive/bracing devices",
+      "High-impact marathon running on painful osteoarthritic knees",
+      "Complete immobilization for life",
+      "Ignoring joint mechanics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low-impact exercise, strengthening, weight management, and heat/cold or assistive devices help osteoarthritis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27555,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient has an implantable cardioverter-defibrillator (ICD). What should the patient and family know if the ICD delivers a shock?",
+    "options": [
+      "Stay calm, sit or lie down if dizzy/shaken, follow the provider's action plan (such as when to call emergency services or the ICD clinic—e.g., if multiple shocks occur, if feeling unwell/short of breath/chest pain, or if instructed to call), and avoid driving until cleared by the provider",
+      "Drive immediately at high speed after a shock",
+      "Hug strong industrial magnets",
+      "Never attend ICD follow-up"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ICD shock guidance includes staying calm/sitting or lying down, following provider/emergency instructions, and driving restrictions.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27556,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient has a central venous catheter (CVC / PICC). Which action prevents central line-associated bloodstream infection (CLABSI)?",
+    "options": [
+      "Use strict aseptic technique and maximal sterile barrier precautions during insertion, disinfect needleless connectors/hubs (\"scrub the hub\") before every access, keep dressings clean/dry/intact, and assess daily whether the line is still medically necessary for prompt removal",
+      "Access hubs without cleaning them",
+      "Leave a wet/loose dressing on for 2 weeks",
+      "Keep unnecessary lines indefinitely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aseptic insertion/hub scrubbing, intact dressings, and prompt removal of unneeded lines prevent CLABSI.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27557,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with a subdural hematoma after a fall has gradual or fluctuating neurological changes (headache, confusion, drowsiness, hemiparesis, pupillary inequality). Why is close neurological assessment essential?",
+    "options": [
+      "Venous bleeding into the subdural space can cause expanding mass effect and rising intracranial pressure requiring urgent neurosurgical/medical intervention",
+      "Subdural hematomas never affect consciousness",
+      "Neurological checks are only done once a month",
+      "Falls never cause head bleeding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Subdural hematomas can cause progressive mass effect and elevated ICP requiring neurological monitoring and urgent care.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27558,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with diverticulosis has small outpouchings (diverticula) in the colonic wall, usually asymptomatic unless inflamed/infected or bleeding. Which diet is generally recommended for uncomplicated diverticulosis?",
+    "options": [
+      "High-fiber diet (fruits, vegetables, whole grains, legumes) with adequate fluid intake and regular physical activity to promote soft, regular stools and reduce straining/intraluminal pressure",
+      "Zero fiber and zero fluids",
+      "Fasting for 2 weeks",
+      "Eating pure lard"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High-fiber intake with adequate fluids and activity supports soft stools in uncomplicated diverticulosis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27559,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with a urinary tract infection / urosepsis has fever, tachycardia, hypotension, tachypnea, and confusion. What is the priority nursing action?",
+    "options": [
+      "Initiate sepsis resuscitation bundle steps promptly per protocol—obtain blood/urine cultures before or without delaying antimicrobials, administer ordered IV broad-spectrum antibiotics and isotonic IV fluids, monitor lactate/vital signs/urine output, and escalate care immediately",
+      "Wait until tomorrow to check blood pressure",
+      "Give a single oral aspirin and send home",
+      "Turn off oxygen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Urosepsis requires prompt cultures, IV antimicrobials/fluids, hemodynamic/lactate monitoring, and urgent escalation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27560,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient after cataract surgery with intraocular lens (IOL) implantation is discharged home. Which post-op instructions help protect the eye?",
+    "options": [
+      "Use prescribed antibiotic and anti-inflammatory eye drops as scheduled, wear an eye shield (especially while sleeping) per surgeon's instructions, avoid rubbing/pressing the eye or heavy lifting/straining/bending over excessively, and report severe eye pain, vision loss, or worsening redness/discharge immediately",
+      "Rub the operated eye vigorously with a towel",
+      "Lift 50 kg weights on day 1",
+      "Ignore sudden severe eye pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Post-cataract care uses prescribed drops, protective shielding, avoiding eye pressure/straining, and reporting red flags.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27561,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with diabetic neuropathy in the feet has decreased protective sensation (numbness/tingling). Which foot-care practice is vital?",
+    "options": [
+      "Inspect feet daily (using a mirror or help if needed) for redness, blisters, cuts, or calluses; wash daily with lukewarm (not hot) water and pat dry gently; apply moisturizing lotion to tops/soles while avoiding moisture between toes; wear well-fitting shoes/clean socks; never walk barefoot; and never use heating pads or hot water bottles on insensate feet",
+      "Walk barefoot on hot pavement or rocky ground",
+      "Soak feet in scalding hot water",
+      "Cut corns/calluses yourself with a razor blade"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Daily foot checks, gentle care, proper footwear, and avoiding heat/barefoot walking prevent diabetic foot injury.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27562,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with severe sepsis or septic shock is receiving IV norepinephrine to maintain mean arterial pressure (MAP ≥65 mmHg per target). Why is central venous access (or careful monitoring per protocol) and regular vital sign/perfusion assessment essential?",
+    "options": [
+      "Vasopressors cause potent vasoconstriction—extravasation into peripheral tissue can cause severe local tissue necrosis, and continuous hemodynamic/perfusion monitoring ensures adequate organ perfusion without excessive afterload",
+      "Norepinephrine lowers blood pressure to 40 mmHg",
+      "Urine output and mental status do not matter on vasopressors",
+      "Leave IV site uninspected for 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Norepinephrine requires careful vascular/extravasation protection and continuous hemodynamic/perfusion monitoring.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27563,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with thrombophlebitis / superficial or deep venous thrombosis is prescribed anticoagulation. Which general bleeding precaution applies to anticoagulated patients?",
+    "options": [
+      "Use a soft toothbrush and electric razor, avoid contact sports or high fall/injury risk activities, watch for signs of bleeding (bruising, nosebleeds, dark/tarry or bloody stools, hematuria, dizziness/headache), inform healthcare providers/dentists of anticoagulant use, and avoid unprescribed aspirin/NSAIDs unless approved",
+      "Shave with an open straight razor daily",
+      "Take extra aspirin without telling the provider",
+      "Ignore blood in urine or black stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anticoagulated patients need bleeding precautions, injury prevention, and awareness of bleeding signs/drug interactions.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27564,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient taking metformin for type 2 diabetes is scheduled for an iodinated contrast imaging study or has severe renal/hypoxic illness. What precaution applies to metformin?",
+    "options": [
+      "Follow provider/radiology guidelines regarding holding metformin around iodinated contrast and checking kidney function (eGFR/creatinine), as metformin accumulation in renal impairment/hypoperfusion carries a rare but serious risk of metformin-associated lactic acidosis (MALA)",
+      "Take 10 extra grams of metformin before contrast",
+      "Kidney function never affects metformin clearance",
+      "Lactic acidosis is harmless"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Follow contrast/renal guidelines for metformin to reduce risk of lactic acidosis in renal/hypoperfusion settings.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27565,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A nurse is preparing to administer a rectal suppository. How should the patient be positioned and how is the suppository inserted?",
+    "options": [
+      "Place the patient in the left lateral (Sim's) position with upper leg flexed, wear clean gloves, gently insert the rounded/pointed end of the lubricated suppository past the internal anal sphincter (~2–4 cm / ~1 inch in adults, ~0.5–1 inch in infants/children) against the rectal wall, and have the patient remain lying down briefly to help retain it",
+      "Stand the patient up immediately and push it into the urethra",
+      "Insert without lubrication or gloves",
+      "Place in the ear canal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Left lateral positioning, lubrication, gentle insertion past the internal sphincter, and brief retention aid rectal suppositories.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27566,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient is prescribed 1,500 mL of IV fluid over 12 hours on an infusion pump. What is the rate in mL/hr?",
+    "options": [
+      "125 mL/hr",
+      "100 mL/hr",
+      "150 mL/hr",
+      "120 mL/hr"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1,500 mL ÷ 12 hr = 125 mL/hr.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27567,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "When assessing a patient's temperature, which route is generally considered non- invasive and convenient for routine screening, while core routes (such as esophageal, bladder, or rectal when clinically indicated) reflect core temperature more closely?",
+    "options": [
+      "Oral or axillary/tympanic/temporal routes are common in routine care (with oral avoided if patient cannot keep mouth closed, is oral-breathing/tachypneic, has oral trauma/surgery, or recently consumed hot/cold items), while core measurements are used when high precision is required",
+      "Rectal thermometers are used in every patient with neutropenia or rectal bleeding",
+      "Axillary temperature is always 5°C higher than core",
+      "Temperature never varies by site"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Route selection considers patient status, comfort, and clinical precision needs; core routes reflect core temperature closely.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27568,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is the primary purpose of incentive spirometry in a postoperative or immobilized patient?",
+    "options": [
+      "To encourage slow, deep sustained inhalations that expand alveoli, prevent/treat atelectasis, and improve lung expansion and oxygenation",
+      "To measure blood sugar",
+      "To lower blood pressure by 80 mmHg",
+      "To replace turning and coughing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Incentive spirometry promotes deep lung inflation to prevent/treat atelectasis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27569,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "When using an incentive spirometer, how should the nurse instruct the patient to perform the maneuver?",
+    "options": [
+      "Sit upright or semi-upright, exhale normally, place the mouthpiece tightly around the lips, inhale slowly and deeply to raise the indicator/volume as high as possible, hold/pause briefly (~3–5 seconds or as instructed) to keep alveoli expanded, exhale normally, and rest/cough as needed",
+      "Blow forcefully into the mouthpiece to push the indicator down",
+      "Perform 50 rapid breaths in 5 seconds causing hyperventilation/dizziness",
+      "Use it lying completely flat on the stomach"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Slow deep inspiration with a brief hold maximizes alveolar expansion during incentive spirometry.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27570,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which nursing intervention helps prevent deep vein thrombosis (DVT) in immobile hospitalized patients?",
+    "options": [
+      "Encourage early ambulation/leg exercises (ankle pumps/range of motion) as ordered, maintain hydration unless contraindicated, use ordered intermittent pneumatic compression (IPC) / graduated compression stockings properly, and administer prescribed prophylactic anticoagulants",
+      "Keep legs completely motionless and crossed for 7 days",
+      "Skip ordered thromboprophylaxis",
+      "Massage calves vigorously"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ambulation/leg exercises, IPC/compression, hydration, and ordered prophylaxis prevent hospital DVT.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27571,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What does the medical abbreviation \"Q2H\" and \"Q8H\" mean?",
+    "options": [
+      "Q2H = every 2 hours; Q8H = every 8 hours",
+      "Q2H = twice a year; Q8H = eight times a minute",
+      "Q2H = into the left eye; Q8H = into the right ear",
+      "Q2H = only on Mondays; Q8H = only in winter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Q2H means every 2 hours; Q8H means every 8 hours.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27572,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient is ordered 300 mg of an oral medication. Available tablets are 150 mg each. How many tablets should be given?",
+    "options": [
+      "2 tablets",
+      "1 tablet",
+      "3 tablets",
+      "4 tablets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "300 mg ÷ 150 mg/tablet = 2 tablets.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27573,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"advocacy\" in nursing practice?",
+    "options": [
+      "Speaking up for and protecting the patient's rights, safety, dignity, informed choices, and best health interests—especially when the patient is vulnerable or unable to advocate alone",
+      "Overriding the patient's wishes for personal convenience",
+      "Ignoring safety hazards to avoid paperwork",
+      "Keeping vital test results secret from the care team"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nursing advocacy protects patient rights, safety, autonomy, and best interests.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27574,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"negligence\" in healthcare law/ethics?",
+    "options": [
+      "Failure to act as a reasonably prudent nurse with comparable training would act in similar circumstances (breach of duty of care), causing harm or injury to a patient",
+      "Intentional touching without consent (which is battery)",
+      "Threatening imminent physical harm without contact (which is assault)",
+      "Following every safety standard carefully"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Negligence is failure to meet standard duty of care resulting in patient harm.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27575,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which nursing intervention supports hydration and oral comfort in a patient who is NPO or has dry oral mucous membranes?",
+    "options": [
+      "Provide regular gentle oral care (soft toothbrush/moist swabbing per protocol, avoiding lemon- glycerin swabs that can dry/irritate mucosa or erode enamel), apply lip balm/moisturizer, and monitor for signs of dehydration or dry mouth",
+      "Ignore cracked dry lips and mouth sores",
+      "Give sips of water to a strict NPO pre-op patient without checking orders",
+      "Use harsh undiluted alcohol mouthwash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Regular oral care and lip moisture protect comfort and mucosa in NPO/dry-mouth patients.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27576,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which nursing action best prepares a patient for discharge from the hospital?",
+    "options": [
+      "Start discharge teaching early, review medications (purpose, dose, schedule, side effects, when to call), warning signs/red flags, wound/equipment/diet/activity instructions, and follow-up appointments using clear language and teach-back",
+      "Hand a stack of unread papers 30 seconds before walking out without explanation",
+      "Omit medication names and warning signs",
+      "Skip follow-up scheduling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early discharge education covering medications, red flags, care steps, and follow-up with teach- back supports safe transition.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27577,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A pregnant woman in labor has a contracted/narrowed pelvic outlet or transverse arrest. What are key signs of impending/true uterine rupture in a woman with a prior uterine scar (such as previous cesarean delivery) or obstructed labor?",
+    "options": [
+      "Sudden sharp/tearing abdominal or scar pain (which may briefly ease after rupture), fetal heart rate abnormalities/decelerations or bradycardia, loss of station of presenting part, vaginal bleeding or hematuria, and maternal tachycardia/hypotension/shock—requiring immediate emergency cesarean/laparotomy",
+      "Mild hunger before breakfast",
+      "Normal steady fetal heart rate of 138 bpm with no pain",
+      "Softening of fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sudden pain/scar changes, FHR compromise, station loss, bleeding, or shock suggest uterine rupture requiring emergency intervention.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27578,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"episiotomy\" and when is it performed?",
+    "options": [
+      "A surgical incision of the perineum/vaginal outlet performed selectively when clinically indicated (such as to facilitate expedited birth in fetal distress or instrumental delivery when needed) rather than routinely in every birth, followed by repair and postpartum perineal care",
+      "Removal of the entire uterus during every normal birth",
+      "Cutting the umbilical cord before birth",
+      "Removing the mother's ovaries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Episiotomy is performed selectively when clinically indicated rather than routinely.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27579,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "How should a nurse care for a postpartum perineal wound or episiotomy site?",
+    "options": [
+      "Wash/rinse gently from front to back after voiding/bowel movements (using a peri-bottle/warm water), pat dry gently from front to back, apply cold packs early for swelling/comfort and warm sitz baths later as ordered, change pads frequently (handling from front to back), and inspect for redness, swelling, severe pain, or purulent discharge",
+      "Wipe from back to front across the perineum",
+      "Leave soaked sanitary pads unchanged for 24 hours",
+      "Apply unprescribed caustic chemicals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Front-to-back perineal hygiene, comfort measures, frequent pad changes, and wound checks aid postpartum healing.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27580,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which screening tests are routinely offered during prenatal care to screen for infections that can affect pregnancy or the newborn?",
+    "options": [
+      "Screening for HIV, Hepatitis B (HBsAg), and syphilis (as well as rubella immunity/urinalysis/bacteriuria and other indicated infections per antenatal guidelines)",
+      "X-ray of the knee in every healthy pregnancy",
+      "Colonoscopy in every 20-year-old pregnant woman",
+      "Bone marrow biopsy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prenatal screening includes HIV, Hepatitis B, syphilis, and other indicated maternal/fetal tests.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27581,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"eclampsia\"?",
+    "options": [
+      "The occurrence of new-onset generalized tonic-clonic seizures (or coma) in a woman with preeclampsia that cannot be attributed to another cause—an obstetric emergency requiring airway/seizure safety, magnesium sulfate therapy, BP control, and timely delivery stabilization",
+      "Mild ankle swelling in the evening with BP 110/70 mmHg",
+      "Normal morning sickness at 8 weeks",
+      "Milk let-down after nursing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Eclampsia is seizure/coma in a preeclamptic patient not attributable to another cause.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27582,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"fetal station\" when the presenting part is at the level of the ischial spines?",
+    "options": [
+      "0 station",
+      "−5 station",
+      "+5 station",
+      "+10 station"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "0 station corresponds to the level of the maternal ischial spines.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27583,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"meconium-stained amniotic fluid\" and why is it important in obstetrics/neonatology?",
+    "options": [
+      "Amniotic fluid tinted greenish, brownish, or yellow by fetal meconium passage—which can be associated with fetal stress/hypoxia or term/post-term maturity and requires careful fetal monitoring and readiness of a resuscitation/neonatal team at birth",
+      "Clear water with zero color",
+      "Normal breast milk",
+      "Maternal urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Meconium-stained amniotic fluid requires careful fetal monitoring and neonatal resuscitation preparedness.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27584,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"baseline fetal heart rate variability\" on electronic fetal monitoring?",
+    "options": [
+      "Irregular fluctuations in the baseline FHR amplitude/frequency (typically moderate variability of 6– 25 bpm), generally a reassuring indicator of intact fetal autonomic nervous system / oxygenation",
+      "A flat straight line with zero beats per minute",
+      "Maternal blood pressure",
+      "Cervical dilation in centimeters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Moderate FHR variability (6–25 bpm) generally reflects reassuring fetal oxygenation and autonomic function.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27585,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which postpartum complication is characterized by a painful, swollen, warm, tender calf/leg (or pelvic/pulmonary symptoms) due to blood clot formation?",
+    "options": [
+      "Postpartum deep vein thrombosis (DVT) / thromboembolism (risk is elevated in pregnancy and postpartum due to hypercoagulability, venous stasis, and vascular changes)",
+      "Normal lochia alba",
+      "Normal breast milk let-down",
+      "Normal uterine involution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum thromboembolism risk is elevated due to pregnancy/postpartum hypercoagulability and venous stasis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27586,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "How does \"postpartum depression\" differ from brief \"postpartum blues\"?",
+    "options": [
+      "Postpartum depression involves persistent/more severe depressive symptoms (depressed mood, anhedonia, severe fatigue/sleep/appetite disturbance, guilt/worthlessness, difficulty bonding/functioning, or thoughts of self-harm/harm to infant) lasting more than ~2 weeks and requiring medical/mental health evaluation and support",
+      "Postpartum depression lasts only 30 seconds",
+      "Postpartum blues always requires inpatient psychiatric hospitalization for 5 years",
+      "There is never any difference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum depression is more persistent and impairing than transient early postpartum blues and requires professional care.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27587,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"placenta previa\"?",
+    "options": [
+      "Placenta implanted abnormally in the lower uterine segment over or near the internal cervical os, classically associated with painless bright red vaginal bleeding in the second or third trimester",
+      "Premature separation of a normally implanted placenta",
+      "Normal fundal implantation away from the cervix",
+      "Inflammation of the fallopian tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Placenta previa involves placental implantation over/near the internal os with painless bright red bleeding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27588,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Why is Vitamin K (phytonadione) routinely administered intramuscularly to newborns shortly after birth?",
+    "options": [
+      "Newborns have relatively low Vitamin K stores, sterile gut flora initially (needed for Vitamin K synthesis), and immature hepatic clotting factor production—putting them at risk for Vitamin K deficiency bleeding (VKDB / hemorrhagic disease of the newborn) without prophylaxis",
+      "To cure congenital heart defects",
+      "To stop newborn breathing",
+      "To replace breastfeeding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Newborn Vitamin K prophylaxis prevents Vitamin K deficiency bleeding before gut synthesis and stores mature.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27589,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A 3-year-old child has acute glomerulonephritis (such as post-streptococcal) with cola- colored urine, edema, and hypertension. Why should blood pressure be monitored frequently?",
+    "options": [
+      "Hypertension in acute glomerulonephritis can cause hypertensive encephalopathy (headache, vomiting, altered mental status, seizures) or heart failure/pulmonary edema if untreated",
+      "Blood pressure never rises in glomerulonephritis",
+      "Hypertension cures hematuria automatically",
+      "Only pulse matters in glomerulonephritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypertension in acute glomerulonephritis can lead to encephalopathy or heart failure if unmonitored/untreated.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27590,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A newborn infant is born with esophageal atresia (EA) and/or tracheoesophageal fistula (TEF). What classic signs suggest EA/TEF soon after birth?",
+    "options": [
+      "Excessive drooling / \"frothy\" saliva/bubbles at the mouth, coughing/choking/cyanosis during feeding, inability to pass a feeding tube into the stomach (in EA), and abdominal distension if air enters the stomach via a fistula",
+      "Normal quiet breathing and effortless feeding",
+      "Dry mouth with zero saliva",
+      "Earache only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excessive drooling/bubbles, choking/cyanosis with feeds, and tube passage failure suggest EA/TEF.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27591,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "According to Erikson's stages of psychosocial development, what is the primary developmental task of a toddler (ages 1 to 3 years)?",
+    "options": [
+      "Autonomy versus shame and doubt",
+      "Trust versus mistrust",
+      "Generativity versus stagnation",
+      "Integrity versus despair"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Erikson's toddler stage (1–3 years) centers on autonomy versus shame and doubt.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27592,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A 5-year-old child is starting school. Which milestones are typically expected around 5 years of age?",
+    "options": [
+      "Skipping/hopping well, drawing more detailed figures/shapes (e.g., triangle/square), tying shoes or dressing with minimal help, counting/recognizing letters or numbers, following rules in games, and clear speech",
+      "Infant sucking reflex only",
+      "Retirement",
+      "Driving a bus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Skipping/hopping, detailed drawings, shoe/dressing skills, counting/letters, and rule games are typical around age 5.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27593,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A 4-year-old child has iron-deficiency anemia. Which dietary and medication instructions help?",
+    "options": [
+      "Provide iron-rich foods (such as lean meats, legumes/lentils, fortified grains, green leafy vegetables) and Vitamin C-rich foods (which enhance non-heme iron absorption), give prescribed oral iron supplements as directed (often away from tea/coffee/excess calcium that inhibit absorption), warn parents that stools may turn dark/tarry and constipation can occur, and keep iron safely out of children's reach (iron overdose is dangerous)",
+      "Leave liquid iron bottles unlocked on a low coffee table within reach of toddlers",
+      "Drink large amounts of tea with every iron pill",
+      "Stop iron after 1 day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iron-rich/Vitamin C foods, proper iron dosing, stool/constipation counseling, and child-safe storage support iron anemia care.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27594,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "When is the anterior fontanelle (soft spot on top of the infant's skull) typically closed in healthy infants? months)",
+    "options": [
+      "At 1 second after conception",
+      "At age 45 years",
+      "Never closes",
+      "Usually between ~9 to 18 months of age (posterior fontanelle typically closes earlier, around ~1–3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The anterior fontanelle typically closes between ~9 and 18 months.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27595,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Under WHO/IMNCI guidelines, what are chest indrawing / lower chest wall indrawing in a child with cough or difficulty breathing?",
+    "options": [
+      "Inward movement of the lower chest wall when the child breathes IN (a sign of increased work of breathing / severe respiratory illness requiring prompt evaluation/referral)",
+      "Normal gentle sleep breathing",
+      "Smiling while eating",
+      "Waving goodbye"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lower chest wall indrawing on inspiration indicates increased respiratory effort/severity in children.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27596,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which congenital heart defect is a narrowing/constriction of the aorta (often near the ductus arteriosus), typically causing higher blood pressure in the upper extremities than lower extremities and weak/delayed femoral pulses?",
+    "options": [
+      "Coarctation of the aorta",
+      "Atrial septal defect",
+      "Patent foramen ovale",
+      "Mitral stenosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Coarctation of the aorta causes aortic narrowing with upper-vs-lower extremity BP differences and weak femoral pulses.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27597,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Under India's Universal Immunization Programme (UIP), what is the dose and route of DPT second booster (given at 5–6 years)?",
+    "options": [
+      "0.5 mL intramuscularly in the upper arm (deltoid) or anterolateral thigh per schedule",
+      "2 drops orally",
+      "0.05 mL intradermally",
+      "Rectal suppository"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "DPT second booster (0.5 mL IM) is given at 5–6 years per schedule.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27598,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Why is growth monitoring (plotting weight, length/height, and head circumference on standard growth charts over time) important in pediatrics?",
+    "options": [
+      "Tracking growth velocity and trajectories over time helps detect early undernutrition, faltering growth/failure to thrive, overnutrition/obesity, or endocrine/neurological/chronic health issues early",
+      "Growth charts predict lottery numbers",
+      "Only a single weight measurement at age 10 matters",
+      "Growth charts replace immunization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serial growth chart monitoring detects early growth faltering, undernutrition, or health disorders.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27599,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"specificity\" of a screening or diagnostic test?",
+    "options": [
+      "The probability that the test correctly identifies individuals who DO NOT HAVE the disease (true negative rate = True Negatives / [True Negatives + False Positives])",
+      "The probability of testing positive when diseased (which is sensitivity)",
+      "Number of clinic rooms",
+      "Price of a stethoscope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Specificity is the proportion of non-diseased individuals correctly testing negative.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27600,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which vaccine in India's UIP protects against measles and rubella?",
+    "options": [
+      "MR (Measles-Rubella) vaccine",
+      "BCG vaccine",
+      "Rabies vaccine",
+      "Typhoid vaccine only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MR vaccine protects against measles and rubella.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27601,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"terminal disinfection\" (concurrent vs. terminal disinfection)?",
+    "options": [
+      "Cleaning and disinfecting the patient room, surfaces, and reusable equipment after the patient is discharged, transferred, or no longer requires isolation precautions (whereas concurrent disinfection occurs during ongoing care)",
+      "Never cleaning a room after a patient leaves",
+      "Sweeping dust under the bed",
+      "Using dirty water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Terminal disinfection cleans/disinfects room and equipment after discharge/transfer or end of isolation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27602,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which vector transmits typhus / scrub typhus?",
+    "options": [
+      "Scrub typhus is transmitted by the bite of larval mites (chiggers, e.g., Leptotrombidium); epidemic louse-borne typhus is transmitted by human body lice (Pediculus humanus corporis)",
+      "Anopheles mosquito",
+      "Honeybee",
+      "Earthworm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Scrub typhus is transmitted by larval mites (chiggers); louse-borne typhus by body lice.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27603,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Deficiency of which B vitamin during pregnancy increases the risk of neural tube defects in the developing fetus and can cause megaloblastic anemia?",
+    "options": [
+      "Folic acid (Vitamin B9 / folate)",
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Folic acid helps prevent neural tube defects and supports red blood cell synthesis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27604,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Stillbirth rate generally refers to:",
+    "options": [
+      "Fetal deaths at or after a defined gestational age/birthweight threshold (such as ≥28 weeks gestation or ≥1,000 g per WHO/India definitions) per 1,000 total births (live births plus stillbirths)",
+      "Deaths of 40-year-old adults",
+      "Number of hospital beds",
+      "Number of schools in a city"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stillbirth rate measures late fetal deaths at/after threshold gestation/weight per 1,000 total births.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27605,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is an \"epidemic\"?",
+    "options": [
+      "Occurrence of cases of an illness, specific health behavior, or other health-related events clearly in excess of normal expectancy in a community or region during a given time period",
+      "Constant low-level presence of a disease in an area (which is endemic)",
+      "Worldwide spread across multiple countries/continents (which is pandemic)",
+      "A single healthy person"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An epidemic is occurrence of disease/health events clearly above expected baseline levels in a time/place.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27606,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which national programme in India supports comprehensive reproductive, maternal, newborn, child, and adolescent health (RMNCH+A)?",
+    "options": [
+      "National Health Mission (NHM) — RMNCH+A strategy",
+      "National Guinea Worm Eradication Programme",
+      "National Yaws Control Programme",
+      "National Trachoma Control Programme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "RMNCH+A integrates reproductive, maternal, newborn, child, and adolescent health services under NHM.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27607,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"primary health care\" as defined by the Alma-Ata Declaration?",
+    "options": [
+      "Essential health care based on practical, scientifically sound, and socially acceptable methods and technology made universally accessible to individuals and families in the community at an affordable cost, with full community participation",
+      "Expensive tertiary transplant care available only to a tiny elite",
+      "Care limited to cosmetic surgery",
+      "Care without community involvement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primary health care provides accessible, affordable, scientifically sound essential care with community participation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27608,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which enteric bacterial infection is classically transmitted via contaminated food/water and caused by Salmonella Typhi?",
+    "options": [
+      "Typhoid fever (enteric fever)",
+      "Measles",
+      "Mumps",
+      "Rubella"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Typhoid fever is caused by Salmonella Typhi via contaminated food/water.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27609,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with generalized or specific phobia experiences intense, disproportionate fear/anxiety triggered by a specific object or situation (such as heights, needles, enclosed spaces, or social performance) and avoids it. What evidence-based therapy helps reduce phobic avoidance?",
+    "options": [
+      "Graduated exposure therapy / cognitive-behavioral therapy (CBT) and relaxation/coping skills",
+      "Forcing sudden ungraded terror without support",
+      "Telling the patient they are foolish",
+      "Encouraging lifelong isolation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Graduated exposure therapy, CBT, and coping/relaxation skills help treat phobias.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27610,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient with bipolar disorder is taking a mood stabilizer (such as valproate/divalproex or carbamazepine) or lithium. Why is adherence and lab/safety monitoring important?",
+    "options": [
+      "Mood stabilizers help prevent manic and depressive episodes, while therapeutic monitoring, liver/blood/electrolyte/renal checks (depending on the drug), and pregnancy/teratogenicity counseling (especially for valproate) support safe treatment",
+      "Mood stabilizers never need lab monitoring",
+      "Stopping mood stabilizers during remission has zero relapse risk",
+      "Pregnancy risks are irrelevant for all mood stabilizers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mood stabilizers require adherence, targeted lab/organ/safety checks, and reproductive counseling when indicated.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27611,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient taking an antipsychotic develops tardive dyskinesia (TD). What are typical clinical features of tardive dyskinesia?",
+    "options": [
+      "Involuntary, repetitive, choreiform/athetoid movements—often involving the tongue, lips, jaw, or face (such as lip-smacking, tongue protrusion/writhing, chewing motions, grimacing) and sometimes limbs/trunk—typically appearing after prolonged antipsychotic exposure and sometimes only partially reversible",
+      "High fever of 41°C with lead-pipe rigidity",
+      "Loss of ability to read clocks",
+      "Sudden hair growth on palms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tardive dyskinesia involves involuntary repetitive oral/facial/limb movements associated with prolonged antipsychotic use.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27612,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which defense mechanism involves using overly logical, abstract, or detached intellectual reasoning to avoid experiencing emotional pain or anxiety?",
+    "options": [
+      "Intellectualization",
+      "Sublimation",
+      "Regression",
+      "Denial"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intellectualization uses detached/abstract logic to buffer emotional distress.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27613,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"countertransference\" in the nurse-patient relationship?",
+    "options": [
+      "Unconscious or conscious emotional reactions, attitudes, or unresolved feelings of the NURSE (clinician) toward the patient—often triggered by the patient's behavior or resembling significant figures in the nurse's own life—which require self-awareness and supervision",
+      "The patient's feelings projected onto the nurse (which is transference)",
+      "Transferring a patient to another bed",
+      "Measuring blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Countertransference is the nurse's emotional reaction/projection toward the patient.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27614,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"transference\" in the nurse-patient relationship?",
+    "options": [
+      "When a PATIENT unconsciously transfers feelings, expectations, or attitudes originally felt toward significant figures in their past (such as a parent or authority figure) onto the nurse",
+      "Moving a chart from one rack to another",
+      "Giving an IM injection",
+      "Checking pulse oximetry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transference is the patient's transfer of past feelings/attitudes onto the nurse.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27615,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is \"flight of ideas\" vs. \"circumstantiality\"?",
+    "options": [
+      "Circumstantiality involves speech that includes many tedious, unnecessary details and digressions before eventually reaching the intended point, whereas flight of ideas is rapid speech jumping quickly across topics often via word association or sound",
+      "Circumstantiality means total silence for 10 years",
+      "Flight of ideas means speaking one word per hour",
+      "They mean the exact same thing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Circumstantiality includes detailed digressions before reaching the point; flight of ideas shifts rapidly across topics.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27616,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which communication technique involves pointing out discrepancies between what the patient says and what they do or feel (gently and non-judgmentally)?",
+    "options": [
+      "Presenting reality / gentle confrontation of discrepancy (\"You say you're completely fine, yet your hands are trembling and you haven't slept in three days\")",
+      "Mockery and sarcasm",
+      "Argue and belittle",
+      "Walk away mid-sentence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gently pointing out discrepancies helps build awareness without judgment or argument.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27617,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Anatomy & Physiology) Which structure of the central nervous system bridges the cerebrum, cerebellum, and medulla and helps regulate breathing rhythm and sleep/arousal?",
+    "options": [
+      "Pons",
+      "Femur",
+      "Ileum",
+      "Thyroid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The pons is a brainstem structure involved in respiration, arousal, and neural pathways.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27618,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Anatomy & Physiology) Which blood vessel carries deoxygenated blood from the right ventricle to the lungs?",
+    "options": [
+      "Pulmonary artery",
+      "Aorta",
+      "Pulmonary vein",
+      "Coronary artery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27619,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Pharmacology & Antidotes) Which medication is used as a chelating agent/antidote in acute iron poisoning or lead poisoning per toxicology protocols (e.g., deferoxamine for iron)?",
+    "options": [
+      "Naloxone",
+      "Deferoxamine (for iron toxicity; chelation agents like EDTA/succimer are used for lead per protocol)",
+      "Flumazenil",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Deferoxamine chelates excess iron in iron poisoning.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27620,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Pharmacology & Antidotes) Which class of oral antidiabetic medications decreases hepatic glucose output (gluconeogenesis) and improves peripheral insulin sensitivity without typically causing hypoglycemia as monotherapy?",
+    "options": [
+      "Biguanides (metformin)",
+      "Loop diuretics",
+      "Beta-blockers",
+      "Antihistamines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Metformin (biguanide) reduces hepatic glucose output and improves insulin sensitivity.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27621,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Nursing Research) What is \"anonymity\" in research ethics?",
+    "options": [
+      "Even the researcher cannot link a specific participant's identity/name to their individual data/responses",
+      "Publishing everyone's full name and address on a public billboard",
+      "Forgetting to save data",
+      "Having zero research questions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anonymity means identities cannot be linked to individual responses even by the researcher.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27622,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Biostatistics) What is \"confidentiality\" in research ethics?",
+    "options": [
+      "Protecting identifiable participant information so it is not disclosed to unauthorized individuals and is stored securely with coded identifiers/restricted access",
+      "Reading private survey forms aloud in a crowded cafeteria",
+      "Ignoring data security",
+      "Selling participant records"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Confidentiality safeguards identifiable data from unauthorized access or disclosure.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27623,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Biostatistics) When a distribution of scores is strongly skewed (such as hospital length of stay or income with extreme high outliers), which measure of central tendency best represents the \"typical\" middle value?",
+    "options": [
+      "Median (as it is resistant to extreme outliers compared with the arithmetic mean)",
+      "Range alone",
+      "Variance alone",
+      "Standard error alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The median is less affected by extreme outliers in skewed distributions than the mean.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27624,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Nursing Education) What is \"role play\" or clinical simulation in nursing education?",
+    "options": [
+      "An active experiential learning method where learners practice communication, decision-making, or clinical scenarios in a safe structured environment followed by debriefing",
+      "Sleeping through a lecture",
+      "Copying answers from a neighbor",
+      "Skipping clinical practice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Role play and simulation allow safe practice and debriefing of clinical/communication skills.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27625,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Nursing Management) What is \"quality assurance / quality improvement\" (QI) in nursing management?",
+    "options": [
+      "Systematic, ongoing evaluation and improvement of clinical processes, safety practices, and patient outcomes using data and team feedback",
+      "Hiding adverse events to look good",
+      "Ignoring infection or fall rates",
+      "Avoiding evidence-based standards"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quality improvement systematically evaluates and improves care processes and patient outcomes.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27626,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "(Nursing Management) What is the \"Incident Command System\" (ICS) in disaster/emergency management?",
+    "options": [
+      "A standardized, flexible command and coordination structure defining clear roles, reporting lines, communication, and resource management during emergencies",
+      "A random free-for-all with no chain of command",
+      "A recipe book",
+      "A hospital gift shop"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ICS provides a standardized command, role, and coordination framework during emergencies.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27627,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which national programme in India supports elderly health care, geriatric screening, and healthy aging?",
+    "options": [
+      "National Programme for Health Care of the Elderly (NPHCE)",
+      "National Guinea Worm Eradication Programme",
+      "National Yaws Control Programme",
+      "National Trachoma Control Programme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NPHCE supports geriatric health care and services for older adults.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27628,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which fat-soluble vitamin is synthesized in skin upon sunlight (UVB) exposure and promotes intestinal calcium/phosphorus absorption and bone mineralization?",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin B1",
+      "Vitamin B12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin D aids calcium/phosphorus absorption and bone mineralization.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27629,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "World Environment Day is observed globally every year on:",
+    "options": [
+      "June 5",
+      "December 1",
+      "May 12",
+      "April 7"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "World Environment Day is observed annually on June 5.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27630,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Which muscular tube connects the pharynx to the stomach and propels food/boluses via peristalsis?",
+    "options": [
+      "Esophagus",
+      "Trachea",
+      "Ureter",
+      "Aorta"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The esophagus transports food from the pharynx to the stomach via peristalsis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27631,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What does the acronym 'ICU' stand for in hospital care?",
+    "options": [
+      "Intensive Care Unit",
+      "Internal Circulation Utility",
+      "Immediate Clinic Usage",
+      "Inpatient Cafeteria Unit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ICU stands for Intensive Care Unit.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27632,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Find the next number in the series: 1, 4, 9, 16, 25, ?",
+    "options": [
+      "30",
+      "36",
+      "49",
+      "32"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Squares of consecutive integers: 12=1, 22=4, 32=9, 42=16, 52=25, 62=36.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27633,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "If 'NURSE' is coded by shifting each letter forward by +1 in the alphabet, how is 'NURSE' written?",
+    "options": [
+      "OVSTF",
+      "MTQRD",
+      "OVTTF",
+      "PWSTG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each letter shifts +1 alphabetically: N→O, U→V, R→S, S→T, E→F = OVSTF.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27634,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A person walks 8 km North, turns right and walks 6 km East. What is the shortest distance from the starting point?",
+    "options": [
+      "10 km",
+      "14 km",
+      "12 km",
+      "7 km"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "By Pythagoras' theorem: √(82 + 62) = √(64 + 36) = √100 = 10 km.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27635,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Pointing to a woman, Kavita said, woman related to Kavita?",
+    "options": [
+      "Niece (Kavita's brother's daughter is Kavita's niece)",
+      "Mother",
+      "Sister",
+      "Grandmother \"She is the daughter of my only brother. \" How is the"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Kavita's brother's daughter is Kavita's niece.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27636,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Select the odd one out:",
+    "options": [
+      "Clavicle",
+      "Sternum",
+      "Scapula",
+      "Kidney"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Clavicle, sternum, and scapula are bones; kidney is an internal organ.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27637,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Statements: Some nurses are teachers. Some teachers are mentors. Conclusions: I. Some nurses may be mentors. II. All mentors are nurses. Which is correct?",
+    "options": [
+      "Only conclusion I is consistent/possible; II does not necessarily follow",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither is consistent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Some nurses may be mentors (I is consistent), while II does not necessarily follow.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27638,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "In a row of 36 students, Deepak is 11th from the top. What is his rank from the bottom?",
+    "options": [
+      "25th",
+      "26th",
+      "27th",
+      "24th"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Rank from bottom = (36 − 11) + 1 = 26th.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27639,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "If '+' means '−' , '−' means '+' , '×' means '÷' , and '÷' means '×' , evaluate: 35 − 15 + 10 × 2 ÷ 3",
+    "options": [
+      "35",
+      "37",
+      "33",
+      "39"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Substituting: 35 + 15 − 10 ÷ 2 × 3. BODMAS: 35 + 15 − (5 × 3) = 50 − 15 = 35.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27640,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A patient receives 250 mg of an oral drug three times a day. What is the total daily dose in mg?",
+    "options": [
+      "500 mg",
+      "750 mg",
+      "1,000 mg",
+      "250 mg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "250 mg × 3 = 750 mg daily.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27641,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "What is 10% of 350?",
+    "options": [
+      "25",
+      "35",
+      "45",
+      "30"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "10% of 350 = 0.10 × 350 = 35.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27642,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "If 6 nurses complete a safety check in 6 hours, how many hours will 9 nurses take working at the same pace?",
+    "options": [
+      "4 hours",
+      "5 hours",
+      "6 hours",
+      "3 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Total nurse-hours = 6 × 6 = 36 nurse-hours. With 9 nurses: 36 ÷ 9 = 4 hours.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27643,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A thermometer priced at ₹500 is sold at a 20% discount. What is the selling price?",
+    "options": [
+      "₹400",
+      "₹420",
+      "₹450",
+      "₹380"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Discount = 20% of ₹500 = ₹100. Selling price = 500 − 100 = ₹400.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27644,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Find the average of 18, 22, 26, and 30.",
+    "options": [
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sum = 18 + 22 + 26 + 30 = 96. Average = 96 ÷ 4 = 24.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27645,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "A train travels 180 km in 2.5 hours. What is its average speed?",
+    "options": [
+      "65 km/hr",
+      "72 km/hr",
+      "70 km/hr",
+      "60 km/hr"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Speed = 180 km ÷ 2.5 hr = 72 km/hr.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27646,
+    "category": "TARGET_NORCET_SET_17",
+    "question": "Simplify: 84 ÷ 7 + 6 × 3 − 9",
+    "options": [
+      "19",
+      "21",
+      "23",
+      "17"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "BODMAS: (84 ÷ 7) + (6 × 3) − 9 = 12 + 18 − 9 = 21.",
+    "difficulty": "Hard"
+  }
+]

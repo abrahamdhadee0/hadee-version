@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23001,
+    "question": "A newborn screened on a heel-prick Guthrie/tandem mass spectrometry test has elevated blood phenylalanine and low tyrosine due to deficiency of phenylalanine hydroxylase. Which metabolic disorder is diagnosed, and which dietary restriction is required?",
+    "options": [
+      "Phenylketonuria (PKU); strict lifelong restriction of phenylalanine (avoiding aspartame, meat, dairy, eggs, nuts) with medical phenylalanine-free formula",
+      "Alkaptonuria; restriction of leucine and isoleucine",
+      "Maple syrup urine disease; restriction of glycine",
+      "Homocystinuria; restriction of tryptophan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phenylketonuria (PKU) results from impaired conversion of phenylalanine to tyrosine (phenylalanine hydroxylase or BH4 cofactor deficiency), causing phenylalanine buildup, phenylketones in urine, musty odor, fair skin/hair (reduced melanin), and severe intellectual disability if untreated. Tyrosine becomes conditionally essential in PKU.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23002,
+    "question": "Which nine amino acids are classified as essential (indispensable) amino acids in human nutrition?",
+    "options": [
+      "Histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, and valine",
+      "Alanine, aspartate, glutamate, glycine, proline, and serine",
+      "All 20 standard proteinogenic amino acids",
+      "Only glycine, cysteine, and tyrosine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Essential amino acids cannot be synthesized de novo by human cells (or not in adequate quantities) and must be obtained from the diet: PVT TIM HaLL (Phenylalanine, Valine, Threonine, Tryptophan, Isoleucine, Methionine, Histidine, Arginine [conditionally essential], Leucine, Lysine).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23003,
+    "question": "An infant presents in the first week of life with poor feeding, lethargy, irritability, and urine that smells like maple syrup or burnt sugar. Which group of amino acids accumulates in maple syrup urine disease (MSUD)? Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 1 of 16",
+    "options": [
+      "Branched-chain amino acids (leucine, isoleucine, and valine) due to branched-chain alpha-keto acid dehydrogenase complex deficiency",
+      "Aromatic amino acids (phenylalanine and tyrosine)",
+      "Sulfur-containing amino acids (methionine and cysteine)",
+      "Basic amino acids (arginine and lysine)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Deficiency of branched-chain alpha-keto acid dehydrogenase impairs oxidative decarboxylation of leucine, isoleucine, and valine and their ketoacids; leucine accumulation is particularly neurotoxic and causes cerebral edema.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23004,
+    "question": "Which pathway in the liver converts toxic ammonia (NH3/NH4 +) derived from amino acid deamination into non-toxic urea for renal excretion?",
+    "options": [
+      "Urea cycle (Krebs-Henseleit ornithine cycle)",
+      "Glycolysis",
+      "Pentose phosphate pathway",
+      "Beta-oxidation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The hepatic urea cycle combines free ammonia and bicarbonate (via carbamoyl phosphate synthetase I, rate-limiting step) with aspartate and ornithine to form urea, preventing hyperammonemic encephalopathy.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23005,
+    "question": "A client with advanced liver failure develops confusion, asterixis, and somnolence associated with elevated blood ammonia. Why does hyperammonemia cause central nervous system toxicity?",
+    "options": [
+      "Excess ammonia drives conversion of alpha-ketoglutarate to glutamate and glutamine in astrocytes, depleting TCA cycle alpha-ketoglutarate and causing astrocyte osmotic swelling/cerebral edema",
+      "Ammonia increases blood oxygen-carrying capacity excessively",
+      "Ammonia directly blocks insulin receptors on erythrocytes",
+      "Ammonia raises serum calcium to 18 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High brain ammonia consumes alpha-ketoglutarate (via glutamate dehydrogenase) to form glutamate and glutamine; glutamine accumulation acts as an intracellular osmolyte causing astrocyte swelling and impaired cerebral energy metabolism. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 2 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23006,
+    "question": "Which amino acid serves as the precursor for the neurotransmitter serotonin (5- hydroxytryptamine) and niacin (Vitamin B3)?",
+    "options": [
+      "Tryptophan",
+      "Tyrosine",
+      "Histidine",
+      "Glycine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tryptophan is hydroxylated to 5-hydroxytryptophan and decarboxylated to serotonin (5-HT), which can further form melatonin in the pineal gland; tryptophan also serves as a minor biosynthetic precursor of niacin.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23007,
+    "question": "Which amino acid is the precursor for catecholamines (dopamine, norepinephrine, epinephrine), thyroid hormones (T3 and T4), and melanin?",
+    "options": [
+      "Tyrosine",
+      "Alanine",
+      "Glutamine",
+      "Valine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tyrosine is converted by tyrosine hydroxylase to L-DOPA (precursor of dopamine, norepinephrine, and epinephrine), iodinated on thyroglobulin to form thyroid hormones, and oxidized by tyrosinase to melanin.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23008,
+    "question": "Decarboxylation of which amino acid produces histamine, a key mediator of allergic reactions and gastric acid secretion?",
+    "options": [
+      "Histidine (via histidine decarboxylase)",
+      "Proline",
+      "Leucine",
+      "Asparagine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Histidine decarboxylase (requiring pyridoxal phosphate / Vitamin B6) converts histidine into histamine in mast cells, basophils, and gastric enterochromaffin-like (ECL) cells.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23009,
+    "question": "Which amino acid is the primary inhibitory neurotransmitter in the central nervous system (alongside GABA) and is also required for heme synthesis and conjugated bile salt formation? Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 3 of 16",
+    "options": [
+      "Glycine",
+      "Tryptophan",
+      "Isoleucine",
+      "Phenylalanine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glycine is the simplest amino acid, acts as an inhibitory neurotransmitter (especially in the spinal cord/brainstem), condenses with succinyl-CoA via ALA synthase in heme synthesis, and conjugates with bile acids.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23010,
+    "question": "Which amino acid is the primary excitatory neurotransmitter in the mammalian central nervous system and serves as the precursor for gamma-aminobutyric acid (GABA)?",
+    "options": [
+      "Glutamate (glutamic acid)",
+      "Glycine",
+      "Lysine",
+      "Serine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glutamate is the major excitatory neurotransmitter in the brain, and glutamate decarboxylase (using PLP/Vitamin B6) decarboxylates glutamate to form GABA, the major inhibitory neurotransmitter.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23011,
+    "question": "Which amino acid is a critical donor of methyl groups (via S-adenosylmethionine, SAM) in methylation reactions and serves as a precursor for cysteine and glutathione?",
+    "options": [
+      "Methionine",
+      "Alanine",
+      "Threonine",
+      "Valine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Methionine forms S-adenosylmethionine (SAM), the universal methyl donor, and via homocysteine can undergo transsulfuration to synthesize cysteine—a rate-limiting component of the antioxidant tripeptide glutathione (glutamate-cysteine-glycine).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23012,
+    "question": "A client with homocystinuria has elevated plasma and urine homocysteine, marfanoid habitus, downward lens dislocation, osteoporosis, and thromboembolism. Which vitamins may help lower homocysteine levels in responsive cases? Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 4 of 16",
+    "options": [
+      "Vitamin B6 (pyridoxine), Vitamin B12 (cobalamin), and Folate (Vitamin B9)",
+      "Vitamin C and Vitamin K",
+      "Vitamin A and Vitamin D",
+      "Biotin and pantothenic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Homocysteine metabolism depends on cystathionine beta-synthase (requiring PLP/Vitamin B6) and methionine synthase (requiring Vitamin B12 and folate); supplementation with B6, B12, and folate is central to managing homocystinuria and hyperhomocysteinemia.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23013,
+    "question": "A client has alkaptonuria (homogentisate 1,2-dioxygenase deficiency in tyrosine degradation). Which classic clinical finding appears in this condition?",
+    "options": [
+      "Urine that turns dark/black upon standing or exposure to air, plus ochronosis (dark pigmentation of cartilage/connective tissue) and arthritis",
+      "Maple-syrup-scented urine and severe neonatal seizures",
+      "Cherry-red macula and hypotonia",
+      "Microcytic hypochromic anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alkaptonuria is an autosomal recessive disorder of tyrosine catabolism causing homogentisic acid accumulation and excretion; oxidized homogentisic acid darkens urine on standing and deposits in cartilage (ochronosis), leading to ochronotic arthritis.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23014,
+    "question": "Which amino acid is essential for nitric oxide (NO) synthesis via nitric oxide synthase (NOS), promoting vasodilation, as well as serving as an intermediate in the urea cycle and creatine synthesis?",
+    "options": [
+      "Arginine",
+      "Leucine",
+      "Phenylalanine",
+      "Tryptophan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "L-Arginine is converted by nitric oxide synthase to nitric oxide (endothelium-derived relaxing factor) and citrulline, participates in the urea cycle, and (along with glycine and methionine) contributes to creatine synthesis. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 5 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23015,
+    "question": "What is the isoelectric point (pI) of an amino acid?",
+    "options": [
+      "The pH at which the amino acid carries no net electrical charge (predominantly existing as a neutral zwitterion with equal positive and negative charges)",
+      "The boiling point of the amino acid",
+      "The pH at which all side chains are positively charged",
+      "The concentration of amino acids in plasma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "At its isoelectric point (pI), the net charge of an amino acid or protein is zero, so it does not migrate in an electric field and has minimal solubility in aqueous solution.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23016,
+    "question": "Which amino acid is the predominant carrier of non-toxic ammonia from peripheral tissues (such as skeletal muscle) to the liver, and also plays a major role in renal acid-base balance?",
+    "options": [
+      "Glutamine (along with alanine in the glucose-alanine cycle)",
+      "Isoleucine",
+      "Lysine",
+      "Phenylalanine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glutamine safely transports ammonia in circulation to the liver and kidneys, where glutaminase releases ammonia; in kidneys, ammonia buffers H+ into NH4 + to support acid excretion and bicarbonate generation.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23017,
+    "question": "Which amino acid has a cyclic pyrrolidine ring structure that introduces kinks or bends into polypeptide chains and is abundant in collagen?",
+    "options": [
+      "Proline",
+      "Glycine",
+      "Serine",
+      "Aspartate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proline is an imino acid whose rigid cyclic side chain restricts rotation around the N-Cα bond and lacks a free amide hydrogen needed for alpha-helical hydrogen bonding, commonly causing turns/bends in proteins. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 6 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23018,
+    "question": "Which two standard amino acids contain sulfur in their side chains?",
+    "options": [
+      "Cysteine (thiol/sulfhydryl −SH group) and methionine (thioether −S−CH3 group)",
+      "Serine and threonine",
+      "Aspartate and glutamate",
+      "Lysine and arginine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cysteine contains a reactive sulfhydryl (−SH) group that can form covalent disulfide bonds (cystine) stabilizing tertiary/quaternary protein structure, while methionine contains a methyl thioether group.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23019,
+    "question": "Which amino acids are classified as strictly ketogenic (their carbon skeletons are degraded exclusively to acetyl-CoA or acetoacetyl-CoA and cannot yield net glucose via gluconeogenesis)?",
+    "options": [
+      "Leucine and lysine",
+      "Alanine and glycine",
+      "Glutamate and aspartate",
+      "Serine and valine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leucine and lysine are purely ketogenic in humans because their breakdown yields acetyl-CoA and/or acetoacetyl-CoA without contributing to net glucose synthesis. Most other amino acids are glucogenic, and a few (isoleucine, phenylalanine, tryptophan, tyrosine) are both glucogenic and ketogenic.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23020,
+    "question": "Which amino acid is the primary glucogenic amino acid transported from skeletal muscle to the liver during fasting/exercise in the glucose-alanine cycle?",
+    "options": [
+      "Alanine",
+      "Leucine",
+      "Lysine",
+      "Tryptophan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In skeletal muscle, pyruvate from glycolysis receives an amino group via transamination to form alanine, which travels to the liver and is transaminated back to pyruvate for gluconeogenesis while its nitrogen enters the urea cycle. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 7 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23021,
+    "question": "Which coenzyme is required by aminotransferase (transaminase) enzymes such as ALT (alanine aminotransferase) and AST (aspartate aminotransferase)?",
+    "options": [
+      "Pyridoxal phosphate (PLP, active form of Vitamin B6)",
+      "Thiamine pyrophosphate (Vitamin B1)",
+      "Biotin (Vitamin B7)",
+      "Cobalamin (Vitamin B12)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transaminases transfer an amino group from an alpha-amino acid to an alpha-keto acid (commonly alpha-ketoglutarate to form glutamate) using pyridoxal phosphate (PLP) as an essential cofactor.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23022,
+    "question": "Which aromatic amino acids absorb ultraviolet light strongly around 280 nm, a property used in laboratory protein quantification?",
+    "options": [
+      "Tryptophan and tyrosine (and to a lesser extent phenylalanine)",
+      "Glycine, alanine, and valine",
+      "Lysine and arginine",
+      "Serine and threonine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aromatic side chains—especially the indole ring of tryptophan and phenolic ring of tyrosine— absorb UV light at 280 nm.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23023,
+    "question": "Which amino acids have negatively charged (acidic) R-groups at physiological pH (~7.4)?",
+    "options": [
+      "Aspartate (aspartic acid) and glutamate (glutamic acid)",
+      "Lysine, arginine, and histidine",
+      "Leucine, isoleucine, and valine",
+      "Serine and threonine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aspartate and glutamate have side-chain carboxylic acid groups that are deprotonated (−COO−) at physiological pH 7.4, giving them a net negative charge. Lysine and arginine have positively charged side chains at pH 7.4.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23024,
+    "question": "Which amino acids have positively charged (basic) side chains at physiological pH (~7.4)? Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 8 of 16",
+    "options": [
+      "Lysine and arginine (and histidine, which is partially protonated near physiological pH)",
+      "Aspartate and glutamate",
+      "Glycine and proline",
+      "Methionine and cysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lysine (epsilon-amino group) and arginine (guanidino group) are basic amino acids carrying a positive charge at pH 7.4; histidine's imidazole ring has a pKa near 6.0, allowing it to act as an important physiological buffer in hemoglobin.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23025,
+    "question": "Which amino acids contain hydroxyl (−OH) groups on their side chains and can undergo phosphorylation by protein kinases?",
+    "options": [
+      "Serine, threonine, and tyrosine",
+      "Alanine, valine, and leucine",
+      "Glutamine and asparagine",
+      "Methionine and tryptophan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serine, threonine, and tyrosine have reactive −OH groups that are frequently phosphorylated by serine/threonine kinases or tyrosine kinases to regulate enzyme activity and intracellular signaling cascades.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23026,
+    "question": "A client with severe renal failure or hepatic encephalopathy is being evaluated for dietary protein management. Why are branched-chain amino acids (BCAAs) sometimes studied in hepatic encephalopathy?",
+    "options": [
+      "In liver failure, aromatic amino acids (AAA) accumulate while BCAAs decrease, altering the Fischer ratio and brain neurotransmitter balance",
+      "BCAAs eliminate the need for dialysis",
+      "BCAAs convert directly into hemoglobin",
+      "BCAAs cure viral hepatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired hepatic clearance elevates aromatic amino acids (phenylalanine, tyrosine, tryptophan) while branched-chain amino acids (leucine, isoleucine, valine) are metabolized largely in muscle; altering this ratio affects amino acid transport across the blood-brain barrier. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 9 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23027,
+    "question": "Which amino acid is the only standard proteinogenic amino acid that is optically inactive (achiral) because its alpha-carbon is bonded to two identical hydrogen atoms?",
+    "options": [
+      "Glycine",
+      "Alanine",
+      "Cysteine",
+      "Tryptophan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glycine has a hydrogen atom (−H) as its R-group, so its alpha-carbon has four non-distinct attachments (two hydrogens, one amino group, one carboxyl group) and lacks a chiral center; all other standard amino acids except isoleucine and threonine (which have two chiral centers) have one chiral alpha-carbon in the L-configuration in proteins.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23028,
+    "question": "What stereochemical configuration (L or D) do amino acids in proteins synthesized by human ribosomes possess?",
+    "options": [
+      "L-alpha-amino acids",
+      "D-alpha-amino acids exclusively",
+      "Racemic 50:50 L/D mixtures in all human proteins",
+      "Beta-amino acids exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Human ribosomal protein synthesis exclusively incorporates L-amino acids (though D-amino acids occur in certain bacterial cell walls and antibiotics).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23029,
+    "question": "Which disorder is characterized by defective renal and intestinal transport of dibasic amino acids—cystine, ornithine, arginine, and lysine (COLA)—leading to recurrent kidney stones?",
+    "options": [
+      "Cystinuria",
+      "Phenylketonuria",
+      "Maple syrup urine disease",
+      "Alkaptonuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cystinuria is an autosomal recessive amino acid transport defect causing excessive urinary excretion of poorly soluble cystine, leading to hexagonal cystine renal calculi; management includes high fluid intake and urinary alkalinization. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 10 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23030,
+    "question": "Which tripeptide functions as a major intracellular antioxidant that neutralizes reactive oxygen species and peroxides?",
+    "options": [
+      "Glutathione (composed of glutamate, cysteine, and glycine)",
+      "Creatine",
+      "Carnitine",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reduced glutathione (GSH) uses the sulfhydryl group of cysteine to reduce peroxides (via glutathione peroxidase) and maintain protein thiols, and is regenerated from oxidized GSSG by glutathione reductase using NADPH.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23031,
+    "question": "Which amino acids are required for the biosynthesis of creatine (phosphocreatine, an important high-energy phosphate reserve in skeletal muscle and heart)?",
+    "options": [
+      "Glycine, arginine, and methionine (via SAM methylation)",
+      "Tryptophan, histidine, and proline",
+      "Leucine, valine, and isoleucine",
+      "Serine, asparagine, and tyrosine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Creatine is synthesized from glycine and arginine (forming guanidinoacetate) followed by methylation using S-adenosylmethionine (from methionine), and spontaneously cyclizes at a relatively constant daily rate to creatinine excreted in urine.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23032,
+    "question": "Which amino acid serves as a precursor for the synthesis of porphyrins and heme?",
+    "options": [
+      "Glycine (condensing with succinyl-CoA via delta-aminolevulinic acid synthase)",
+      "Valine",
+      "Asparagine",
+      "Methionine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heme biosynthesis begins in mitochondria when glycine and succinyl-CoA combine via ALA synthase (requiring pyridoxal phosphate) to form delta-aminolevulinic acid (ALA).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23033,
+    "question": "Which amino acids contribute carbon and nitrogen atoms to purine ring synthesis?",
+    "options": [
+      "Glycine, aspartate, and glutamine",
+      "Leucine and isoleucine",
+      "Valine and phenylalanine",
+      "Proline and hydroxyproline Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 11 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Purine ring assembly utilizes glycine (C4, C5, N7), glutamine (N3, N9), and aspartate (N1), along with one-carbon folate derivatives (C2, C8) and CO2 (C6).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23034,
+    "question": "Which amino acid and bicarbonate provide the building blocks for pyrimidine ring synthesis (via carbamoyl phosphate synthetase II in the cytosol)?",
+    "options": [
+      "Aspartate (and glutamine/bicarbonate)",
+      "Methionine",
+      "Tryptophan",
+      "Lysine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cytosolic carbamoyl phosphate synthetase II (CPS II) uses glutamine and HCO3 − to form carbamoyl phosphate, which condenses with aspartate to form the pyrimidine ring (orotic acid).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23035,
+    "question": "Which enzyme catalyzes the first and rate-limiting step of the hepatic urea cycle?",
+    "options": [
+      "Carbamoyl phosphate synthetase I (CPS I, activated by N-acetylglutamate)",
+      "Hexokinase",
+      "Lipoprotein lipase",
+      "Tyrosinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mitochondrial CPS I combines free NH4 + and HCO3 − (consuming 2 ATP) to form carbamoyl phosphate and requires N-acetylglutamate as an allosteric activator; deficiency causes severe hyperammonemia.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23036,
+    "question": "Which amino acid serves as the allosteric activator of carbamoyl phosphate synthetase I in the urea cycle?",
+    "options": [
+      "N-Acetylglutamate (synthesized from glutamate and acetyl-CoA)",
+      "Glycine",
+      "Alanine",
+      "Leucine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "N-Acetylglutamate is synthesized from glutamate and acetyl-CoA by N-acetylglutamate synthase and is an essential allosteric activator of CPS I, coordinating ammonia detoxification with energy availability. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 12 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23037,
+    "question": "A client with phenylketonuria must avoid which artificial sweetener commonly found in diet sodas and sugar-free products?",
+    "options": [
+      "Aspartame (a dipeptide methyl ester of aspartic acid and phenylalanine)",
+      "Saccharin",
+      "Stevia",
+      "Sucralose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aspartame yields phenylalanine upon metabolism in the gastrointestinal tract and therefore carries a mandatory phenylalanine warning for individuals with PKU.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23038,
+    "question": "Which amino acid is a direct precursor of the neurotransmitter dopamine (which is subsequently converted to norepinephrine and epinephrine)?",
+    "options": [
+      "L-DOPA (derived from L-tyrosine via tyrosine hydroxylase)",
+      "Glycine",
+      "Histidine",
+      "Glutamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "L-Tyrosine is hydroxylated to L-DOPA, which is decarboxylated by aromatic L-amino acid decarboxylase (DOPA decarboxylase) to dopamine.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23039,
+    "question": "Which amino acid is required for the synthesis of carnitine (which transports long- chain fatty acyl groups across the inner mitochondrial membrane for beta-oxidation)?",
+    "options": [
+      "Lysine and methionine (providing the carbon skeleton and methyl groups)",
+      "Alanine and serine",
+      "Aspartate and glutamate",
+      "Proline and glycine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Carnitine is synthesized from trimethyllysine residues (derived from protein-bound lysine) and methyl groups from S-adenosylmethionine (methionine), requiring Vitamin C, iron, and alpha- ketoglutarate as cofactors in hydroxylation steps.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23040,
+    "question": "Which chemical test gives a purple/violet color with free alpha-amino acids (except proline, which gives a yellow color due to its imino ring)?",
+    "options": [
+      "Ninhydrin test",
+      "Benedict's test",
+      "Iodine test",
+      "Salkowski test Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 13 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ninhydrin reacts with alpha-amino acids to release CO2, NH3, and an aldehyde, forming Ruhemann's purple complex (a characteristic blue-purple color), while imino acids like proline yield a yellow product.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23041,
+    "question": "Which amino acids are classified as branched-chain amino acids (BCAAs)?",
+    "options": [
+      "Leucine, isoleucine, and valine",
+      "Phenylalanine, tyrosine, and tryptophan",
+      "Serine, threonine, and cysteine",
+      "Glutamate, glutamine, and aspartate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leucine, isoleucine, and valine have non-polar branched aliphatic side chains and are metabolized primarily in extrahepatic tissues (especially skeletal muscle) rather than the liver.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23042,
+    "question": "Which amino acid is an intermediate in the urea cycle that condenses with carbamoyl phosphate in mitochondria to form citrulline?",
+    "options": [
+      "Ornithine (via ornithine transcarbamoylase)",
+      "Alanine",
+      "Valine",
+      "Threonine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ornithine transcarbamoylase (OTC) catalyzes the reaction of carbamoyl phosphate with ornithine in the mitochondrial matrix to produce citrulline, which then exits to the cytosol. OTC deficiency is the most common urea cycle disorder.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23043,
+    "question": "Which amino acid donates the second nitrogen atom into the urea cycle by condensing with citrulline to form argininosuccinate?",
+    "options": [
+      "Aspartate",
+      "Glycine",
+      "Leucine",
+      "Cysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Argininosuccinate synthetase joins cytosolic citrulline with aspartate (consuming ATP) to form argininosuccinate, which is then cleaved by argininosuccinate lyase into arginine and fumarate (linking the urea cycle to the citric acid cycle). Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 14 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23044,
+    "question": "Which enzyme cleaves arginine into urea and ornithine in the final step of the urea cycle?",
+    "options": [
+      "Arginase",
+      "Amylase",
+      "Pepsin",
+      "Catalase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Arginase (primarily hepatic) hydrolyzes arginine to release urea and regenerate ornithine, which re-enters the mitochondria to continue the cycle.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23045,
+    "question": "Which amino acid is a precursor of the pineal hormone melatonin (which regulates circadian sleep-wake rhythms)?",
+    "options": [
+      "Tryptophan (via serotonin)",
+      "Lysine",
+      "Arginine",
+      "Cysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tryptophan → 5-hydroxytryptophan → serotonin → N-acetylserotonin → melatonin in the pineal gland, with synthesis stimulated by darkness and suppressed by light.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23046,
+    "question": "Why is tyrosine considered a \"conditionally essential\" amino acid in clients with phenylketonuria or severe liver disease?",
+    "options": [
+      "Although normally synthesized from phenylalanine via phenylalanine hydroxylase, impaired hydroxylation in PKU or severe hepatic dysfunction makes dietary tyrosine essential",
+      "Tyrosine is a carbohydrate",
+      "Tyrosine cannot be absorbed from the intestine",
+      "Tyrosine is toxic to healthy adults"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conditionally essential amino acids are normally synthesized endogenously in sufficient amounts, but become diet-dependent during specific physiological or pathological states (such as tyrosine in PKU, or arginine/glutamine during severe metabolic stress/critical illness).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23047,
+    "question": "Which pair of amino acids has amide-containing side chains?",
+    "options": [
+      "Asparagine and glutamine",
+      "Glycine and alanine",
+      "Valine and leucine",
+      "Phenylalanine and tryptophan Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 15 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Asparagine (side-chain carboxamide of aspartate) and glutamine (side-chain carboxamide of glutamate) are uncharged polar amino acids with amide groups; glutamine is the most abundant free amino acid in human blood.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23048,
+    "question": "Which amino acid is a major fuel source for rapidly dividing cells such as intestinal enterocytes, lymphocytes, and renal tubular cells?",
+    "options": [
+      "Glutamine",
+      "Tryptophan",
+      "Histidine",
+      "Methionine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enterocytes, immune cells (lymphocytes/macrophages), and proliferating cells use glutamine extensively for energy and nucleotide/amino acid biosynthesis.",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23049,
+    "question": "Which amino acid serves as a precursor for beta-alanine, which in turn is a component of pantothenic acid (Vitamin B5) and carnosine/anserine in muscle?",
+    "options": [
+      "Aspartate (decarboxylation of aspartate yields beta-alanine)",
+      "Isoleucine",
+      "Tyrosine",
+      "Phenylalanine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Decarboxylation of aspartate forms beta-alanine, which combines with pantoate to form pantothenic acid (Vitamin B5) and with histidine to form carnosine (a muscle dipeptide buffer).",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  },
+  {
+    "id": 23050,
+    "question": "Which clinical sign is classically seen in an untreated child with phenylketonuria (PKU)?",
+    "options": [
+      "Musty/mousy body and urine odor, hypopigmentation (fair skin/blonde hair), eczematous rash, developmental delay/intellectual disability, and seizures",
+      "Cherry-red spot on the macula without intellectual impairment",
+      "Hexagonal cystine kidney stones",
+      "Black cartilage and ochronotic arthritis in childhood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excess phenylalanine and phenylacetate/phenyllactate impair myelination and neurotransmitter synthesis (causing intellectual disability, microcephaly, hyperactivity, and seizures), while reduced tyrosinase activity/melanin causes fair pigmentation and musty odor from phenylacetic acid. Biochemistry & Nutrition — Amino Acids (50 MCQs) Page 16 of 16",
+    "tags": [
+      "subject_biochem_amino_acids"
+    ]
+  }
+]

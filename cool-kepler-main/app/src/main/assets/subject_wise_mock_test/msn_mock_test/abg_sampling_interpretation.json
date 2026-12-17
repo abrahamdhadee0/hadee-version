@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 7487,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which artery is the preferred first-choice anatomical site for percutaneous Arterial Blood Gas (ABG) sampling in adults?",
+    "options": [
+      "Femoral artery",
+      "Brachial artery",
+      "Radial artery",
+      "Dorsalis pedis artery"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Radial artery\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7488,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Before performing a right radial artery puncture for ABG analysis, a nursing officer performs the Modified Allen's test. After occluding both radial and ulnar arteries and having the patient clench the fist until blanching occurs, the nurse releases pressure over the ulnar artery. The palm remains pale and takes 18 seconds to regain pink color. What is the priority nursing action?",
+    "options": [
+      "Proceed with right radial artery puncture using a smaller 25G needle",
+      "Avoid puncturing the right radial artery and assess the left radial artery instead",
+      "Apply a warm compress to the right hand and puncture the radial artery immediately",
+      "Puncture the right ulnar artery directly"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Avoid puncturing the right radial artery and assess the left radial artery instead\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7489,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During the Modified Allen's test, which artery's pressure is released first to evaluate collateral perfusion to the hand?",
+    "options": [
+      "Radial artery",
+      "Ulnar artery",
+      "Brachial artery",
+      "Axillary artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Ulnar artery\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7490,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 64-year-old male admitted to the ICU requires an urgent ABG sample. History reveals he has a functioning left forearm radiocephalic AV fistula for hemodialysis, a right subclavian central venous line, and severe peripheral vascular disease in the lower limbs. Which site should the nurse select for ABG sampling?",
+    "options": [
+      "Left radial artery",
+      "Left brachial artery",
+      "Right radial artery (after confirming positive Modified Allen's test)",
+      "Left femoral artery"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Right radial artery (after confirming positive Modified Allen's test)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7491,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is the brachial artery considered a second-choice site compared to the radial artery for routine ABG collection?",
+    "options": [
+      "It contains mixed venous and arterial blood",
+      "It lies deeper, lacks collateral circulation, and runs close to the median nerve",
+      "Its oxygen tension is significantly lower than radial blood",
+      "It cannot be compressed against bone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"It lies deeper, lacks collateral circulation, and runs close to the median nerve\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7492,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which major anatomical structure lies immediately medial to the femoral artery in the femoral triangle and must be avoided during femoral ABG puncture?",
+    "options": [
+      "Femoral nerve",
+      "Femoral vein",
+      "Sciatic nerve",
+      "Popliteal artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Femoral vein\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7493,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is preparing to collect an ABG sample from a post-operative female patient who underwent a right modified radical mastectomy with axillary lymph node dissection 6 months ago. Which site is contraindicated for ABG sampling?",
+    "options": [
+      "Left radial artery",
+      "Right radial artery",
+      "Left dorsalis pedis artery",
+      "Left brachial artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Right radial artery\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7494,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which of the following is an absolute contraindication to performing a radial artery puncture?",
+    "options": [
+      "Patient receiving 4 L/min oxygen via nasal cannula",
+      "Active cellulitis, infection, or burn over the puncture site",
+      "Presence of mild respiratory alkalosis",
+      "Patient age above 70 years"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Active cellulitis, infection, or burn over the puncture site\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7495,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in the emergency department has undergone fibrinolytic therapy (alteplase) 1 hour ago for an acute ST-elevation myocardial infarction and now needs an ABG. Which arterial site should be strictly avoided?",
+    "options": [
+      "Radial artery",
+      "Femoral artery",
+      "Dorsalis pedis artery",
+      "Posterior tibial artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Femoral artery\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7496,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which two arteries are recommended as the primary sites for ABG sampling in neonates (heel-stick capillary sampling aside)?",
+    "options": [
+      "Femoral and brachial arteries",
+      "Radial and posterior tibial (or dorsalis pedis) arteries",
+      "Carotid and subclavian arteries",
+      "Ulnar and axillary arteries"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Radial and posterior tibial (or dorsalis pedis) arteries\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7497,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is assessing an unconscious, ventilated ICU patient for radial ABG sampling, so the patient cannot actively clench his fist for the Modified Allen's test. How should the nurse adapt the test?",
+    "options": [
+      "Skip collateral circulation testing completely",
+      "Elevate the patient's hand above heart level and passively squeeze/massage the palm to blanch it while occluding both radial and ulnar arteries",
+      "Apply a blood pressure cuff inflated to 250 mmHg for 3 minutes",
+      "Use the femoral artery instead"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Elevate the patient's hand above heart level and passively squeeze/massage the palm to blanch it while occluding both radial and ulnar arteries\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7498,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In patients with severe Raynaud's phenomenon or thromboangiitis obliterans (Buerger's disease), why is radial artery puncture avoided?",
+    "options": [
+      "High risk of severe arterial vasospasm and digital gangrene",
+      "Excessive venous bleeding",
+      "Falsely elevated PaCO2 readings",
+      "Inability to palpate the radial styloid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High risk of severe arterial vasospasm and digital gangrene\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7499,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "At what angle relative to the skin should the needle be inserted when performing a radial artery puncture?",
+    "options": [
+      "10 to 15 degrees",
+      "30 to 45 degrees",
+      "75 to 90 degrees",
+      "5 degrees parallel to skin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"30 to 45 degrees\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7500,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the optimal positioning of the patient's wrist during radial artery puncture to bring the artery closer to the skin surface?",
+    "options": [
+      "Full palmar flexion",
+      "Slight dorsiflexion (extension) of 20 to 30 degrees over a rolled towel",
+      "Extreme hyperextension of 90 degrees",
+      "Pronation with fingers curled"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Slight dorsiflexion (extension) of 20 to 30 degrees over a rolled towel\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7501,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which needle gauge and syringe type are standardly used for adult radial ABG sampling?",
+    "options": [
+      "18-gauge needle with a 10 mL standard syringe",
+      "22- to 25-gauge short-bevel needle with a pre-heparinized self-venting ABG syringe (1–3 mL)",
+      "27-gauge insulin syringe",
+      "16-gauge IV angiocatheter"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"22- to 25-gauge short-bevel needle with a pre-heparinized self-venting ABG syringe (1–3 mL)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7502,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse has just adjusted the FiO2 on a non-intubated COPD patient's Venturi mask from 24% to 35% and suctioned his airway. How long should the nurse wait before drawing an ABG sample to ensure accurate steady-state gas exchange values?",
+    "options": [
+      "Immediately (within 1 minute)",
+      "5 minutes",
+      "20 to 30 minutes",
+      "2 hours"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"20 to 30 minutes\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7503,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which type of heparin is recommended by CLSI (Clinical and Laboratory Standards Institute) for anticoagulating ABG syringes?",
+    "options": [
+      "Liquid sodium heparin (10,000 units/mL)",
+      "Dry, lyophilized electrolyte-balanced lithium heparin",
+      "Potassium EDTA",
+      "Sodium citrate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Dry, lyophilized electrolyte-balanced lithium heparin\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7504,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "While inserting a needle at 40 degrees into the radial artery, the nurse observes a flash of bright red blood in the hub, but as the needle is advanced 2 mm further, the blood flow abruptly stops. What has occurred, and what is the correct action?",
+    "options": [
+      "The needle entered a vein; pull back on the plunger forcefully",
+      "The needle pierced through the posterior wall of the artery; slowly withdraw the needle slightly until pulsatile flow resumes",
+      "The artery has thrombosed; remove the needle and apply a tourniquet",
+      "The syringe heparin has clotted; flush the needle while in the artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"The needle pierced through the posterior wall of the artery; slowly withdraw the needle slightly until pulsatile flow resumes\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7505,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "For how long must firm, direct manual pressure be applied over a radial artery puncture site immediately after needle withdrawal in a patient with normal coagulation?",
+    "options": [
+      "30 to 60 seconds",
+      "At least 5 minutes",
+      "30 minutes",
+      "No pressure is needed if a pressure bandage is applied"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"At least 5 minutes\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7506,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "After drawing an ABG sample and expelling any air bubbles, how should the nurse mix the blood with the heparin inside the syringe?",
+    "options": [
+      "Shake the syringe vigorously up and down for 30 seconds",
+      "Gently roll the syringe between the palms and invert it slowly for 5–10 seconds",
+      "Tap the barrel sharply with a metal hemostat",
+      "Do not mix the sample at all"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Gently roll the syringe between the palms and invert it slowly for 5–10 seconds\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7507,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During a radial artery puncture, a nervous patient hyperventilates rapidly and cries out in pain just as the blood enters the syringe. How will this acute pain-induced hyperventilation affect the ABG results?",
+    "options": [
+      "Decreased PaCO2 and increased pH (acute respiratory alkalosis)",
+      "Increased PaCO2 and decreased pH (acute respiratory acidosis)",
+      "Decreased HCO3− and metabolic acidosis",
+      "No effect on PaCO2 or pH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreased PaCO2 and increased pH (acute respiratory alkalosis)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7508,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical feature best differentiates true arterial blood from accidental venous blood during an ABG puncture?",
+    "options": [
+      "Bright red color alone",
+      "Spontaneous, pulsatile filling of the syringe barrel driven by arterial pressure",
+      "Absence of clotting in the syringe",
+      "Warmth of the sample"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Spontaneous, pulsatile filling of the syringe barrel driven by arterial pressure\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7509,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must a nurse avoid wrapping an adhesive bandage tightly around the entire circumference of the wrist after a radial ABG puncture?",
+    "options": [
+      "It causes skin allergy",
+      "It acts as a tourniquet, impairing venous return and collateral ulnar perfusion",
+      "It interferes with pulse oximetry on the opposite hand",
+      "It causes systemic hypertension"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"It acts as a tourniquet, impairing venous return and collateral ulnar perfusion\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7510,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which mandatory clinical information must be documented on the ABG laboratory requisition slip along with patient identifiers and collection time?",
+    "options": [
+      "Patient's blood group and height",
+      "Inspired oxygen concentration (FiO2 or L/min) and patient's body temperature",
+      "Last bowel movement and serum creatinine",
+      "Urine specific gravity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Inspired oxygen concentration (FiO2 or L/min) and patient's body temperature\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7511,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A newly hired nurse draws an ABG sample from a patient breathing room air (FiO2 0.21) and notices a large air bubble occupying 15% of the syringe volume, which remains in the syringe during transport to the lab. How will this air bubble alter the ABG results?",
+    "options": [
+      "Falsely decreased PaO2 and falsely increased PaCO2",
+      "Falsely increased PaO2 (approaching ~150 mmHg) and falsely decreased PaCO2",
+      "Falsely decreased pH and increased potassium",
+      "No change in PaO2 or PaCO2"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Falsely increased PaO2 (approaching ~150 mmHg) and falsely decreased PaCO2\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7512,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "An ABG sample is drawn at 08:00 AM, left sitting on the nursing station counter at room temperature (25 °C) for 55 minutes, and then analyzed. Why do the results show a low pH (7.24), elevated PaCO2 (56 mmHg), and low PaO2 (58 mmHg) despite the patient breathing comfortably?",
+    "options": [
+      "Continued cellular metabolism (glycolysis) by leukocytes and platelets consuming O2 and producing CO2 and lactic acid",
+      "Evaporation of bicarbonate through the plastic syringe",
+      "Excessive heparin dilution",
+      "Bacterial contamination from the skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continued cellular metabolism (glycolysis) by leukocytes and platelets consuming O2 and producing CO2 and lactic acid\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7513,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Within what timeframe must a plastic-syringe ABG sample kept at room temperature be analyzed before significant metabolic distortion occurs?",
+    "options": [
+      "Within 15 to 30 minutes (ideally < 15 minutes)",
+      "Within 2 hours",
+      "Within 6 hours",
+      "Within 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 15 to 30 minutes (ideally < 15 minutes)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7514,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse prepares an ABG syringe manually by drawing 0.5 mL of liquid sodium heparin into a 2 mL syringe and then collecting only 0.5 mL of arterial blood (1:1 ratio). What pre-analytical artifact will result from this excessive liquid heparin?",
+    "options": [
+      "Markedly falsely elevated PaCO2 and HCO3−",
+      "Markedly falsely decreased PaCO2 and HCO3− (dilution effect)",
+      "Falsely elevated ionized calcium",
+      "Clotting of the blood gas analyzer electrode"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Markedly falsely decreased PaCO2 and HCO3− (dilution effect)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7515,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute myeloid leukemia and a white blood cell (WBC) count of 185,000/mm³ has an ABG drawn. Even after a 10-minute delay at room temperature, the PaO2 reads 34 mmHg although the patient's SpO2 on pulse oximetry is 98% and he has no respiratory distress. What is this phenomenon called?",
+    "options": [
+      "Methemoglobinemia",
+      "Leukocyte larceny (pseudohypoxemia)",
+      "Carbon monoxide poisoning",
+      "Venous admixture"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Leukocyte larceny (pseudohypoxemia)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7516,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte measurement on a modern blood gas analyzer is most severely invalidated if the ABG sample becomes hemolyzed during collection or transport?",
+    "options": [
+      "Sodium",
+      "Potassium (pseudohyperkalemia)",
+      "Chloride",
+      "Bicarbonate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Potassium (pseudohyperkalemia)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7517,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must an ABG syringe never be placed directly onto solid ice cubes without a protective bag or water-ice slurry barrier?",
+    "options": [
+      "It freezes the sample and causes erythrocyte hemolysis",
+      "It melts the plastic syringe barrel",
+      "It increases PaCO2 to 100 mmHg",
+      "It inactivates lithium heparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It freezes the sample and causes erythrocyte hemolysis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7518,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse inadvertently aspirates venous blood instead of arterial blood during a femoral puncture. Compared to true arterial blood, which pattern of results will the laboratory report show?",
+    "options": [
+      "Higher pH, lower PaCO2, and PaO2 > 95 mmHg",
+      "Slightly lower pH (by ~0.03–0.05), higher PCO2 (by ~6–8 mmHg), and markedly low PO2 (~35–45 mmHg)",
+      "Identical PO2 and PCO2 to arterial blood",
+      "Elevated HCO3− by 15 mEq/L"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Slightly lower pH (by ~0.03–0.05), higher PCO2 (by ~6–8 mmHg), and markedly low PO2 (~35–45 mmHg)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7519,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should small air bubbles be expelled from the ABG syringe immediately after collection BEFORE mixing the sample with heparin?",
+    "options": [
+      "Mixing with air bubbles increases the surface area for rapid gas exchange between blood and air",
+      "Air bubbles neutralize the heparin",
+      "Air bubbles cause immediate clotting",
+      "Air bubbles lower blood temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mixing with air bubbles increases the surface area for rapid gas exchange between blood and air\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7520,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is the needle removed and safely discarded in a sharps container, and the syringe tip sealed with an airtight Luer-lock cap immediately after ABG sampling?",
+    "options": [
+      "To prevent needlestick injury and prevent room air from entering the syringe",
+      "To keep the blood warm",
+      "To allow CO2 to vent out",
+      "To prevent hemolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To prevent needlestick injury and prevent room air from entering the syringe\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7521,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe hypothermia (core temperature 31 °C) after cold-water immersion has an ABG analyzed. The blood gas analyzer warms the blood to 37 °C by default. Compared to the patient's actual in vivo blood values at 31 °C, how do the 37 °C uncorrected values appear?",
+    "options": [
+      "Lower pH and higher PaCO2 and PaO2 than actual in vivo values",
+      "Higher pH and lower PaCO2 than actual in vivo values",
+      "Identical to 31 °C values",
+      "Bicarbonate is zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lower pH and higher PaCO2 and PaO2 than actual in vivo values\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7522,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the minimum volume of blood generally required for accurate multi-parameter analysis in a standard 1–3 mL pre-heparinized ABG syringe?",
+    "options": [
+      "0.05 mL",
+      "0.5 to 1.0 mL (filling at least half the syringe barrel)",
+      "5.0 mL",
+      "10.0 mL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"0.5 to 1.0 mL (filling at least half the syringe barrel)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7523,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the standard normal adult arterial blood gas reference ranges for pH, PaCO2, and HCO3−?",
+    "options": [
+      "pH 7.35–7.45; PaCO2 35–45 mmHg; HCO3− 22–26 mEq/L",
+      "pH 7.25–7.35; PaCO2 45–55 mmHg; HCO3− 18–22 mEq/L",
+      "pH 7.45–7.55; PaCO2 25–35 mmHg; HCO3− 26–30 mEq/L",
+      "pH 7.30–7.40; PaCO2 30–40 mmHg; HCO3− 20–24 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"pH 7.35–7.45; PaCO2 35–45 mmHg; HCO3− 22–26 mEq/L\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7524,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 22-year-old female with Type 1 diabetes mellitus is admitted with Kussmaul respirations, fruity breath, and blood glucose of 540 mg/dL. Her ABG reveals: pH 7.18, PaCO2 24 mmHg, HCO3− 10 mEq/L. What is the correct acid-base interpretation?",
+    "options": [
+      "Uncompensated metabolic acidosis",
+      "Partially compensated metabolic acidosis",
+      "Fully compensated respiratory alkalosis",
+      "Uncompensated respiratory acidosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Partially compensated metabolic acidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7525,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 68-year-old male with severe COPD presents with drowsiness and shallow breathing. His ABG shows: pH 7.26, PaCO2 68 mmHg, HCO3− 25 mEq/L, PaO2 54 mmHg. How should the nurse interpret this ABG?",
+    "options": [
+      "Uncompensated respiratory acidosis with hypoxemia",
+      "Fully compensated respiratory acidosis",
+      "Uncompensated metabolic acidosis",
+      "Partially compensated metabolic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uncompensated respiratory acidosis with hypoxemia\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7526,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 30-year-old patient arrives in the emergency room after a severe panic attack, complaining of tingling around the mouth and fingers (paresthesia) and carpopedal spasm. ABG results: pH 7.54, PaCO2 25 mmHg, HCO3− 24 mEq/L. What is the diagnosis?",
+    "options": [
+      "Uncompensated metabolic alkalosis",
+      "Uncompensated respiratory alkalosis",
+      "Partially compensated respiratory acidosis",
+      "Fully compensated metabolic alkalosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Uncompensated respiratory alkalosis\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7527,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A post-operative patient has had continuous nasogastric (NG) tube suctioning for 4 days without adequate electrolyte replacement. His ABG shows: pH 7.51, PaCO2 48 mmHg, HCO3− 36 mEq/L. What is the correct acid-base interpretation?",
+    "options": [
+      "Uncompensated metabolic alkalosis",
+      "Partially compensated metabolic alkalosis",
+      "Partially compensated respiratory acidosis",
+      "Fully compensated metabolic alkalosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Partially compensated metabolic alkalosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7528,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with chronic emphysema has the following routine clinic ABG: pH 7.37, PaCO2 58 mmHg, HCO3− 33 mEq/L. Which acid-base status is demonstrated?",
+    "options": [
+      "Uncompensated respiratory acidosis",
+      "Fully compensated respiratory acidosis",
+      "Fully compensated metabolic alkalosis",
+      "Normal arterial blood gas"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Fully compensated respiratory acidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7529,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical condition is a classic cause of non-anion gap (hyperchloremic) metabolic acidosis?",
+    "options": [
+      "Severe prolonged diarrhea or high-output intestinal fistula",
+      "Prolonged vomiting",
+      "Loop diuretic overuse",
+      "Salicylate overdose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe prolonged diarrhea or high-output intestinal fistula\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7530,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte imbalance typically accompanies acute metabolic acidosis due to transcellular ion shifting?",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia",
+      "Hypernatremia",
+      "Hypophosphatemia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Hyperkalemia\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7531,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient brought to the emergency department after an opioid (morphine) overdose has a respiratory rate of 6 breaths/min and pinpoint pupils. Which ABG pattern does the nurse expect?",
+    "options": [
+      "pH 7.21, PaCO2 66 mmHg, HCO3− 24 mEq/L",
+      "pH 7.52, PaCO2 26 mmHg, HCO3− 23 mEq/L",
+      "pH 7.22, PaCO2 28 mmHg, HCO3− 12 mEq/L",
+      "pH 7.49, PaCO2 44 mmHg, HCO3− 34 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"pH 7.21, PaCO2 66 mmHg, HCO3− 24 mEq/L\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7532,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physiological buffer system responds fastest (within seconds) to acute changes in blood hydrogen ion concentration?",
+    "options": [
+      "Renal tubular acid excretion",
+      "Chemical buffer systems (bicarbonate-carbonic acid, hemoglobin, plasma proteins)",
+      "Pulmonary alveolar ventilation",
+      "Bone carbonate buffering"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Chemical buffer systems (bicarbonate-carbonic acid, hemoglobin, plasma proteins)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7533,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does the \"Base Excess (BE)\" parameter on an ABG report specifically evaluate?",
+    "options": [
+      "The respiratory component of acid-base balance",
+      "The non-respiratory (metabolic) component of acid-base balance (normal: −2 to +2 mEq/L)",
+      "Alveolar-arterial oxygen gradient",
+      "Carboxyhemoglobin saturation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"The non-respiratory (metabolic) component of acid-base balance (normal: −2 to +2 mEq/L)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7534,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 45-year-old male admitted with septic shock has a blood pressure of 78/42 mmHg, cold clammy skin, and serum lactate of 6.4 mmol/L. His ABG shows: pH 7.19, PaCO2 29 mmHg, HCO3− 11 mEq/L. What is the primary cause of his metabolic acidosis?",
+    "options": [
+      "Type A lactic acidosis due to tissue hypoperfusion and anaerobic metabolism",
+      "Renal tubular acidosis",
+      "Excessive sodium bicarbonate administration",
+      "Hyperventilation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type A lactic acidosis due to tissue hypoperfusion and anaerobic metabolism\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7535,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient presents with a serum Na+ of 140 mEq/L, K+ of 4.2 mEq/L, Cl− of 102 mEq/L, and HCO3− of 14 mEq/L. Calculate the serum Anion Gap (without potassium) and identify the acid-base category.",
+    "options": [
+      "Anion gap = 12 mEq/L; Normal anion gap metabolic acidosis",
+      "Anion gap = 24 mEq/L; High anion gap metabolic acidosis",
+      "Anion gap = 38 mEq/L; Metabolic alkalosis",
+      "Anion gap = 8 mEq/L; Respiratory acidosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Anion gap = 24 mEq/L; High anion gap metabolic acidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7536,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Using Winter's Formula [Expected PaCO2 = (1.5 × HCO3−) + 8 ± 2], a patient with metabolic acidosis and a serum HCO3− of 12 mEq/L has a measured PaCO2 of 40 mmHg. How should this be interpreted?",
+    "options": [
+      "Appropriate respiratory compensation",
+      "Concomitant (mixed) primary respiratory acidosis in addition to metabolic acidosis",
+      "Concomitant primary respiratory alkalosis",
+      "Simple metabolic alkalosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Concomitant (mixed) primary respiratory acidosis in addition to metabolic acidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7537,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in the ICU has an indwelling radial arterial line with a pressurized normal saline flush system. How much waste (dead-space/discard) blood must the nurse aspirate before drawing the actual ABG sample to prevent saline dilution?",
+    "options": [
+      "0.5 mL",
+      "3 to 5 mL (at least 3 times the dead-space volume of the tubing/stopcock system)",
+      "15 mL",
+      "No discard is necessary from an arterial line"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"3 to 5 mL (at least 3 times the dead-space volume of the tubing/stopcock system)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7538,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "While caring for a patient with a left radial arterial catheter, the nursing officer notices the arterial pressure waveform on the bedside monitor suddenly becomes flat (damped) with a reading of 68/62 mmHg, while the cuff BP on the right arm is 124/76 mmHg. What is the first step in troubleshooting?",
+    "options": [
+      "Immediately pull out the arterial catheter",
+      "Check the tubing for kinks/air bubbles, inspect wrist position, check flush bag pressure (300 mmHg), and aspirate/flush the line",
+      "Start a norepinephrine infusion immediately",
+      "Administer 1,000 mL normal saline bolus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Check the tubing for kinks/air bubbles, inspect wrist position, check flush bag pressure (300 mmHg), and aspirate/flush the line\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7539,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "To what pressure must the external pressure infusion bag connected to an arterial line transducer system be inflated to maintain patency and prevent arterial backflow?",
+    "options": [
+      "100 mmHg",
+      "150 mmHg",
+      "300 mmHg",
+      "500 mmHg"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"300 mmHg\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7540,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Where must the pressure transducer of an arterial line be leveled and zeroed to obtain accurate blood pressure readings?",
+    "options": [
+      "Level of the patient's radial wrist",
+      "Phlebostatic axis (4th intercostal space at the mid-axillary line)",
+      "Sternal notch",
+      "Umbilicus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Phlebostatic axis (4th intercostal space at the mid-axillary line)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7541,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient rescued from a house fire has a standard pulse oximeter reading (SpO2) of 99%, yet he is confused, tachycardic, and has cherry-red mucous membranes. Why must the nurse obtain an ABG with co-oximetry rather than relying on standard pulse oximetry?",
+    "options": [
+      "Standard pulse oximeters cannot distinguish carboxyhemoglobin (COHb) from oxyhemoglobin, giving a falsely normal SpO2",
+      "Pulse oximeters only measure venous oxygen",
+      "Carbon monoxide increases PaCO2 to 100 mmHg",
+      "Pulse oximeters underestimate SpO2 in fire victims"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Standard pulse oximeters cannot distinguish carboxyhemoglobin (COHb) from oxyhemoglobin, giving a falsely normal SpO2\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7542,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the normal PaO2/FiO2 (P/F) ratio in a healthy adult, and what P/F ratio threshold defines severe Acute Respiratory Distress Syndrome (ARDS) per the Berlin Definition?",
+    "options": [
+      "Normal > 400 mmHg; Severe ARDS ≤ 100 mmHg (with PEEP ≥ 5 cmH2O)",
+      "Normal > 200 mmHg; Severe ARDS ≤ 50 mmHg",
+      "Normal > 600 mmHg; Severe ARDS ≤ 300 mmHg",
+      "Normal 100–200 mmHg; Severe ARDS ≤ 80 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Normal > 400 mmHg; Severe ARDS ≤ 100 mmHg (with PEEP ≥ 5 cmH2O)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7543,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A mechanically ventilated patient on volume-controlled ventilation has an ABG showing: pH 7.50, PaCO2 28 mmHg, HCO3− 23 mEq/L, PaO2 96 mmHg. Which ventilator adjustment should the nurse anticipate to correct this acid-base imbalance?",
+    "options": [
+      "Increase the respiratory rate from 14 to 22 breaths/min",
+      "Decrease the respiratory rate or tidal volume to reduce minute ventilation",
+      "Increase FiO2 from 40% to 80%",
+      "Administer intravenous sodium bicarbonate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Decrease the respiratory rate or tidal volume to reduce minute ventilation\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7544,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In acute respiratory acidosis, how much does plasma HCO3− typically increase for every 10 mmHg acute rise in PaCO2 above 40 mmHg?",
+    "options": [
+      "1 mEq/L (versus 3.5–4 mEq/L in chronic respiratory acidosis)",
+      "10 mEq/L",
+      "0.1 mEq/L",
+      "15 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1 mEq/L (versus 3.5–4 mEq/L in chronic respiratory acidosis)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7545,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which serious safety rule applies to an indwelling arterial catheter regarding medication administration?",
+    "options": [
+      "Only vasopressors may be infused through an arterial line",
+      "NEVER administer any intravenous medications, fluids, or hyperosmolar solutions through an arterial line",
+      "Antibiotics can be given slowly via the arterial stopcock",
+      "Potassium chloride can be infused if diluted"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"NEVER administer any intravenous medications, fluids, or hyperosmolar solutions through an arterial line\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7546,
+    "examTags": [
+      "MSN_ABG_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient presents after ingesting a large quantity of aspirin (salicylate toxicity) 3 hours ago. His ABG reveals: pH 7.42, PaCO2 22 mmHg, HCO3− 14 mEq/L. What mixed acid-base disorder does this classic salicylate toxicity pattern represent?",
+    "options": [
+      "Mixed primary respiratory alkalosis and primary high-anion-gap metabolic acidosis",
+      "Simple compensated respiratory acidosis",
+      "Pure metabolic alkalosis",
+      "Normal physiological acid-base status"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mixed primary respiratory alkalosis and primary high-anion-gap metabolic acidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  }
+]

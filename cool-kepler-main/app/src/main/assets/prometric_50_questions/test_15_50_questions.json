@@ -1,0 +1,896 @@
+[
+  {
+    "id": 5351,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "500 mg of a drug is order. It is supplied in tablets of 1 gm per tablet. How many tablets should be administered?",
+    "options": [
+      "0.5 tablet",
+      "1 tablet",
+      "1.5 tablet",
+      "2 tablet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.5 tablet\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 5162,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "When a child is brought to the emergency department with acute epiglottitis, which of the following nursing diagnoses should receive PRIORITY?",
+    "options": [
+      "Ineffective airway clearance",
+      "Activity intolerance",
+      "Fluid volume deficit",
+      "Impaired verbal communication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ineffective airway clearance\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 5505,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Patient with Asthma and on Nebulization, as nurse when do you do the Chest physiotherapy?",
+    "options": [
+      "During Nebulization",
+      "Before Nebulization",
+      "After Nebulization"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"After Nebulization\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 5192,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "During surgery, the patient has the following intake and output: intravenous fluid 650cc, intravenous antibiotic 50cc, I unit of packed red blood cells (PRBC) 350cc,nasogastric output 120cc, estimated blood loss 80cc, and urine in the Foley catheter 240cc. What is the patient’s total output?",
+    "options": [
+      "120cc",
+      "200cc",
+      "240cc",
+      "440cc"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"440cc\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 4889,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "A nurse is caring for a toddler after surgical repair of a cleft palate, the nurse should position the child?",
+    "options": [
+      "On his back",
+      "On his stomach",
+      "On his back with his head slightly elevated",
+      "For comfort"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"On his back with his head slightly elevated\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 4705,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "ALL the following are ways to reduce potential conflict during home visit EXCEPT :",
+    "options": [
+      "Clarifying nursing responsibilities",
+      "Share goals explicitly with family",
+      "Matching the nurse expectation with reality",
+      "Maintaining flexibility in response to client reaction"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Share goals explicitly with family\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 4971,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "When administering albuterol to a child with asthma, the nurse should observe for sign of what major side effect to this medication?",
+    "options": [
+      "Tachycardia",
+      "Renal failure",
+      "Apnea Blurred vision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachycardia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 4680,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which of the following from major goals of community health nursing :",
+    "options": [
+      "Increase health disparities among population",
+      "Care of ill, disabled and suffering in hospital setting",
+      "Promotion self responsibility regarding health",
+      "All the above"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Promotion self responsibility regarding health\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 4569,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "A child is admitted with suspected rheumatic fever following a streptococcal throat infection. Which of the following is a major Jones criterion for diagnosing rheumatic fever?",
+    "options": [
+      "Fever",
+      "Carditis and migratory polyarthritis",
+      "Elevated ESR",
+      "Arthralgia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Carditis and migratory polyarthritis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 5160,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "A patient suffered a head trauma which resulted in a nasal fracture requiringsurgical intervention. Which of the following nursing diagnoses would MOST likely be a problem this patient?",
+    "options": [
+      "Delayed surgical recovery",
+      "Impaired gas exchange system",
+      "Ineffective breathing pattern",
+      "Risk for perioperative-positioning injury"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Ineffective breathing pattern\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5280,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patient with diagnosis of Dilated cardiomyopathy. [700] The Medication order: Glucophage 850mg po. qd Imdur 60mg. po .qd Lasix 80mg. po. qd Zocor 40mg. po. Qd Past medical history: Heart failure, DM type 2, Peripheral vascular disease (pvd) & primary hyperlipidemia Based on the patient's history which of the following medication orders should the nurse verify?",
+    "options": [
+      "Glucophage",
+      "Zocor",
+      "Lasix",
+      "Imdur"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Zocor\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 4997,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "A community health nurse visits a patient who has suffered a stroke. The patient’s spouse explains to the nurse that the patient chokes on foods at times. Which of the following referral ordered would the nurse anticipate needing for this patient?",
+    "options": [
+      "Speech therapist",
+      "Dietician",
+      "Physician therapist",
+      "Neurologist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Speech therapist\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 4814,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "The patient reported having pain and taking morphine, but the pain increased, leading the patient to request an increase in the dose. What is the patient experiencing?",
+    "options": [
+      "Drug addiction",
+      "Drug tolerance"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Drug tolerance\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 4730,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "All the following are criteria of love attenuated vaccine Except :",
+    "options": [
+      "Can replicate",
+      "Unstable",
+      "Antibody titers fall over time",
+      "Reversion to pathogenic form"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Antibody titers fall over time\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 5430,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "Hypertension is defined as persistent blood pressure levels in which the systolic and diastolic above",
+    "options": [
+      "110/60 mmHg",
+      "130/80 mmHg",
+      "120/70 mmHg",
+      "140/90 mmHg"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"140/90 mmHg\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 5239,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "When teaching a patient how to use a cane after a cerebral vascular accident (CVA), the nurse should make sure the patient:",
+    "options": [
+      "Uses the cane on the unaffected side",
+      "Advances the cane simultaneously with affected limb",
+      "Holds the cane away from the body",
+      "Moves the cane past the toes of the affected limb"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uses the cane on the unaffected side\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 4684,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which role of PHN means speaks or acts on behalf of client who cannot do so for themselves :",
+    "options": [
+      "Liaison",
+      "Counselor",
+      "Role model",
+      "Advocate"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Advocate\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5028,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Which of the following takes place during the implementation phase of the nursing process?",
+    "options": [
+      "Development of a goals and a nursing care plan",
+      "Identification of actual or potential health problems",
+      "Actualization of the care plan through nursing interventions",
+      "Determination of the patient’s responses to the nursing interventions"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Actualization of the care plan through nursing interventions\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 5356,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "The following manifestations are commonly associated with a fever, EXCEPT:",
+    "options": [
+      "Headache",
+      "Pinkish and red skin color",
+      "Bradycardia",
+      "Convulsions in infants and child"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Bradycardia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 5288,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "A boy with skin disease, when you recommend the boy to go back to school?",
+    "options": [
+      "When you see scaly over the skin",
+      "When he has temperature",
+      "When all symptom of skin disease are disappear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"When you see scaly over the skin\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5304,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "A newborn in 38 weeks, the infant was cyanotic, what is the best position for him:",
+    "options": [
+      "Supine",
+      "Prone",
+      "Lateral"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supine\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 5134,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "The nurse is teaching a group of patient about hepatitis A(HAV). The nurse should state that HAV is MAINLY transmitted Via:",
+    "options": [
+      "Blood contact",
+      "Food",
+      "Sexual activity",
+      "Saliva"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Food\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5003,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "When administering an enema to adult patient, how far should the nurse insert the tubing into the rectum?",
+    "options": [
+      "2.2 to 4.4cm (1 to 2 inches)",
+      "4.4 to 6.6cm (1 to 3 inches)",
+      "6.6 to 8.8cm (3 to 4 inches)",
+      "8.8 to 11cm (4 to 5 inches)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"6.6 to 8.8cm (3 to 4 inches)\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5048,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Mental Health Nursing",
+    "text": "The nurse assesses an elderly patient for health problem. The family reports that the patient has trouble remembering and they are concerned about Alzheimer’s. Which of the following are risk factors for Alzheimer’s disease?",
+    "options": [
+      "Genetic history and male gender",
+      "Ethnic group and dietary habits",
+      "Genetic history and female gender",
+      "Dietary habits and male gender"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Genetic history and female gender\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 5381,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "Chief complains includes:",
+    "options": [
+      "Immunization and childhood illness.",
+      "Hoppies and sleep pattern.",
+      "Risk factor for certain diseases.",
+      "The answer given to question “what brought you to the hospital”"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"The answer given to question “what brought you to the hospital”\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 4518,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "OBG Nursing",
+    "text": "A nurse is caring for a patient with acute pancreatitis. Which of the following laboratory findings would the nurse expect to be elevated?",
+    "options": [
+      "Serum amylase and lipase",
+      "Serum albumin and calcium",
+      "Hemoglobin and hematocrit",
+      "Serum potassium and sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum amylase and lipase\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 4736,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "The appropriate form of hepatitis H vaccine should be used at birth :",
+    "options": [
+      "Monovalent hepatitis B vaccine",
+      "Combination as PENTA",
+      "Trivalent",
+      "All the above"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monovalent hepatitis B vaccine\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 4913,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "OBG Nursing",
+    "text": "The nurse is evaluating the patient with end stage chronic obstructive pulmonary disease (COPD).The patient has not achieved any of the goals in the plan of care. The spouse reports concerns about the patient’s mood and increased dependency .What action should the nurse take FIRST?",
+    "options": [
+      "Continue the care plan for 1more month",
+      "Refer the patient to psychiatric services",
+      "Collaborate with the patient and spouse to revise the care plan",
+      "Revise the care plan based on the spouse’s input"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Collaborate with the patient and spouse to revise the care plan\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 5278,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 50 year-old male presents to the medical office 3 weeks after cardiac surgery with complaints of a feeling of weakness, difficulty breathing, and joint pains. Upon examination the nurse finds a fever and a friction rub on auscultation of the chest. The nurse recognizes that the MOST likely surgical complication is:",
+    "options": [
+      "Neuropsychological dysfunction",
+      "Postpericardiotomy syndrome",
+      "Cardiac tamponade",
+      "Phrenic nerve damage"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Postpericardiotomy syndrome\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 4916,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A nurse visits a patient at home who does not understand how to take a newly prescribed medication. The prescription reads: 5 ml PO TID p.c. meals. The nurse explains to the patient that the correct way to take the medication is:",
+    "options": [
+      "1 teaspoon by mouth, 3times a day, before meals",
+      "1 teaspoon by mouth, 3times a day, after meals",
+      "1 tablespoon by mouth, 3times a day, before meals",
+      "1 tablespoon by mouth, 3times a day, after meals"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"1 teaspoon by mouth, 3times a day, after meals\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 4706,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Is act or instance of sending or directing someone for treatment or aid :",
+    "options": [
+      "Collaboration",
+      "Consultation",
+      "Referral",
+      "Evaluation"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Referral\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5371,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "OBG Nursing",
+    "text": "All of the following laboratory data indicating infection EXCEPT:",
+    "options": [
+      "Increased specific type of leukocyte.",
+      "Increased in body temp.",
+      "Decreased WBC.",
+      "Positive culture in blood, urine or sputum."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Decreased WBC.\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 5112,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "During surgery the pt has the following intake and output: IV fluid 650 cc ,IV antibiotic 50 cc , 1 unit of packed red blood cells 350 cc,nasogastric output 120 cc,estimated blood loss 80 cc,and urine in the folyes catheter 240 cc.wat is the patient’s total intake",
+    "options": [
+      "650 cc",
+      "700cc",
+      "900 cc",
+      "1050 cc"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"1050 cc\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 4602,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient who has just been diagnosed with a myocardial infarction (MI). Which of the following cardiac biomarkers is the most specific indicator of myocardial damage?",
+    "options": [
+      "Creatine kinase (CK)",
+      "Troponin I / Troponin T",
+      "Myoglobin",
+      "Lactate dehydrogenase (LDH)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Troponin I / Troponin T\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 4686,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "It means concern for welfare of others :",
+    "options": [
+      "Beneficience",
+      "Veracity",
+      "Altruism",
+      "Justice"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Altruism\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5437,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Skin turgor is:",
+    "options": [
+      "Decrease sensation in extremities due to nerves system disease.",
+      "Collection of fluids inside the tissue.",
+      "Elasticity by lifting and pulling the skin on an extremity.",
+      "None of the above."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Elasticity by lifting and pulling the skin on an extremity.\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5164,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A Patient presents at the clinic with weight loss and complains of trouble seeing at night. The nurse also observes numerous teeth with decay. Upon Learning that the patient has avitamin deficiency, which of thefollowing foods would the nurse MOST likely instruct the patient to add to diet?",
+    "options": [
+      "Cheese and breads",
+      "Liver and rice",
+      "Fish and rice",
+      "Fruits and vegetables"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Fruits and vegetables\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5439,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "Example of health promotion:",
+    "options": [
+      "Immunization.",
+      "Direct care (give medication).",
+      "Stop cigarette smoking.",
+      "All of the above is correct."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Stop cigarette smoking.\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 4718,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "All of the following considered as primary prevention in child care EXPECT :",
+    "options": [
+      "promote normal G&D",
+      "develop positive parent child relation ship",
+      "prevent the occurrence of health problem",
+      "promote accurate diagnosis of health problem"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"promote accurate diagnosis of health problem\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 5067,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has hepatitis B (HBV) and is now a chronic carrier. In planning care, the nurse would explain an HBV carrier would MOST likely be at risk for developing a super infection with which other type of hepatitis?",
+    "options": [
+      "A",
+      "C",
+      "E",
+      "D"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"C\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 5038,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Twelve hours after removal of a benign liver tumor, the nurse observed that the patient has decreasing blood pressure, decreasing pulse pressure, increasing heart rate and increasing respiratory rate. The patient’s skin is cool and pale after lowering the head of the bed, what should the nurse do next?",
+    "options": [
+      "Call the physician",
+      "Administer pain medication",
+      "Position the patient on the left side",
+      "Apply cool, wet cloths under the arm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Call the physician\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 4698,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Emphasize on equal service for all population :",
+    "options": [
+      "Socialist system",
+      "Welfare system",
+      "Transitional system",
+      "Free market"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Welfare system\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 4583,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "A nurse accidentally administers the wrong dose of a medication to a patient. What is the nurse's FIRST action?",
+    "options": [
+      "Complete an incident report",
+      "Assess the patient's condition and vital signs",
+      "Notify the nursing supervisor",
+      "Document the error in the patient's chart without telling anyone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Assess the patient's condition and vital signs\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 4574,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient taking a monoamine oxidase inhibitor (MAOI), such as phenelzine (Nardil), should be taught to avoid foods high in tyramine to prevent hypertensive crisis. Which of the following foods should be avoided?",
+    "options": [
+      "Fresh apples and bananas",
+      "Aged cheese, smoked meats, and red wine",
+      "Boiled chicken and white rice",
+      "Fresh milk and yogurt"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Aged cheese, smoked meats, and red wine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 5314,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "Dyspnea is defined as:",
+    "options": [
+      "Pallor",
+      "Absence of breathing",
+      "Cyanosis",
+      "Difficult respiration"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Difficult respiration\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 4985,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "A community health nurse is implementing an adult immunization program in the neighborhood. Which of the following would MOST likely be a universally recommended adult vaccination and dose frequency general population?",
+    "options": [
+      "Tetanus-diphtheria toxoid every 20 years",
+      "Pneumococcal vaccination every 2 years",
+      "Influenza vaccination every year",
+      "One time typhoid vaccine followed by boosters every5 years"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Influenza vaccination every year\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 5109,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Mental Health Nursing",
+    "text": "The stages of dying, as identified by Dr. Elizbathkubbler-ross, occur in what order?",
+    "options": [
+      "Anger, depression, bargaining, denial, acceptance",
+      "Bargaining ,denial, acceptance, depression",
+      "Denial, anger, bargaining, depression, acceptance",
+      "Depression, Denial, Anger, bargaining, acceptance"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Denial, anger, bargaining, depression, acceptance\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 4744,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which of the following are side effect of PCV vaccine :",
+    "options": [
+      "Permanent loss of appetite",
+      "Mild diarrhea",
+      "Rash",
+      "Drowsiness"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Drowsiness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 4717,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to standard of care the family views as :",
+    "options": [
+      "a unit of care",
+      "system",
+      "group",
+      "suprasystem"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"a unit of care\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 5518,
+    "examTags": [
+      "GULF_50_TEST_15",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "A patient who is 18 hours postoperative after an above-the-knee amputation complains of feeling like something is crawling under the dressing as well as increased pressure of the dressing. The nurse suspects hemorrhage. The patient's vital signs remain within the normal range. What should the nurse do FIRST?",
+    "options": [
+      "Call the physician",
+      "Place ice around the dressing",
+      "Encourage patient to discuss fears",
+      "Lower the temperature of the room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Call the physician\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

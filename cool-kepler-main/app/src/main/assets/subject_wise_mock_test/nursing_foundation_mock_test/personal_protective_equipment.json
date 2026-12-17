@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18538,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the primary purpose of Personal Protective Equipment (PPE) in healthcare?",
+    "options": [
+      "To create a protective barrier between infectious agents/hazardous exposures and the healthcare worker's skin, mucous membranes, clothing, and airways (and reduce cross-contamination)",
+      "To replace hand hygiene completely",
+      "To make nursing uniforms heavier",
+      "To sterilize room air"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To create a protective barrier between infectious agents/hazardous exposures and the healthcare worker's skin, mucous membranes, clothing, and airways (and reduce cross-contamination)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18539,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a sound general sequence when DOFFING (removing) PPE after caring for a patient on contact/droplet/airborne precautions?",
+    "options": [
+      "Remove gloves first (most contaminated), perform hand hygiene, remove gown/eye protection as indicated, remove mask/respirator last (outside room/per protocol), and perform hand hygiene",
+      "Keep contaminated gloves on to touch clean phones and door handles",
+      "Wear a soiled gown into the staff lounge",
+      "Never perform hand hygiene after removing PPE"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remove gloves first (most contaminated), perform hand hygiene, remove gown/eye protection as indicated, remove mask/respirator last (outside room/per protocol), and perform hand hygiene\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18540,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When DONNING (putting on) PPE, when are gloves typically put on?",
+    "options": [
+      "Last—after performing hand hygiene and putting on gown, mask/respirator, and eye protection, pulling gloves over the gown cuffs",
+      "First—before putting on a gown or mask",
+      "Without performing hand hygiene first",
+      "Only after leaving the room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Last—after performing hand hygiene and putting on gown, mask/respirator, and eye protection, pulling gloves over the gown cuffs\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18541,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse perform hand hygiene BEFORE putting on PPE?",
+    "options": [
+      "To reduce organisms on hands before touching clean PPE/supplies and before touching the patient",
+      "Because PPE cannot be put on with clean hands",
+      "Hand hygiene is only needed after taking PPE off",
+      "Gloves wash hands automatically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To reduce organisms on hands before touching clean PPE/supplies and before touching the patient\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18542,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse perform hand hygiene IMMEDIATELY after taking off PPE?",
+    "options": [
+      "Because hands can become contaminated during glove/gown/mask removal or through microscopic glove defects",
+      "Because PPE makes skin sterile",
+      "Hand hygiene after PPE is optional",
+      "Gloves never leak or tear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because hands can become contaminated during glove/gown/mask removal or through microscopic glove defects\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18543,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "One-liner: Which eye/face protection is worn when splashes or sprays of blood or body fluids are anticipated?",
+    "options": [
+      "Goggles or a face shield covering eyes/face (alongside mask/respirator as indicated)",
+      "Plain clear eyeglasses alone when splashes are expected",
+      "Earplugs",
+      "Shoe covers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Goggles or a face shield covering eyes/face (alongside mask/respirator as indicated)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18544,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why must an isolation gown be fastened/tied securely before patient care?",
+    "options": [
+      "To keep the gown from gaping open and exposing clothing or skin to contamination",
+      "To slow walking speed",
+      "Gowns are supposed to drag on the floor",
+      "Fastening is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To keep the gown from gaping open and exposing clothing or skin to contamination\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18545,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should contaminated PPE NOT be worn into clean areas such as nursing stations, break rooms, or hallways?",
+    "options": [
+      "Pathogens on contaminated PPE can transfer to clean surfaces, equipment, staff, and other patients",
+      "Break rooms require soiled gowns",
+      "PPE becomes clean outside the room",
+      "Contamination only occurs inside the bed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pathogens on contaminated PPE can transfer to clean surfaces, equipment, staff, and other patients\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18546,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When a patient has a torn or soiled glove during a procedure, what should the nurse do?",
+    "options": [
+      "Stop as safely/promptly as possible, remove the torn/soiled glove, perform hand hygiene, and put on a new glove",
+      "Keep using the torn glove",
+      "Put a second glove over a blood-soaked glove without hand hygiene",
+      "Ignore it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop as safely/promptly as possible, remove the torn/soiled glove, perform hand hygiene, and put on a new glove\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18547,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How should a mask or respirator be worn over the nose and mouth?",
+    "options": [
+      "Covering BOTH nose and mouth completely (not worn hanging under the nose or dangling around the neck)",
+      "Covering only the mouth with nose exposed",
+      "Hanging down under the chin",
+      "Over one ear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Covering BOTH nose and mouth completely (not worn hanging under the nose or dangling around the neck)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18548,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a mask/respirator not be left dangling around the neck after use?",
+    "options": [
+      "The outer surface can be contaminated and contact clothing/chin/neck, transferring microbes and losing filtration/fit effectiveness",
+      "Necklaces make masks stronger",
+      "Dangling masks stay sterile",
+      "Neck skin cannot be contaminated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The outer surface can be contaminated and contact clothing/chin/neck, transferring microbes and losing filtration/fit effectiveness\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18549,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When removing a respirator/mask, which part is handled to avoid touching contaminated surfaces?",
+    "options": [
+      "The straps, ties, or ear loops—avoiding touching the front filter surface",
+      "The center front filter with bare fingers",
+      "The inside of the nose",
+      "The eyes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The straps, ties, or ear loops—avoiding touching the front filter surface\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18550,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is selecting the right glove size important?",
+    "options": [
+      "Gloves that are too tight can tear easily and cause hand fatigue, while overly loose gloves can slip, catch, or reduce dexterity",
+      "Glove size does not affect safety",
+      "Huge floppy gloves are always best",
+      "Gloves never tear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gloves that are too tight can tear easily and cause hand fatigue, while overly loose gloves can slip, catch, or reduce dexterity\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18551,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When is sterile gloving used rather than clean examination gloving?",
+    "options": [
+      "During invasive surgical or aseptic procedures where a sterile field or sterile body tissue/site must be maintained",
+      "For routine pulse checks",
+      "For wiping a bedside table",
+      "For reading a chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"During invasive surgical or aseptic procedures where a sterile field or sterile body tissue/site must be maintained\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18552,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should be done if a gown becomes saturated/wet with blood or body fluids during patient care?",
+    "options": [
+      "Change out of the wet/contaminated gown safely as soon as feasible, perform hand hygiene, and don fresh PPE per protocol",
+      "Keep wearing a blood-soaked gown all day",
+      "Dry it with a paper towel while wearing it",
+      "Ignore moisture soak-through"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Change out of the wet/contaminated gown safely as soon as feasible, perform hand hygiene, and don fresh PPE per protocol\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18553,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should PPE be chosen based on anticipated exposure rather than \"one size fits all\" guesswork?",
+    "options": [
+      "Different tasks and transmission routes require different barriers (such as gloves for routine fluid contact vs. gown + gloves for contact precautions vs. respirator + eye protection for airborne/AGPs)",
+      "Every task needs the exact same equipment",
+      "Exposure risk is never predictable",
+      "PPE selection is random"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Different tasks and transmission routes require different barriers (such as gloves for routine fluid contact vs. gown + gloves for contact precautions vs. respirator + eye protection for airborne/AGPs)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18554,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse avoid touching her face, eyes, nose, or mouth while wearing contaminated PPE?",
+    "options": [
+      "Mucous membranes of the eyes, nose, and mouth are direct portals of entry for infectious agents on contaminated gloves or sleeves",
+      "Face skin is completely immune to microbes",
+      "Touching the face cleans gloves",
+      "Mucous membranes never transmit infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mucous membranes of the eyes, nose, and mouth are direct portals of entry for infectious agents on contaminated gloves or sleeves\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18555,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How should a disposable gown be removed to minimize contaminating clothing/skin?",
+    "options": [
+      "Unfasten ties carefully, pull the gown away from the neck/shoulders while turning the contaminated outside inward/rolling it away from the body, and discard in the designated waste container",
+      "Pull it over the head past the face",
+      "Shake it out in the air",
+      "Hang a contaminated disposable gown on a chair for reuse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unfasten ties carefully, pull the gown away from the neck/shoulders while turning the contaminated outside inward/rolling it away from the body, and discard in the designated waste container\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18556,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How should reusable eye protection (such as reusable goggles or face shields) be handled after removal?",
+    "options": [
+      "Place in a designated bin/area for cleaning and disinfection per manufacturer and facility protocol without touching clean surfaces with contaminated hands",
+      "Leave on a clean pillow",
+      "Put in a food tray",
+      "Use on another patient without cleaning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place in a designated bin/area for cleaning and disinfection per manufacturer and facility protocol without touching clean surfaces with contaminated hands\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18557,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is fit testing of particulate respirators important?",
+    "options": [
+      "Fit testing confirms that a specific respirator model and size achieves an adequate facial seal for the wearer",
+      "Fit testing changes the color of the mask",
+      "Every face fits every mask identically",
+      "Fit testing is only for shoes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fit testing confirms that a specific respirator model and size achieves an adequate facial seal for the wearer\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18558,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When moving from a contaminated task on one patient to a clean task on the SAME patient, what is required?",
+    "options": [
+      "Remove gloves, perform hand hygiene, and don clean gloves for the clean task",
+      "Keep using the same soiled gloves",
+      "Skip hand hygiene",
+      "Touch clean sterile supplies with soiled gloves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remove gloves, perform hand hygiene, and don clean gloves for the clean task\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18559,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which PPE is worn for Contact precautions?",
+    "options": [
+      "Gown and gloves",
+      "Crutches",
+      "Stethoscope only",
+      "Thermometer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gown and gloves\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18560,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is hand hygiene required even when gloves were worn for the entire procedure?",
+    "options": [
+      "Micro-perforations/tears can occur and hands can be contaminated during glove removal",
+      "Gloves make skin sterile",
+      "Hand hygiene is never needed after gloves",
+      "Gloves prevent all contamination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Micro-perforations/tears can occur and hands can be contaminated during glove removal\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18561,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should a nurse do if she realizes she forgot to put on a required gown or mask before entering a precaution room?",
+    "options": [
+      "Don the required PPE properly before patient/environment contact (or step out safely to don PPE per policy) and notify infection control/supervisor if an unprotected exposure occurred",
+      "Proceed without PPE and hide it",
+      "Yell at the patient",
+      "Do nothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Don the required PPE properly before patient/environment contact (or step out safely to don PPE per policy) and notify infection control/supervisor if an unprotected exposure occurred\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18562,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which principle summarizes Personal Protective Equipment (PPE) safety for NORCET and PGI?",
+    "options": [
+      "Select PPE based on exposure and transmission precautions; perform hand hygiene before donning and after doffing; put gloves on last over gown cuffs; remove contaminated gloves first and avoid touching face/clean surfaces with soiled PPE; and never wear contaminated PPE into clean areas",
+      "Put gloves on first and keep contaminated gloves on in clean areas",
+      "Touch the front filter of a used respirator with bare hands",
+      "Skip hand hygiene after removing PPE"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Select PPE based on exposure and transmission precautions; perform hand hygiene before donning and after doffing; put gloves on last over gown cuffs; remove contaminated gloves first and avoid touching face/clean surfaces with soiled PPE; and never wear contaminated PPE into clean areas\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18563,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: A nurse is putting on PPE before entering a contact-precaution room. After putting on her gown and mask, when should she put on her gloves?",
+    "options": [
+      "Last—after gown, mask/respirator, and eye protection are positioned, pulling gloves over the gown cuffs",
+      "First—before the gown and mask",
+      "Never wear gloves",
+      "Only after leaving the room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Last—after gown, mask/respirator, and eye protection are positioned, pulling gloves over the gown cuffs\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18564,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: After finishing care in a contact-precaution room, a nurse removes her gloves first, performs hand hygiene, removes her gown, and performs hand hygiene again. Is this sequence sound?",
+    "options": [
+      "Yes—removing gloves first and performing hand hygiene helps prevent self-contamination",
+      "No—she should wear the soiled gown into the hallway",
+      "No—she should never wash her hands",
+      "No—she should put the soiled gloves back on"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Yes—removing gloves first and performing hand hygiene helps prevent self-contamination\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18565,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: While starting an IV line, blood sprays toward the nurse's face. Which PPE protects the eyes and mucous membranes from blood splashes?",
+    "options": [
+      "Face shield or goggles (eye/face protection)",
+      "Shoe covers",
+      "Hairnet alone",
+      "Stethoscope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Face shield or goggles (eye/face protection)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18566,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: A nurse wears a gown and gloves in a contact-precaution room and then walks straight into the nursing break room while still wearing the gown. Why is this unsafe?",
+    "options": [
+      "Contaminated PPE worn outside the care environment can transfer pathogens to clean surfaces, staff, and patients",
+      "Break rooms require isolation gowns",
+      "Gowns are sterile after touching a patient",
+      "No pathogens survive outside the patient room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Contaminated PPE worn outside the care environment can transfer pathogens to clean surfaces, staff, and patients\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18567,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: Why should hand hygiene be performed immediately after removing PPE?",
+    "options": [
+      "Because hands can become contaminated during glove/PPE removal or through microscopic glove defects",
+      "Because PPE cleans hands",
+      "Hand hygiene is only needed once a week",
+      "Removing PPE makes skin sterile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because hands can become contaminated during glove/PPE removal or through microscopic glove defects\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18568,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During a procedure, a nurse notices a small tear in her glove. What should she do?",
+    "options": [
+      "Stop safely/promptly, remove the torn glove, perform hand hygiene, and put on a new glove",
+      "Keep working with the torn glove",
+      "Pull another glove over it without hand hygiene",
+      "Ignore it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop safely/promptly, remove the torn glove, perform hand hygiene, and put on a new glove\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18569,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is wearing a surgical mask or respirator and sees another nurse wearing a mask hanging down under her chin/nose. Why is wearing a mask below the nose ineffective?",
+    "options": [
+      "It leaves the nasal airway uncovered and fails to filter/block droplets or aerosols inhaled or exhaled through the nose",
+      "The nose never breathes air",
+      "Masks work better under the chin",
+      "Nose coverage is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It leaves the nasal airway uncovered and fails to filter/block droplets or aerosols inhaled or exhaled through the nose\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18570,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When removing a mask/respirator, which part should be grasped?",
+    "options": [
+      "The straps, ties, or ear loops—avoiding touching the front filter surface",
+      "The center front with bare fingers",
+      "The eyes",
+      "The inside of the nose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The straps, ties, or ear loops—avoiding touching the front filter surface\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18571,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A gown becomes visibly soaked with blood during trauma care. What should the nurse do?",
+    "options": [
+      "Change out of the wet/contaminated gown safely as soon as feasible, perform hand hygiene, and don clean PPE per protocol",
+      "Keep wearing the blood-soaked gown",
+      "Wipe it with a dry towel while wearing it",
+      "Ignore it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Change out of the wet/contaminated gown safely as soon as feasible, perform hand hygiene, and don clean PPE per protocol\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18572,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should hand hygiene be performed BEFORE donning PPE?",
+    "options": [
+      "To reduce microbes on hands before touching clean PPE and before patient contact",
+      "Because PPE cannot be put on with clean hands",
+      "Hand hygiene before PPE is unnecessary",
+      "Gloves clean hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To reduce microbes on hands before touching clean PPE and before patient contact\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18573,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is caring for a patient on Contact precautions. Which two PPE items are required?",
+    "options": [
+      "Gown and gloves",
+      "Crutches and a wheelchair",
+      "Stethoscope and thermometer",
+      "Sunglasses only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gown and gloves\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18574,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse avoid touching her face while wearing contaminated gloves?",
+    "options": [
+      "Contaminated gloves can transfer pathogens to the eyes, nose, or mouth mucous membranes",
+      "Face skin kills all pathogens",
+      "Touching the face cleans the gloves",
+      "Mucous membranes cannot acquire infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Contaminated gloves can transfer pathogens to the eyes, nose, or mouth mucous membranes\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18575,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When removing a disposable gown, how is self-contamination minimized?",
+    "options": [
+      "Unfasten ties and turn the contaminated outside inward/away from the body while removing, avoiding pulling over the face",
+      "Pull it over the head past the face",
+      "Shake it out in front of others",
+      "Reuse a soiled disposable gown"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unfasten ties and turn the contaminated outside inward/away from the body while removing, avoiding pulling over the face\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18576,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is a fit-tested respirator worn for airborne precautions rather than a loose surgical mask alone?",
+    "options": [
+      "It provides a closer facial seal and filters fine airborne particles more effectively",
+      "Surgical masks have zero gaps",
+      "Airborne diseases only spread by touching shoes",
+      "Fit testing is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It provides a closer facial seal and filters fine airborne particles more effectively\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18577,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: Which type of mask is typically used for Droplet precautions (when splashes/AGPs are not occurring and per policy)?",
+    "options": [
+      "Medical/surgical mask (per facility infection-control policy)",
+      "Open-mesh hairnet",
+      "Cotton sock",
+      "No mask"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medical/surgical mask (per facility infection-control policy)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18578,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When is sterile gloving required instead of clean examination gloving?",
+    "options": [
+      "During surgical or invasive/aseptic procedures requiring a sterile field",
+      "During routine pulse checks",
+      "During bedside table wiping",
+      "During chart review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"During surgical or invasive/aseptic procedures requiring a sterile field\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18579,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "After removing gloves, what is the immediate next step?",
+    "options": [
+      "Perform hand hygiene",
+      "Touch clean equipment with bare unwashed hands",
+      "Put dirty gloves back on",
+      "Skip hand hygiene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform hand hygiene\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18580,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a mask not be left hanging around the neck?",
+    "options": [
+      "The contaminated outer surface can touch skin/clothing and transfer pathogens",
+      "Necklaces keep masks sterile",
+      "Hanging masks works better",
+      "Neck skin never gets contaminated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The contaminated outer surface can touch skin/clothing and transfer pathogens\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18581,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How are reusable goggles/face shields handled after removal?",
+    "options": [
+      "Placed in a designated area/bin for cleaning and disinfection per policy before reuse",
+      "Left on a clean bed",
+      "Reused without cleaning",
+      "Put on a food tray"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Placed in a designated area/bin for cleaning and disinfection per policy before reuse\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18582,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is proper glove sizing important?",
+    "options": [
+      "Proper fit reduces tear risk, slipping, and hand fatigue while preserving dexterity",
+      "Size does not matter",
+      "Oversized gloves are always safer",
+      "Gloves never tear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Proper fit reduces tear risk, slipping, and hand fatigue while preserving dexterity\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18583,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When moving from a dirty task to a clean task on the same patient, what should the nurse do?",
+    "options": [
+      "Remove gloves, perform hand hygiene, and don clean gloves",
+      "Keep soiled gloves on",
+      "Skip hand hygiene",
+      "Touch clean supplies with soiled gloves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remove gloves, perform hand hygiene, and don clean gloves\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18584,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is fastening an isolation gown securely important?",
+    "options": [
+      "It prevents the gown from opening and exposing skin or uniform clothing to contaminants",
+      "It makes walking slower",
+      "Gowns should drag on the floor",
+      "Fastening is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It prevents the gown from opening and exposing skin or uniform clothing to contaminants\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18585,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is fit testing performed for tight-fitting particulate respirators?",
+    "options": [
+      "To confirm an effective facial seal for the specific respirator model and size",
+      "To change the mask color",
+      "Fit testing is unnecessary",
+      "Only for boots"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To confirm an effective facial seal for the specific respirator model and size\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18586,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should a nurse do if she enters a precaution room without required PPE and realizes it?",
+    "options": [
+      "Step out/don required PPE properly before patient/environment contact per policy and report any unprotected exposure per occupational health policy",
+      "Stay and ignore PPE",
+      "Hide the mistake",
+      "Do nothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Step out/don required PPE properly before patient/environment contact per policy and report any unprotected exposure per occupational health policy\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18587,
+    "examTags": [
+      "NF_PPE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: Which principle summarizes Personal Protective Equipment (PPE) safety for NORCET and PGI?",
+    "options": [
+      "Select PPE based on exposure and transmission precautions; perform hand hygiene before donning and after doffing; put gloves on last over gown cuffs; remove contaminated gloves first and avoid touching face/clean surfaces with soiled PPE; and never wear contaminated PPE into clean areas",
+      "Put gloves on first and keep contaminated gloves on in clean areas",
+      "Touch the front filter of a used respirator with bare hands",
+      "Skip hand hygiene after removing PPE"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Select PPE based on exposure and transmission precautions; perform hand hygiene before donning and after doffing; put gloves on last over gown cuffs; remove contaminated gloves first and avoid touching face/clean surfaces with soiled PPE; and never wear contaminated PPE into clean areas\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  }
+]

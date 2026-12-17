@@ -1,0 +1,827 @@
+[
+  {
+    "id": 29087,
+    "question": "According to World Health Organization (WHO) and national maternal health guidelines, what hemoglobin cutoff defines anemia in pregnancy during the first and third trimesters versus the second trimester?",
+    "options": [
+      "<11.0 g/dL in first and third trimesters; <10.5 g/dL in the second trimester",
+      "<13.0 g/dL in all trimesters",
+      "<9.0 g/dL in all trimesters",
+      "<12.5 g/dL in the second trimester"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because plasma volume expansion peaks in the second trimester, WHO defines pregnancy anemia as Hb <11.0 g/dL in the 1st and 3rd trimesters and <10.5 g/dL in the 2nd trimester; severe anemia is defined as Hb <7.0 g/dL.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29088,
+    "question": "What is the approximate total additional elemental iron requirement during a normal singleton pregnancy (covering basal losses, expanded maternal red cell mass, fetus, and placenta)?",
+    "options": [
+      "200 mg",
+      "1,000 mg (approximately 800–1,000 mg)",
+      "3,500 mg",
+      "50 mg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Pregnancy requires ~1,000 mg of extra iron (~300 mg for fetus/placenta, ~500 mg for maternal RBC expansion, and ~200 mg for obligatory basal losses), which cannot be met by diet alone without supplementation.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29089,
+    "question": "A 26-year-old G3P2 at 22 weeks presents with fatigue, pallor, glossitis, and koilonychia (spoon-shaped nails). Laboratory tests show Hb 8.4 g/dL, MCV 68 fL, MCHC 28 g/dL, serum ferritin 8 ng/mL, and elevated TIBC. Which blood smear morphology is expected?",
+    "options": [
+      "Microcytic, hypochromic red blood cells with anisocytosis/poikilocytosis",
+      "Macrocytic ovalocytes and hypersegmented neutrophils",
+      "Target cells with normal ferritin",
+      "Spherocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iron-deficiency anemia is the most common anemia in pregnancy, characterized by low serum ferritin (<15–30 ng/mL, the most sensitive indicator of depleted iron stores), low MCV (<80 fL), and microcytic hypochromic erythrocytes. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 1 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29090,
+    "question": "What is the recommended therapeutic daily dose of elemental iron for treating mild- to-moderate iron-deficiency anemia in a pregnant woman?",
+    "options": [
+      "30 mg elemental iron once weekly",
+      "120 mg (100–200 mg) elemental iron daily in divided doses alongside 400–500 mcg folic acid",
+      "600 mg elemental iron daily",
+      "10 mg elemental iron daily"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Therapeutic oral iron for established pregnancy anemia is 120 mg elemental iron daily (e.g., two tablets of 60 mg elemental iron) until hemoglobin normalizes, followed by prophylactic dosing for at least 3 months postpartum.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29091,
+    "question": "A pregnant patient started on oral ferrous sulfate 10 days ago returns for follow-up. Which early laboratory parameter confirms an effective bone marrow response to iron therapy before hemoglobin fully normalizes?",
+    "options": [
+      "Reticulocytosis peaking within 7 to 10 days (and Hb rise of ~0.8–1.0 g/dL every 2–3 weeks)",
+      "Immediate drop in white blood cell count",
+      "Normalization of MCV within 48 hours",
+      "Sudden rise in serum bilirubin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bone marrow erythroid hyperplasia releases reticulocytes into peripheral blood within 5– 10 days of starting effective iron therapy, followed by a steady rise in hemoglobin.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29092,
+    "question": "A 29-year-old G2P1 at 28 weeks has moderate iron-deficiency anemia (Hb 7.8 g/dL) and severe intolerance to oral iron with persistent vomiting. Intravenous ferric carboxymaltose (FCM) or iron sucrose is prescribed. Which pre-infusion assessment and nursing precaution is essential?",
+    "options": [
+      "Confirm confirmed iron deficiency (low ferritin), ensure second/third trimester gestation (parenteral iron is avoided in the first trimester), and monitor closely for hypersensitivity/anaphylaxis",
+      "Administer IV iron during the first trimester as a rapid 5-second push",
+      "Continue high-dose oral iron tablets on the same day as IV iron infusion",
+      "Avoid checking baseline vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Parenteral iron is contraindicated in the first trimester and in non-iron-deficiency anemias (e.g., thalassemia with iron overload); oral iron is stopped during IV iron administration, and emergency resuscitation drugs must be available.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29093,
+    "question": "If older intramuscular iron dextran is administered using the Z-track technique into the gluteal muscle, what is the specific purpose of displacing the skin laterally before needle insertion?",
+    "options": [
+      "To seal the medication deep inside muscle tissue and prevent subcutaneous leakage and permanent dark skin staining",
+      "To increase drug absorption into subcutaneous fat",
+      "To inject into the sciatic nerve",
+      "To reduce needle depth to 5 mm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Z-track method creates a zig-zag needle track that seals iron inside muscle fibers, preventing painful tissue irritation and permanent brownish skin tattooing. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 2 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29094,
+    "question": "A 30-year-old strict vegan pregnant woman at 26 weeks presents with Hb 8.2 g/dL, MCV 112 fL, beefy red smooth tongue, paresthesias in her feet, and a peripheral smear showing macro-ovalocytes and hypersegmented neutrophils (>5 lobes). Which deficiency is most likely?",
+    "options": [
+      "Vitamin B12 (cobalamin) and/or folic acid deficiency causing megaloblastic anemia",
+      "Iron deficiency alone",
+      "Alpha-thalassemia trait",
+      "Sickle cell trait"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired DNA synthesis from folate or vitamin B12 deficiency causes macrocytic megaloblastic anemia (MCV >100 fL) with hypersegmented neutrophils; neurological paresthesias specifically point to vitamin B12 deficiency.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29095,
+    "question": "Why must Vitamin B12 deficiency be excluded or co-treated before giving high-dose folic acid alone to a pregnant woman with macrocytic megaloblastic anemia?",
+    "options": [
+      "Folic acid can partially correct the megaloblastic anemia while allowing irreversible subacute combined degeneration of the spinal cord from B12 deficiency to progress",
+      "Folic acid destroys vitamin B12 in the stomach",
+      "Folic acid causes severe hypertension",
+      "Vitamin B12 causes neural tube defects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High-dose folate masks hematological signs of B12 deficiency without preventing demyelinating posterior and lateral column spinal cord damage.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29096,
+    "question": "A pregnant woman from an endemic rural area presents with severe microcytic anemia (Hb 6.8 g/dL), eosinophilia, and occult blood in stool. Which parasitic infestation is a major contributor to severe maternal iron-deficiency anemia in tropical regions?",
+    "options": [
+      "Hookworm infestation (Ancylostoma duodenale / Necator americanus), treated safely with single- dose albendazole 400 mg after the first trimester",
+      "Pinworm (Enterobius vermicularis)",
+      "Toxoplasma gondii",
+      "Trichomonas vaginalis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adult hookworms attach to small intestinal mucosa and cause chronic occult gastrointestinal blood loss; WHO/national guidelines recommend deworming (albendazole 400 mg) in the second trimester in endemic regions.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29097,
+    "question": "Which laboratory panel differentiates Beta-Thalassemia Minor (trait) from Iron- Deficiency Anemia in a pregnant woman presenting with mild microcytosis (MCV 66 fL) and Hb 10.2 g/dL?",
+    "options": [
+      "Normal or elevated serum ferritin, normal RDW, Mentzer index (MCV/RBC) <13, and elevated HbA2 (>3.5%) on hemoglobin electrophoresis",
+      "Very low serum ferritin (<10 ng/mL) and elevated TIBC",
+      "Absent HbA with 100% HbS",
+      "Positive direct Coombs test NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 3 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Beta-thalassemia trait features microcytosis with normal/elevated RBC count and normal iron stores (ferritin), confirmed by HbA2 >3.5% on HPLC/electrophoresis—crucial to avoid unnecessary parenteral iron overload and screen the partner.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29098,
+    "question": "A 25-year-old woman with known Sickle Cell Disease (HbSS) is admitted at 30 weeks with severe bone pain in her back and femur, fever, and dehydration. Which precipitants must be avoided and corrected immediately to halt vaso-occlusive crisis?",
+    "options": [
+      "Hypoxia, dehydration, acidosis, infection, and cold exposure",
+      "Intravenous hydration and oxygen therapy",
+      "Folic acid supplementation",
+      "Warmth and analgesia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypoxia, dehydration, infection, acidosis, and cold induce polymerization of deoxygenated HbS, causing erythrocyte sickling, microvascular occlusion, and placental infarction.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29099,
+    "question": "A 34-week pregnant woman with severe anemia (Hb 5.8 g/dL) is in early active labor. Which maternal cardiopulmonary complication is she at highest risk of developing during labor and immediately after placental delivery?",
+    "options": [
+      "High-output congestive heart failure and acute pulmonary edema",
+      "Hypertensive crisis",
+      "Hypoglycemic coma",
+      "Thyroid storm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe chronic anemia causes compensatory high cardiac output; autotransfusion of ~500 mL blood from the contracting uterus immediately after delivery can precipitate acute decompensated heart failure.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29100,
+    "question": "When packed red blood cell (PRBC) transfusion is required near term for severe decompensated pregnancy anemia (Hb <7.0 g/dL at ≥36 weeks), what nursing precaution prevents transfusion-associated circulatory overload (TACO)?",
+    "options": [
+      "Infuse each PRBC unit slowly over 3–4 hours in semi-Fowler's position and administer a small dose of IV furosemide (e.g., 20 mg) as ordered between units while monitoring lung bases",
+      "Infuse 3 units rapidly within 45 minutes in supine position",
+      "Administer 2,000 mL normal saline bolus simultaneously",
+      "Avoid checking respiratory rate during transfusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because severely anemic pregnant patients already have expanded plasma volume and hyperdynamic hearts, slow infusion, upright posture, and judicious diuretic cover prevent acute pulmonary edema.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29101,
+    "question": "Which adverse fetal and neonatal outcomes are significantly increased by moderate-to-severe maternal anemia during pregnancy?",
+    "options": [
+      "Preterm birth, low birth weight (LBW), intrauterine growth restriction (IUGR), and depleted neonatal iron stores",
+      "Fetal macrosomia (>4,500 g)",
+      "Post-term pregnancy beyond 43 weeks",
+      "Polycythemia in the mother"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chronic maternal anemia impairs oxygen delivery to the uteroplacental unit, increasing preterm labor, fetal growth restriction, low birth weight, and poor tolerance of postpartum blood loss. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 4 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29102,
+    "question": "A pregnant woman taking oral ferrous sulfate complains of dark greenish-black stools and mild constipation. How should the nurse counsel her?",
+    "options": [
+      "Reassure her that dark stools are a harmless expected effect of unabsorbed oral iron; increase dietary fiber, fluids, and physical activity, and use a stool softener if needed",
+      "Stop the iron immediately because dark stools always mean upper GI bleeding",
+      "Double the iron dose",
+      "Take iron with antacids to lighten stool color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unabsorbed iron turns stool dark green/black (distinct from tarry foul-smelling melena) and slows bowel transit; patient reassurance improves medication adherence.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29103,
+    "question": "Which dietary combination provides the highest bioavailability of iron in a pregnant woman's meal plan?",
+    "options": [
+      "Lean meat/poultry/fish (heme iron) or lentils/spinach/jaggery paired with citrus fruits/amla/bell peppers (vitamin C)",
+      "Spinach consumed with a large glass of milk and strong tea",
+      "White bread with coffee",
+      "Cheese and yogurt alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heme iron has high absorption (~15–35%), and pairing non-heme plant iron with ascorbic acid boosts absorption several-fold while separating tea, coffee, and dairy by 1–2 hours.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29104,
+    "question": "Which physiological change during pregnancy increases susceptibility to severe Plasmodium falciparum malaria and resultant acute hemolytic anemia?",
+    "options": [
+      "Sequestration of parasitized red blood cells in the placental intervillous space via chondroitin sulfate A (CSA) binding and modulated cell-mediated immunity",
+      "Complete immunity to malaria during first pregnancies",
+      "Decreased mosquito attraction",
+      "Absence of splenic filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primigravidas are particularly vulnerable to placental sequestration of P. falciparum- infected erythrocytes, causing severe maternal hemolytic anemia, hypoglycemia, and fetal growth restriction.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29105,
+    "question": "What is the single most accurate laboratory test to diagnose depleted iron stores in pregnancy before frank anemia develops (latent iron deficiency)?",
+    "options": [
+      "Serum ferritin concentration",
+      "Serum sodium",
+      "Mean corpuscular hemoglobin concentration (MCHC)",
+      "Bleeding time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serum ferritin directly reflects reticuloendothelial iron stores and falls early during stage 1 iron depletion before MCV or hemoglobin drops (note: ferritin is an acute-phase reactant and can rise in inflammation). NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 5 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29106,
+    "question": "Which simple clinical sign assessed during physical examination correlates reliably with moderate-to-severe anemia when laboratory testing is pending?",
+    "options": [
+      "Lower palpebral conjunctival pallor and palmar crease pallor",
+      "Facial flushing",
+      "Jaundice of the sclera",
+      "Pupillary dilation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blanching of the palmar creases and pale lower palpebral conjunctivae/nail beds are high- specificity clinical indicators of hemoglobin <7–8 g/dL.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29107,
+    "question": "Why is delayed umbilical cord clamping (waiting 1–3 minutes after birth in vigorous term and preterm infants) recommended as an essential birth practice?",
+    "options": [
+      "Transfers ~80–100 mL of placental blood, boosting neonatal hemoglobin and iron stores for the first 4–6 months of life and reducing infant iron-deficiency anemia",
+      "Prevents maternal postpartum hemorrhage",
+      "Eliminates the need for neonatal vitamin K",
+      "Prevents Rh sensitization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Delayed cord clamping provides a physiological placental transfusion that significantly improves neonatal ferritin and prevents early infancy iron deficiency.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29108,
+    "question": "Which daily dose of folic acid is required throughout pregnancy in a woman with Sickle Cell Disease or Thalassemia due to chronic hemolytic erythroid hyperplasia?",
+    "options": [
+      "4 to 5 mg daily",
+      "100 mcg once weekly",
+      "0 mg (folate is contraindicated)",
+      "400 mcg once monthly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accelerated red cell turnover in chronic hemolytic anemias rapidly depletes folate stores, necessitating 4–5 mg/day folic acid supplementation.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29109,
+    "question": "Which intrapartum management principle is critical for a severely anemic woman (Hb 6.5 g/dL) during the second and third stages of labor?",
+    "options": [
+      "Propped-up semi-sitting position, supplemental oxygen, active management of the third stage of labor (AMTSL) to minimize blood loss, and assisted shortening of prolonged second stage if needed",
+      "Routine supine flat positioning and withholding uterotonics",
+      "Allowing prolonged 4-hour pushing",
+      "Performing routine episiotomy without repair"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severely anemic women tolerate even small postpartum blood losses (>200–300 mL) poorly; proactive AMTSL and cardiac-sparing positioning prevent shock and heart failure.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29110,
+    "question": "Which type of anemia in pregnancy is characterized by normocytic, normochromic red blood cells with low reticulocyte count, elevated serum ferritin, and reduced TIBC?",
+    "options": [
+      "Anemia of chronic disease / chronic inflammation (e.g., chronic kidney disease, SLE, tuberculosis)",
+      "Acute iron-deficiency anemia",
+      "Folate deficiency",
+      "Vitamin B12 deficiency NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 6 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepcidin upregulation in chronic inflammation traps iron inside macrophages, causing high ferritin, low serum iron, and low TIBC.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29111,
+    "question": "What is the goal of preconception and antenatal anemia control regarding target hemoglobin before delivery?",
+    "options": [
+      "Achieving hemoglobin ≥11.0 g/dL prior to term so the woman has adequate physiological reserve for normal childbirth blood loss",
+      "Maintaining hemoglobin at 8.0 g/dL",
+      "Avoiding all iron supplements after 28 weeks",
+      "Achieving hemoglobin >18.0 g/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correcting anemia before term ensures maternal oxygen-carrying reserve against the normal ~300–500 mL blood loss of vaginal delivery or ~700–1,000 mL loss of cesarean birth.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29112,
+    "question": "Which parenteral iron formulation allows complete replacement of total calculated iron deficit in a single 15-to-30-minute intravenous infusion of up to 1,000 mg without requiring a test dose?",
+    "options": [
+      "Ferric carboxymaltose (FCM)",
+      "High-molecular-weight iron dextran",
+      "Oral ferrous fumarate",
+      "Calcium gluconate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ferric carboxymaltose tightly binds iron in a stable carbohydrate shell, permitting rapid single-sitting high-dose IV repletion with low immunogenicity.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29113,
+    "question": "How is total elemental iron deficit calculated using the Ganzoni formula for parenteral iron replacement?",
+    "options": [
+      "Body weight (kg) × (Target Hb − Actual Hb [g/dL]) × 2.4 + Iron stores (500 mg)",
+      "Body weight (kg) × Actual Hb × 10",
+      "Age (years) × 20 mg",
+      "Gestational age (weeks) × 50 mg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Ganzoni equation [Weight (kg) × (Target Hb − Actual Hb) × 2.4 + 500 mg depot iron] determines total milligrams of elemental iron needed to restore both hemoglobin and tissue stores.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29114,
+    "question": "Which vitamin deficiency impairs intestinal iron absorption and contributes to refractory iron-deficiency anemia if deficient?",
+    "options": [
+      "Vitamin C (ascorbic acid) and Vitamin A",
+      "Vitamin K",
+      "Vitamin D only",
+      "Biotin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin C reduces ferric iron (Fe3+) to soluble ferrous iron (Fe2+) and prevents formation of insoluble iron-phytate/tannin complexes. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 7 of 14 Part B: Rh-Negative Pregnancy & Hemolytic Disease of the Fetus/Newborn (Q29–Q55)",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29115,
+    "question": "A 24-year-old primigravida has blood group O Rh-negative, and her husband is blood group A Rh-positive. Why is her first Rh-positive fetus rarely affected by severe hemolytic disease during that initial pregnancy?",
+    "options": [
+      "Primary maternal sensitization produces large pentameric IgM anti-D antibodies initially, which cannot cross the placenta, and significant fetomaternal hemorrhage usually occurs at delivery",
+      "Rh-positive fetuses lack D antigens until age 1 year",
+      "IgM antibodies destroy maternal red cells instead",
+      "The placenta blocks all maternal antibodies throughout life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Initial exposure at delivery triggers a primary IgM response (which does not cross the placenta); in a subsequent Rh-positive pregnancy, rapid anamnestic IgG anti-D production crosses the placenta and hemolyzes fetal erythrocytes.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29116,
+    "question": "At the initial antenatal visit (10 weeks), an Rh-negative pregnant woman undergoes an Indirect Coombs Test (ICT / antibody screen), which returns NEGATIVE. What does a negative ICT signify?",
+    "options": [
+      "The mother is NOT yet sensitized (no circulating maternal anti-D antibodies detected) and is a candidate for prophylactic anti-D immunoglobulin",
+      "The fetus already has severe hydrops fetalis",
+      "The mother is actually Rh-positive",
+      "Anti-D immunoglobulin is contraindicated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Indirect Coombs Test detects free anti-erythrocyte antibodies in maternal serum; a negative result confirms an unsensitized status eligible for prophylaxis.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29117,
+    "question": "When should routine antenatal anti-D immunoglobulin prophylaxis (300 mcg IM) be administered to an unsensitized Rh-negative pregnant woman whose repeat Indirect Coombs Test at 28 weeks remains negative?",
+    "options": [
+      "At 28 weeks of gestation (and a second 300 mcg dose within 72 hours after birth if the newborn is Rh-positive)",
+      "At 8 weeks of gestation only",
+      "Only if the Indirect Coombs Test is strongly positive",
+      "Six months after delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Routine antenatal prophylaxis at 28 weeks reduces silent third-trimester sensitization from ~1.5% to <0.2%, followed by postpartum anti-D within 72 hours if cord blood confirms an Rh- positive baby.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29118,
+    "question": "A 29-year-old G2P1 Rh-negative woman has a POSITIVE Indirect Coombs Test at 16 weeks with an anti-D titer of 1:32. Should anti-D immunoglobulin (RhoGAM) be administered to this patient? NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 8 of 14",
+    "options": [
+      "No — she is already alloimmunized (sensitized), so exogenous anti-D immunoglobulin is ineffective and will not remove established maternal antibodies",
+      "Yes — give 300 mcg weekly until delivery",
+      "Yes — give 600 mcg IV immediately",
+      "Yes — administer only during labor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anti-D immunoglobulin works solely by clearing fetal RhD-positive RBCs before the maternal immune system mounts an antibody response; once active sensitization (positive ICT) occurs, management shifts to fetal anemia surveillance.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29119,
+    "question": "Which non-invasive Doppler ultrasound parameter is the gold standard for monitoring moderate-to-severe fetal anemia in an Rh-alloimmunized pregnancy?",
+    "options": [
+      "Fetal Middle Cerebral Artery Peak Systolic Velocity (MCA-PSV >1.5 MoM)",
+      "Umbilical vein diameter",
+      "Fetal femur length",
+      "Maternal uterine artery notching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fetal anemia decreases blood viscosity and increases cardiac output, elevating blood velocity in the middle cerebral artery; MCA-PSV >1.5 multiples of the median (MoM) accurately predicts moderate-to-severe fetal anemia without invasive amniocentesis.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29120,
+    "question": "What is the “critical titer” threshold for maternal anti-D antibodies at most perinatal centers above which serial fetal MCA-PSV Doppler surveillance is initiated?",
+    "options": [
+      "1:2",
+      "1:16 to 1:32",
+      "1:512",
+      "1:1"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Below the critical titer (typically 1:16 or 1:32), severe fetal hydrops is exceedingly rare; reaching or exceeding the critical titer triggers weekly MCA-PSV Doppler monitoring.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29121,
+    "question": "In an Rh-alloimmunized pregnancy at 27 weeks with MCA-PSV of 1.75 MoM, ultrasound reveals fetal ascites, pleural effusion, pericardial effusion, and generalized skin edema (>5 mm). What condition has developed, and what is the definitive in-utero treatment?",
+    "options": [
+      "Immune hydrops fetalis; ultrasound-guided intrauterine transfusion (IUT) of O Rh-negative, irradiated, leukocyte-depleted packed RBCs via cordocentesis",
+      "Meconium ileus; maternal oral antibiotics",
+      "Twin-to-twin transfusion; maternal bed rest",
+      "Physiological fetal edema; no intervention"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe fetal hemolysis causes extramedullary hematopoiesis, portal hypertension, hypoalbuminemia, high-output heart failure, and fluid accumulation in ≥2 fetal compartments (hydrops fetalis), treated by intrauterine intravascular transfusion into the umbilical vein. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 9 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29122,
+    "question": "Which three cord blood laboratory tests are routinely ordered immediately upon delivery of a newborn to an Rh-negative mother?",
+    "options": [
+      "ABO/Rh blood typing, Direct Coombs Test (DAT), and hemoglobin/bilirubin levels",
+      "Serum amylase, lipase, and troponin",
+      "Blood urea nitrogen, uric acid, and TSH",
+      "Indirect Coombs Test, HbA1c, and ferritin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cord blood ABO/Rh determines whether the mother requires postpartum anti-D prophylaxis, while the Direct Coombs Test detects maternal IgG antibodies coated onto fetal red blood cells.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29123,
+    "question": "A standard 300 mcg vial of anti-D immunoglobulin neutralizes up to what maximum volume of Rh-positive fetal whole blood (or packed fetal red blood cells) entering maternal circulation?",
+    "options": [
+      "30 mL of fetal whole blood (15 mL of fetal packed RBCs)",
+      "5 mL of fetal whole blood",
+      "150 mL of fetal whole blood",
+      "500 mL of fetal whole blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "One 300 mcg dose covers up to 30 mL of fetal whole blood (15 mL RBCs); if Kleihauer- Betke or flow cytometry indicates larger fetomaternal hemorrhage (e.g., after abruption or manual placental removal), additional vials are calculated.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29124,
+    "question": "Which obstetric procedures or events during pregnancy require administering anti-D immunoglobulin to an unsensitized Rh-negative woman regardless of gestational age?",
+    "options": [
+      "Amniocentesis, chorionic villus sampling (CVS), external cephalic version (ECV), abdominal trauma, ectopic pregnancy, and miscarriage/termination",
+      "Routine ultrasound scan",
+      "Normal blood pressure measurement",
+      "Oral glucose tolerance test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Any invasive procedure or clinical event capable of disrupting the choriodecidual barrier and causing fetomaternal hemorrhage mandates anti-D prophylaxis within 72 hours.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29125,
+    "question": "Why is ABO incompatibility between a group O mother and group A or B fetus generally much milder than RhD alloimmunization and actually protective against Rh sensitization?",
+    "options": [
+      "Maternal anti-A and anti-B antibodies are predominantly IgM (cannot cross the placenta), and rapid destruction of ABO-incompatible fetal RBCs in maternal circulation prevents the mother from mounting an anti-D immune response",
+      "Fetal RBCs lack A and B antigens entirely",
+      "ABO incompatibility never causes neonatal jaundice",
+      "Group O mothers cannot produce IgG antibodies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naturally occurring anti-A/anti-B antibodies rapidly hemolyze fetal A/B cells in maternal blood before maternal lymphocytes recognize the RhD antigen, lowering Rh sensitization risk. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 10 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29126,
+    "question": "Which pathological complication in a newborn with severe Rh hemolytic disease causes yellow bilirubin staining and neuronal necrosis of the basal ganglia and brainstem nuclei?",
+    "options": [
+      "Kernicterus (chronic bilirubin encephalopathy)",
+      "Hyaline membrane disease",
+      "Necrotizing enterocolitis",
+      "Bronchopulmonary dysplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unconjugated (lipid-soluble) bilirubin exceeding albumin-binding capacity crosses the neonatal blood-brain barrier and deposits in basal ganglia, causing kernicterus—prevented by intensive phototherapy and exchange transfusion.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29127,
+    "question": "Which intrapartum practice should be AVOIDED in an Rh-negative mother to minimize fetomaternal transfusion across the placenta during delivery?",
+    "options": [
+      "Routine manual removal of the placenta, vigorous fundal squeezing before separation, and milking/stripping the umbilical cord toward the placenta",
+      "Gentle controlled cord traction after signs of placental separation",
+      "Continuous fetal heart rate monitoring",
+      "Establishing intravenous access"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Manual placental extraction and excessive uterine manipulation force fetal villous blood across the placental barrier into maternal sinuses, increasing sensitizing dose.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29128,
+    "question": "If an unsensitized Rh-negative mother accidentally did not receive postpartum anti- D immunoglobulin within the ideal 72-hour window after delivering an Rh-positive infant, what should the clinician do when she returns at Day 7 postpartum?",
+    "options": [
+      "Administer the 300 mcg anti-D immunoglobulin dose immediately, as partial protection is still conferred up to 14–28 days postpartum",
+      "Withhold the injection completely because 72 hours have passed",
+      "Administer Rh-positive packed RBCs",
+      "Give oral corticosteroids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Although maximal efficacy occurs within 72 hours, anti-D immunoglobulin should still be given as soon as recognized up to 28 days postpartum.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29129,
+    "question": "Which maternal complication characterized by generalized maternal edema, hypertension, and proteinuria (“mirroring” severe fetal hydrops) can occur in severe Rh-mediated hydrops fetalis?",
+    "options": [
+      "Ballantyne's syndrome (maternal mirror syndrome / triple edema)",
+      "Asherman's syndrome",
+      "Meigs' syndrome",
+      "Sheehan's syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In mirror syndrome, a hydropic edematous placenta releases anti-angiogenic factors that induce preeclampsia-like hypertension, edema, and hemodilution in the mother. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 11 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29130,
+    "question": "What does a “sinusoidal” fetal heart rate tracing pattern (smooth undulating wave- like baseline with 3–5 cycles/min and absent variability) in an Rh-sensitized pregnancy signify?",
+    "options": [
+      "Severe fetal anemia and impending fetal hypoxia/acidemia",
+      "Normal fetal sleep cycle",
+      "Benign head compression",
+      "Maternal mild dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A true sinusoidal FHR pattern (Category III tracing) is classically associated with severe fetal anemia/hemolysis or acute fetomaternal hemorrhage and requires urgent evaluation/delivery.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29131,
+    "question": "A newborn with Rh hemolytic disease has cord bilirubin of 5.5 mg/dL, rapidly rising unconjugated bilirubin despite intensive phototherapy, and hemoglobin of 8.5 g/dL. Which blood product is selected for double-volume neonatal exchange transfusion?",
+    "options": [
+      "Fresh, irradiated, CMV-negative Group O Rh-negative packed RBCs crossmatched against maternal serum (reconstituted with AB plasma)",
+      "Mother's whole blood directly",
+      "Group AB Rh-positive whole blood",
+      "Unmatched fresh frozen plasma alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "O Rh-negative cells lack both A/B and D antigens so they will not be hemolyzed by residual maternal IgG antibodies circulating in the neonate.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29132,
+    "question": "How is anti-D immunoglobulin (RhoGAM) administered, and what must the nurse verify with another licensed clinician before injection?",
+    "options": [
+      "Administered intramuscularly (deltoid or ventrogluteal) to the MOTHER (never the newborn), verifying patient identity, lot number, expiration date, and negative maternal Indirect Coombs status",
+      "Administered intravenously into the umbilical cord of the newborn",
+      "Administered orally with orange juice",
+      "Administered subcutaneously to the father"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standard anti-D preparations are given IM to the mother (specific IV-capable formulations exist if needed) and must never be injected into the infant.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29133,
+    "question": "If an Rh-negative woman receives prophylactic anti-D immunoglobulin at 28 weeks, a repeat Indirect Coombs Test at 34 weeks may show a weak positive titer (1:1 to 1:4). How should the nurse interpret this low titer?",
+    "options": [
+      "Expected passive antibody persistence from the 28-week anti-D injection rather than active maternal alloimmunization",
+      "Severe active immunization requiring immediate preterm cesarean",
+      "Laboratory error requiring blood transfusion",
+      "Diagnosis of HELLP syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Exogenous anti-D immunoglobulin has a half-life of ~21–24 days and produces a benign low-titer (≤1:4) passive antibody screen for up to 12 weeks. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 12 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29134,
+    "question": "If the biological father of an Rh-negative woman's pregnancy is confirmed to be Rh- negative (dd) on reliable blood typing, is antenatal anti-D prophylaxis required?",
+    "options": [
+      "No — if both parents are Rh-negative (dd × dd), the fetus cannot inherit the RhD antigen and will always be Rh-negative",
+      "Yes — every Rh-negative woman needs anti-D regardless of paternal blood type",
+      "Yes — only at 12 weeks",
+      "Yes — double dose at 36 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the D antigen is inherited as an autosomal dominant trait, two Rh-negative (dd) parents can only conceive an Rh-negative child; when paternity is certain, anti-D prophylaxis is unnecessary.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29135,
+    "question": "Which non-invasive prenatal test performed on maternal venous blood can determine fetal RhD genotype in the first or second trimester using cell-free fetal DNA (cffDNA)?",
+    "options": [
+      "Cell-free fetal DNA (NIPT) RHD genotyping",
+      "Maternal serum AFP",
+      "Kleihauer-Betke acid elution",
+      "Lecithin/sphingomyelin ratio"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Analysis of circulating cffDNA identifies fetal RHD gene sequences in maternal plasma, avoiding unnecessary anti-D administration or invasive testing when the fetus is RhD-negative.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29136,
+    "question": "Which clinical finding in a newborn with Rh hemolytic disease results from massive compensatory extramedullary hematopoiesis in the liver and spleen?",
+    "options": [
+      "Marked hepatosplenomegaly and circulating nucleated red blood cells (erythroblastosis fetalis)",
+      "Microcephaly",
+      "Congenital cataracts",
+      "Pyloric stenosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Destruction of fetal RBCs stimulates intense hepatic and splenic erythropoiesis, releasing immature nucleated erythroblasts into fetal blood (“erythroblastosis fetalis”) and causing hepatosplenomegaly.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29137,
+    "question": "Which non-D red cell antibody is most notorious for causing severe fetal anemia by both hemolyzing fetal RBCs AND suppressing fetal bone marrow erythroid progenitor proliferation?",
+    "options": [
+      "Anti-Kell (anti-K) antibody",
+      "Anti-Lewis (anti-Lea) antibody",
+      "Anti-I antibody",
+      "Anti-P1 antibody"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anti-Kell IgG antibodies suppress erythroid precursors directly, causing severe fetal anemia even at lower maternal titers (critical titer ≥1:8) than anti-D. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 13 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29138,
+    "question": "During intensive phototherapy for neonatal hyperbilirubinemia secondary to Rh incompatibility, which two essential nursing interventions protect the infant?",
+    "options": [
+      "Shielding both eyes with opaque eye patches, maximizing skin exposure (diaper only), monitoring temperature/hydration, and turning every 2 hours",
+      "Applying thick oil-based lotions over the skin under phototherapy lamps",
+      "Leaving eyes uncovered so blue light stimulates optic nerve growth",
+      "Restricting breastfeeds completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blue-green light (460–490 nm) photoisomerizes unconjugated bilirubin into water-soluble lumirubin; eye shields prevent retinal injury, and lotions/ointments are avoided to prevent thermal burns.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29139,
+    "question": "Why must Rh-negative girls and women of childbearing potential strictly receive Rh-negative blood products if they ever require a blood transfusion?",
+    "options": [
+      "Transfusing Rh-positive red blood cells causes near-100% alloimmunization, jeopardizing all future Rh-positive pregnancies",
+      "Rh-positive blood causes immediate anaphylaxis in all Rh-negative individuals",
+      "Rh-negative blood has higher hemoglobin content",
+      "Rh-positive blood causes hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Even small volumes of Rh-positive erythrocytes induce potent anti-D sensitization; all Rh- negative females of reproductive age must receive Rh-negative RBCs and platelets.",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29140,
+    "question": "What does a “Positive Direct Coombs Test” on a newborn's cord blood sample demonstrate?",
+    "options": [
+      "Maternal IgG antibodies are already bound directly to the surface antigens of the newborn's red blood cells",
+      "The mother has no antibodies in her serum",
+      "The newborn has iron-deficiency anemia",
+      "The mother is Rh-positive"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Direct Antiglobulin (Coombs) Test detects in-vivo antibody coating on neonatal red blood cells, confirming immune-mediated hemolysis (either Rh or ABO HDFN).",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29141,
+    "question": "What is the primary mechanism of action by which anti-D immunoglobulin prevents maternal Rh sensitization?",
+    "options": [
+      "Passive anti-D antibodies bind RhD antigens on fetal erythrocytes in maternal blood, promoting splenic macrophage clearance and downregulating maternal B-cell antigen recognition",
+      "It permanently destroys the mother's bone marrow",
+      "It converts the fetus's blood type from Rh-positive to Rh-negative",
+      "It blocks placental transfer of all nutrients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Exogenous anti-D coats Rh-positive fetal RBCs for rapid clearance by splenic macrophages and engages inhibitory FcγRIIB receptors on maternal B cells to prevent primary antibody formation. NORCET OBG Scenario Bank — Set 7: Anemia & Rh-Negative Pregnancy Page 14 of 14",
+    "subject": "Anemia & Rh-Negative Pregnancy",
+    "examTag": "Subject-OBG-Anemia-Rh",
+    "difficulty": "MODERATE"
+  }
+]

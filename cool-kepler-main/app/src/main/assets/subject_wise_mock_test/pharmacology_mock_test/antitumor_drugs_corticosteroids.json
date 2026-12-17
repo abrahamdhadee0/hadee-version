@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12607,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cyclophosphamide and ifosfamide are alkylating agents that cause hemorrhagic cystitis due to urinary accumulation of the toxic metabolite acrolein. Which uroprotective agent and nursing measure prevent this complication?",
+    "options": [
+      "Mesna (binds acrolein in the bladder) plus aggressive IV hydration and frequent voiding",
+      "Leucovorin",
+      "Dexrazoxane",
+      "Amifostine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mesna (binds acrolein in the bladder) plus aggressive IV hydration and frequent voiding\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12608,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Doxorubicin and daunorubicin (anthracyclines) cause dose-dependent irreversible dilated cardiomyopathy. Which cardioprotective iron-chelating agent is administered to prevent anthracycline cardiotoxicity?",
+    "options": [
+      "Dexrazoxane (and monitor baseline/serial LVEF via echocardiogram or MUGA scan)",
+      "Mesna",
+      "Filgrastim",
+      "Allopurinol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dexrazoxane (and monitor baseline/serial LVEF via echocardiogram or MUGA scan)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12609,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient receiving intravenous doxorubicin notices their urine turning red-orange for 1–2 days after infusion. What is the nurse's best action?",
+    "options": [
+      "Reassure the patient that red-orange urine is a harmless, expected discoloration from the red drug pigment (unlike hematuria from cyclophosphamide)",
+      "Stop chemotherapy permanently",
+      "Administer protamine sulfate",
+      "Insert a urinary catheter immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reassure the patient that red-orange urine is a harmless, expected discoloration from the red drug pigment (unlike hematuria from cyclophosphamide)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12610,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bleomycin is an antitumor antibiotic used in Hodgkin lymphoma and testicular cancer that carries a high risk of dose-limiting:",
+    "options": [
+      "Pulmonary fibrosis / interstitial pneumonitis (monitor PFTs and avoid high-concentration supplemental oxygen)",
+      "Nephrotoxicity",
+      "Hemorrhagic cystitis",
+      "Ototoxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pulmonary fibrosis / interstitial pneumonitis (monitor PFTs and avoid high-concentration supplemental oxygen)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12611,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cisplatin is a platinum-based alkylating-like agent notorious for causing severe emesis, ototoxicity, peripheral neuropathy, and:",
+    "options": [
+      "Severe nephrotoxicity (prevented by vigorous IV normal saline pre-hydration, mannitol diuresis, and amifostine)",
+      "Pulmonary fibrosis",
+      "Cardiomyopathy",
+      "Hemorrhagic cystitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe nephrotoxicity (prevented by vigorous IV normal saline pre-hydration, mannitol diuresis, and amifostine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12612,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "High-dose methotrexate therapy requires \"rescue\" administration of which folinic acid derivative starting 24 hours after infusion to protect normal bone marrow and GI mucosa?",
+    "options": [
+      "Leucovorin (folinic acid)",
+      "Mesna",
+      "Dexrazoxane",
+      "Pyridoxine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Leucovorin (folinic acid)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12613,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Vincristine (a vinca alkaloid that inhibits mitotic spindle microtubule polymerization) has a strict black box warning stating:",
+    "options": [
+      "FOR INTRAVENOUS USE ONLY — fatal if administered intrathecally (must be dispensed in a mini-bag, never a syringe)",
+      "Causes severe myelosuppression",
+      "Causes pulmonary fibrosis",
+      "Administer subcutaneously only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"FOR INTRAVENOUS USE ONLY — fatal if administered intrathecally (must be dispensed in a mini-bag, never a syringe)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12614,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary dose-limiting toxicity of vincristine (unlike vinblastine, which primarily causes bone marrow suppression)?",
+    "options": [
+      "Peripheral neuropathy (loss of Achilles tendon reflex, paresthesias, foot drop) and autonomic paralytic ileus/constipation",
+      "Severe neutropenia",
+      "Cardiomyopathy",
+      "Nephrotoxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Peripheral neuropathy (loss of Achilles tendon reflex, paresthesias, foot drop) and autonomic paralytic ileus/constipation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12615,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Paclitaxel and docetaxel (taxanes) prevent mitosis by:",
+    "options": [
+      "Hyperstabilizing polymerized microtubules and preventing their disassembly (breakdown) during anaphase",
+      "Inhibiting topoisomerase I",
+      "Cross-linking DNA strands",
+      "Blocking folic acid synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperstabilizing polymerized microtubules and preventing their disassembly (breakdown) during anaphase\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12616,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prior to infusing paclitaxel, patients are routinely premedicated with dexamethasone, diphenhydramine, and famotidine to prevent:",
+    "options": [
+      "Severe hypersensitivity/anaphylactoid reactions triggered by its Cremophor EL solvent",
+      "Hemorrhagic cystitis",
+      "Pulmonary fibrosis",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe hypersensitivity/anaphylactoid reactions triggered by its Cremophor EL solvent\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12617,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which targeted monoclonal antibody is used in HER2-positive breast cancer and requires cardiac monitoring due to reversible left ventricular dysfunction?",
+    "options": [
+      "Trastuzumab (Herceptin)",
+      "Rituximab",
+      "Bevacizumab",
+      "Cetuximab"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Trastuzumab (Herceptin)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12618,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rituximab treats B-cell Non-Hodgkin Lymphoma and Chronic Lymphocytic Leukemia by binding to which cell-surface antigen?",
+    "options": [
+      "CD20 on B-lymphocytes",
+      "HER2/neu",
+      "EGFR",
+      "VEGF"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CD20 on B-lymphocytes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12619,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Imatinib revolutionized Chronic Myeloid Leukemia (CML) treatment by selectively inhibiting which constitutively active tyrosine kinase?",
+    "options": [
+      "BCR-ABL tyrosine kinase (Philadelphia chromosome fusion protein)",
+      "BRAF V600E",
+      "JAK2",
+      "ALK"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BCR-ABL tyrosine kinase (Philadelphia chromosome fusion protein)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12620,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bevacizumab is an anti-angiogenic monoclonal antibody targeting VEGF that carries risks of:",
+    "options": [
+      "Hypertension, impaired wound healing (hold 28 days before/after surgery), gastrointestinal perforation, and hemorrhage",
+      "Severe hypoglycemia",
+      "Ototoxicity",
+      "Gingival hyperplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertension, impaired wound healing (hold 28 days before/after surgery), gastrointestinal perforation, and hemorrhage\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12621,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Immune checkpoint inhibitors (pembrolizumab, nivolumab — PD-1 blockers; ipilimumab — CTLA-4 blocker) enhance T-cell tumor killing and cause unique adverse effects termed:",
+    "options": [
+      "Immune-related adverse events (irAEs: pneumonitis, colitis, hepatitis, thyroiditis, hypophysitis — treated with systemic corticosteroids)",
+      "Alopecia and severe mucositis exclusively",
+      "Hemorrhagic cystitis",
+      "Iron overload"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immune-related adverse events (irAEs: pneumonitis, colitis, hepatitis, thyroiditis, hypophysitis — treated with systemic corticosteroids)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12622,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tamoxifen is a Selective Estrogen Receptor Modulator (SERM) used for ER-positive breast cancer that increases the risk of which two complications?",
+    "options": [
+      "Endometrial hyperplasia/carcinoma (report abnormal vaginal bleeding) and venous thromboembolism (DVT/PE)",
+      "Osteoporosis",
+      "Hypoglycemia",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Endometrial hyperplasia/carcinoma (report abnormal vaginal bleeding) and venous thromboembolism (DVT/PE)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12623,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Anastrozole and letrozole treat hormone-receptor-positive breast cancer in postmenopausal women by inhibiting:",
+    "options": [
+      "Aromatase (blocking peripheral conversion of androgens to estrogens; monitor bone mineral density for osteoporosis)",
+      "GnRH receptors",
+      "Androgen receptors",
+      "Progesterone synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aromatase (blocking peripheral conversion of androgens to estrogens; monitor bone mineral density for osteoporosis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12624,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "During peripheral IV infusion of a vesicant chemotherapy drug (e.g., doxorubicin or vincristine), the patient reports burning pain and swelling at the IV site. What is the nurse's FIRST action?",
+    "options": [
+      "Stop the infusion immediately, leave the cannula in place briefly to aspirate any residual drug, notify the provider, and apply the drug-specific antidote/compress",
+      "Flush the IV line rapidly with 20 mL normal saline",
+      "Remove the cannula immediately without aspirating",
+      "Apply firm direct pressure over the site"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop the infusion immediately, leave the cannula in place briefly to aspirate any residual drug, notify the provider, and apply the drug-specific antidote/compress\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12625,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which thermal compress is applied for extravasation of vinca alkaloids (vincristine, vinblastine) versus anthracyclines (doxorubicin)?",
+    "options": [
+      "Warm compresses + hyaluronidase for vinca alkaloids (to disperse drug); Cold compresses + topical DMSO/IV dexrazoxane for anthracyclines (to localize drug)",
+      "Cold compresses for both",
+      "Warm compresses for both",
+      "Alcohol packs for both"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Warm compresses + hyaluronidase for vinca alkaloids (to disperse drug); Cold compresses + topical DMSO/IV dexrazoxane for anthracyclines (to localize drug)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12626,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "At the chemotherapy nadir (typically 7 to 14 days post-infusion), a patient's Absolute Neutrophil Count (ANC) drops to 350/mm3 with an oral temperature of 38.3°C (101°F). What is the priority nursing action?",
+    "options": [
+      "Initiate neutropenic precautions, obtain blood/urine cultures immediately, and administer empiric broad-spectrum IV antipseudomonal antibiotics (cefepime/meropenem) within 1 hour",
+      "Administer oral ibuprofen and send the patient home",
+      "Wait 24 hours to see if fever resolves",
+      "Administer live attenuated vaccines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Initiate neutropenic precautions, obtain blood/urine cultures immediately, and administer empiric broad-spectrum IV antipseudomonal antibiotics (cefepime/meropenem) within 1 hour\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12627,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Filgrastim (G-CSF) is administered subcutaneously after myelosuppressive chemotherapy to shorten neutropenia duration. What is its most common adverse effect?",
+    "options": [
+      "Medullary bone pain (especially in the sternum, pelvis, and long bones — managed with acetaminophen or loratadine)",
+      "Severe alopecia",
+      "Nephrotoxicity",
+      "Hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medullary bone pain (especially in the sternum, pelvis, and long bones — managed with acetaminophen or loratadine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12628,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rapid lysis of high-burden hematologic tumors (Burkitt lymphoma, ALL) causes Tumor Lysis Syndrome (TLS), characterized by which classic electrolyte quartet?",
+    "options": [
+      "Hyperuricemia, Hyperkalemia, Hyperphosphatemia, and secondary Hypocalcemia (prevented with vigorous IV hydration and allopurinol or rasburicase)",
+      "Hypokalemia, hypophosphatemia, and hypercalcemia",
+      "Hypernatremia and hypoglycemia",
+      "Hypouricemia and hypermagnesemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperuricemia, Hyperkalemia, Hyperphosphatemia, and secondary Hypocalcemia (prevented with vigorous IV hydration and allopurinol or rasburicase)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12629,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rasburicase is a recombinant urate oxidase enzyme used in severe Tumor Lysis Syndrome that is contraindicated in patients with:",
+    "options": [
+      "G6PD deficiency (causes severe hemolytic anemia and methemoglobinemia)",
+      "Hyperuricemia",
+      "Acute leukemia",
+      "Renal insufficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"G6PD deficiency (causes severe hemolytic anemia and methemoglobinemia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12630,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "5-Fluorouracil (5-FU) and its oral prodrug capecitabine inhibit thymidylate synthase and classically cause which painful dermatologic toxicity?",
+    "options": [
+      "Palmar-plantar erythrodysesthesia (Hand-Foot Syndrome: painful erythema, swelling, and desquamation of palms and soles)",
+      "Acneiform facial rash",
+      "Hirsutism",
+      "Blue skin pigmentation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Palmar-plantar erythrodysesthesia (Hand-Foot Syndrome: painful erythema, swelling, and desquamation of palms and soles)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12631,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Irinotecan (topoisomerase I inhibitor) causes severe early cholinergic diarrhea (treated with atropine) and life-threatening late secretory diarrhea treated aggressively with:",
+    "options": [
+      "High-dose Loperamide (4 mg initially, then 2 mg every 2 hours until diarrhea-free for 12 hours)",
+      "Senna",
+      "Magnesium hydroxide",
+      "Lactulose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-dose Loperamide (4 mg initially, then 2 mg every 2 hours until diarrhea-free for 12 hours)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12632,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Systemic glucocorticoids (prednisone, methylprednisolone, dexamethasone) exert their potent anti-inflammatory and immunosuppressive effects by:",
+    "options": [
+      "Binding intracellular glucocorticoid receptors, inhibiting NF-κB transcription and inducing lipocortin-1 (annexin A1) to inhibit phospholipase A2",
+      "Directly blocking COX-1 enzymes in plasma",
+      "Stimulating histamine release",
+      "Activating B-lymphocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Binding intracellular glucocorticoid receptors, inhibiting NF-κB transcription and inducing lipocortin-1 (annexin A1) to inhibit phospholipase A2\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12633,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which synthetic glucocorticoid has the longest biological half-life (36–72 hours), highest anti-inflammatory potency (25–30× cortisol), and virtually zero mineralocorticoid (salt-retaining) activity, making it ideal for cerebral edema?",
+    "options": [
+      "Dexamethasone",
+      "Hydrocortisone",
+      "Fludrocortisone",
+      "Prednisone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dexamethasone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12634,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the single most critical teaching point for a patient who has taken systemic prednisone (≥20 mg/day) for more than 2 to 3 weeks?",
+    "options": [
+      "Never discontinue the steroid abruptly; taper the dose gradually to allow recovery of the suppressed hypothalamic-pituitary-adrenal (HPA) axis and prevent acute adrenal crisis",
+      "Stop immediately once symptoms improve",
+      "Take double doses at bedtime",
+      "Restrict all potassium intake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Never discontinue the steroid abruptly; taper the dose gradually to allow recovery of the suppressed hypothalamic-pituitary-adrenal (HPA) axis and prevent acute adrenal crisis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12635,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When should once-daily oral prednisone be administered to mimic the body's natural circadian cortisol rhythm and minimize HPA axis suppression and insomnia?",
+    "options": [
+      "In the morning (between 7:00 AM and 9:00 AM) with food or milk",
+      "At midnight on an empty stomach",
+      "Late evening before sleep",
+      "Only on weekends"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"In the morning (between 7:00 AM and 9:00 AM) with food or milk\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12636,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Long-term systemic corticosteroid therapy causes which constellation of metabolic and musculoskeletal adverse effects (iatrogenic Cushing syndrome)?",
+    "options": [
+      "Hyperglycemia (steroid-induced diabetes), osteoporosis, proximal muscle myopathy, truncal obesity, moon facies, buffalo hump, and impaired wound healing",
+      "Hypoglycemia, weight loss, and hyperkalemia",
+      "Hypotension and bradycardia",
+      "Osteopetrosis and hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperglycemia (steroid-induced diabetes), osteoporosis, proximal muscle myopathy, truncal obesity, moon facies, buffalo hump, and impaired wound healing\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12637,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which electrolyte disturbance is induced by glucocorticoids with mineralocorticoid activity (hydrocortisone, prednisone)?",
+    "options": [
+      "Hypokalemia and metabolic alkalosis (alongside sodium and water retention)",
+      "Severe hyperkalemia",
+      "Hypermagnesemia",
+      "Hyperphosphatemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia and metabolic alkalosis (alongside sodium and water retention)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12638,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patients on long-term oral corticosteroid therapy should receive prophylactic supplementation with which nutrients to prevent steroid-induced osteoporosis?",
+    "options": [
+      "Calcium (1,000–1,200 mg/day) and Vitamin D (800–1,000 IU/day), plus bisphosphonate therapy if high risk",
+      "Iron and folic acid",
+      "Vitamin K and sodium",
+      "Potassium and zinc"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium (1,000–1,200 mg/day) and Vitamin D (800–1,000 IU/day), plus bisphosphonate therapy if high risk\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12639,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which ocular complications require periodic ophthalmologic examinations in patients receiving chronic systemic or ophthalmic corticosteroids?",
+    "options": [
+      "Posterior subcapsular cataracts and open-angle glaucoma (elevated intraocular pressure)",
+      "Retinal detachment",
+      "Optic neuritis",
+      "Macular degeneration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Posterior subcapsular cataracts and open-angle glaucoma (elevated intraocular pressure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12640,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which vaccines are CONTRAINDICATED in patients receiving high-dose systemic corticosteroids (≥20 mg/day prednisone for ≥14 days) or cytotoxic chemotherapy?",
+    "options": [
+      "Live attenuated vaccines (MMR, varicella, yellow fever, intranasal influenza, oral polio)",
+      "Inactivated influenza vaccine",
+      "Recombinant Hepatitis B vaccine",
+      "Pneumococcal conjugate vaccine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Live attenuated vaccines (MMR, varicella, yellow fever, intranasal influenza, oral polio)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12641,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Antenatal betamethasone or dexamethasone is administered intramuscularly to pregnant women at risk of preterm delivery (24–34 weeks gestation) primarily to:",
+    "options": [
+      "Accelerate fetal lung maturation and surfactant synthesis, reducing neonatal Respiratory Distress Syndrome (RDS) and intraventricular hemorrhage",
+      "Stop uterine contractions directly",
+      "Prevent gestational diabetes",
+      "Increase fetal birth weight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Accelerate fetal lung maturation and surfactant synthesis, reducing neonatal Respiratory Distress Syndrome (RDS) and intraventricular hemorrhage\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12642,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is prednisolone preferred over prednisone in patients with severe hepatic failure?",
+    "options": [
+      "Prednisone is an inactive prodrug that requires hepatic 11-beta-hydroxysteroid dehydrogenase conversion to active prednisolone",
+      "Prednisone is nephrotoxic",
+      "Prednisolone is given once a month",
+      "Prednisone causes biliary obstruction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prednisone is an inactive prodrug that requires hepatic 11-beta-hydroxysteroid dehydrogenase conversion to active prednisolone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12643,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which immunosuppressant calcineurin inhibitor is used to prevent solid organ transplant rejection and requires trough blood level monitoring due to nephrotoxicity, tremor, and gingival hyperplasia?",
+    "options": [
+      "Cyclosporine (tacrolimus causes similar nephrotoxicity/neurotoxicity and diabetes, without gingival hyperplasia/hirsutism)",
+      "Mycophenolate mofetil",
+      "Azathioprine",
+      "Sirolimus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cyclosporine (tacrolimus causes similar nephrotoxicity/neurotoxicity and diabetes, without gingival hyperplasia/hirsutism)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12644,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which anti-emetic regimen is most effective for preventing acute and delayed Chemotherapy-Induced Nausea and Vomiting (CINV) from highly emetogenic agents like cisplatin?",
+    "options": [
+      "Triple/quadruple therapy: NK1 receptor antagonist (aprepitant) + 5-HT3 antagonist (ondansetron/palonosetron) + Dexamethasone (+ Olanzapine)",
+      "Metoclopramide alone",
+      "Diphenhydramine alone",
+      "Loperamide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Triple/quadruple therapy: NK1 receptor antagonist (aprepitant) + 5-HT3 antagonist (ondansetron/palonosetron) + Dexamethasone (+ Olanzapine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12645,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which cytotoxic drug is an L-asparaginase enzyme used in Acute Lymphoblastic Leukemia (ALL) that depletes serum asparagine and carries risks of acute pancreatitis, hypersensitivity, and thrombosis?",
+    "options": [
+      "Pegaspargase (L-asparaginase)",
+      "Hydroxyurea",
+      "Busulfan",
+      "Lomustine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pegaspargase (L-asparaginase)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12646,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Hydroxyurea is an oral ribonucleotide reductase inhibitor used in chronic myeloid disorders and Sickle Cell Disease to:",
+    "options": [
+      "Increase fetal hemoglobin (HbF) synthesis, reducing red cell sickling and vaso-occlusive pain crises",
+      "Chelate excess iron",
+      "Stimulate erythropoietin",
+      "Lyse blood clots"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increase fetal hemoglobin (HbF) synthesis, reducing red cell sickling and vaso-occlusive pain crises\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12647,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which alkylating agent used prior to hematopoietic stem cell transplantation classically causes pulmonary fibrosis (\"busulfan lung\") and adrenal-like skin hyperpigmentation?",
+    "options": [
+      "Busulfan",
+      "Carmustine",
+      "Chlorambucil",
+      "Melphalan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Busulfan\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12648,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bortezomib is a proteasome inhibitor used in Multiple Myeloma that requires prophylactic acyclovir due to reactivation of:",
+    "options": [
+      "Herpes zoster (shingles), plus monitoring for peripheral neuropathy",
+      "Tuberculosis",
+      "Malaria",
+      "Candida"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Herpes zoster (shingles), plus monitoring for peripheral neuropathy\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12649,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Lenalidomide and thalidomide are immunomodulatory drugs (IMiDs) used in Multiple Myeloma that require strict REMS pregnancy prevention and VTE prophylaxis because they cause:",
+    "options": [
+      "Severe limb-reduction birth defects (phocomelia) and high risk of deep vein thrombosis / pulmonary embolism",
+      "Hemorrhagic cystitis",
+      "Ototoxicity",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe limb-reduction birth defects (phocomelia) and high risk of deep vein thrombosis / pulmonary embolism\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12650,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oxaliplatin (used in colorectal cancer) causes a unique acute sensory neuropathy triggered or worsened by exposure to:",
+    "options": [
+      "Cold temperatures (patients must avoid cold drinks, ice, and cold air for several days post-infusion to prevent pharyngolaryngeal dysesthesia)",
+      "Sunlight",
+      "Loud noises",
+      "High-protein meals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cold temperatures (patients must avoid cold drinks, ice, and cold air for several days post-infusion to prevent pharyngolaryngeal dysesthesia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12651,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which personal protective equipment (PPE) is mandatory for oncology nurses when preparing, administering, or handling excreta of patients receiving cytotoxic chemotherapy?",
+    "options": [
+      "Double chemotherapy-tested nitrile gloves, impermeable disposable gown, eye/face shield (if splash risk), and NIOSH-approved closed-system transfer devices (CSTDs)",
+      "Standard cotton gloves only",
+      "Surgical mask only",
+      "No PPE needed after IV bag is hung"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Double chemotherapy-tested nitrile gloves, impermeable disposable gown, eye/face shield (if splash risk), and NIOSH-approved closed-system transfer devices (CSTDs)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12652,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Epoetin alfa (recombinant human erythropoietin) treats chemotherapy-induced and CKD anemia. Raising hemoglobin above 11–12 g/dL increases the risk of:",
+    "options": [
+      "Hypertension, thromboembolic events (stroke, MI, DVT), and tumor progression",
+      "Severe hemorrhage",
+      "Agranulocytosis",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertension, thromboembolic events (stroke, MI, DVT), and tumor progression\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12653,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary instruction should be given to a patient experiencing severe chemotherapy-induced oral mucositis (stomatitis)?",
+    "options": [
+      "Rinse frequently with bland normal saline/baking soda solution, eat soft cool/lukewarm foods, and avoid commercial alcohol-based mouthwashes, spicy, or acidic foods",
+      "Rinse with alcohol-based mouthwash 4 times daily",
+      "Eat hot crunchy toast and citrus fruits",
+      "Brush vigorously with a hard-bristled toothbrush"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rinse frequently with bland normal saline/baking soda solution, eat soft cool/lukewarm foods, and avoid commercial alcohol-based mouthwashes, spicy, or acidic foods\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12654,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Corticosteroids can mask signs of serious underlying infection (such as peritonitis or sepsis) in hospitalized patients because they:",
+    "options": [
+      "Suppress fever, leukocytosis/neutrophil migration, and local inflammatory pain signals",
+      "Kill all bacteria directly",
+      "Lower body temperature to 34°C",
+      "Cause immediate wound healing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Suppress fever, leukocytosis/neutrophil migration, and local inflammatory pain signals\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12655,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which topical corticosteroid potency rule prevents skin atrophy, striae, and systemic HPA suppression when treating dermatologic conditions?",
+    "options": [
+      "Apply a thin film of the lowest effective potency steroid, avoid high-potency fluorinated steroids on the face, groin, or axillae, and avoid occlusive dressings unless ordered",
+      "Apply thick layers of clobetasol to the face under plastic wrap",
+      "Use continuously for 1 year on eyelids",
+      "Apply to open infected ulcers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply a thin film of the lowest effective potency steroid, avoid high-potency fluorinated steroids on the face, groin, or axillae, and avoid occlusive dressings unless ordered\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12656,
+    "examTags": [
+      "PHARM_ANTITUMOR_STEROIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which clinical sign in a patient receiving systemic high-dose dexamethasone warrants immediate blood glucose monitoring?",
+    "options": [
+      "Polyuria, polydipsia, and blurred vision (glucocorticoids stimulate hepatic gluconeogenesis and cause peripheral insulin resistance)",
+      "Diaphoresis and tremors",
+      "Bradycardia",
+      "Pinpoint pupils"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Polyuria, polydipsia, and blurred vision (glucocorticoids stimulate hepatic gluconeogenesis and cause peripheral insulin resistance)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  }
+]

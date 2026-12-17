@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12807,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Loop diuretics (furosemide, torsemide, bumetanide, ethacrynic acid) produce the highest natriuresis (\"high-ceiling\") by inhibiting which renal tubular transporter?",
+    "options": [
+      "Na+/K+/2Cl- cotransporter (NKCC2) in the thick ascending limb of the loop of Henle",
+      "Na+/Cl- cotransporter in the distal convoluted tubule",
+      "Epithelial sodium channels (ENaC) in the collecting duct",
+      "Carbonic anhydrase in the proximal tubule"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Na+/K+/2Cl- cotransporter (NKCC2) in the thick ascending limb of the loop of Henle\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12808,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must intravenous furosemide be administered slowly (at a rate not exceeding 20–40 mg/min)?",
+    "options": [
+      "Rapid IV bolus causes reversible or permanent ototoxicity (tinnitus, sensorineural deafness), especially when combined with aminoglycosides",
+      "Rapid infusion causes severe hypertension",
+      "Rapid infusion precipitates in blood",
+      "Rapid infusion induces hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid IV bolus causes reversible or permanent ototoxicity (tinnitus, sensorineural deafness), especially when combined with aminoglycosides\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12809,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which loop diuretic is a non-sulfonamide derivative and is the ONLY loop diuretic safe to use in patients with a severe sulfa allergy (though it carries the highest ototoxicity risk)?",
+    "options": [
+      "Ethacrynic acid",
+      "Furosemide",
+      "Bumetanide",
+      "Torsemide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ethacrynic acid\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12810,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which complete electrolyte disturbance profile is caused by loop diuretics (furosemide)?",
+    "options": [
+      "Hypokalemia, hyponatremia, hypomagnesemia, hypocalcemia (\"Loops Lose Calcium\"), hypochloremic metabolic alkalosis, and hyperuricemia",
+      "Hyperkalemia and hypercalcemia",
+      "Metabolic acidosis and hypermagnesemia",
+      "Hypernatremia and hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia, hyponatremia, hypomagnesemia, hypocalcemia (\"Loops Lose Calcium\"), hypochloremic metabolic alkalosis, and hyperuricemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12811,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are loop diuretics (furosemide) combined with aggressive intravenous normal saline in the emergency treatment of severe symptomatic hypercalcemia?",
+    "options": [
+      "Blocking NKCC2 abolishes the lumen-positive electrical potential in the thick ascending limb, preventing paracellular Ca2+ and Mg2+ reabsorption",
+      "Furosemide chelates calcium in blood",
+      "Furosemide stimulates calcitonin",
+      "Furosemide blocks intestinal calcium absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blocking NKCC2 abolishes the lumen-positive electrical potential in the thick ascending limb, preventing paracellular Ca2+ and Mg2+ reabsorption\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12812,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Thiazide diuretics (hydrochlorothiazide, chlorthalidone, indapamide) act in the early distal convoluted tubule by inhibiting:",
+    "options": [
+      "Na+/Cl- cotransporter (NCC)",
+      "NKCC2 cotransporter",
+      "Aldosterone receptors",
+      "Aquaporin-2 channels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Na+/Cl- cotransporter (NCC)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12813,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How do thiazide diuretics affect urinary and serum calcium levels, making them uniquely useful for preventing recurrent calcium kidney stones and osteoporosis?",
+    "options": [
+      "Increase distal tubular Ca2+ reabsorption, decreasing urinary calcium (hypocalciuria) and slightly raising serum calcium",
+      "Increase urinary calcium excretion",
+      "Have no effect on calcium",
+      "Cause severe hypocalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increase distal tubular Ca2+ reabsorption, decreasing urinary calcium (hypocalciuria) and slightly raising serum calcium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12814,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which metabolic adverse effects are associated with thiazide diuretics (Remember: \"HyperGLUC\")?",
+    "options": [
+      "Hyperglycemia, Hyperlipidemia, Hyperuricemia (gout), and Hypercalcemia (plus hypokalemia and hyponatremia)",
+      "Hypoglycemia and hypouricemia",
+      "Hyperkalemia and metabolic acidosis",
+      "Hypocalcemia and weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperglycemia, Hyperlipidemia, Hyperuricemia (gout), and Hypercalcemia (plus hypokalemia and hyponatremia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12815,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why do thiazide diuretics lose their diuretic effectiveness in patients with severe renal insufficiency (GFR < 30 mL/min), except for metolazone?",
+    "options": [
+      "Impaired organic acid secretion prevents thiazides from reaching the distal tubular lumen (loop diuretics remain effective in low GFR)",
+      "Thiazides are destroyed by urea",
+      "Distal tubules disappear in CKD",
+      "Thiazides cause immediate anuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired organic acid secretion prevents thiazides from reaching the distal tubular lumen (loop diuretics remain effective in low GFR)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12816,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Spironolactone and eplerenone are potassium-sparing diuretics that reduce mortality in HFrEF and treat primary hyperaldosteronism (Conn's syndrome) and cirrhotic ascites by:",
+    "options": [
+      "Competitively antagonizing cytoplasmic mineralocorticoid (aldosterone) receptors in cortical collecting duct principal cells",
+      "Directly blocking ENaC channels",
+      "Inhibiting carbonic anhydrase",
+      "Stimulating vasopressin V2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Competitively antagonizing cytoplasmic mineralocorticoid (aldosterone) receptors in cortical collecting duct principal cells\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12817,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is eplerenone preferred over spironolactone in male patients who develop painful gynecomastia, breast tenderness, or impotence?",
+    "options": [
+      "Eplerenone is a selective mineralocorticoid antagonist with negligible affinity for androgen and progesterone receptors",
+      "Eplerenone does not cause hyperkalemia",
+      "Eplerenone is a loop diuretic",
+      "Eplerenone has a 7-day half-life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Eplerenone is a selective mineralocorticoid antagonist with negligible affinity for androgen and progesterone receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12818,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Amiloride and triamterene are potassium-sparing diuretics that act independently of aldosterone by directly blocking:",
+    "options": [
+      "Epithelial Sodium Channels (ENaC) on the luminal membrane of principal cells in the late distal tubule and collecting duct",
+      "NKCC2 cotransporters",
+      "Na+/K+-ATPase",
+      "SGLT2 transporters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Epithelial Sodium Channels (ENaC) on the luminal membrane of principal cells in the late distal tubule and collecting duct\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12819,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dangerous electrolyte and acid-base abnormality is caused by ALL potassium-sparing diuretics (spironolactone, eplerenone, amiloride, triamterene)?",
+    "options": [
+      "Hyperkalemia (peaked T waves, widened QRS) and hyperchloremic normal-anion-gap metabolic acidosis",
+      "Hypokalemia and metabolic alkalosis",
+      "Hypercalcemia",
+      "Hypomagnesemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperkalemia (peaked T waves, widened QRS) and hyperchloremic normal-anion-gap metabolic acidosis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12820,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acetazolamide is a carbonic anhydrase inhibitor acting in the proximal convoluted tubule that is clinically used for:",
+    "options": [
+      "Acute mountain sickness (altitude sickness) prophylaxis/treatment, open-angle glaucoma, idiopathic intracranial hypertension (pseudotumor cerebri), and metabolic alkalosis",
+      "Heart failure pulmonary edema",
+      "Hyperkalemia",
+      "Nephrogenic diabetes insipidus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute mountain sickness (altitude sickness) prophylaxis/treatment, open-angle glaucoma, idiopathic intracranial hypertension (pseudotumor cerebri), and metabolic alkalosis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12821,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acetazolamide causes which classic acid-base and electrolyte shift by wasting urinary bicarbonate (HCO3-)?",
+    "options": [
+      "Hyperchloremic normal-anion-gap metabolic acidosis and hypokalemia (plus paresthesias and calcium phosphate kidney stones)",
+      "Metabolic alkalosis",
+      "Hyperkalemia",
+      "Respiratory alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperchloremic normal-anion-gap metabolic acidosis and hypokalemia (plus paresthesias and calcium phosphate kidney stones)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 12822,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mannitol is an osmotic diuretic filtered freely at the glomerulus without tubular reabsorption. It is strictly CONTRAINDICATED in patients with:",
+    "options": [
+      "Anuric renal failure, active intracranial bleeding, and severe decompensated heart failure / pulmonary edema (expands intravascular volume prior to diuresis)",
+      "Elevated intracranial pressure from cerebral edema",
+      "Acute angle-closure glaucoma",
+      "Rhabdomyolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anuric renal failure, active intracranial bleeding, and severe decompensated heart failure / pulmonary edema (expands intravascular volume prior to diuresis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12823,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When should once-daily oral diuretics (furosemide or hydrochlorothiazide) be administered to hospitalized or home patients?",
+    "options": [
+      "In the morning (with breakfast) so peak diuresis occurs during daytime hours rather than causing nocturia and sleep-disrupting falls",
+      "Immediately before bedtime",
+      "At midnight",
+      "Only when ankle edema becomes painful"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"In the morning (with breakfast) so peak diuresis occurs during daytime hours rather than causing nocturia and sleep-disrupting falls\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12824,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the single most accurate daily nursing assessment for evaluating fluid volume status and diuretic effectiveness in a patient with heart failure or cirrhosis?",
+    "options": [
+      "Daily body weight measured at the exact same time each morning (before breakfast, after voiding, wearing similar clothing, on the same scale — 1 kg weight change ≈ 1,000 mL fluid)",
+      "Skin turgor over the sternum",
+      "Oral mucous membrane moisture",
+      "Capillary refill time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Daily body weight measured at the exact same time each morning (before breakfast, after voiding, wearing similar clothing, on the same scale — 1 kg weight change ≈ 1,000 mL fluid)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12825,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication class slows progression of diabetic and proteinuric Chronic Kidney Disease (CKD) by preferentially dilating the glomerular efferent arteriole and reducing intraglomerular hypertension?",
+    "options": [
+      "ACE inhibitors (lisinopril, ramipril) or ARBs (losartan, irbesartan)",
+      "Non-steroidal anti-inflammatory drugs",
+      "Aminoglycosides",
+      "Loop diuretics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"ACE inhibitors (lisinopril, ramipril) or ARBs (losartan, irbesartan)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12826,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When starting an ACE inhibitor or ARB in a patient with CKD, an initial serum creatinine rise of up to what percentage is expected and acceptable due to reduced intraglomerular pressure?",
+    "options": [
+      "Up to 20%–30% (if creatinine rises >30% or severe hyperkalemia develops, hold and evaluate for bilateral renal artery stenosis)",
+      "100%",
+      "75%",
+      "Zero change is allowed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Up to 20%–30% (if creatinine rises >30% or severe hyperkalemia develops, hold and evaluate for bilateral renal artery stenosis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12827,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Finerenone is a novel non-steroidal selective mineralocorticoid receptor antagonist (MRA) approved to reduce kidney failure progression and cardiovascular events in:",
+    "options": [
+      "Chronic Kidney Disease associated with Type 2 Diabetes Mellitus (monitor serum potassium)",
+      "Acute bacterial pyelonephritis",
+      "Nephrolithiasis",
+      "Polycystic kidney disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic Kidney Disease associated with Type 2 Diabetes Mellitus (monitor serum potassium)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12828,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sevelamer carbonate and lanthanum carbonate are non-calcium phosphate binders administered in End-Stage Renal Disease (ESRD) to treat hyperphosphatemia. When must they be taken?",
+    "options": [
+      "Immediately WITH every meal and snack (to bind dietary phosphate in the GI tract before absorption)",
+      "2 hours before eating on an empty stomach",
+      "At bedtime only",
+      "Intravenously during dialysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediately WITH every meal and snack (to bind dietary phosphate in the GI tract before absorption)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12829,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Calcitriol (active 1,25-dihydroxyvitamin D3) is prescribed in advanced CKD to treat secondary hyperparathyroidism and renal osteodystrophy because failing kidneys lose the ability to perform:",
+    "options": [
+      "1-alpha-hydroxylation of 25-hydroxyvitamin D in the proximal renal tubule",
+      "Hepatic 25-hydroxylation",
+      "Intestinal calcium excretion",
+      "Calcitonin synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1-alpha-hydroxylation of 25-hydroxyvitamin D in the proximal renal tubule\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12830,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patiromer and sodium zirconium cyclosilicate (Lokelma) are newer oral potassium binders used to manage chronic hyperkalemia in CKD patients taking RAAS inhibitors, offering which advantage over sodium polystyrene sulfonate (Kayexalate)?",
+    "options": [
+      "Significantly lower risk of colonic necrosis and intestinal perforation (separate patiromer by 3 hours from other oral medications)",
+      "Immediate IV action within 1 minute",
+      "Reverse digoxin toxicity directly",
+      "Cause hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Significantly lower risk of colonic necrosis and intestinal perforation (separate patiromer by 3 hours from other oral medications)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12831,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous antibiotic or antihypertensive medication should be held on the morning of hemodialysis if it is dialyzable and would be removed during the 4-hour dialysis session?",
+    "options": [
+      "Water-soluble, low-protein-bound drugs (such as cefazolin, gentamicin, vancomycin, gabapentin, and water-soluble beta-blockers like atenolol) are dosed AFTER hemodialysis",
+      "Lipophilic highly protein-bound drugs (phenytoin, warfarin)",
+      "Subcutaneous insulin",
+      "Inhaled salbutamol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Water-soluble, low-protein-bound drugs (such as cefazolin, gentamicin, vancomycin, gabapentin, and water-soluble beta-blockers like atenolol) are dosed AFTER hemodialysis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12832,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is meperidine strictly avoided for pain control in patients with Chronic Kidney Disease?",
+    "options": [
+      "Toxic metabolite normeperidine accumulates and induces myoclonus and seizures",
+      "It causes acute nephritis",
+      "It destroys nephrons directly",
+      "It causes severe hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Toxic metabolite normeperidine accumulates and induces myoclonus and seizures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12833,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Phenazopyridine (Pyridium) is a urinary tract analgesic prescribed for dysuria in cystitis. What essential patient education prevents alarm and stains?",
+    "options": [
+      "Turns urine bright reddish-orange (stains underwear and contact lenses permanently), has NO antibacterial activity, and should be used for ≤ 2 days alongside an antibiotic",
+      "Cures urinary tract infections by itself",
+      "Turns urine blue",
+      "Must be taken for 6 months"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Turns urine bright reddish-orange (stains underwear and contact lenses permanently), has NO antibacterial activity, and should be used for ≤ 2 days alongside an antibiotic\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12834,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oxybutynin and tolterodine treat urge urinary incontinence (overactive bladder) by blocking M3 muscarinic receptors on the detrusor muscle. What are their most common side effects?",
+    "options": [
+      "Dry mouth (xerostomia), constipation, blurred vision, urinary retention, and confusion in older adults",
+      "Severe diarrhea and sweating",
+      "Bradycardia and miosis",
+      "Polyuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dry mouth (xerostomia), constipation, blurred vision, urinary retention, and confusion in older adults\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12835,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bethanechol treats non-obstructive postoperative or postpartum urinary retention by acting as a direct agonist at:",
+    "options": [
+      "Muscarinic M3 receptors (contracting the detrusor muscle and relaxing the trigone/sphincter — contraindicated in mechanical bladder outlet obstruction)",
+      "Alpha-1 adrenergic receptors",
+      "Beta-2 adrenergic receptors",
+      "Nicotinic receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Muscarinic M3 receptors (contracting the detrusor muscle and relaxing the trigone/sphincter — contraindicated in mechanical bladder outlet obstruction)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12836,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which diuretic is most effective for mobilizing refractory ascites in hepatic cirrhosis when combined with furosemide in a 100 mg : 40 mg ratio?",
+    "options": [
+      "Spironolactone (blocks secondary hyperaldosteronism driven by splanchnic vasodilation and low effective arterial blood volume)",
+      "Acetazolamide",
+      "Mannitol",
+      "Ethacrynic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Spironolactone (blocks secondary hyperaldosteronism driven by splanchnic vasodilation and low effective arterial blood volume)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12837,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which nephron segment is the primary site of action for loop diuretics versus thiazide diuretics?",
+    "options": [
+      "Loop diuretics: Thick ascending limb of Loop of Henle (reabsorbs ~25% of filtered Na+); Thiazides: Early distal convoluted tubule (reabsorbs ~5%–8% of filtered Na+)",
+      "Both act in the glomerulus",
+      "Loop diuretics act in the collecting duct; Thiazides act in the proximal tubule",
+      "Both act in Bowman's capsule"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loop diuretics: Thick ascending limb of Loop of Henle (reabsorbs ~25% of filtered Na+); Thiazides: Early distal convoluted tubule (reabsorbs ~5%–8% of filtered Na+)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12838,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Torsemide offers which pharmacokinetic advantage over oral furosemide in patients with decompensated heart failure and gut wall edema?",
+    "options": [
+      "Predictable, high oral bioavailability (~80%–100%, unaffected by intestinal edema) and longer duration of action compared to furosemide's erratic 10%–90% bioavailability",
+      "Zero potassium loss",
+      "Intravenous administration only",
+      "No sulfa moiety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Predictable, high oral bioavailability (~80%–100%, unaffected by intestinal edema) and longer duration of action compared to furosemide's erratic 10%–90% bioavailability\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12839,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Potassium citrate is prescribed for patients with recurrent uric acid or calcium oxalate nephrolithiasis because it:",
+    "options": [
+      "Alkalinizes urine (dissolving uric acid stones) and increases urinary citrate, which chelates calcium and inhibits crystal aggregation",
+      "Acidifies urine to pH 4.5",
+      "Blocks parathyroid hormone",
+      "Reduces glomerular filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alkalinizes urine (dissolving uric acid stones) and increases urinary citrate, which chelates calcium and inhibits crystal aggregation\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12840,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous agent is given during contrast-enhanced CT/angiography as the single most proven intervention to prevent Contrast-Induced Nephropathy (CIN)?",
+    "options": [
+      "Isotonic intravenous hydration (0.9% Sodium Chloride or isotonic sodium bicarbonate) before and after contrast exposure, plus holding NSAIDs/nephrotoxins",
+      "Intravenous furosemide bolus",
+      "Intravenous mannitol",
+      "Oral dopamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Isotonic intravenous hydration (0.9% Sodium Chloride or isotonic sodium bicarbonate) before and after contrast exposure, plus holding NSAIDs/nephrotoxins\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12841,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acetazolamide helps prevent Acute Mountain Sickness (high-altitude cerebral/pulmonary edema) by:",
+    "options": [
+      "Inducing a mild renal bicarbonate diuresis and metabolic acidosis, which stimulates central chemoreceptors to increase ventilation and oxygenation during sleep",
+      "Dilating pulmonary veins directly",
+      "Increasing red blood cell count within 2 hours",
+      "Suppressing breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inducing a mild renal bicarbonate diuresis and metabolic acidosis, which stimulates central chemoreceptors to increase ventilation and oxygenation during sleep\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12842,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which diuretic is combined with hydrochlorothiazide in Dyazide or Maxzide to counteract thiazide-induced potassium wasting?",
+    "options": [
+      "Triamterene (or Amiloride / Spironolactone)",
+      "Furosemide",
+      "Acetazolamide",
+      "Mannitol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Triamterene (or Amiloride / Spironolactone)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12843,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patients taking loop or thiazide diuretics should be monitored for orthostatic hypotension, particularly when initiating therapy or increasing doses. Which nursing teaching prevents falls?",
+    "options": [
+      "Rise slowly from lying to sitting to standing, dangle legs at the bedside for 1–2 minutes before ambulating, and report dizziness",
+      "Stand up quickly to stimulate baroreceptors",
+      "Avoid all fluid intake",
+      "Take double doses if dizzy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rise slowly from lying to sitting to standing, dangle legs at the bedside for 1–2 minutes before ambulating, and report dizziness\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12844,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary foods should be encouraged in a patient taking furosemide (without potassium-sparing agents) who has a serum potassium of 3.3 mEq/L?",
+    "options": [
+      "Potassium-rich foods such as bananas, oranges, potatoes, tomatoes, spinach, and apricots (alongside prescribed potassium chloride supplements)",
+      "Processed canned soups and salted pretzels",
+      "White bread and butter exclusively",
+      "Licorice root (causes further renal K+ wasting via pseudohyperaldosteronism)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Potassium-rich foods such as bananas, oranges, potatoes, tomatoes, spinach, and apricots (alongside prescribed potassium chloride supplements)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12845,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is sequential nephron blockade (adding oral metolazone 30 minutes before IV furosemide) used in severe diuretic-resistant heart failure?",
+    "options": [
+      "Chronic loop diuretic use causes distal tubular hypertrophy and compensatory Na+ reabsorption; blocking the distal tubule with metolazone restores massive natriuresis (monitor electrolytes closely for severe hypokalemia/hyponatremia)",
+      "Metolazone prevents furosemide ototoxicity",
+      "Metolazone raises blood pressure",
+      "Both drugs act on the exact same receptor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic loop diuretic use causes distal tubular hypertrophy and compensatory Na+ reabsorption; blocking the distal tubule with metolazone restores massive natriuresis (monitor electrolytes closely for severe hypokalemia/hyponatremia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12846,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a selective vasopressin V2 receptor antagonist approved to slow kidney cyst growth and GFR decline in Autosomal Dominant Polycystic Kidney Disease (ADPKD)?",
+    "options": [
+      "Tolvaptan (requires frequent liver enzyme monitoring due to idiosyncratic hepatotoxicity risk)",
+      "Desmopressin",
+      "Spironolactone",
+      "Acetazolamide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tolvaptan (requires frequent liver enzyme monitoring due to idiosyncratic hepatotoxicity risk)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12847,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the mechanism of action of dapagliflozin and empagliflozin (SGLT2 inhibitors) in slowing Chronic Kidney Disease progression even in non-diabetic patients?",
+    "options": [
+      "Restores tubuloglomerular feedback by increasing distal NaCl delivery to the macula densa, constricting the dilated afferent arteriole and reducing intraglomerular hyperfiltration",
+      "Blocks aldosterone receptors",
+      "Inhibits renin directly",
+      "Increases renal blood flow via dopamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Restores tubuloglomerular feedback by increasing distal NaCl delivery to the macula densa, constricting the dilated afferent arteriole and reducing intraglomerular hyperfiltration\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12848,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is mannitol used in crush injuries and severe rhabdomyolysis?",
+    "options": [
+      "Increases renal tubular urine flow to flush nephrotoxic myoglobin casts out of renal tubules and scavenges free radicals",
+      "Dissolves muscle proteins in blood",
+      "Lowers serum potassium directly",
+      "Blocks creatine kinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increases renal tubular urine flow to flush nephrotoxic myoglobin casts out of renal tubules and scavenges free radicals\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12849,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which acid-base disturbance is seen in a patient with persistent vomiting or excessive loop diuretic use (\"contraction alkalosis\")?",
+    "options": [
+      "Hypochloremic, hypokalemic metabolic alkalosis (volume contraction activates RAAS, increasing distal H+ and K+ excretion)",
+      "High-anion-gap metabolic acidosis",
+      "Respiratory acidosis",
+      "Normal-anion-gap acidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypochloremic, hypokalemic metabolic alkalosis (volume contraction activates RAAS, increasing distal H+ and K+ excretion)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 12850,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ammonium chloride or ascorbic acid is occasionally used to acidify urine in order to enhance the renal clearance of which class of toxic substances?",
+    "options": [
+      "Weak bases (such as amphetamines or phencyclidine) via ion trapping",
+      "Weak acids (aspirin, phenobarbital)",
+      "Neutral steroids",
+      "Heavy metals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weak bases (such as amphetamines or phencyclidine) via ion trapping\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12851,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect of spironolactone in female patients is caused by progesterone receptor cross-reactivity?",
+    "options": [
+      "Menstrual irregularities, amenorrhea, and breast tenderness",
+      "Hirsutism (spironolactone actually treats hirsutism in PCOS due to anti-androgenic action)",
+      "Severe hypertension",
+      "Galactorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Menstrual irregularities, amenorrhea, and breast tenderness\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12852,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sodium bicarbonate tablets are prescribed orally in Stage 4–5 CKD when serum bicarbonate falls below 22 mEq/L primarily to:",
+    "options": [
+      "Correct chronic metabolic acidosis, slowing CKD progression, preventing bone demineralization, and reducing muscle protein catabolism",
+      "Treat urinary tract infections",
+      "Lower blood pressure",
+      "Prevent kidney stones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Correct chronic metabolic acidosis, slowing CKD progression, preventing bone demineralization, and reducing muscle protein catabolism\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12853,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antibiotic must be avoided in patients with creatinine clearance < 30 mL/min due to inadequate urinary drug concentrations and heightened peripheral neuropathy/pulmonary toxicity?",
+    "options": [
+      "Nitrofurantoin",
+      "Azithromycin",
+      "Ceftriaxone",
+      "Doxycycline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nitrofurantoin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12854,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sucroferric oxyhydroxide and ferric citrate are iron-based phosphate binders in ESRD that offer the dual benefit of lowering serum phosphorus while:",
+    "options": [
+      "Increasing iron stores / reducing IV iron and ESA requirements (warn patients that stools will turn harmlessly dark/black)",
+      "Lowering serum potassium",
+      "Dissolving kidney stones",
+      "Treating metabolic acidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increasing iron stores / reducing IV iron and ESA requirements (warn patients that stools will turn harmlessly dark/black)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12855,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which clinical sign in a patient receiving intravenous mannitol for cerebral edema indicates intravascular volume overload and necessitates slowing/stopping the infusion?",
+    "options": [
+      "Bibasilar pulmonary crackles, jugular venous distension, dyspnea, and hyponatremia/hyperosmolality (>320 mOsm/kg)",
+      "Polyuria of 150 mL/hr",
+      "Flat neck veins",
+      "Decreased intracranial pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bibasilar pulmonary crackles, jugular venous distension, dyspnea, and hyponatremia/hyperosmolality (>320 mOsm/kg)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12856,
+    "examTags": [
+      "PHARM_RENAL_DIURETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Before administering potassium chloride supplements to a patient receiving furosemide, what nursing assessment is mandatory?",
+    "options": [
+      "Verify adequate urine output (at least 30 mL/hr) and check recent serum potassium and renal function (never give potassium to an anuric/oliguric patient)",
+      "Check pupillary reaction",
+      "Auscultate carotid bruits",
+      "Measure abdominal girth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Verify adequate urine output (at least 30 mL/hr) and check recent serum potassium and renal function (never give potassium to an anuric/oliguric patient)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  }
+]

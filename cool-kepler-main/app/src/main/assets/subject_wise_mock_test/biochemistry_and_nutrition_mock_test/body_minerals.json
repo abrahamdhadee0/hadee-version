@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23051,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with severe hypocalcemia develops muscle spasms, tingling around the mouth and fingertips, positive Chvostek sign, and carpopedal spasm (Trousseau sign). Why does hypocalcemia cause neuromuscular excitability?",
+    "options": [
+      "Low extracellular Ca2+ reduces screening/stabilization of voltage-gated Na+ channels on nerve and muscle membranes, lowering the threshold for depolarization and triggering spontaneous firing",
+      "Low Ca2+ blocks all potassium channels permanently",
+      "Low Ca2+ stops red blood cell oxygen transport",
+      "Low Ca2+ causes hyperkalemic cardiac arrest immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Extracellular calcium normally stabilizes excitable membranes by shielding negative charges near voltage-gated sodium channels; hypocalcemia increases neuronal membrane excitability, producing perioral paresthesia, Chvostek sign, Trousseau sign, tetany, and laryngospasm."
+  },
+  {
+    "id": 23052,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which hormones regulate serum calcium and phosphate levels in the body? Select all that apply.",
+    "options": [
+      "Parathyroid hormone (PTH), which raises serum calcium (via bone resorption, renal Ca2+ reabsorption, and stimulating renal 1-alpha-hydroxylase) and lowers serum phosphate (via phosphaturia)",
+      "Calcitriol (1,25-dihydroxyvitamin D3), which increases intestinal calcium and phosphate absorption",
+      "Calcitonin (from thyroid parafollicular C cells), which opposes PTH by inhibiting osteoclast bone resorption",
+      "Aldosterone, which primarily regulates calcium in bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PTH and calcitriol act together to maintain serum calcium (while PTH promotes renal phosphate excretion), whereas calcitonin acts as a weak physiological counter-balance to reduce bone resorption."
+  },
+  {
+    "id": 23053,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client has iron-deficiency anemia from chronic blood loss. Which laboratory profile is characteristic of iron-deficiency anemia? Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 1 of 17",
+    "options": [
+      "Low serum ferritin, low serum iron, low transferrin saturation, and elevated Total Iron-Binding Capacity (TIBC) with microcytic hypochromic RBCs",
+      "High serum ferritin and low TIBC with macrocytic megaloblastic RBCs",
+      "Elevated hemoglobin and hematocrit",
+      "High serum iron with absent reticulocytes only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Depleted iron stores lower serum ferritin (the most sensitive marker of iron stores) and serum iron while increasing hepatic transferrin production (raising TIBC), resulting in small, pale red blood cells (low MCV, low MCH)."
+  },
+  {
+    "id": 23054,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which hormone synthesized by the liver acts as the \"master regulator\" of systemic iron homeostasis by degrading ferroportin on enterocytes and macrophages to inhibit iron export into plasma?",
+    "options": [
+      "Hepcidin",
+      "Aldosterone",
+      "Renin",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepcidin binds to and induces internalization/degradation of ferroportin (the sole cellular iron exporter), reducing intestinal iron absorption and iron release from macrophages when iron is high or during inflammation (contributing to anemia of chronic disease/inflammation)."
+  },
+  {
+    "id": 23055,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is an essential component of thyroid hormones triiodothyronine (T3) and thyroxine (T4), and its deficiency leads to endemic goiter and hypothyroidism/cretinism?",
+    "options": [
+      "Iodine",
+      "Zinc",
+      "Chromium",
+      "Fluoride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thyroid follicular cells trap iodide via the Na+/I− symporter to iodinate tyrosine residues on thyroglobulin to synthesize T3 and T4; insufficient iodine reduces thyroid hormone synthesis, elevating TSH and causing thyroid enlargement (goiter). Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 2 of 17"
+  },
+  {
+    "id": 23056,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which trace mineral is a required cofactor for glutathione peroxidase (an antioxidant enzyme that reduces hydrogen peroxide and lipid hydroperoxides) and iodothyronine deiodinases (converting T4 to active T3)?",
+    "options": [
+      "Selenium (as selenocysteine)",
+      "Sodium",
+      "Chloride",
+      "Calcium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Selenium is incorporated as selenocysteine into selenoproteins including glutathione peroxidase and deiodinases; severe deficiency is linked to Keshan disease (cardiomyopathy) and Kaschin- Beck disease."
+  },
+  {
+    "id": 23057,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with chronic poor dietary intake or malabsorption presents with delayed wound healing, impaired taste/smell (hypogeusia/dysgeusia), acrodermatitis/rash, and immune dysfunction. Which trace mineral deficiency is most likely?",
+    "options": [
+      "Zinc (Zn2+)",
+      "Potassium (K+)",
+      "Iodine (I−)",
+      "Fluoride (F−)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Zinc is essential for over 300 metalloenzymes and zinc-finger transcription factors involved in DNA/RNA synthesis, cell division, wound healing, immune function, and taste perception; deficiency causes dermatitis, alopecia, diarrhea, growth delay, and poor healing."
+  },
+  {
+    "id": 23058,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with Wilson disease has excessive copper accumulation in the liver, brain, and cornea. Which findings are associated with Wilson disease?",
+    "options": [
+      "Low serum ceruloplasmin, elevated 24-hour urinary copper excretion, Kayser-Fleischer rings in the cornea, hepatic dysfunction/cirrhosis, and neuropsychiatric/movement symptoms",
+      "High serum ceruloplasmin and low urinary copper",
+      "Hypocalcemia and tetany only",
+      "Macrocytic megaloblastic anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wilson disease (ATP7B gene mutation) impairs biliary copper excretion and copper incorporation into ceruloplasmin, causing copper deposition in liver, basal ganglia, and Descemet membrane of the cornea (Kayser-Fleischer rings). Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 3 of 17"
+  },
+  {
+    "id": 23059,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is the predominant extracellular cation and primary determinant of extracellular fluid (ECF) osmolality and blood volume?",
+    "options": [
+      "Sodium (Na+)",
+      "Potassium (K+)",
+      "Magnesium (Mg2+)",
+      "Phosphate (PO4 3−)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sodium is the chief cation of extracellular fluid (normal serum Na+ ~135–145 mEq/L) and governs ECF volume, osmotic water shifts, nerve impulse conduction, and co-transport of glucose and amino acids."
+  },
+  {
+    "id": 23060,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is the predominant intracellular cation and essential for resting membrane potential, cardiac conduction, and skeletal/smooth muscle contraction?",
+    "options": [
+      "Potassium (K+)",
+      "Sodium (Na+)",
+      "Chloride (Cl−)",
+      "Iodine (I−)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "About 98% of total body potassium is intracellular (~140–150 mEq/L inside cells vs. ~3.5–5.0 mEq/L in plasma); both hypokalemia and hyperkalemia can cause life-threatening cardiac arrhythmias and muscle weakness."
+  },
+  {
+    "id": 23061,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with severe hypokalemia has refractory hypocalcemia and refractory hypomagnesemia. Why does hypomagnesemia make hypocalcemia difficult to correct until magnesium is repleted?",
+    "options": [
+      "Magnesium is required for PTH secretion and peripheral PTH responsiveness; low Mg2+ blunts PTH release and action, perpetuating hypocalcemia",
+      "Magnesium converts potassium into sodium",
+      "Magnesium blocks all renal water excretion",
+      "Magnesium increases hemoglobin affinity for oxygen permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Magnesium is a cofactor for adenylate cyclase and PTH secretion/signaling; hypomagnesemia impairs PTH release and target-organ response, so hypocalcemia often fails to resolve until serum magnesium is corrected. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 4 of 17"
+  },
+  {
+    "id": 23062,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is an essential cofactor for ATP-dependent enzymes (kinases, Na+/K+ -ATPase, DNA/RNA polymerases) and a structural component of bone (~50%– 60% of body magnesium is in bone)?",
+    "options": [
+      "Magnesium (Mg2+)",
+      "Fluoride (F−)",
+      "Manganese (Mn2+)",
+      "Cobalt (Co2+)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ATP typically exists biologically complexed with Mg2+ (MgATP2−), making magnesium indispensable for phosphate-transfer reactions, neuromuscular stability, and vascular tone."
+  },
+  {
+    "id": 23063,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is the primary intracellular anion, a key component of ATP, GTP, cAMP, DNA/RNA phosphodiester backbones, and bone hydroxyapatite crystals?",
+    "options": [
+      "Phosphorus (as inorganic/organic phosphate)",
+      "Sodium",
+      "Zinc",
+      "Copper"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phosphate is vital for energy transfer (ATP/creatine phosphate), cell signaling (phosphorylation, cAMP/IP3), nucleic acid structure, acid-base buffering in urine (titratable acid), and bone mineralization (~85% of body phosphorus is in bone/teeth)."
+  },
+  {
+    "id": 23064,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A severely malnourished client begins aggressive refeeding (oral, enteral, or parenteral) and rapidly develops severe hypophosphatemia, hypokalemia, hypomagnesemia, and thiamine deficiency. Which syndrome is occurring?",
+    "options": [
+      "Refeeding syndrome",
+      "Pernicious anemia",
+      "Wilson disease",
+      "Scurvy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reintroducing carbohydrate/calories triggers an insulin surge that drives phosphate, potassium, and magnesium (along with glucose and thiamine) into cells for anabolism, causing acute drops in serum phosphate (risking respiratory failure, rhabdomyolysis, arrhythmias, and neurological dysfunction) if refeeding is not started slowly with electrolyte and thiamine replacement. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 5 of 17"
+  },
+  {
+    "id": 23065,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is the major extracellular anion, pairs with sodium to maintain osmotic balance and blood volume, and forms hydrochloric acid (HCl) in gastric parietal cells and participates in the chloride shift in red blood cells?",
+    "options": [
+      "Chloride (Cl−)",
+      "Magnesium (Mg2+)",
+      "Iron (Fe2+)",
+      "Copper (Cu2+)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chloride is the principal extracellular anion (~96–106 mEq/L), essential for gastric acid production, renal bicarbonate/acid-base balance, and erythrocyte bicarbonate-chloride exchange (Hamburger shift)."
+  },
+  {
+    "id": 23066,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral helps strengthen tooth enamel by forming fluorapatite (more resistant to acid demineralization than hydroxyapatite) and reduces dental caries?",
+    "options": [
+      "Fluoride",
+      "Potassium",
+      "Cobalt",
+      "Molybdenum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fluoride promotes remineralization of tooth enamel and reduces dental decay; excess fluoride intake during tooth development can cause dental fluorosis, and chronic high exposure can cause skeletal fluorosis."
+  },
+  {
+    "id": 23067,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is located at the center of the corrin ring of Vitamin B12 (cobalamin)?",
+    "options": [
+      "Cobalt (Co)",
+      "Iron (Fe)",
+      "Zinc (Zn)",
+      "Calcium (Ca)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cobalamin (Vitamin B12) contains a central cobalt ion coordinated within a corrin ring; in contrast, hemoglobin and myoglobin contain iron (Fe2+) inside a porphyrin (heme) ring. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 6 of 17"
+  },
+  {
+    "id": 23068,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is counseling a client with hypertension on dietary mineral intake to help lower blood pressure (as in the DASH diet). Which combination is beneficial?",
+    "options": [
+      "Reducing excessive sodium intake while increasing potassium-rich foods (fruits, vegetables, legumes), alongside adequate dietary calcium and magnesium",
+      "Increasing table salt and processed meats while avoiding fruits and vegetables",
+      "Eliminating all dietary potassium in healthy normokalemic clients",
+      "Drinking large quantities of salty broth daily"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lowering sodium intake and increasing dietary potassium (which promotes natriuresis and vasodilation) as part of a DASH-style diet helps lower blood pressure in clients with normal kidney function."
+  },
+  {
+    "id": 23069,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A child accidentally ingests a large bottle of adult ferrous sulfate iron tablets and presents with vomiting, abdominal pain, hematemesis, bloody diarrhea, lethargy, and shock. Which antidote is used for severe iron poisoning?",
+    "options": [
+      "Deferoxamine (iron chelator)",
+      "Naloxone",
+      "Flumazenil",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Free unbound iron in severe iron toxicity causes direct gastrointestinal mucosal injury, metabolic acidosis, hepatotoxicity, and shock; deferoxamine binds free iron to form ferrioxamine, which is excreted in urine (often turning urine \"vin rosé\" / reddish-pink)."
+  },
+  {
+    "id": 23070,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which dietary sources provide heme iron (which has higher bioavailability and is less inhibited by dietary phytates/tannins than non-heme iron)?",
+    "options": [
+      "Red meat, poultry, fish, and organ meats such as liver",
+      "White sugar and distilled water",
+      "Refined vegetable oil alone",
+      "Plain gelatin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heme iron comes from hemoglobin and myoglobin in animal foods and is absorbed efficiently via a dedicated heme uptake pathway in enterocytes, whereas non-heme iron (found in plant foods such as lentils, beans, spinach, and fortified grains) is absorbed less efficiently and is enhanced by Vitamin C. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 7 of 17"
+  },
+  {
+    "id": 23071,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is required for blood coagulation (acting as Factor IV in multiple clotting steps) and excitation-contraction coupling in cardiac and skeletal muscle?",
+    "options": [
+      "Calcium (Ca2+)",
+      "Fluoride (F−)",
+      "Chromium (Cr3+)",
+      "Silicon (Si)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Calcium ions bind to gamma-carboxyglutamate residues of clotting factors, trigger muscle contraction by binding troponin C and calmodulin, mediate neurotransmitter exocytosis, and form bone mineral (hydroxyapatite)."
+  },
+  {
+    "id": 23072,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral deficiency is most commonly associated with goiter and hypothyroidism worldwide?",
+    "options": [
+      "Iodine deficiency",
+      "Sodium deficiency",
+      "Fluoride deficiency",
+      "Sulfur deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Universal salt iodization is a major public health strategy to prevent iodine deficiency disorders, including goiter, hypothyroidism, and impaired fetal/child neurodevelopment (congenital iodine deficiency syndrome / cretinism)."
+  },
+  {
+    "id": 23073,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which intracellular protein stores iron safely inside cells (especially hepatocytes, bone marrow, and macrophages) and serves as a blood marker of body iron stores?",
+    "options": [
+      "Ferritin (and hemosiderin, an insoluble degraded iron-storage complex)",
+      "Albumin",
+      "Fibrinogen",
+      "Troponin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ferritin sequesters ferric iron (Fe3+) in a protein shell to prevent free-radical generation via the Fenton reaction; transferrin transports iron in plasma. Note that ferritin is also an acute-phase reactant and can rise during inflammation/infection even when functional iron is low. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 8 of 17"
+  },
+  {
+    "id": 23074,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is a cofactor for superoxide dismutase (Cu/Zn-SOD), cytochrome c oxidase (Complex IV of the electron transport chain), tyrosinase (melanin synthesis), and lysyl oxidase (collagen/elastin cross-linking)?",
+    "options": [
+      "Copper (Cu)",
+      "Sodium (Na)",
+      "Chloride (Cl)",
+      "Potassium (K)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Copper-dependent enzymes support mitochondrial respiration (cytochrome c oxidase), antioxidant defense (superoxide dismutase), pigmentation (tyrosinase), and connective tissue cross-linking (lysyl oxidase); Menkes disease reflects impaired copper transport/deficiency."
+  },
+  {
+    "id": 23075,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is a constituent of sulfur-containing amino acids (methionine and cysteine), glutathione, biotin, thiamine, and sulfated glycosaminoglycans (such as chondroitin sulfate in cartilage)?",
+    "options": [
+      "Sulfur (S)",
+      "Iodine (I)",
+      "Fluoride (F)",
+      "Calcium (Ca)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sulfur is obtained primarily from dietary sulfur-containing amino acids and forms disulfide bridges in proteins as well as sulfate esters in proteoglycans and detoxification pathways (sulfation)."
+  },
+  {
+    "id": 23076,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with hypercalcemia may present with which cluster of clinical manifestations?",
+    "options": [
+      "Nephrolithiasis (kidney stones) and polyuria, abdominal pain/constipation/peptic ulcer/pancreatitis, bone pain, and psychiatric/neurologic changes (lethargy, confusion, weakness; \"stones, bones, groans, and psychiatric overtones\")",
+      "Carpopedal spasm and positive Chvostek sign",
+      "Spongy bleeding gums and perifollicular hemorrhage",
+      "Photosensitive Casal necklace rash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elevated extracellular calcium decreases neuromuscular excitability (causing weakness, hypotonia, constipation, bradycardia/shortened QT interval) while promoting calcium renal excretion/stones and neuropsychiatric symptoms. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 9 of 17"
+  },
+  {
+    "id": 23077,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is a cofactor for pyruvate carboxylase, arginase, and mitochondrial manganese superoxide dismutase (Mn-SOD)?",
+    "options": [
+      "Manganese (Mn)",
+      "Fluoride (F)",
+      "Iodine (I)",
+      "Cobalt (Co)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Manganese is a trace mineral required by glycosyltransferases (cartilage/bone matrix), arginase, pyruvate carboxylase, and Mn-superoxide dismutase."
+  },
+  {
+    "id": 23078,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is a cofactor for xanthine oxidase (which converts hypoxanthine to xanthine and xanthine to uric acid), sulfite oxidase, and aldehyde oxidase?",
+    "options": [
+      "Molybdenum (Mo)",
+      "Calcium (Ca)",
+      "Potassium (K)",
+      "Iron (Fe)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Molybdenum forms the molybdenum cofactor (moco) required by xanthine oxidase, sulfite oxidase, and aldehyde oxidase in purine and sulfur amino acid catabolism."
+  },
+  {
+    "id": 23079,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral enhances insulin signaling/action in peripheral tissues?",
+    "options": [
+      "Chromium (trivalent chromium, Cr3+)",
+      "Lead (Pb2+)",
+      "Mercury (Hg2+)",
+      "Arsenic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Trivalent chromium (Cr3+) potentiates insulin receptor signaling and glucose/lipid metabolism; lead, mercury, and arsenic are toxic heavy metals/metalloids rather than essential nutrients."
+  },
+  {
+    "id": 23080,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is stored predominantly (~99% of total body stores) in bones and teeth as calcium hydroxyapatite?",
+    "options": [
+      "Calcium (Ca) (along with ~85% of body phosphorus in bone/teeth)",
+      "Potassium (K)",
+      "Sodium (Na)",
+      "Iodine (I) Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 10 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bone serves both as the structural skeleton (crystalline calcium phosphate / hydroxyapatite) and as a dynamic reservoir for maintaining serum calcium homeostasis."
+  },
+  {
+    "id": 23081,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with primary hyperparathyroidism has elevated serum calcium, low serum phosphate, and elevated parathyroid hormone. Why does serum phosphate fall in hyperparathyroidism?",
+    "options": [
+      "PTH decreases phosphate reabsorption in the proximal renal tubule (increasing urinary phosphate excretion / phosphaturia)",
+      "PTH converts phosphate into sodium",
+      "PTH blocks calcium absorption in the gut",
+      "PTH increases renal potassium retention"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PTH inhibits Na+ -phosphate co-transport in the renal proximal tubule, lowering serum phosphate while raising serum calcium through bone resorption, distal renal calcium reabsorption, and increased calcitriol synthesis."
+  },
+  {
+    "id": 23082,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which dietary foods are rich sources of bioavailable calcium?",
+    "options": [
+      "Milk, yogurt, cheese, fortified plant milks/juices, calcium-set tofu, and low-oxalate leafy greens (such as bok choy and kale)",
+      "Refined white sugar and butter",
+      "Distilled water and white vinegar",
+      "Honey and corn syrup"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dairy products, calcium-fortified foods, and low-oxalate greens provide readily absorbed calcium. Spinach has high calcium content, but oxalates bind calcium and reduce its bioavailability."
+  },
+  {
+    "id": 23083,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which foods are rich in dietary potassium?",
+    "options": [
+      "Bananas, potatoes, tomatoes, oranges, avocados, beans/lentils, and spinach",
+      "Pure table salt (sodium chloride)",
+      "Refined white sugar",
+      "Distilled water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Potassium is abundant in intact intracellular plant and animal foods—especially fruits, vegetables, legumes, and whole foods—whereas ultra-processed foods tend to be higher in sodium and lower in potassium. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 11 of 17"
+  },
+  {
+    "id": 23084,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which foods are rich in magnesium?",
+    "options": [
+      "Whole grains, nuts (almonds, cashews), seeds (pumpkin, chia), legumes, and dark green leafy vegetables (chlorophyll contains a central magnesium ion)",
+      "White table sugar",
+      "Distilled water",
+      "Pure lard"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Magnesium is found in nuts, seeds, legumes, whole grains, and green vegetables; refining grains and boiling vegetables without consuming cooking liquid can reduce magnesium content."
+  },
+  {
+    "id": 23085,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with severe chronic diarrhea or loop/thiazide diuretic therapy is at risk for which electrolyte imbalances?",
+    "options": [
+      "Hypokalemia (and potentially hypomagnesemia, hyponatremia, or volume depletion depending on fluid/electrolyte losses)",
+      "Hyperkalemia only",
+      "Hypercalcemia only",
+      "Polycythemia vera"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Diarrheal fluid contains significant potassium, bicarbonate, and sodium, and loop/thiazide diuretics increase renal potassium excretion, putting clients at risk for hypokalemia (muscle weakness, cramps, ileus, arrhythmias)."
+  },
+  {
+    "id": 23086,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with acute or chronic renal failure has oliguria/anuria and develops peaked T waves, widened QRS complexes, and PR prolongation on ECG. Which mineral abnormality is a medical emergency?",
+    "options": [
+      "Hyperkalemia",
+      "Hypocalcemia",
+      "Hyponatremia",
+      "Hypomagnesemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reduced renal potassium excretion in kidney failure causes hyperkalemia, which depolarizes myocyte membranes, inactivates sodium channels, and produces characteristic ECG changes (peaked T waves, prolonged PR, widened QRS, sine-wave/ventricular fibrillation/asystole). Intravenous calcium gluconate is often used acutely to stabilize the cardiac membrane. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 12 of 17"
+  },
+  {
+    "id": 23087,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statement accurately distinguishes macrominerals (major minerals) from trace minerals (microminerals) in nutrition?",
+    "options": [
+      "Macrominerals (such as calcium, phosphorus, magnesium, sodium, potassium, chloride, and sulfur) are required in larger amounts (typically ≥ 100 mg/day), whereas trace minerals (such as iron, zinc, copper, iodine, selenium, manganese, molybdenum, chromium, and fluoride) are needed in smaller quantities (< 100 mg/day)",
+      "Trace minerals are not required for human survival",
+      "Macrominerals are always toxic above 10 mg/day",
+      "Sodium is a trace mineral and iron is a macromineral"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Minerals are classified nutritionally by dietary requirement and body abundance into macrominerals (required in larger amounts) and trace minerals (required in small/microgram-to- milligram amounts, yet equally essential for enzymatic and physiological functions)."
+  },
+  {
+    "id": 23088,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is essential for hemoglobin synthesis in erythrocytes and myoglobin synthesis in skeletal and cardiac muscle?",
+    "options": [
+      "Iron (Fe)",
+      "Fluoride (F)",
+      "Iodine (I)",
+      "Chromium (Cr)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iron is incorporated into the protoporphyrin IX ring to form heme, enabling reversible oxygen binding by hemoglobin in red blood cells and myoglobin in muscle as well as electron transfer in cytochromes."
+  },
+  {
+    "id": 23089,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why are pregnant women and menstruating women at higher risk for iron- deficiency anemia than adult men?",
+    "options": [
+      "Menstrual blood loss and expanded red cell mass, placental/fetal growth, and blood loss at delivery during pregnancy increase iron requirements",
+      "Men absorb zero iron from food",
+      "Pregnancy lowers iron needs to zero",
+      "Menstrual blood contains no iron"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iron demands rise substantially during pregnancy to support maternal erythrocyte expansion and fetal-placental development, and regular menstrual bleeding depletes iron stores in premenopausal women. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 13 of 17"
+  },
+  {
+    "id": 23090,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client taking oral iron supplements for iron-deficiency anemia reports black/dark green stools and mild constipation. How should the nurse respond?",
+    "options": [
+      "Explain that unabsorbed iron commonly turns stools dark/black and can cause constipation, which can often be eased with adequate fluid, dietary fiber, or taking iron every other day / with food if ordered (noting food may slightly lower absorption while improving tolerance)",
+      "Instruct the client to immediately call an ambulance for upper GI bleeding without assessment",
+      "Tell the client to stop taking iron permanently",
+      "Advise drinking 6 cups of strong black tea with every iron pill"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oral iron routinely darkens stool due to unabsorbed iron sulfide/iron in the gut and can cause constipation or nausea; educating the client prevents unnecessary alarm and supports adherence (while always evaluating for true signs of GI bleeding if clinically indicated)."
+  },
+  {
+    "id": 23091,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which hormone increases sodium reabsorption and potassium excretion in the late distal convoluted tubule and cortical collecting duct of the kidney?",
+    "options": [
+      "Aldosterone (mineralocorticoid from the adrenal zona glomerulosa)",
+      "Antidiuretic hormone (ADH)",
+      "Calcitonin",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aldosterone upregulates principal cell channels/pumps (ENaC and Na+/K+ -ATPase) and H+ secretion in intercalated cells, increasing Na+ and water retention while promoting K+ and H+ excretion."
+  },
+  {
+    "id": 23092,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with severe hyponatremia (< 120 mEq/L) has headache, nausea, confusion, seizures, or lethargy. Why is rapid overcorrection of chronic hyponatremia dangerous?",
+    "options": [
+      "Rapidly raising serum sodium can draw water out of adapted brain cells too quickly, causing osmotic demyelination syndrome (central pontine myelinolysis) with irreversible neurologic injury",
+      "Rapid correction causes severe hypokalemia",
+      "Rapid correction turns blood into solid ice",
+      "Rapid correction cures diabetes mellitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "During chronic hyponatremia (> 48 hours), brain cells expel organic osmolytes to limit swelling; raising serum sodium too fast prevents timely re-uptake of osmolytes, risking osmotic demyelination. Strict rate limits per clinical guidelines are essential. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 14 of 17"
+  },
+  {
+    "id": 23093,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is essential for normal immune function, thymic hormone activity, and T-cell/natural killer cell function alongside iron and vitamins A, C, D, and E?",
+    "options": [
+      "Zinc",
+      "Sodium",
+      "Chloride",
+      "Fluoride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Zinc is crucial for development and function of innate and adaptive immune cells (neutrophils, NK cells, T and B lymphocytes), and zinc deficiency increases susceptibility to infections and diarrheal morbidity in children."
+  },
+  {
+    "id": 23094,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is required for proper thyroid hormone metabolism because it is part of iodothyronine deiodinase enzymes that convert thyroxine (T4) into more active triiodothyronine (T3)?",
+    "options": [
+      "Selenium",
+      "Calcium",
+      "Potassium",
+      "Chloride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both iodine (structural component of T3 and T4) and selenium (cofactor of deiodinase enzymes and glutathione peroxidase in thyroid follicular cells) are vital for normal thyroid hormone synthesis and activation."
+  },
+  {
+    "id": 23095,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which condition is caused by excessive iron accumulation and deposition in parenchymal organs such as the liver, heart, pancreas (\"bronze diabetes\"), joints, and pituitary?",
+    "options": [
+      "Hemochromatosis (hereditary hemochromatosis, commonly HFE C282Y mutation, or secondary transfusional iron overload)",
+      "Rickets",
+      "Scurvy",
+      "Pellagra"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hereditary hemochromatosis features inappropriately low hepcidin leading to excessive intestinal iron absorption and organ iron overload (cirrhosis, hepatocellular carcinoma risk, cardiomyopathy, diabetes, skin hyperpigmentation, arthropathy), treated with therapeutic phlebotomy. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 15 of 17"
+  },
+  {
+    "id": 23096,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is an essential component of bone matrix and teeth alongside calcium and phosphorus?",
+    "options": [
+      "Magnesium (and trace minerals such as fluoride, zinc, and manganese)",
+      "Sodium chloride alone",
+      "Iodine alone",
+      "Cobalt alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bone mineral consists primarily of calcium and phosphate in hydroxyapatite crystals, supported by magnesium, carbonate, and trace minerals in an organic collagen/matrix scaffold."
+  },
+  {
+    "id": 23097,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with chronic alcoholism or prolonged proton pump inhibitor / diuretic use may develop hypomagnesemia. Which neuromuscular/cardiac signs can occur with low magnesium?",
+    "options": [
+      "Tremors, muscle cramps/spasms/tetany, hyperreflexia, seizures, and cardiac arrhythmias (such as torsades de pointes / prolonged QT)",
+      "Darkening of urine upon standing",
+      "Bitot spots on the sclera",
+      "Strawberry tongue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Magnesium modulates calcium channels and membrane excitability; hypomagnesemia can cause neuromuscular irritability, seizures, and ventricular arrhythmias (and IV magnesium sulfate is classic treatment for torsades de pointes and eclamptic seizures)."
+  },
+  {
+    "id": 23098,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which mineral is found in high concentrations in gastric parietal cell secretions as hydrochloric acid (H+Cl−)?",
+    "options": [
+      "Chloride (Cl−)",
+      "Zinc (Zn2+)",
+      "Manganese (Mn2+)",
+      "Selenium (Se)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Parietal cells pump H+ into the gastric lumen via H+/K+ -ATPase accompanied by Cl− efflux through apical chloride channels, creating hydrochloric acid to denature proteins, activate pepsinogen, and kill ingested microbes. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 16 of 17"
+  },
+  {
+    "id": 23099,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why should clients taking potassium-sparing diuretics (such as spironolactone, amiloride, or triamterene) or ACE inhibitors/ARBs be cautioned against salt substitutes containing potassium chloride?",
+    "options": [
+      "Combining potassium-retaining medications or impaired renal potassium excretion with potassium-rich salt substitutes can precipitate dangerous hyperkalemia",
+      "Potassium salt substitutes cause severe hypokalemia",
+      "Salt substitutes destroy red blood cells",
+      "Salt substitutes block vitamin D synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Many commercial \"low-sodium\" salt substitutes replace sodium chloride with potassium chloride; in clients taking potassium-sparing diuretics, RAAS inhibitors, or with reduced kidney function, extra potassium intake can cause life-threatening hyperkalemia."
+  },
+  {
+    "id": 23100,
+    "examTags": [
+      "subject_biochem_body_minerals",
+      "body_minerals"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which summary correctly links key body minerals with their primary physiological functions?",
+    "options": [
+      "Sodium/Potassium/Chloride – Fluid/electrolyte balance, osmotic pressure, membrane potentials; Calcium/Phosphorus/Magnesium – Bone/teeth, muscle/nerve function, ATP/enzyme cofactors; Iron/Iodine/Zinc/Selenium – Oxygen transport/hemoglobin, thyroid hormones, growth/immunity/wound healing, antioxidant/deiodinase enzymes",
+      "Calcium – Oxygen transport in hemoglobin; Iron – Thyroid hormone synthesis; Iodine – Blood clotting factor IV",
+      "Potassium – Sole component of bone; Sodium – Antioxidant in glutathione peroxidase",
+      "All minerals have identical roles in the body"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each macro- and trace mineral fulfills distinct biochemical and nutritional functions across fluid/acid-base balance, skeletal integrity, neuromuscular signaling, oxygen transport, endocrine synthesis, and antioxidant defense. Biochemistry & Nutrition — Body Minerals (50 MCQs) Page 17 of 17"
+  }
+]

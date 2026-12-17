@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18938,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the standard metric formula for Body Mass Index (BMI)?",
+    "options": [
+      "Weight in kilograms divided by height in meters squared: BMI = kg / m2",
+      "Height in meters divided by weight in kilograms",
+      "Weight in kilograms multiplied by height in centimeters",
+      "Weight in grams divided by height in meters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weight in kilograms divided by height in meters squared: BMI = kg / m2\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18939,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient weighs 72 kg and is 1.80 m tall. What is the patient's BMI?",
+    "options": [
+      "22.2 kg/m2 (72 ÷ [1.80 × 1.80] = 72 ÷ 3.24 ≈ 22.2)",
+      "12.0 kg/m2",
+      "30.0 kg/m2",
+      "40.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"22.2 kg/m2 (72 ÷ [1.80 × 1.80] = 72 ÷ 3.24 ≈ 22.2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18940,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse measures an adult patient who weighs 45 kg and has a height of 1.60 m (160 cm). What is the calculated BMI and standard adult category?",
+    "options": [
+      "BMI ≈ 17.6 kg/m2 — Underweight (< 18.5 kg/m2)",
+      "BMI ≈ 28.1 kg/m2 — Overweight",
+      "BMI ≈ 22.0 kg/m2 — Normal",
+      "BMI ≈ 35.0 kg/m2 — Obesity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BMI ≈ 17.6 kg/m2 — Underweight (< 18.5 kg/m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18941,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient weighs 90 kg and is 1.70 m (170 cm) tall. What is the patient's BMI and general adult classification?",
+    "options": [
+      "BMI ≈ 31.1 kg/m2 — Obesity (≥ 30.0 kg/m2)",
+      "BMI ≈ 18.0 kg/m2 — Underweight",
+      "BMI ≈ 21.0 kg/m2 — Normal",
+      "BMI ≈ 15.0 kg/m2 — Severe underweight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BMI ≈ 31.1 kg/m2 — Obesity (≥ 30.0 kg/m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18942,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse converts a patient's height of 165 cm into the BMI formula. Why is converting cm to meters before squaring a common exam pitfall?",
+    "options": [
+      "Forgetting to convert 165 cm to 1.65 m (such as dividing by 1652 or forgetting to square meters) produces a wildly wrong BMI",
+      "Centimeters and meters are identical numbers",
+      "Height is never squared in BMI",
+      "BMI uses weight squared"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Forgetting to convert 165 cm to 1.65 m (such as dividing by 1652 or forgetting to square meters) produces a wildly wrong BMI\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18943,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Under standard WHO/adult BMI classifications, which range represents \"normal\" or \"healthy weight\" for adults?",
+    "options": [
+      "18.5 to 24.9 kg/m2",
+      "Below 10.0 kg/m2",
+      "30.0 to 34.9 kg/m2",
+      "40.0 and above"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18.5 to 24.9 kg/m2\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18944,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Under standard adult BMI classifications, which range corresponds to \"overweight\" (pre-obesity)?",
+    "options": [
+      "25.0 to 29.9 kg/m2",
+      "15.0 to 18.4 kg/m2",
+      "5.0 to 10.0 kg/m2",
+      "50.0 to 60.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"25.0 to 29.9 kg/m2\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18945,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A muscular bodybuilder/athlete is 1.80 m tall and weighs 94 kg (BMI ≈ 29.0 kg/m2) with very low body fat. What is a key clinical limitation of BMI in this patient?",
+    "options": [
+      "BMI measures weight relative to height squared—it does not distinguish lean muscle mass from adipose/body fat or show fat distribution",
+      "BMI measures blood cholesterol directly",
+      "BMI has no limitations in any group",
+      "Muscle weighs less than feathers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BMI measures weight relative to height squared—it does not distinguish lean muscle mass from adipose/body fat or show fat distribution\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18946,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient with decompensated heart failure and severe generalized edema/ascites gains 6 kg of fluid in 4 days. How does fluid retention affect weight-based BMI?",
+    "options": [
+      "Retained fluid increases body weight and calculated BMI without reflecting true lean or fat tissue gain—interpret alongside fluid balance/dry weight and clinical status",
+      "Fluid decreases weight",
+      "Edema does not change scale weight",
+      "BMI only measures height"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Retained fluid increases body weight and calculated BMI without reflecting true lean or fat tissue gain—interpret alongside fluid balance/dry weight and clinical status\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 18947,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When evaluating a child or adolescent's growth/weight status, how is BMI interpreted compared with standard adult cutoff numbers?",
+    "options": [
+      "Pediatric BMI is interpreted using age- and sex-specific BMI-for-age percentiles/growth charts rather than fixed adult cutoffs alone",
+      "Children always use adult obesity cutoffs",
+      "BMI is never used in pediatrics",
+      "Height is not measured in children"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pediatric BMI is interpreted using age- and sex-specific BMI-for-age percentiles/growth charts rather than fixed adult cutoffs alone\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 18948,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is accurate measurement of height and weight important in nursing practice beyond BMI alone?",
+    "options": [
+      "Supports weight-based medication dosing (e.g., pediatric/anesthesia/anticoagulant/oncology orders where applicable), nutritional screening, fluid balance tracking, and growth monitoring",
+      "Weights are only for curiosity",
+      "Doses never depend on weight",
+      "Height never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supports weight-based medication dosing (e.g., pediatric/anesthesia/anticoagulant/oncology orders where applicable), nutritional screening, fluid balance tracking, and growth monitoring\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18949,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient is admitted with severe malnutrition, unintended weight loss, and poor oral intake (BMI 16.5 kg/m2). Which nursing action is appropriate?",
+    "options": [
+      "Document nutritional screening/weight and BMI, notify the provider/dietitian as indicated, assess swallowing/appetite/barriers to eating, and monitor intake and electrolytes/refeeding risk if severely malnourished",
+      "Ignore weight loss and withhold food",
+      "Discharge immediately without nutritional review",
+      "Only check eye color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Document nutritional screening/weight and BMI, notify the provider/dietitian as indicated, assess swallowing/appetite/barriers to eating, and monitor intake and electrolytes/refeeding risk if severely malnourished\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18950,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient with obesity (BMI 34 kg/m2) is scheduled for surgery or immobility. Which preventive nursing considerations are especially relevant?",
+    "options": [
+      "Assess airway/ventilation/oxygenation, skin folds for moisture/pressure injury, VTE/DVT prophylaxis needs, safe transfer/equipment weight limits, and mobility support",
+      "Ignore skin folds and mobility",
+      "Use equipment rated below patient weight",
+      "Skip breathing checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess airway/ventilation/oxygenation, skin folds for moisture/pressure injury, VTE/DVT prophylaxis needs, safe transfer/equipment weight limits, and mobility support\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18951,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 60 kg and is 1.50 m tall. What is the patient's BMI?",
+    "options": [
+      "26.7 kg/m2 (60 ÷ [1.50 × 1.50] = 60 ÷ 2.25 ≈ 26.7) — Overweight",
+      "15.0 kg/m2",
+      "40.0 kg/m2",
+      "12.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"26.7 kg/m2 (60 ÷ [1.50 × 1.50] = 60 ÷ 2.25 ≈ 26.7) — Overweight\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18952,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 50 kg and is 1.60 m tall. What is the patient's BMI?",
+    "options": [
+      "19.5 kg/m2 (50 ÷ [1.60 × 1.60] = 50 ÷ 2.56 ≈ 19.5) — Normal",
+      "12.5 kg/m2",
+      "31.2 kg/m2",
+      "10.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"19.5 kg/m2 (50 ÷ [1.60 × 1.60] = 50 ÷ 2.56 ≈ 19.5) — Normal\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18953,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is using a calibrated scale and measuring height/weight consistently (e.g., same scale, similar time of day, light clothing/empty bladder as appropriate) important?",
+    "options": [
+      "Reduces measurement error and allows accurate trend comparisons over time",
+      "Makes numbers random",
+      "Prevents weighing",
+      "No effect exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduces measurement error and allows accurate trend comparisons over time\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18954,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient is bedbound and cannot stand on a standing scale. How should weight/height be obtained safely?",
+    "options": [
+      "Follow facility protocol using an appropriate bed scale/sling scale or safe documented estimation/measurement per policy rather than risking a fall",
+      "Force the patient to stand unassisted despite weakness",
+      "Guess without noting method",
+      "Skip weight forever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow facility protocol using an appropriate bed scale/sling scale or safe documented estimation/measurement per policy rather than risking a fall\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18955,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why can older adults have normal or slightly higher BMI while still having loss of muscle mass and strength (sarcopenia) or malnutrition risk?",
+    "options": [
+      "Aging can be associated with loss of lean muscle mass and height shrinkage, so BMI alone may mask sarcopenia or nutritional vulnerability",
+      "Older adults never lose muscle",
+      "Height never changes with age",
+      "BMI measures muscle directly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aging can be associated with loss of lean muscle mass and height shrinkage, so BMI alone may mask sarcopenia or nutritional vulnerability\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18956,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a key clinical indicator of nutritional risk even when a patient's baseline BMI is not severely low?",
+    "options": [
+      "Significant unintentional weight loss (such as ≥ 5% in 1 month or ≥ 10% in 6 months), poor oral intake, or high metabolic demand (such as major burns, trauma, or sepsis)",
+      "Eating three balanced meals daily",
+      "Stable weight and good appetite",
+      "Normal energy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Significant unintentional weight loss (such as ≥ 5% in 1 month or ≥ 10% in 6 months), poor oral intake, or high metabolic demand (such as major burns, trauma, or sepsis)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18957,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 80 kg and is 1.60 m tall. What is the BMI?",
+    "options": [
+      "31.25 kg/m2 (80 ÷ [1.60 × 1.60] = 80 ÷ 2.56 = 31.25) — Obesity",
+      "20.0 kg/m2",
+      "16.0 kg/m2",
+      "25.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"31.25 kg/m2 (80 ÷ [1.60 × 1.60] = 80 ÷ 2.56 = 31.25) — Obesity\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18958,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is waist circumference or waist-to-hip/metabolic assessment sometimes used alongside BMI in adults?",
+    "options": [
+      "Central/visceral adiposity carries cardiometabolic risk that BMI alone does not localize",
+      "Waist measures height",
+      "BMI shows visceral fat directly",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central/visceral adiposity carries cardiometabolic risk that BMI alone does not localize\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18959,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During pregnancy, how should weight changes and BMI be interpreted?",
+    "options": [
+      "Pre-pregnancy BMI helps guide appropriate gestational weight gain targets, while weight gain during pregnancy reflects fetal growth, placenta, amniotic fluid, blood volume, and maternal stores",
+      "Pregnancy weight gain is always a disease",
+      "BMI is not interpreted in context of pregnancy",
+      "Weight should never increase in pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pre-pregnancy BMI helps guide appropriate gestational weight gain targets, while weight gain during pregnancy reflects fetal growth, placenta, amniotic fluid, blood volume, and maternal stores\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 18960,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 64 kg and is 1.60 m tall. What is the BMI?",
+    "options": [
+      "25.0 kg/m2 (64 ÷ [1.60 × 1.60] = 64 ÷ 2.56 = 25.0)",
+      "16.0 kg/m2",
+      "40.0 kg/m2",
+      "12.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"25.0 kg/m2 (64 ÷ [1.60 × 1.60] = 64 ÷ 2.56 = 25.0)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18961,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse verify whether a recorded weight is \"actual weight, \" \"dry weight, \" or \"estimated weight\" when reviewing charts or dosing medications?",
+    "options": [
+      "Different weight definitions affect fluid-balance interpretation and medication/clinical decisions— clarify per order/protocol when needed",
+      "All weight types mean the exact same thing",
+      "Estimates are always exact",
+      "No clarification is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Different weight definitions affect fluid-balance interpretation and medication/clinical decisions— clarify per order/protocol when needed\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18962,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient with severe malnutrition is started on nutritional repletion. What is \"refeeding syndrome\" a concern for when feeding is restarted too aggressively in severely malnourished patients?",
+    "options": [
+      "Dangerous shifts in electrolytes (especially hypophosphatemia, hypokalemia, and hypomagnesemia) and fluid balance as metabolism shifts toward glucose utilization",
+      "High blood sugar only",
+      "Excessive hair growth",
+      "Normal electrolyte levels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dangerous shifts in electrolytes (especially hypophosphatemia, hypokalemia, and hypomagnesemia) and fluid balance as metabolism shifts toward glucose utilization\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18963,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 54 kg and is 1.50 m tall. What is the BMI?",
+    "options": [
+      "24.0 kg/m2 (54 ÷ [1.50 × 1.50] = 54 ÷ 2.25 = 24.0) — Normal",
+      "18.0 kg/m2",
+      "36.0 kg/m2",
+      "12.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"24.0 kg/m2 (54 ÷ [1.50 × 1.50] = 54 ÷ 2.25 = 24.0) — Normal\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18964,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 40 kg and is 1.60 m tall. What is the BMI?",
+    "options": [
+      "15.6 kg/m2 (40 ÷ [1.60 × 1.60] = 40 ÷ 2.56 ≈ 15.6) — Underweight",
+      "25.0 kg/m2",
+      "20.0 kg/m2",
+      "30.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"15.6 kg/m2 (40 ÷ [1.60 × 1.60] = 40 ÷ 2.56 ≈ 15.6) — Underweight\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18965,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is nutrition important in preventing and healing pressure injuries?",
+    "options": [
+      "Adequate protein, calories, hydration, and micronutrients support skin integrity, collagen synthesis, and immune defense",
+      "Malnutrition speeds wound closure",
+      "Protein prevents healing",
+      "No nutritional link exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adequate protein, calories, hydration, and micronutrients support skin integrity, collagen synthesis, and immune defense\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18966,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient has a BMI of 27.5 kg/m2 , how is this classified in standard adult BMI categories?",
+    "options": [
+      "Overweight (25.0 to 29.9 kg/m2)",
+      "Underweight (< 18.5 kg/m2)",
+      "Normal (18.5 to 24.9 kg/m2)",
+      "Severe underweight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Overweight (25.0 to 29.9 kg/m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18967,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient has a BMI of 21.0 kg/m2 , how is this classified in standard adult BMI categories?",
+    "options": [
+      "Normal / healthy weight (18.5 to 24.9 kg/m2)",
+      "Obesity (≥ 30.0 kg/m2)",
+      "Underweight (< 18.5 kg/m2)",
+      "Extreme obesity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Normal / healthy weight (18.5 to 24.9 kg/m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18968,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is it important to measure height accurately with shoes off and posture straight (or per standard protocol) before computing BMI?",
+    "options": [
+      "Inaccurate height or shoes with thick soles distorts the denominator (height2) and alters BMI",
+      "Shoes never add height",
+      "Height is guessed",
+      "No difference exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inaccurate height or shoes with thick soles distorts the denominator (height2) and alters BMI\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18969,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has an order for a therapeutic diet (such as low-sodium, renal, diabetic, or high-protein diet). What is the nurse's role?",
+    "options": [
+      "Verify the ordered diet matches the patient/clinical plan, educate and support adherence, monitor intake/tolerance and labs/symptoms, and collaborate with provider/dietitian",
+      "Serve any random tray regardless of diet order",
+      "Ignore food intake",
+      "Change diets without an order"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Verify the ordered diet matches the patient/clinical plan, educate and support adherence, monitor intake/tolerance and labs/symptoms, and collaborate with provider/dietitian\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 18970,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse ask about cultural, religious, and personal food preferences alongside clinical diet orders?",
+    "options": [
+      "Respecting preferences and cultural/religious practices supports dignity, satisfaction, and safe nutritional intake within medical guidelines",
+      "Preferences never affect eating",
+      "Ignore cultural beliefs",
+      "Only clinical numbers matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Respecting preferences and cultural/religious practices supports dignity, satisfaction, and safe nutritional intake within medical guidelines\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18971,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When a patient has dysphagia and is ordered \"nectar-thick liquids, \" what does this mean for nursing care?",
+    "options": [
+      "Provide liquids thickened to the prescribed consistency (not thin water) per speech- language/dysphagia orders to reduce aspiration risk",
+      "Give thin water",
+      "Give dry crackers only",
+      "Ignore thickness order"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provide liquids thickened to the prescribed consistency (not thin water) per speech- language/dysphagia orders to reduce aspiration risk\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18972,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 98 kg and is 1.75 m tall. What is 1.75 squared (m2) and the approximate BMI?",
+    "options": [
+      "1.752 = 3.0625 m2; BMI ≈ 32.0 kg/m2 — Obesity",
+      "1.752 = 3.50 m2; BMI = 20.0 kg/m2",
+      "1.752 = 1.75 m2; BMI = 15.0 kg/m2",
+      "1.752 = 5.00 m2; BMI = 10.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1.752 = 3.0625 m2; BMI ≈ 32.0 kg/m2 — Obesity\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18973,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is assessing appetite, nausea, dental/oral comfort, and pain important in a patient with low BMI or poor intake?",
+    "options": [
+      "Pain, nausea, sore mouth/poor dentition, or depression can reduce oral intake—addressing treatable barriers helps improve nutrition",
+      "Comfort does not affect eating",
+      "Pain increases appetite",
+      "No assessment is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pain, nausea, sore mouth/poor dentition, or depression can reduce oral intake—addressing treatable barriers helps improve nutrition\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18974,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When documenting a patient's weight and BMI, why is recording the date and measurement units (kg, m/cm, kg/m2) essential?",
+    "options": [
+      "Prevents unit confusion (such as pounds vs. kilograms or cm vs. m) and establishes an accurate dated baseline",
+      "Units are optional",
+      "Dates do not matter",
+      "Numbers never change"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prevents unit confusion (such as pounds vs. kilograms or cm vs. m) and establishes an accurate dated baseline\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18975,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which statement about BMI and individual health is most accurate in nursing clinical judgment?",
+    "options": [
+      "BMI is a useful screening metric for weight-to-height ratio, but clinical health and care planning require evaluating vitals, labs, comorbidities, body composition/fluid status, and lifestyle/nutrition",
+      "BMI alone diagnoses every disease with 100% certainty",
+      "BMI replaces all clinical exams and labs",
+      "BMI is never useful"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BMI is a useful screening metric for weight-to-height ratio, but clinical health and care planning require evaluating vitals, labs, comorbidities, body composition/fluid status, and lifestyle/nutrition\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18976,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has an adult BMI of 17.0 kg/m2 and reports feeling dizzy and fatigued. What should the nurse do?",
+    "options": [
+      "Assess vital signs (including orthostatics if indicated), blood glucose/hydration/nutrition status, and report findings to the provider for evaluation and nutritional/medical care",
+      "Ignore dizziness",
+      "Tell the patient to fast for 3 days",
+      "Discharge without assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess vital signs (including orthostatics if indicated), blood glucose/hydration/nutrition status, and report findings to the provider for evaluation and nutritional/medical care\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18977,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How do you convert a height of 150 cm into meters for the BMI formula?",
+    "options": [
+      "Divide by 100: 150 cm ÷ 100 = 1.50 m",
+      "Multiply by 100: 15,000 m",
+      "Subtract 10: 140 m",
+      "Divide by 10: 15 m"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Divide by 100: 150 cm ÷ 100 = 1.50 m\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18978,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should nurses avoid shaming or lecturing patients about weight during counseling?",
+    "options": [
+      "Respectful, non-judgmental, supportive communication builds therapeutic trust and promotes sustainable, evidence-based health engagement",
+      "Shaming improves health outcomes",
+      "Respect is optional",
+      "Communication style never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Respectful, non-judgmental, supportive communication builds therapeutic trust and promotes sustainable, evidence-based health engagement\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18979,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In a patient receiving enteral tube feeding, why is checking tube placement/tolerance and monitoring weight and nutritional status important?",
+    "options": [
+      "Ensures safe enteral delivery, prevents aspiration/intolerance, and tracks whether nutritional goals are being met",
+      "Tube feeding never needs monitoring",
+      "Weight cannot be tracked",
+      "No check is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ensures safe enteral delivery, prevents aspiration/intolerance, and tracks whether nutritional goals are being met\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18980,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult weighs 48 kg and is 1.60 m tall. What is the BMI?",
+    "options": [
+      "18.75 kg/m2 (48 ÷ [1.60 × 1.60] = 48 ÷ 2.56 = 18.75) — Normal/healthy range (18.5–24.9 kg/m2)",
+      "12.0 kg/m2",
+      "30.0 kg/m2",
+      "10.0 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18.75 kg/m2 (48 ÷ [1.60 × 1.60] = 48 ÷ 2.56 = 18.75) — Normal/healthy range (18.5–24.9 kg/m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18981,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is recording actual calorie/meal intake percentage (such as % of meal eaten) helpful in hospitalized patients?",
+    "options": [
+      "Identifies poor oral intake early so nutritional support or dietitian evaluation can be arranged before significant weight loss occurs",
+      "Meal intake never affects recovery",
+      "Percentages are never used",
+      "Only dessert matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Identifies poor oral intake early so nutritional support or dietitian evaluation can be arranged before significant weight loss occurs\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18982,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What does a BMI of 30.0 kg/m2 or higher indicate in standard adult classification?",
+    "options": [
+      "Obesity (≥ 30.0 kg/m2)",
+      "Underweight",
+      "Normal weight",
+      "Malnutrition/underweight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Obesity (≥ 30.0 kg/m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18983,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse double-check math when calculating BMI or weight-based doses?",
+    "options": [
+      "Arithmetic or decimal errors can misclassify nutritional risk or cause calculation mistakes—double- checking ensures accuracy",
+      "Math errors never happen",
+      "Double-checking is forbidden",
+      "Accuracy does not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Arithmetic or decimal errors can misclassify nutritional risk or cause calculation mistakes—double- checking ensures accuracy\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18984,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient has severe chronic illness or cancer with cachexia, what might be seen alongside weight loss?",
+    "options": [
+      "Loss of skeletal muscle and adipose tissue, fatigue, weakness, and poor appetite—requiring holistic supportive and nutritional care",
+      "Rapid healthy muscle gain without exercise",
+      "Excessive energy",
+      "No nutritional impact"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loss of skeletal muscle and adipose tissue, fatigue, weakness, and poor appetite—requiring holistic supportive and nutritional care\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18985,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When educating a patient on healthy weight management, which general approach is sound?",
+    "options": [
+      "Gradual, sustainable changes combining balanced nutrition, appropriate physical activity as cleared by provider, hydration, and realistic goal setting tailored to individual health",
+      "Extreme crash starvation or unsafe pills",
+      "Eliminating all nutrients",
+      "Ignoring medical conditions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gradual, sustainable changes combining balanced nutrition, appropriate physical activity as cleared by provider, hydration, and realistic goal setting tailored to individual health\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 18986,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is collaborating with a registered dietitian/nutritionist valuable for complex patients?",
+    "options": [
+      "Provides specialized nutritional assessment and individualized calorie/protein/micronutrient plans for complex conditions",
+      "Delays nursing care",
+      "Replaces all nursing checks",
+      "No benefit exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provides specialized nutritional assessment and individualized calorie/protein/micronutrient plans for complex conditions\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18987,
+    "examTags": [
+      "NF_BMI_NUTRITIONAL_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the key takeaway for NORCET questions on the BMI formula and nutritional assessment?",
+    "options": [
+      "Remember BMI = weight (kg) ÷ height (m)2 , convert cm to m before squaring, know adult categories (< 18.5 underweight, 18.5–24.9 normal, 25.0–29.9 overweight, ≥ 30.0 obesity), and recognize BMI limitations (muscle, fluid/edema, children/pregnancy)",
+      "BMI = height ÷ weight in grams",
+      "BMI has no limitations in any patient",
+      "Normal BMI is above 40"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remember BMI = weight (kg) ÷ height (m)2 , convert cm to m before squaring, know adult categories (< 18.5 underweight, 18.5–24.9 normal, 25.0–29.9 overweight, ≥ 30.0 obesity), and recognize BMI limitations (muscle, fluid/edema, children/pregnancy)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

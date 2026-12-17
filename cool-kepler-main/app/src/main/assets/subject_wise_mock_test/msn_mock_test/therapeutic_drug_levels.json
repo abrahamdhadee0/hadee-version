@@ -1,0 +1,902 @@
+[
+  {
+    "id": 9571,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the standard therapeutic serum range for digoxin?",
+    "options": [
+      "Approximately 0.8 to 2.0 ng/mL (mcg/L)",
+      "10 to 20 mcg/mL",
+      "40 to 80 ng/mL",
+      "0.01 to 0.05 ng/mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 0.8 to 2.0 ng/mL (mcg/L)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9572,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking digoxin has a serum digoxin level of 2.8 ng/mL, nausea, anorexia, yellow-green halos around lights, and an apical pulse of 52/min. What should the nurse do first?",
+    "options": [
+      "Hold the digoxin dose, check potassium and ECG/vitals, and notify the physician immediately",
+      "Administer a double dose of digoxin",
+      "Encourage eating foods high in potassium without notifying anyone",
+      "Give a loop diuretic to lower potassium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold the digoxin dose, check potassium and ECG/vitals, and notify the physician immediately\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9573,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How long after a digoxin dose should a blood sample generally be drawn for an accurate serum level?",
+    "options": [
+      "At least 6 hours (or more per lab protocol) after the last dose to allow tissue distribution",
+      "5 minutes after IV push",
+      "Only once a year",
+      "Before eating breakfast regardless of dose time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 6 hours (or more per lab protocol) after the last dose to allow tissue distribution\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9574,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte abnormality markedly increases the risk of digoxin toxicity even at borderline levels?",
+    "options": [
+      "Hypokalemia (low serum potassium)",
+      "Hypernatremia",
+      "High hemoglobin",
+      "Low serum cholesterol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia (low serum potassium)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9575,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the typical therapeutic serum range for lithium?",
+    "options": [
+      "Approximately 0.6 to 1.2 mEq/L (mmol/L)",
+      "10 to 20 mEq/L",
+      "0.05 to 0.1 mEq/L",
+      "50 to 100 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 0.6 to 1.2 mEq/L (mmol/L)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9576,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking lithium has a serum level of 1.9 mEq/L, coarse hand tremors, slurred speech, vomiting, and ataxia. What is this clinical picture?",
+    "options": [
+      "Lithium toxicity requiring immediate provider notification, holding lithium, and hydration/monitoring",
+      "Subtherapeutic lithium level",
+      "Normal therapeutic response",
+      "Iron deficiency anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lithium toxicity requiring immediate provider notification, holding lithium, and hydration/monitoring\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9577,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How many hours after the last lithium dose is a routine trough serum level typically drawn?",
+    "options": [
+      "Approximately 12 hours after the last dose",
+      "30 minutes after the dose",
+      "2 hours after lunch",
+      "Every 30 minutes for 6 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 12 hours after the last dose\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9578,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking lithium starts taking ibuprofen daily for joint pain and develops nausea and mild tremor. Why does this interaction matter?",
+    "options": [
+      "NSAIDs (like ibuprofen) can reduce renal lithium clearance and raise serum lithium levels toward toxicity",
+      "Ibuprofen eliminates lithium from the body instantly",
+      "NSAIDs lower lithium levels to zero",
+      "There is no interaction between lithium and NSAIDs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NSAIDs (like ibuprofen) can reduce renal lithium clearance and raise serum lithium levels toward toxicity\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9579,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must patients on lithium maintain consistent fluid and sodium intake?",
+    "options": [
+      "Sodium depletion or dehydration increases renal lithium reabsorption and raises toxicity risk",
+      "Sodium dissolves lithium in the stomach",
+      "Water prevents lithium from entering the brain",
+      "Salt lowers blood pressure to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sodium depletion or dehydration increases renal lithium reabsorption and raises toxicity risk\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9580,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the typical therapeutic total serum range for phenytoin?",
+    "options": [
+      "Approximately 10 to 20 mcg/mL (mg/L)",
+      "0.5 to 1.2 mcg/mL",
+      "50 to 100 mcg/mL",
+      "1 to 3 mcg/mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 10 to 20 mcg/mL (mg/L)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9581,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving phenytoin has a serum level of 28 mcg/mL and exhibits nystagmus, ataxia, and slurred speech. What do these findings represent?",
+    "options": [
+      "Phenytoin toxicity (cerebellar/vestibular signs above the 10–20 mcg/mL therapeutic range)",
+      "Therapeutic seizure control without side effects",
+      "Hypoglycemia",
+      "Normal electrolyte balance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phenytoin toxicity (cerebellar/vestibular signs above the 10–20 mcg/mL therapeutic range)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9582,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which oral and dental care measures are important for patients taking long-term phenytoin?",
+    "options": [
+      "Regular brushing, flossing/dental care, and gum inspection due to risk of gingival hyperplasia",
+      "Avoiding all oral hygiene",
+      "Chewing phenytoin capsules",
+      "Rinsing only with alcohol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Regular brushing, flossing/dental care, and gum inspection due to risk of gingival hyperplasia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9583,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During IV phenytoin infusion, which rate and monitoring precaution is essential?",
+    "options": [
+      "Infuse slowly per protocol (generally not exceeding 50 mg/min in adults), monitor ECG/BP, and ensure a reliable IV site to avoid extravasation/purple glove syndrome",
+      "Push 1,000 mg in 10 seconds",
+      "Administer into a tiny fragile hand vein without checking patency",
+      "Mix with dextrose-containing fluids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infuse slowly per protocol (generally not exceeding 50 mg/min in adults), monitor ECG/BP, and ensure a reliable IV site to avoid extravasation/purple glove syndrome\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9584,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the typical therapeutic serum range for theophylline?",
+    "options": [
+      "Approximately 10 to 20 mcg/mL (mg/L)",
+      "0.1 to 0.5 mcg/mL",
+      "40 to 60 mcg/mL",
+      "2 to 4 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 10 to 20 mcg/mL (mg/L)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9585,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking theophylline has a serum level of 26 mcg/mL, HR of 132/min, nausea, restlessness, and tremors. What is this indicative of?",
+    "options": [
+      "Theophylline toxicity",
+      "Normal bronchodilation without side effects",
+      "Hypokalemic paralysis",
+      "Subtherapeutic dosing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Theophylline toxicity\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9586,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which dietary/lifestyle factor can lower theophylline levels by inducing hepatic metabolism?",
+    "options": [
+      "Tobacco smoking (or charbroiled foods)",
+      "Drinking water",
+      "Eating apples",
+      "Taking calcium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tobacco smoking (or charbroiled foods)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9587,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a typical target trough range for vancomycin in many systemic infections?",
+    "options": [
+      "Approximately 10 to 20 mcg/mL (or AUC/MIC-guided dosing per protocol)",
+      "0.5 to 1.0 mcg/mL",
+      "80 to 100 mcg/mL",
+      "135 to 145 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 10 to 20 mcg/mL (or AUC/MIC-guided dosing per protocol)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9588,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV vancomycin develops flushing, erythema, and pruritus of the face, neck, and upper torso during a rapid infusion. What should the nurse suspect?",
+    "options": [
+      "Infusion-related reaction (\"red man\" / vancomycin infusion reaction) related to rapid infusion rate",
+      "True anaphylactic shock with bronchospasm always",
+      "Digoxin toxicity",
+      "Hypocalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infusion-related reaction (\"red man\" / vancomycin infusion reaction) related to rapid infusion rate\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9589,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When is a true trough drug level drawn?",
+    "options": [
+      "Immediately before the next scheduled dose is administered",
+      "30 minutes after the infusion finishes",
+      "Randomly during lunch",
+      "Only after stopping the drug for a week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediately before the next scheduled dose is administered\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9590,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on vancomycin has a rising serum creatinine and a trough level of 24 mcg/mL. What toxicity is of primary concern?",
+    "options": [
+      "Nephrotoxicity (acute kidney injury)",
+      "Hyperthyroidism",
+      "Polycythemia",
+      "Hypokalemic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nephrotoxicity (acute kidney injury)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9591,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is Therapeutic Drug Monitoring (TDM) especially important for drugs with a narrow therapeutic index?",
+    "options": [
+      "The difference between an effective dose and a toxic dose is small",
+      "They have no side effects",
+      "They never interact with other drugs",
+      "They are excreted in 1 minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The difference between an effective dose and a toxic dose is small\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9592,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking digoxin has a serum potassium of 2.9 mEq/L and a digoxin level of 1.4 ng/mL. Why is the nurse concerned?",
+    "options": [
+      "Hypokalemia potentiates digoxin’s arrhythmogenic effect even when the serum digoxin level is within the usual numeric range",
+      "Potassium has no effect on cardiac rhythm",
+      "Low potassium cures bradycardia",
+      "The digoxin level is 14 ng/mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia potentiates digoxin’s arrhythmogenic effect even when the serum digoxin level is within the usual numeric range\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9593,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which organ is the primary route of excretion for lithium?",
+    "options": [
+      "Kidneys",
+      "Lungs",
+      "Sweat glands alone",
+      "Gallbladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kidneys\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9594,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe diarrhea and vomiting has been taking lithium. What should the nurse anticipate?",
+    "options": [
+      "Risk of rising lithium levels due to fluid/sodium loss; notify provider and check serum lithium and electrolytes",
+      "Lithium levels will drop to zero permanently",
+      "Diarrhea prevents lithium absorption into blood",
+      "No monitoring is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Risk of rising lithium levels due to fluid/sodium loss; notify provider and check serum lithium and electrolytes\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9595,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which visual symptom is classically associated with digoxin toxicity?",
+    "options": [
+      "Blurred vision, diplopia, or yellowish-green halos/tint",
+      "Night blindness from vitamin A deficiency only",
+      "Cataracts in 1 hour",
+      "Pupillary dilation from atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blurred vision, diplopia, or yellowish-green halos/tint\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9596,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking phenytoin has a level of 6.5 mcg/mL (below the 10–20 mcg/mL range) and reports breakthrough focal twitching. What does this suggest?",
+    "options": [
+      "Subtherapeutic phenytoin concentration, contributing to inadequate seizure control",
+      "Severe phenytoin overdose",
+      "Hypokalemia",
+      "Normal therapeutic level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Subtherapeutic phenytoin concentration, contributing to inadequate seizure control\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9597,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Before administering oral digoxin to an adult, what should the nurse assess?",
+    "options": [
+      "Apical pulse for 1 full minute (and check ordered hold parameter, commonly < 60/min) as well as relevant labs/symptoms",
+      "Radial pulse for 5 seconds only",
+      "Blood glucose",
+      "Urine specific gravity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apical pulse for 1 full minute (and check ordered hold parameter, commonly < 60/min) as well as relevant labs/symptoms\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9598,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on lithium asks if they can go on a strict low-salt, low-fluid weight-loss diet. How should the nurse respond?",
+    "options": [
+      "\"Restricting salt or fluids can cause lithium levels to build up and become toxic; discuss any diet or weight plan with your prescriber first.\"",
+      "\"Yes, zero salt and minimal water will make lithium work faster.\"",
+      "\"Salt intake has no relation to lithium.\"",
+      "\"Stop lithium on your own during dieting.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Restricting salt or fluids can cause lithium levels to build up and become toxic; discuss any diet or weight plan with your prescriber first.\"\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9599,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which aminoglycoside antibiotic (often monitored for peak/trough) carries risks of nephrotoxicity and ototoxicity?",
+    "options": [
+      "Gentamicin",
+      "Amoxicillin",
+      "Omeprazole",
+      "Loratadine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gentamicin\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9600,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV gentamicin reports ringing in the ears (tinnitus) and dizziness. What is the priority nursing action?",
+    "options": [
+      "Report the ototoxicity/vestibular symptoms promptly to the physician and review drug levels/renal function",
+      "Tell the patient tinnitus is normal and ignore it",
+      "Give extra doses of gentamicin",
+      "Discharge the patient immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Report the ototoxicity/vestibular symptoms promptly to the physician and review drug levels/renal function\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9601,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a \"peak\" drug level?",
+    "options": [
+      "The highest serum concentration measured after a dose is absorbed or infused (timing depends on drug and route)",
+      "The lowest level right before the next dose",
+      "The level measured in stool",
+      "The baseline level before starting therapy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The highest serum concentration measured after a dose is absorbed or infused (timing depends on drug and route)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9602,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient starting lithium asks when mood stabilization typically begins. Which response is accurate?",
+    "options": [
+      "\"Lithium often takes about 1 to 3 weeks for full antimanic/mood effects to become apparent, so regular blood checks and adherence are important.\"",
+      "\"It cures mania in 5 minutes.\"",
+      "\"It takes 2 years to show any effect.\"",
+      "\"Blood levels never need to be checked.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Lithium often takes about 1 to 3 weeks for full antimanic/mood effects to become apparent, so regular blood checks and adherence are important.\"\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9603,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lab tests are commonly monitored periodically in patients taking long-term lithium?",
+    "options": [
+      "Serum lithium, renal function (creatinine/BUN), electrolytes, and thyroid function (TSH)",
+      "Serum lipase and amylase only",
+      "Bleeding time and clotting time only",
+      "Sputum culture only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum lithium, renal function (creatinine/BUN), electrolytes, and thyroid function (TSH)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9604,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking theophylline develops nausea, vomiting, and a heart rate of 128/min. The nurse checks the chart and sees a theophylline level drawn earlier of 24 mcg/mL. What should the nurse do?",
+    "options": [
+      "Hold the next theophylline dose, check vital signs/ECG, and notify the physician immediately",
+      "Administer another theophylline tablet",
+      "Tell the patient to drink strong coffee",
+      "Ignore the elevated level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold the next theophylline dose, check vital signs/ECG, and notify the physician immediately\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9605,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should patients be advised not to abruptly stop antiepileptic drugs like phenytoin without medical guidance?",
+    "options": [
+      "Abrupt discontinuation can precipitate rebound seizures or status epilepticus",
+      "It causes weight gain",
+      "It lowers blood pressure permanently",
+      "It cures epilepsy overnight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abrupt discontinuation can precipitate rebound seizures or status epilepticus\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9606,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV vancomycin has a trough drawn 15 minutes after the infusion finished instead of just before the next dose. How will this affect interpretation?",
+    "options": [
+      "It will not represent a true pre-dose trough and can be misleadingly high",
+      "It will accurately measure the 12-hour trough",
+      "It measures white blood cells",
+      "It has no effect on timing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It will not represent a true pre-dose trough and can be misleadingly high\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9607,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which drug is a cardiac glycoside used for heart failure and certain atrial arrhythmias?",
+    "options": [
+      "Digoxin",
+      "Phenytoin",
+      "Lithium",
+      "Vancomycin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Digoxin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9608,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking digoxin has a newly ordered loop diuretic without potassium supplementation. What should the nurse anticipate monitoring?",
+    "options": [
+      "Serum potassium levels and cardiac rhythm/apical pulse",
+      "Serum amylase",
+      "Bleeding time",
+      "Urine glucose only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum potassium levels and cardiac rhythm/apical pulse\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9609,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"steady state\" mean in pharmacokinetics/therapeutic drug monitoring?",
+    "options": [
+      "The state where the rate of drug administration equals the rate of elimination, producing consistent average plasma levels",
+      "When blood pressure equals 0/0",
+      "When the drug has completely left the body",
+      "When the patient stops breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The state where the rate of drug administration equals the rate of elimination, producing consistent average plasma levels\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9610,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on lithium reports fine hand tremor, mild thirst, and polyuria with a serum lithium level of 0.9 mEq/L. What is the nurse’s assessment?",
+    "options": [
+      "Level is within the typical 0.6–1.2 mEq/L therapeutic range; fine tremor and mild thirst/polyuria can occur therapeutically, but monitor for any worsening",
+      "Severe life-threatening overdose at 0.9 mEq/L",
+      "Level is 9.0 mEq/L",
+      "Lithium has stopped working"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Level is within the typical 0.6–1.2 mEq/L therapeutic range; fine tremor and mild thirst/polyuria can occur therapeutically, but monitor for any worsening\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9611,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neurological sign is an early and classic clue of phenytoin excess?",
+    "options": [
+      "Nystagmus (involuntary rhythmic eye movement) and ataxia",
+      "Pinpoint pupils only",
+      "Loss of hearing",
+      "Skin rash alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nystagmus (involuntary rhythmic eye movement) and ataxia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9612,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking theophylline has a level of 5 mcg/mL (below 10–20 mcg/mL) and complains of wheezing and shortness of breath. What does this suggest?",
+    "options": [
+      "Subtherapeutic theophylline level, potentially contributing to inadequate bronchodilator effect",
+      "Theophylline toxicity",
+      "Hyperkalemia",
+      "Normal therapeutic level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Subtherapeutic theophylline level, potentially contributing to inadequate bronchodilator effect\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9613,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should a nurse verify whether a phenytoin level is reported as \"total\" or \"free (unbound)\"?",
+    "options": [
+      "Hypoalbuminemia or uremia alters protein binding, so free phenytoin can be elevated even when total phenytoin appears lower/normal",
+      "Free phenytoin measures blood sugar",
+      "Total phenytoin measures urine output",
+      "There is no difference in hypoalbuminemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypoalbuminemia or uremia alters protein binding, so free phenytoin can be elevated even when total phenytoin appears lower/normal\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9614,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving vancomycin develops a new rash and has a creatinine rise from 0.9 mg/dL to 1.8 mg/dL. What should the nurse do?",
+    "options": [
+      "Notify the physician promptly, review vancomycin trough levels and renal function, and assess skin/vitals",
+      "Increase the vancomycin dose without orders",
+      "Ignore the creatinine rise",
+      "Stop checking vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the physician promptly, review vancomycin trough levels and renal function, and assess skin/vitals\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9615,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is a common early warning sign of digoxin toxicity?",
+    "options": [
+      "Anorexia, nausea, or vomiting (alongside bradycardia or arrhythmias)",
+      "Sudden weight gain of 10 kg in 1 hour",
+      "Excessive hunger",
+      "High fever with chills"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anorexia, nausea, or vomiting (alongside bradycardia or arrhythmias)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9616,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking lithium is prescribed a thiazide diuretic for hypertension. Why must this combination be monitored closely?",
+    "options": [
+      "Thiazide diuretics promote sodium loss and can increase lithium retention and toxicity",
+      "Thiazides cure bipolar disorder alone",
+      "Thiazides have zero renal effect",
+      "Lithium prevents urination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thiazide diuretics promote sodium loss and can increase lithium retention and toxicity\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 9617,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which CNS sign can occur in severe theophylline toxicity?",
+    "options": [
+      "Agitation, tremors, severe restlessness, or seizures",
+      "Deep coma from low blood sugar only",
+      "Loss of smell only",
+      "Pinpoint pupils"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Agitation, tremors, severe restlessness, or seizures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9618,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking oral phenytoin is also receiving continuous enteral tube feeding. Why is coordinating tube feeding timing with phenytoin important?",
+    "options": [
+      "Enteral formulas can bind phenytoin and reduce its absorption, potentially lowering serum levels",
+      "Tube feeding turns phenytoin into insulin",
+      "Tube feeding raises platelets to 1,000,000/µL",
+      "Phenytoin cannot be given via feeding tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enteral formulas can bind phenytoin and reduce its absorption, potentially lowering serum levels\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9619,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the primary reason for drawing a drug level at the exact scheduled time?",
+    "options": [
+      "Accurate timing ensures the sample reflects the intended peak or trough point for safe dose decisions",
+      "Timing does not change drug concentration",
+      "It reduces lab costs only",
+      "It replaces physical assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Accurate timing ensures the sample reflects the intended peak or trough point for safe dose decisions\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9620,
+    "examTags": [
+      "MSN_THERAPEUTIC_DRUG_LEVELS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse reviews a patient’s medication list and therapeutic drug levels: Digoxin 1.3 ng/mL, Potassium 4.1 mEq/L, Apical HR 74/min. What is the appropriate nursing action?",
+    "options": [
+      "Administer digoxin as ordered and continue routine monitoring",
+      "Hold digoxin and call a code blue",
+      "Give protamine sulfate",
+      "Administer vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer digoxin as ordered and continue routine monitoring\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  }
+]

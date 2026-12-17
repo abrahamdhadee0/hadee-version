@@ -1,0 +1,902 @@
+[
+  {
+    "id": 11599,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under India’s National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD, formerly NPCDCS), population-based opportunistic screening at Ayushman Arogya Mandirs targets all individuals aged:",
+    "options": [
+      "18 years and above",
+      "30 years and above (for Hypertension, Diabetes, Oral, Breast, and Cervical cancers)",
+      "50 years and above",
+      "60 years and above"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"30 years and above (for Hypertension, Diabetes, Oral, Breast, and Cervical cancers)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11600,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What are the four shared modifiable behavioral risk factors responsible for the majority of global Noncommunicable Disease deaths (WHO 4×4 framework)?",
+    "options": [
+      "Tobacco use, harmful use of alcohol, unhealthy diet, and physical inactivity",
+      "Age, sex, genetics, and ethnicity",
+      "Mosquito bites, unsafe water, poor housing, and overcrowding",
+      "Vitamin A, iron, iodine, and zinc deficiencies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tobacco use, harmful use of alcohol, unhealthy diet, and physical inactivity\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11601,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which term describes the epidemiological phenomenon in Hypertension where only half of hypertensive individuals are aware of their condition, half of those aware receive treatment, and half of those treated achieve adequate BP control?",
+    "options": [
+      "Iceberg phenomenon",
+      "Rule of Halves",
+      "Tracking phenomenon",
+      "White-coat effect"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Rule of Halves\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 11602,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to WHO and Indian Hypertension Management Initiative (IHMI) guidelines, what is the maximum recommended daily dietary sodium chloride (salt) intake to prevent and control hypertension?",
+    "options": [
+      "< 5 grams of salt per day (< 2 g sodium/day)",
+      "< 10 grams of salt per day",
+      "< 15 grams of salt per day",
+      "Zero sodium completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 5 grams of salt per day (< 2 g sodium/day)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 11603,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which lifestyle intervention produces the LARGEST single reduction in systolic blood pressure among overweight hypertensive adults?",
+    "options": [
+      "Weight reduction (approx. 1 mmHg SBP reduction per 1 kg weight lost)",
+      "Vitamin E supplementation",
+      "Bed rest",
+      "Drinking herbal tea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weight reduction (approx. 1 mmHg SBP reduction per 1 kg weight lost)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11604,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to WHO / ADA diagnostic criteria, what Fasting Plasma Glucose (FPG) and HbA1c values confirm the diagnosis of Diabetes Mellitus?",
+    "options": [
+      "FPG ≥ 100 mg/dL; HbA1c ≥ 5.7%",
+      "FPG ≥ 126 mg/dL (7.0 mmol/L) or 2-hr OGTT ≥ 200 mg/dL or HbA1c ≥ 6.5%",
+      "FPG ≥ 110 mg/dL; HbA1c ≥ 6.0%",
+      "Random glucose ≥ 140 mg/dL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"FPG ≥ 126 mg/dL (7.0 mmol/L) or 2-hr OGTT ≥ 200 mg/dL or HbA1c ≥ 6.5%\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 11605,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the Body Mass Index (BMI) cutoff for defining \"Obesity\" in Asian Indian adults according to the Consensus Statement for Asian Indians (Ministry of Health & ICMR)?",
+    "options": [
+      "≥ 30.0 kg/m2",
+      "≥ 25.0 kg/m2 (Overweight: 23.0 – 24.9 kg/m2; Normal: 18.5 – 22.9 kg/m2)",
+      "≥ 28.0 kg/m2",
+      "≥ 35.0 kg/m2"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"≥ 25.0 kg/m2 (Overweight: 23.0 – 24.9 kg/m2; Normal: 18.5 – 22.9 kg/m2)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11606,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which anthropometric measurement is the best simple clinical indicator of central (visceral) obesity and cardiometabolic risk, with cutoffs of ≥90 cm in Asian men and ≥80 cm in Asian women?",
+    "options": [
+      "Mid-upper arm circumference",
+      "Waist circumference (and Waist-to-Hip Ratio >0.90 in men, >0.85 in women)",
+      "Head circumference",
+      "Chest circumference"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Waist circumference (and Waist-to-Hip Ratio >0.90 in men, >0.85 in women)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11607,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which two cancers are the MOST common malignancies among Indian men and Indian women respectively?",
+    "options": [
+      "Prostate cancer (men) and Ovarian cancer (women)",
+      "Oral/Lip cancer & Lung cancer (men); Breast cancer followed by Cervical cancer (women)",
+      "Colon cancer (men) and Gastric cancer (women)",
+      "Brain tumor (men) and Thyroid cancer (women)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Oral/Lip cancer & Lung cancer (men); Breast cancer followed by Cervical cancer (women)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11608,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under NP-NCD population screening, which simple visual test is used by nurses/CHOs at primary health centers to screen women aged 30–65 years for cervical precancerous lesions?",
+    "options": [
+      "Visual Inspection with 3–5% Acetic Acid (VIA) every 5 years",
+      "Serum CA-125",
+      "Pelvic X-ray",
+      "Urine cytology"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Visual Inspection with 3–5% Acetic Acid (VIA) every 5 years\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11609,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most common preventable cause of cancer and premature noncommunicable disease mortality worldwide?",
+    "options": [
+      "Tobacco consumption (smoking and smokeless tobacco)",
+      "Air travel",
+      "Artificial sweeteners",
+      "Mobile phone radiation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tobacco consumption (smoking and smokeless tobacco)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11610,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What does the WHO \"MPOWER\" package stand for in tobacco control?",
+    "options": [
+      "Monitor tobacco use, Protect people from smoke, Offer help to quit, Warn about dangers, Enforce bans on advertising, Raise taxes on tobacco",
+      "Manufacture, Promote, Order, Weigh, Export, Retail",
+      "Medicine, Pharmacy, Oncology, Ward, Emergency, Rehab",
+      "None of the above"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor tobacco use, Protect people from smoke, Offer help to quit, Warn about dangers, Enforce bans on advertising, Raise taxes on tobacco\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11611,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the Cigarettes and Other Tobacco Products Act (COTPA, 2003) in India, smoking is prohibited in public places (Section 4) and sale of tobacco products is banned within what radius of educational institutions?",
+    "options": [
+      "50 yards",
+      "100 yards (Section 6b; sale to minors <18 years is also banned under Section 6a)",
+      "500 meters",
+      "1 kilometer"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"100 yards (Section 6b; sale to minors <18 years is also banned under Section 6a)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11612,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most common cause of Blindness in India according to the National Blindness and Visual Impairment Survey?",
+    "options": [
+      "Glaucoma",
+      "Untreated Cataract (~66.2%)",
+      "Trachoma",
+      "Vitamin A deficiency"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Untreated Cataract (~66.2%)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11613,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to WHO and the National Programme for Control of Blindness & Visual Impairment (NPCBVI), blindness is defined as presenting visual acuity in the better eye of:",
+    "options": [
+      "Less than 6/18",
+      "Less than 3/60 (inability to count fingers at 3 meters)",
+      "Less than 6/12",
+      "Less than 6/60"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Less than 3/60 (inability to count fingers at 3 meters)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11614,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In the Community-Based Assessment Checklist (CBAC) filled by ASHA for adults ≥30 years, a total score above what threshold indicates high risk requiring referral to the CHO/Medical Officer?",
+    "options": [
+      "Score > 2",
+      "Score > 4 (out of maximum 10 points)",
+      "Score > 8",
+      "Score = 1"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Score > 4 (out of maximum 10 points)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11615,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which pre-malignant oral lesion, commonly seen in smokeless tobacco/betel quid chewers during oral cancer screening, presents as a white patch that cannot be scraped off?",
+    "options": [
+      "Oral candidiasis",
+      "Leukoplakia (and Erythroplakia, which has even higher malignant transformation potential)",
+      "Aphthous ulcer",
+      "Koplik’s spots"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Leukoplakia (and Erythroplakia, which has even higher malignant transformation potential)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11616,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which acronym is used in community public health education to recognize early warning signs of Acute Stroke and ensure rapid transfer within the 4.5-hour thrombolytic window?",
+    "options": [
+      "BE-FAST (Balance, Eyes, Face drooping, Arm weakness, Speech difficulty, Time to call emergency)",
+      "RICE",
+      "GOBI",
+      "DOTS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BE-FAST (Balance, Eyes, Face drooping, Arm weakness, Speech difficulty, Time to call emergency)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11617,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which serum lipid abnormality is the strongest independent modifiable risk factor for atherosclerosis and Coronary Heart Disease (CHD)?",
+    "options": [
+      "Elevated High-Density Lipoprotein (HDL)",
+      "Elevated Low-Density Lipoprotein (LDL-C)",
+      "Low triglycerides",
+      "Elevated albumin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Elevated Low-Density Lipoprotein (LDL-C)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11618,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In Chronic Obstructive Pulmonary Disease (COPD) in non-smoking rural Indian women, what is the single most important environmental risk factor?",
+    "options": [
+      "Indoor air pollution from burning solid biomass fuels (wood, dung, crop residue) in poorly ventilated kitchens",
+      "Drinking hard water",
+      "High salt intake",
+      "Noise pollution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Indoor air pollution from burning solid biomass fuels (wood, dung, crop residue) in poorly ventilated kitchens\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 11619,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which preventive foot-care advice is MOST critical for a community nurse to teach a patient with Type 2 Diabetes Mellitus and peripheral neuropathy?",
+    "options": [
+      "Soak feet in hot water daily and walk barefoot on grass",
+      "Inspect feet daily with a mirror, wear well-fitting closed footwear at all times, trim nails straight across, and test bathwater temperature with elbow/wrist",
+      "Apply strong corn-remover plasters",
+      "Use heating pads on cold feet"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Inspect feet daily with a mirror, wear well-fitting closed footwear at all times, trim nails straight across, and test bathwater temperature with elbow/wrist\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 11620,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which classic warning signs of cancer are summarized by the American Cancer Society’s \"CAUTION\" mnemonic?",
+    "options": [
+      "Change in bowel/bladder habits, A sore that does not heal, Unusual bleeding/discharge, Thickening/lump, Indigestion/dysphagia, Obvious change in wart/mole, Nagging cough/hoarseness",
+      "Fever, chills, rigors, rash",
+      "Polyuria, polydipsia, polyphagia",
+      "Tremor, rigidity, bradykinesia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Change in bowel/bladder habits, A sore that does not heal, Unusual bleeding/discharge, Thickening/lump, Indigestion/dysphagia, Obvious change in wart/mole, Nagging cough/hoarseness\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11621,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which type of physical activity is recommended by WHO for adults aged 18–64 years to prevent NCDs?",
+    "options": [
+      "At least 150–300 minutes of moderate-intensity aerobic physical activity (or 75–150 minutes vigorous activity) per week",
+      "10 minutes of walking once a month",
+      "Complete physical rest",
+      "Vigorous weightlifting only once a year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 150–300 minutes of moderate-intensity aerobic physical activity (or 75–150 minutes vigorous activity) per week\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11622,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most common cause of preventable morbidity and mortality among adolescents and young adults aged 15–29 years in India?",
+    "options": [
+      "Road Traffic Injuries (RTIs) and unintentional injuries",
+      "Alzheimer’s disease",
+      "Prostate cancer",
+      "Osteoporosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Road Traffic Injuries (RTIs) and unintentional injuries\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11623,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which screening tool is recommended at the primary care level for early detection of Chronic Kidney Disease (CKD) in diabetic and hypertensive patients?",
+    "options": [
+      "Annual urine albumin-to-creatinine ratio (UACR / microalbuminuria) and serum creatinine (eGFR)",
+      "Renal biopsy in all patients",
+      "Intravenous pyelogram",
+      "Cystoscopy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Annual urine albumin-to-creatinine ratio (UACR / microalbuminuria) and serum creatinine (eGFR)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 11624,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which occupational pneumoconiosis is caused by chronic inhalation of free crystalline silica dust in mining, quarrying, and stone-crushing industries, and strongly predisposes workers to Pulmonary Tuberculosis (Silicotuberculosis)?",
+    "options": [
+      "Byssinosis",
+      "Silicosis (upper-lobe nodular fibrosis with \"eggshell\" hilar lymph node calcification)",
+      "Bagassosis",
+      "Farmer’s lung"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Silicosis (upper-lobe nodular fibrosis with \"eggshell\" hilar lymph node calcification)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11625,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Inhalation of asbestos fibers in shipyards, insulation, and brake-lining factories causes diffuse lower-lobe interstitial fibrosis (Asbestosis) and which specific malignant tumor of the pleura/peritoneum?",
+    "options": [
+      "Mesothelioma (and bronchogenic carcinoma)",
+      "Hepatocellular carcinoma",
+      "Osteosarcoma",
+      "Basal cell carcinoma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mesothelioma (and bronchogenic carcinoma)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11626,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Match the occupational lung disease with its causative organic dust: Byssinosis and Bagassosis are caused respectively by:",
+    "options": [
+      "Cotton fiber dust (Monday chest tightness); Moldy sugarcane fiber (Thermoactinomyces sacchari)",
+      "Coal dust; Iron dust",
+      "Hay dust; Bird droppings",
+      "Silica; Asbestos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cotton fiber dust (Monday chest tightness); Moldy sugarcane fiber (Thermoactinomyces sacchari)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11627,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which clinical sign in chronic inorganic Lead poisoning (Plumbism) appears as a bluish-black stippled line along the gingival margin, accompanied by wrist drop and basophilic stippling of RBCs?",
+    "options": [
+      "Burtonian line (Burton’s blue line)",
+      "Koplik’s spots",
+      "Kayser-Fleischer ring",
+      "Bitot’s spots"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Burtonian line (Burton’s blue line)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11628,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which chemical used in battery manufacturing, electroplating, and pigment industries caused \"Itai-Itai\" disease (painful osteomalacia and renal tubular damage) in Japan?",
+    "options": [
+      "Mercury (causes Minamata disease)",
+      "Cadmium",
+      "Arsenic",
+      "Chromium"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Cadmium\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 11629,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to the Factories Act, 1948 in India, what is the maximum permissible working hours per week for an adult factory worker, and below what age is employment of children in factories prohibited?",
+    "options": [
+      "48 hours/week; prohibited below 14 years of age",
+      "60 hours/week; prohibited below 10 years",
+      "36 hours/week; prohibited below 21 years",
+      "72 hours/week; prohibited below 12 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"48 hours/week; prohibited below 14 years of age\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11630,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Rheumatic Heart Disease (RHD) is a preventable noncommunicable cardiac sequel following untreated pharyngitis caused by which organism?",
+    "options": [
+      "Group A Beta-Hemolytic Streptococcus pyogenes",
+      "Staphylococcus epidermidis",
+      "Pseudomonas aeruginosa",
+      "Mycobacterium leprae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Group A Beta-Hemolytic Streptococcus pyogenes\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11631,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which valve is MOST commonly damaged in chronic Rheumatic Heart Disease?",
+    "options": [
+      "Pulmonary valve",
+      "Mitral valve (followed by Aortic valve)",
+      "Tricuspid valve",
+      "Eustachian valve"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Mitral valve (followed by Aortic valve)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11632,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In the WHO STEPwise approach to NCD surveillance (STEPS), what are the three sequential steps of data collection?",
+    "options": [
+      "Step 1: Questionnaire (behavioral risk factors); Step 2: Physical measurements (BP, height, weight, waist); Step 3: Biochemical measurements (blood glucose, lipids)",
+      "X-ray, CT scan, MRI",
+      "Surgery, Chemotherapy, Radiotherapy",
+      "Birth, Marriage, Death"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Step 1: Questionnaire (behavioral risk factors); Step 2: Physical measurements (BP, height, weight, waist); Step 3: Biochemical measurements (blood glucose, lipids)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11633,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which dietary fat type (formed during industrial partial hydrogenation of vegetable oils in vanaspati/bakery items) raises LDL and lowers HDL, and is targeted by WHO’s \"REPLACE\" action package for global elimination?",
+    "options": [
+      "Omega-3 polyunsaturated fatty acids",
+      "Industrially produced Trans-Fatty Acids (iTFA)",
+      "Monounsaturated oleic acid",
+      "Short-chain fatty acids"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Industrially produced Trans-Fatty Acids (iTFA)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11634,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most common modifiable risk factor for Stroke (both ischemic and hemorrhagic)?",
+    "options": [
+      "Hypertension",
+      "Hypothyroidism",
+      "Vitamin C deficiency",
+      "Hypotension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertension\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11635,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which community-level mental health program in India integrates mental health care into general primary healthcare services at the district and PHC levels?",
+    "options": [
+      "National Mental Health Programme (NMHP, 1982) and District Mental Health Programme (DMHP)",
+      "National Leprosy Eradication Programme",
+      "Pulse Polio Programme",
+      "National Iodine Deficiency Programme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"National Mental Health Programme (NMHP, 1982) and District Mental Health Programme (DMHP)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 11636,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the Mental Healthcare Act, 2017 in India, which major legal reform was enacted regarding suicide attempts?",
+    "options": [
+      "Attempt to commit suicide was decriminalized (presumed to be under severe stress, entitled to care/rehabilitation rather than punishment under IPC 309)",
+      "Mandatory imprisonment for 5 years",
+      "Denial of hospital admission",
+      "Fine of ₹1 lakh"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Attempt to commit suicide was decriminalized (presumed to be under severe stress, entitled to care/rehabilitation rather than punishment under IPC 309)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 11637,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which screening instrument is recommended for Breast Cancer early detection among asymptomatic women aged 30–65 years at primary care facilities in India?",
+    "options": [
+      "Clinical Breast Examination (CBE) by a trained healthcare provider every 5 years (and mammography in higher centers for ≥40–50 yrs)",
+      "Chest X-ray",
+      "Serum AFP",
+      "Breast biopsy in all women"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clinical Breast Examination (CBE) by a trained healthcare provider every 5 years (and mammography in higher centers for ≥40–50 yrs)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11638,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the correct timing for a premenopausal woman to perform Breast Self-Examination (BSE)?",
+    "options": [
+      "1 day before menstruation",
+      "5 to 7 days after the onset of menstruation (when breasts are least tender and nodular)",
+      "During mid-cycle ovulation",
+      "Only once every 5 years"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"5 to 7 days after the onset of menstruation (when breasts are least tender and nodular)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11639,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which metabolic syndrome diagnostic criteria (IDF / NCEP ATP III) require at least 3 of 5 abnormalities?",
+    "options": [
+      "Central obesity (↑ waist), ↑ Triglycerides (≥150 mg/dL), ↓ HDL (<40 men / <50 women), ↑ BP (≥130/85 mmHg), ↑ Fasting glucose (≥100 mg/dL)",
+      "Anemia, leukopenia, thrombocytopenia",
+      "Hypothyroidism, hypocalcemia, hyponatremia",
+      "Fever, rash, arthralgia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central obesity (↑ waist), ↑ Triglycerides (≥150 mg/dL), ↓ HDL (<40 men / <50 women), ↑ BP (≥130/85 mmHg), ↑ Fasting glucose (≥100 mg/dL)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11640,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which anti-diabetic drug is the universal first-line oral pharmacotherapy for Type 2 Diabetes Mellitus (unless eGFR <30 mL/min)?",
+    "options": [
+      "Metformin (biguanide — reduces hepatic gluconeogenesis, weight-neutral, does not cause hypoglycemia alone)",
+      "Glibenclamide",
+      "Regular insulin IV",
+      "Pioglitazone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Metformin (biguanide — reduces hepatic gluconeogenesis, weight-neutral, does not cause hypoglycemia alone)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 11641,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which palliative care initiative is integrated into NP-NCD and Ayushman Arogya Mandirs to relieve pain and suffering in terminal cancer and chronic organ failure patients at home?",
+    "options": [
+      "National Programme for Palliative Care (NPPC)",
+      "Pulse Polio Programme",
+      "Vande Mataram Scheme",
+      "Mid-Day Meal Scheme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"National Programme for Palliative Care (NPPC)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11642,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to the WHO Global NCD Action Plan, what is the target relative reduction in premature mortality from the four major NCDs (between ages 30 and 70)?",
+    "options": [
+      "25% by 2025 (\"25 by 25\" target) and one-third (33%) by 2030 under SDG 3.4",
+      "5% by 2050",
+      "100% by 2025",
+      "10% by 2040"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"25% by 2025 (\"25 by 25\" target) and one-third (33%) by 2030 under SDG 3.4\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11643,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which condition is the leading cause of preventable intellectual disability and hearing impairment globally, controlled by Universal Salt Iodization?",
+    "options": [
+      "Iodine Deficiency Disorders (IDD)",
+      "Fluorosis",
+      "Lathyrism",
+      "Scurvy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Iodine Deficiency Disorders (IDD)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11644,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which ocular complication of diabetes mellitus is the leading cause of new-onset blindness among working-age adults and requires annual dilated fundoscopy?",
+    "options": [
+      "Diabetic retinopathy",
+      "Pterygium",
+      "Trachoma",
+      "Xerophthalmia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetic retinopathy\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 11645,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which dietary pattern is specifically clinically proven to lower blood pressure in hypertensive patients?",
+    "options": [
+      "DASH diet (Dietary Approaches to Stop Hypertension)",
+      "Ketogenic high-saturated-fat diet",
+      "High-sodium pickled diet",
+      "Refined sugar diet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DASH diet (Dietary Approaches to Stop Hypertension)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11646,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In primary care blood pressure measurement, what error occurs if the sphygmomanometer cuff bladder is TOO SMALL (narrow) for a patient’s obese upper arm?",
+    "options": [
+      "Falsely low BP reading",
+      "Falsely HIGH BP reading (overestimation by 10–30 mmHg)",
+      "No effect on reading",
+      "Absent Korotkoff sounds"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Falsely HIGH BP reading (overestimation by 10–30 mmHg)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11647,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which geriatric health program launched by the Ministry of Health & Family Welfare provides dedicated OPD clinics, 10-bedded geriatric wards at district hospitals, and rehabilitative services for the elderly (≥60 years)?",
+    "options": [
+      "National Programme for Health Care of the Elderly (NPHCE)",
+      "RBSK",
+      "RKSK",
+      "JSSK"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"National Programme for Health Care of the Elderly (NPHCE)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11648,
+    "examTags": [
+      "CHN_NCDS_SCREENING_CONTROL_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which type of diabetes screening is recommended for all pregnant women in India at their first antenatal visit and repeated at 24–28 weeks using a 75 g oral glucose load irrespective of fasting status?",
+    "options": [
+      "DIPSI (Diabetes in Pregnancy Study Group India) single-step test (2-hr plasma glucose ≥ 140 mg/dL diagnoses GDM)",
+      "Fasting urine ketone test",
+      "Random capillary glucose <100 mg/dL",
+      "Serum insulin level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DIPSI (Diabetes in Pregnancy Study Group India) single-step test (2-hr plasma glucose ≥ 140 mg/dL diagnoses GDM)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  }
+]

@@ -1,0 +1,752 @@
+[
+  {
+    "id": 29682,
+    "question": "After completing a nursing study on fall prevention, a nurse shares findings through a peer-reviewed journal article, a hospital clinical-practice briefing, and a nursing conference poster. Why is communicating findings essential?",
+    "options": [
+      "Research only improves patient care, nursing practice, education, or future inquiry when findings are shared clearly and accurately with relevant audiences",
+      "Research is complete the moment data collection ends",
+      "Findings should be kept secret from clinicians",
+      "Sharing replaces ethics approval"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dissemination bridges generated evidence and real-world clinical/educational action.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29683,
+    "question": "One-liner: In standard scientific journal articles (IMRaD structure), what do the letters IMRaD stand for?",
+    "options": [
+      "Introduction, Methods, Results, and Discussion",
+      "Intervention, Measurement, Randomization, and Diagnosis",
+      "Index, Manual, Review, and Data",
+      "Inclusion, Matching, Analysis, and Discharge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IMRaD organizes primary empirical articles logically from background/problem and methods to findings and interpretation/implications.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29684,
+    "question": "What is the primary purpose of a “Structured Abstract” at the beginning of a research paper or conference submission?",
+    "options": [
+      "To provide a concise, accurate summary of Background/Objective, Methods, Results (with key numbers), and Conclusions so readers can quickly judge relevance and core findings",
+      "To include 20 pages of raw tables",
+      "To introduce brand-new statistics not found in the paper",
+      "To list every reference ever written"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An abstract should faithfully reflect the actual study methods and results without exaggeration.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29685,
+    "question": "One-liner: Who qualifies for “Authorship” on a scholarly research paper according to standard academic integrity guidelines (such as ICMJE criteria)? NORCET & PGI Topic Bank — Communication of Research Findings Page 1 of 11",
+    "options": [
+      "Individuals who made substantial contributions to conception/design or acquisition/analysis/interpretation of data, drafted or critically revised the manuscript, approved the final version, and agree to be accountable for accuracy/integrity",
+      "Anyone whose name is requested as a favor or who merely holds a senior title without scholarly contribution",
+      "Anyone who paid a fee",
+      "Everyone working in the hospital"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Honorary/gift authorship and ghost authorship violate publication ethics; technical/administrative helpers who do not meet authorship criteria belong in Acknowledgments.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29686,
+    "question": "A nurse presents a “Research Poster” at a national nursing conference. Which design practice makes a scientific poster effective?",
+    "options": [
+      "Clear visual hierarchy, concise scannable text/bullet points, readable font sizes from a few feet away, clean tables/figures, and a clear take-home message—avoiding dense walls of tiny text",
+      "Pasting an entire 80-page thesis in 6-point font with zero spacing",
+      "Using clashing unreadable colors and crowded boxes",
+      "Omitting the title and authors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Posters are visual communication tools designed for quick scanning and concise scientific conversation.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29687,
+    "question": "One-liner: What is “Guest / Honorary Authorship”?",
+    "options": [
+      "Listing someone as an author who did not make substantial scholarly/intellectual contributions meeting authorship criteria",
+      "Listing the lead researcher who wrote the study",
+      "Listing co-investigators who analyzed data",
+      "A proper citation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Authorship reflects genuine intellectual contribution and accountability.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29688,
+    "question": "One-liner: What is “Ghost Authorship”?",
+    "options": [
+      "Omitting an individual who made substantial contributions to writing/research from the author list (or concealing paid/undisclosed writers)",
+      "Using a haunted house as a setting",
+      "Anonymous peer review",
+      "A blank page"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent authorship and disclosure of funding/conflicts protect publication integrity.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29689,
+    "question": "When giving a timed “Oral Research Presentation” (e.g., 10 minutes), what is a sound pacing rule?",
+    "options": [
+      "Keep slides uncluttered with key points/visuals rather than reading paragraphs word-for-word, highlight the research question, key methods, main results, and clinical takeaway, and leave time for questions",
+      "Speak at 300 words per minute while reading every slide verbatim",
+      "Spend 9 minutes on the title slide",
+      "Skip the main findings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear structure, concise slides, and respectful timing make oral presentations engaging and informative. NORCET & PGI Topic Bank — Communication of Research Findings Page 2 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29690,
+    "question": "One-liner: What is “Duplicate / Redundant Publication”?",
+    "options": [
+      "Publishing substantially the same study/dataset in more than one journal without transparent cross-referencing, justification, and editorial disclosure",
+      "Citing two different studies",
+      "Updating a citation style",
+      "Translating a word"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Redundant publication can distort systematic reviews by making the same data look like separate independent studies.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29691,
+    "question": "Why should clinical recommendations in a research report tailor language to the intended audience (such as ward nurses vs. hospital administrators vs. policy makers)?",
+    "options": [
+      "Different stakeholders need clear, actionable, realistic implications aligned with their scope—such as bedside protocols, staff training, resource/workflow support, or guidelines",
+      "Every audience wants identical jargon",
+      "Recommendations should ignore feasibility",
+      "Audiences never read reports"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tailoring communication increases real-world uptake of evidence into nursing practice.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29692,
+    "question": "One-liner: Where are methodological details (sample, setting, design, tool reliability/validity, ethics approval, analysis plan) typically reported in a research paper?",
+    "options": [
+      "In the “Methods (Methodology)” section",
+      "In the “References” list only",
+      "In the “Acknowledgments” only",
+      "In the “Title” only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear Methods reporting allows readers to judge rigor and replicate or evaluate the study.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29693,
+    "question": "Which statement is true about “Acknowledgments” in a research report or article?",
+    "options": [
+      "Used to thank individuals/institutions providing non-authorship support (such as technical assistance, data collection help, ward access, or funding/grants) with permission",
+      "Used to fabricate results",
+      "Used to hide conflicts of interest",
+      "Used to copy another paper"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acknowledgments recognize helpful support without conferring undeserved authorship.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29694,
+    "question": "One-liner: Why is “Consistent Citation & Referencing Style” (such as APA or Vancouver) important when communicating research?",
+    "options": [
+      "It provides standardized, accurate bibliographic information so readers can locate sources easily and credit prior work properly",
+      "It replaces reading articles",
+      "It changes statistical p-values",
+      "It eliminates ethics review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Following one required citation style throughout a manuscript ensures scholarly precision. NORCET & PGI Topic Bank — Communication of Research Findings Page 3 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29695,
+    "question": "What should a researcher do if a journal or conference requests revisions or raises methodological questions during peer review?",
+    "options": [
+      "Respond politely, objectively, and point-by-point to each reviewer/editor comment, making warranted revisions and explaining any disagreements with evidence",
+      "Ignore reviewer comments completely",
+      "Insult the reviewers",
+      "Fabricate new data to match wishes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Constructive, transparent responses to peer review improve manuscript clarity and rigor.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29696,
+    "question": "One-liner: What is “Knowledge Translation (Implementation)” in nursing research?",
+    "options": [
+      "The dynamic process of synthesizing, adapting, communicating, and applying research evidence into routine clinical practice, education, and health systems",
+      "Translating English into Spanish dictionary words",
+      "Printing a PDF",
+      "Deleting old charts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Knowledge translation helps close the gap between published research and everyday bedside nursing.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29697,
+    "question": "Why should figures and tables in a research report or presentation NOT simply repeat every single number already written in prose?",
+    "options": [
+      "Tables and figures work best as complementary summaries highlighting key patterns/comparisons, while prose highlights notable findings without tedious duplication",
+      "Tables should contain zero numbers",
+      "Prose should never mention any finding",
+      "Redundancy improves clarity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Complementary text, tables, and figures keep reports concise and readable.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29698,
+    "question": "One-liner: What does a “Thesis / Dissertation” typically provide compared with a concise journal article?",
+    "options": [
+      "More comprehensive, detailed chapters (such as full literature review, conceptual framework, tools/appendices, full tables, and detailed discussion) following institutional academic guidelines",
+      "Zero references",
+      "Only one sentence",
+      "No methods chapter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Academic theses/dissertations document complete graduate research work in detail, whereas journal articles are concise focused reports.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29699,
+    "question": "Why must patient identifiers (names, hospital IDs, faces, room numbers, exact rare case details) be carefully protected when communicating findings in papers, posters, or talks?",
+    "options": [
+      "To uphold confidentiality and privacy even after data collection is finished",
+      "Identifiers are not part of privacy",
+      "Showing faces on slides is always required",
+      "Privacy ends when a study finishes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protecting identity during dissemination is a core ethical obligation. NORCET & PGI Topic Bank — Communication of Research Findings Page 4 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29700,
+    "question": "One-liner: What is a “Cover Letter” submitted with a journal manuscript?",
+    "options": [
+      "A brief formal letter to the editor introducing the manuscript, its relevance/novelty, confirmation of originality/non-duplication, ethics/consent status, and conflicts/authorship disclosures",
+      "A patient consent form",
+      "A laboratory blood report",
+      "A nursing duty roster"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cover letters orient editors clearly to the submission and ethical/originality declarations.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29701,
+    "question": "When presenting study results to bedside nurses for practice adoption, which information is especially practical?",
+    "options": [
+      "What the intervention involved, who it helped, how big the clinical benefit was, potential risks/barriers, and how it fits into ward workflow",
+      "Only Greek statistical symbols with no clinical context",
+      "Unrelated trivia",
+      "Unverified rumors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Practical clinical details help nurses evaluate safe, feasible application at the bedside.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29702,
+    "question": "One-liner: What is a “Salami Slicing” publication practice?",
+    "options": [
+      "Fragmenting a single coherent study/dataset artificially into multiple minimal (“least publishable unit”) papers without scientific justification",
+      "Cutting meat in the cafeteria",
+      "Using a bar chart",
+      "Editing grammar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fragmenting one study unnecessarily can inflate publication counts while obscuring the unified picture.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29703,
+    "question": "Why should a presenter or author avoid exaggerating study findings (such as claiming “100% effective” or “proves causation” from a small cross-sectional survey)?",
+    "options": [
+      "Overstating findings misleads clinicians, patients, and policymakers and undermines scientific credibility",
+      "Exaggeration makes weak designs stronger",
+      "Accuracy does not matter in nursing",
+      "Overclaims never cause harm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate, proportionate claims build trust in nursing research.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29704,
+    "question": "One-liner: Which section of a research report states the study's core take-home answers/conclusions and practical recommendations?",
+    "options": [
+      "Discussion / Conclusion & Implications/Recommendations",
+      "Title page alone",
+      "Table of contents alone",
+      "Bibliography alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conclusions and recommendations synthesize what the study established and suggest actionable next steps. NORCET & PGI Topic Bank — Communication of Research Findings Page 5 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29705,
+    "question": "Why is proofreading and checking formatting, numbers, and citations before submission or presentation important?",
+    "options": [
+      "Typographical errors, mismatched numbers between text and tables, or broken citations distract readers and can introduce factual errors",
+      "Proofreading wastes time",
+      "Errors never distract readers",
+      "Formatting is irrelevant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Careful final review ensures polish, accuracy, and credibility.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29706,
+    "question": "One-liner: What is “Peer-Reviewed Journal Publication”?",
+    "options": [
+      "Publishing a manuscript after independent expert peer review and editorial approval in a scholarly journal",
+      "Posting an unedited diary entry",
+      "Printing a flyer at home",
+      "Whispering in a corridor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peer-reviewed journals are a primary channel for formal scholarly dissemination.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29707,
+    "question": "When preparing slides for a nursing seminar, which slide layout rule improves readability?",
+    "options": [
+      "Use short phrases, clean spacing, adequate font size, high-contrast text, and clear visuals rather than cramming tiny paragraphs onto every slide",
+      "Put 300 words of tiny text on each slide",
+      "Use faint yellow text on white background",
+      "Animate every single word slowly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clean, legible slides support audience attention and comprehension.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29708,
+    "question": "One-liner: What does “Reporting Guideline Adherence” (such as CONSORT for RCTs, STROBE for observational studies, PRISMA for systematic reviews) promote?",
+    "options": [
+      "Complete, transparent, standardized reporting of essential study methods and results so readers can appraise quality accurately",
+      "Fabricating data",
+      "Hiding study limitations",
+      "Skipping ethics review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reporting checklists help authors include key methodological details consistently.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29709,
+    "question": "Why should funding sources and potential conflicts of interest be declared when communicating research findings?",
+    "options": [
+      "So readers and editors can transparently evaluate whether financial or other interests could influence study design, interpretation, or recommendations",
+      "Funding never exists",
+      "Conflicts should be hidden",
+      "Disclosure only applies to books"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparency around sponsorship and competing interests supports objective appraisal. NORCET & PGI Topic Bank — Communication of Research Findings Page 6 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29710,
+    "question": "One-liner: What is the primary goal of “Clinical / Practice Dissemination” within a hospital or health system?",
+    "options": [
+      "Sharing relevant findings with frontline nurses, educators, and leaders to improve care protocols, patient safety, and clinical outcomes",
+      "Filing papers away unread",
+      "Increasing bureaucracy only",
+      "Replacing clinical skills"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Internal clinical sharing helps translate local or broader evidence into safer care.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29711,
+    "question": "Why should an abstract NOT contain abbreviations that are never defined or results that contradict the body of the paper?",
+    "options": [
+      "The abstract must be clear, self-contained, and 100% consistent with the full report",
+      "Abstracts should contradict the paper",
+      "Clarity is optional in abstracts",
+      "Numbers do not matter in abstracts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Consistency between abstract, text, tables, and conclusions is essential.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29712,
+    "question": "One-liner: What is an “Oral Presentation” at a scientific conference?",
+    "options": [
+      "A live spoken summary of a study supported by clear visual slides and followed by audience questions/discussion",
+      "A written blood test",
+      "A surgical procedure",
+      "A reference list"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oral presentations communicate key ideas concisely and invite scholarly dialogue.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29713,
+    "question": "Why should a researcher state study limitations openly when communicating findings?",
+    "options": [
+      "Candidly noting limitations demonstrates scientific maturity, helps readers interpret generalizability and validity accurately, and guides future research",
+      "Limitations destroy the entire study",
+      "Honesty about limits is discouraged",
+      "Limitations are statistical p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acknowledging boundaries strengthens credibility and responsible application.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29714,
+    "question": "One-liner: What does “Plagiarism Check / Originality Verification” before submission help prevent?",
+    "options": [
+      "Unintentional or intentional unattributed copying or close text overlap with existing sources",
+      "Citing primary sources accurately",
+      "Calculating sample size",
+      "Obtaining consent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proper paraphrasing and accurate citations uphold academic originality. NORCET & PGI Topic Bank — Communication of Research Findings Page 7 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29715,
+    "question": "When communicating findings to non-specialist patients or community members, what communication approach is most helpful?",
+    "options": [
+      "Use plain, respectful, jargon-free language focusing on practical meaning, clarity, and accuracy without distorting the evidence",
+      "Use dense statistical jargon without explanation",
+      "Invent false promises",
+      "Ignore comprehension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear, accessible language supports health literacy and informed community engagement.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29716,
+    "question": "One-liner: What does “IMRaD” stand for in scientific writing?",
+    "options": [
+      "Introduction, Methods, Results, and Discussion",
+      "Initial, Middle, Random, and Data",
+      "Internal, Medical, Research, and Data",
+      "Index, Methods, Review, and Design"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IMRaD is the standard structure for empirical research articles.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29717,
+    "question": "Why is keeping within word limits and formatting rules of a target journal or conference important?",
+    "options": [
+      "Following submission guidelines prevents desk rejection/disqualification and ensures clear, concise communication",
+      "Ignoring rules impresses editors",
+      "Word limits are optional",
+      "Formatting never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adhering to author/presenter guidelines is a basic mark of scholarly professionalism.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29718,
+    "question": "One-liner: What is a “Poster Presentation” best suited for at a conference?",
+    "options": [
+      "Visual display of study overview, methods, key results, and implications allowing one-on- one/small-group discussion with interested attendees",
+      "A 3-hour lecture with zero visuals",
+      "A blood draw",
+      "A prescription pad"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Posters combine visual clarity with interactive discussion.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29719,
+    "question": "Why is sharing findings with the institution or clinical unit where the study was conducted good ethical and professional practice?",
+    "options": [
+      "It closes the loop with host stakeholders/clinicians and supports practical improvements while maintaining participant confidentiality",
+      "Host units never benefit from findings",
+      "Sharing violates ethics",
+      "Results belong only in a drawer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thoughtful feedback to clinical stakeholders fosters collaborative improvement. NORCET & PGI Topic Bank — Communication of Research Findings Page 8 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29720,
+    "question": "One-liner: Which ethical breach involves putting someone's name as an author without substantial scholarly contribution?",
+    "options": [
+      "Honorary / guest authorship",
+      "Proper peer review",
+      "Accurate citation",
+      "Data cleaning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Authorship requires substantive scholarly contribution and accountability.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29721,
+    "question": "When citing a study in text, why must author names, years, and reference details match the reference list accurately?",
+    "options": [
+      "So readers can trace every cited claim directly to its exact source without confusion or misattribution",
+      "Mismatched citations look creative",
+      "Accuracy is optional",
+      "Readers never check references"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Exact alignment between in-text citations and reference entries is essential.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29722,
+    "question": "One-liner: What is the primary role of “Discussion” in a research paper?",
+    "options": [
+      "Interpret main findings, relate them to existing literature and theory, discuss strengths/limitations and confounding, and state clinical/research implications",
+      "List raw questionnaires",
+      "Count words",
+      "Print invoices"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Discussion places results into broader scientific and clinical context.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29723,
+    "question": "Why is avoiding jargon or overly dense sentences helpful even in academic nursing writing?",
+    "options": [
+      "Clear, direct prose makes complex research easier to read, appraise, and apply accurately",
+      "Confusing sentences sound smarter",
+      "Clarity reduces understanding",
+      "Academic writing should be obscure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clarity is a hallmark of effective scientific communication.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29724,
+    "question": "One-liner: Which section presents the actual numerical/statistical or thematic findings discovered in the study?",
+    "options": [
+      "Results",
+      "Introduction",
+      "References",
+      "Title"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Results report what was found objectively before Discussion interprets broader meaning. NORCET & PGI Topic Bank — Communication of Research Findings Page 9 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29725,
+    "question": "Why is preparing and practicing ahead of an oral presentation or poster defense important?",
+    "options": [
+      "Practice helps keep delivery within time limits, ensures smooth transitions, and prepares clear responses to questions",
+      "Practice causes confusion",
+      "Time limits do not exist",
+      "Questions never happen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rehearsal builds poise, clarity, and adherence to time constraints.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29726,
+    "question": "One-liner: What is “Research Utilization / Evidence Translation”?",
+    "options": [
+      "Applying valid research findings to improve nursing practice, patient care quality, teaching, or health policy",
+      "Ignoring published studies",
+      "Copying papers without credit",
+      "Counting hospital beds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Communicating and translating findings completes the practical value chain of nursing research.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29727,
+    "question": "When writing a conclusion at the end of a research report, what should it summarize?",
+    "options": [
+      "The main evidence-supported conclusions directly answering the study objectives/hypotheses, alongside grounded implications/recommendations",
+      "Brand-new unrelated claims not supported by the study",
+      "Raw data entry instructions",
+      "Only the title"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conclusions should follow logically and honestly from the study's actual findings.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29728,
+    "question": "One-liner: Why should visual charts on slides and posters have clear titles, units, and legends?",
+    "options": [
+      "So viewers can understand what is being compared and in what units immediately without guessing",
+      "Units confuse viewers",
+      "Labels are optional",
+      "Charts do not need titles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Self-explanatory labels and units prevent visual misreading.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29729,
+    "question": "Which ethical standard governs all forms of communicating research findings?",
+    "options": [
+      "Honesty, accuracy, proper attribution/citation, fair authorship, conflict/funding disclosure, and protection of participant confidentiality",
+      "Exaggerating results for attention",
+      "Omitting co-authors' contributions",
+      "Revealing patient identities"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Integrity in communication protects public trust and scientific truth. NORCET & PGI Topic Bank — Communication of Research Findings Page 10 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29730,
+    "question": "One-liner: What are the four core elements of IMRaD?",
+    "options": [
+      "Introduction, Methods, Results, and Discussion",
+      "Ideas, Models, Ratios, and Data",
+      "Index, Margins, Reviews, and Dates",
+      "Inputs, Measures, Risks, and Decisions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IMRaD provides the standard backbone of empirical research articles.",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29731,
+    "question": "Which summary rule best guides NORCET/PGI questions on Communication of Research Findings?",
+    "options": [
+      "Know IMRaD structure and structured abstracts; uphold fair authorship (ICMJE), accurate citations, and conflict/funding disclosure; design clear posters/oral talks; and translate findings accurately without overclaiming",
+      "Treat honorary authorship as acceptable",
+      "Exaggerate findings beyond study evidence",
+      "Expose patient identifiers in presentations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mastering dissemination formats, authorship ethics, and accurate reporting covers core exam questions directly. NORCET & PGI Topic Bank — Communication of Research Findings Page 11 of 11",
+    "subject": "Communication of Research Findings",
+    "examTag": "Subject-NR-Communication",
+    "difficulty": "MODERATE"
+  }
+]

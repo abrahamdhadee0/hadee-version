@@ -1,0 +1,902 @@
+[
+  {
+    "id": 7547,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "According to KDIGO criteria, which finding diagnoses Acute Kidney Injury (AKI)?",
+    "options": [
+      "An increase in serum creatinine by ≥ 0.3 mg/dL within 48 hours, OR an increase in serum creatinine to ≥ 1.5 times baseline within the prior 7 days, OR urine volume < 0.5 mL/kg/hr for 6 hours",
+      "A stable eGFR of 48 mL/min/1.73 m2 unchanged for 4 years",
+      "Urine output of 1.5 mL/kg/hr with normal creatinine",
+      "Isolated mild proteinuria without change in creatinine or urine volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An increase in serum creatinine by ≥ 0.3 mg/dL within 48 hours, OR an increase in serum creatinine to ≥ 1.5 times baseline within the prior 7 days, OR urine volume < 0.5 mL/kg/hr for 6 hours\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7548,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the THREE major anatomical/pathophysiological categories of Acute Kidney Injury?",
+    "options": [
+      "Prerenal (renal hypoperfusion without initial parenchymal necrosis), Intrinsic/Intrarenal (direct structural injury to tubules, glomeruli, interstitium, or intrarenal vessels), and Postrenal (mechanical obstruction to urinary outflow distal to the kidneys)",
+      "Hepatic, splenic, and pancreatic AKI",
+      "Respiratory, dermatologic, and ocular AKI",
+      "Primary, secondary, and tertiary hyperparathyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prerenal (renal hypoperfusion without initial parenchymal necrosis), Intrinsic/Intrarenal (direct structural injury to tubules, glomeruli, interstitium, or intrarenal vessels), and Postrenal (mechanical obstruction to urinary outflow distal to the kidneys)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7549,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 68-year-old male admitted with 3 days of severe gastroenteritis, vomiting, and poor oral intake has BP 88/54 mmHg, HR 118 bpm, dry mucous membranes, urine output 15 mL/hr, BUN 56 mg/dL, and Serum Creatinine 2.1 mg/dL (BUN:Creatinine ratio > 20:1). Urine sodium is < 20 mEq/L, FENa is < 1%, and urine osmolality is > 500 mOsm/kg. Which type of AKI is present, and what is the priority intervention?",
+    "options": [
+      "Prerenal AKI secondary to hypovolemia—administer isotonic IV crystalloid fluid resuscitation (such as 0.9% Normal Saline or balanced crystalloid per order) while closely monitoring hemodynamic response and urine output",
+      "Postrenal AKI requiring immediate nephrostomy tube",
+      "Intrinsic chronic glomerulonephritis requiring high-dose IV furosemide bolus immediately",
+      "Normal hydration status requiring strict fluid restriction to 400 mL/day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prerenal AKI secondary to hypovolemia—administer isotonic IV crystalloid fluid resuscitation (such as 0.9% Normal Saline or balanced crystalloid per order) while closely monitoring hemodynamic response and urine output\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7550,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does \"Fractional Excretion of Sodium (FENa)\" typically differentiate Prerenal AKI from Intrinsic Acute Tubular Necrosis (ATN) (in patients not taking diuretics)?",
+    "options": [
+      "Prerenal AKI typically shows FENa < 1% (intact tubules conserve sodium), whereas established Intrinsic ATN typically shows FENa > 2% (damaged tubular epithelium cannot reabsorb sodium effectively)",
+      "Prerenal AKI shows FENa > 10% and ATN shows FENa 0%",
+      "FENa measures serum potassium concentration",
+      "Diuretics have no effect on urinary sodium excretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prerenal AKI typically shows FENa < 1% (intact tubules conserve sodium), whereas established Intrinsic ATN typically shows FENa > 2% (damaged tubular epithelium cannot reabsorb sodium effectively)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7551,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which urinary sediment finding on microscopy is pathognomonic of \"Intrinsic Acute Tubular Necrosis (ATN)\"?",
+    "options": [
+      "Pigmented \"muddy brown\" granular casts and renal tubular epithelial (RTE) cells/casts",
+      "Clean hyaline casts alone (typical of prerenal state or normal exercise)",
+      "Dysmorphic RBCs and RBC casts (characteristic of acute glomerulonephritis)",
+      "White blood cell casts and eosinophiluria (characteristic of acute interstitial nephritis or pyelonephritis)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pigmented \"muddy brown\" granular casts and renal tubular epithelial (RTE) cells/casts\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7552,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the MOST COMMON cause of Intrinsic Acute Kidney Injury in hospitalized and critically ill patients?",
+    "options": [
+      "Acute Tubular Necrosis (ATN)—caused primarily by prolonged renal ischemia/sepsis/shock or nephrotoxic drugs/endogenous pigments",
+      "Primary renal cell carcinoma",
+      "Congenital horseshoe kidney",
+      "Simple kidney cyst"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute Tubular Necrosis (ATN)—caused primarily by prolonged renal ischemia/sepsis/shock or nephrotoxic drugs/endogenous pigments\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7553,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must urinary outflow obstruction affect BOTH kidneys (or a solitary functioning kidney, or the bladder outlet/urethra) to cause a significant rise in serum creatinine in Postrenal AKI?",
+    "options": [
+      "A single unobstructed healthy contralateral kidney can compensate and maintain near-normal overall GFR, so unilateral ureteral obstruction alone rarely causes severe azotemia unless the other kidney is absent or diseased",
+      "The left kidney never filters blood",
+      "Creatinine is excreted exclusively through the gallbladder",
+      "Unilateral stones always cause immediate anuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A single unobstructed healthy contralateral kidney can compensate and maintain near-normal overall GFR, so unilateral ureteral obstruction alone rarely causes severe azotemia unless the other kidney is absent or diseased\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7554,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the minimum acceptable adult hourly urine output threshold below which a nurse should promptly evaluate for oliguria/hypoperfusion?",
+    "options": [
+      "< 30 mL/hr (or < 0.5 mL/kg/hr)",
+      "< 250 mL/hr",
+      "< 5 mL/day",
+      "< 100 mL every 10 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 30 mL/hr (or < 0.5 mL/kg/hr)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7555,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"sepsis\" a leading trigger of AKI in ICU patients even without profound systemic hypotension?",
+    "options": [
+      "Sepsis causes renal microcirculatory dysfunction, endothelial inflammation, efferent arteriolar dilation lowering glomerular filtration pressure, and direct cytokine/oxidative tubular injury",
+      "Sepsis increases glomerular filtration to 300 mL/min",
+      "Bacteria convert creatinine into glucose",
+      "Sepsis only affects the skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sepsis causes renal microcirculatory dysfunction, endothelial inflammation, efferent arteriolar dilation lowering glomerular filtration pressure, and direct cytokine/oxidative tubular injury\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7556,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Cardiorenal Syndrome Type 1\"?",
+    "options": [
+      "Acute worsening of heart function (such as acute decompensated heart failure or cardiogenic shock) leading to Acute Kidney Injury via reduced renal arterial perfusion and elevated renal venous congestion pressure",
+      "A kidney stone migrating into the coronary artery",
+      "Primary liver cirrhosis causing pulmonary embolism",
+      "Congenital absence of the right atrium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute worsening of heart function (such as acute decompensated heart failure or cardiogenic shock) leading to Acute Kidney Injury via reduced renal arterial perfusion and elevated renal venous congestion pressure\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7557,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"BUN\" (Blood Urea Nitrogen) rise faster than serum creatinine in upper gastrointestinal bleeding or high-dose corticosteroid therapy without true worsening of GFR?",
+    "options": [
+      "Digestion of blood proteins in the gut (in upper GI bleed) or increased protein catabolism (from steroids/fever/trauma) increases hepatic urea production, elevating BUN disproportionately to creatinine",
+      "Blood in the stomach destroys the glomeruli",
+      "Steroids turn creatinine into urea in the bladder",
+      "Lower GI bleeding from the rectum always raises BUN to 200 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Digestion of blood proteins in the gut (in upper GI bleed) or increased protein catabolism (from steroids/fever/trauma) increases hepatic urea production, elevating BUN disproportionately to creatinine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7558,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which bedside diagnostic test should be performed FIRST when a hospitalized patient suddenly develops anuria (zero urine output) despite having an indwelling urinary catheter?",
+    "options": [
+      "Inspect the catheter and drainage tubing for kinks, dependent loops, or mechanical obstruction/clot and perform a bedside bladder scan (to distinguish an obstructed catheter/full bladder from true renal anuria)",
+      "Administer 200 mg IV furosemide immediately without checking the tubing",
+      "Prepare for emergency kidney biopsy",
+      "Give 3 liters of rapid IV fluids in 15 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspect the catheter and drainage tubing for kinks, dependent loops, or mechanical obstruction/clot and perform a bedside bladder scan (to distinguish an obstructed catheter/full bladder from true renal anuria)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7559,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the FOUR classic clinical phases of Acute Tubular Necrosis (ATN)?",
+    "options": [
+      "(1) Initiation phase (initial ischemic/toxic insult), (2) Oliguric/Maintenance phase (markedly reduced GFR, fluid overload, hyperkalemia, acidosis, uremia), (3) Diuretic/Polyuric phase (rising urine output—often 3–5+ L/day—from regenerating tubules that have not yet regained concentrating/reabsorptive ability), and (4) Recovery/Convalescent phase (gradual restoration of GFR and tubular concentrating ability)",
+      "Proliferative, secretory, ischemic, and menstrual phases",
+      "Aura, ictal, postictal, and interictal phases",
+      "Incubation, prodromal, illness, and convalescent phases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(1) Initiation phase (initial ischemic/toxic insult), (2) Oliguric/Maintenance phase (markedly reduced GFR, fluid overload, hyperkalemia, acidosis, uremia), (3) Diuretic/Polyuric phase (rising urine output—often 3–5+ L/day—from regenerating tubules that have not yet regained concentrating/reabsorptive ability), and (4) Recovery/Convalescent phase (gradual restoration of GFR and tubular concentrating ability)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7560,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 54-year-old male recovering from ischemic ATN enters the \"diuretic phase\", passing 4,600 mL of dilute urine over 24 hours. Despite high urine output, his serum BUN and creatinine remain elevated for the first 2 days, and he develops orthostatic dizziness and serum K+ 3.1 mEq/L. What is the priority nursing focus during this phase?",
+    "options": [
+      "Monitor strict intake and output, daily weights, orthostatic vital signs, and serum electrolytes (especially potassium, sodium, and magnesium), and administer prescribed IV/oral fluid and electrolyte replacement so high urine output does not cause hypovolemia and recurrent prerenal kidney injury",
+      "Restrict all fluids to 500 mL/day because high urine output means the kidneys are completely healed",
+      "Give potassium-lowering resins and loop diuretics",
+      "Stop monitoring electrolytes once urine output exceeds 2 L/day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor strict intake and output, daily weights, orthostatic vital signs, and serum electrolytes (especially potassium, sodium, and magnesium), and administer prescribed IV/oral fluid and electrolyte replacement so high urine output does not cause hypovolemia and recurrent prerenal kidney injury\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7561,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why do \"loop diuretics\" (such as furosemide) NOT prevent or cure Acute Tubular Necrosis (ATN), even though they may convert oliguric AKI into non-oliguric urine output?",
+    "options": [
+      "Loop diuretics do not restore glomerular filtration rate or repair necrotic tubular cells; they are used only to manage symptomatic volume overload/pulmonary congestion in diuretic-responsive patients, whereas giving diuretics to hypovolemic patients worsens kidney injury",
+      "Loop diuretics regenerate necrotic nephrons in 1 hour",
+      "Loop diuretics increase renal blood flow by 400%",
+      "Diuretics are mandatory in every hypovolemic AKI patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loop diuretics do not restore glomerular filtration rate or repair necrotic tubular cells; they are used only to manage symptomatic volume overload/pulmonary congestion in diuretic-responsive patients, whereas giving diuretics to hypovolemic patients worsens kidney injury\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7562,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"low-dose (renal-dose) dopamine\" NO LONGER recommended to prevent or treat Acute Kidney Injury?",
+    "options": [
+      "Clinical trials demonstrated that low-dose dopamine does not prevent AKI, reduce need for dialysis, or improve survival, while increasing risk of tachyarrhythmias, myocardial ischemia, and gut ischemia",
+      "Dopamine causes immediate bilateral kidney stones",
+      "Dopamine turns urine bright purple",
+      "Dopamine is an oral antacid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clinical trials demonstrated that low-dose dopamine does not prevent AKI, reduce need for dialysis, or improve survival, while increasing risk of tachyarrhythmias, myocardial ischemia, and gut ischemia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7563,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During the \"oliguric phase\" of AKI, how is daily fluid allowance typically calculated once the patient is euvolemic?",
+    "options": [
+      "Previous 24-hour urine output plus insensible losses (typically ~500–600 mL/day, adjusted for fever, diarrhea, or surgical drains)",
+      "Fixed 5,000 mL/day regardless of urine output",
+      "Zero fluids for 7 consecutive days",
+      "Equal to the patient's systolic blood pressure in liters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Previous 24-hour urine output plus insensible losses (typically ~500–600 mL/day, adjusted for fever, diarrhea, or surgical drains)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7564,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which bedside nursing measurement is the single most accurate indicator of day-to-day fluid balance changes in a patient with AKI?",
+    "options": [
+      "Daily body weight measured at the same time each morning on the same calibrated scale with similar clothing (1 kg acute weight change ≈ 1,000 mL fluid)",
+      "Skin turgor on the forehead",
+      "Capillary refill on the ear lobe",
+      "Asking the patient how thirsty they feel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Daily body weight measured at the same time each morning on the same calibrated scale with similar clothing (1 kg acute weight change ≈ 1,000 mL fluid)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7565,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 36-year-old male rescued after being trapped under collapsed rubble for 10 hours is admitted with severe muscle pain, dark tea/cola-colored urine, serum Creatine Kinase (CK) of 68,000 U/L, urine dipstick positive for \"blood\" with NO red blood cells seen on urine microscopy, and rising creatinine. What cause of AKI is present, and what is the primary early intervention?",
+    "options": [
+      "Rhabdomyolysis-induced pigment nephropathy (myoglobin released from damaged skeletal muscle precipitates in renal tubules and causes free-radical tubular injury)—initiate aggressive early isotonic IV crystalloid fluid resuscitation (titrated to maintain brisk urine output, e.g., ~200–300 mL/hr) and monitor serum potassium, calcium, CK, and compartment syndrome closely",
+      "Acute bacterial cystitis treated with oral cranberry juice alone",
+      "Simple dehydration cured by 200 mL of water",
+      "Primary nephrotic syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rhabdomyolysis-induced pigment nephropathy (myoglobin released from damaged skeletal muscle precipitates in renal tubules and causes free-radical tubular injury)—initiate aggressive early isotonic IV crystalloid fluid resuscitation (titrated to maintain brisk urine output, e.g., ~200–300 mL/hr) and monitor serum potassium, calcium, CK, and compartment syndrome closely\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7566,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the \"Triple Whammy\" nephrotoxic drug combination that markedly increases the risk of Acute Kidney Injury?",
+    "options": [
+      "Concurrent use of (1) an ACE inhibitor or ARB + (2) a Diuretic + (3) an NSAID—combining volume depletion (diuretic), afferent vasoconstriction (NSAID), and efferent vasodilation (ACEi/ARB) to collapse glomerular filtration pressure",
+      "Aspirin + Atorvastatin + Metoprolol",
+      "Insulin + Metformin + Vitamin B12",
+      "Acetaminophen + Omeprazole + Folic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Concurrent use of (1) an ACE inhibitor or ARB + (2) a Diuretic + (3) an NSAID—combining volume depletion (diuretic), afferent vasoconstriction (NSAID), and efferent vasodilation (ACEi/ARB) to collapse glomerular filtration pressure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7567,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which evidence-based measure is the cornerstone for preventing \"Contrast-Associated Acute Kidney Injury (CA-AKI)\" in high-risk patients undergoing iodinated contrast procedures?",
+    "options": [
+      "Periprocedural intravenous volume expansion with isotonic crystalloid (such as 0.9% Normal Saline or isotonic sodium bicarbonate) before and after contrast exposure, using the lowest necessary volume of low- or iso-osmolar contrast, and holding concurrent nephrotoxins (like NSAIDs)",
+      "Giving high-dose mannitol and furosemide before contrast",
+      "Restricting all fluids for 24 hours before angiography",
+      "Administering aminoglycosides alongside contrast dye"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Periprocedural intravenous volume expansion with isotonic crystalloid (such as 0.9% Normal Saline or isotonic sodium bicarbonate) before and after contrast exposure, using the lowest necessary volume of low- or iso-osmolar contrast, and holding concurrent nephrotoxins (like NSAIDs)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7568,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How do \"aminoglycoside antibiotics\" (such as gentamicin, tobramycin, amikacin) cause nephrotoxicity, and how is risk minimized?",
+    "options": [
+      "They accumulate in proximal renal tubular epithelial cells causing direct tubular necrosis (typically non-oliguric AKI after ~5–7 days of therapy) alongside ototoxicity; risk is reduced by once-daily extended-interval dosing when appropriate, monitoring trough drug levels and renal function, and maintaining hydration",
+      "They cause immediate ureteral stones within 5 minutes",
+      "They act on the bladder sphincter alone",
+      "Peak levels are useless and renal function never needs checking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They accumulate in proximal renal tubular epithelial cells causing direct tubular necrosis (typically non-oliguric AKI after ~5–7 days of therapy) alongside ototoxicity; risk is reduced by once-daily extended-interval dosing when appropriate, monitoring trough drug levels and renal function, and maintaining hydration\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7569,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 48-year-old female treated with nafcillin (or a beta-lactam/sulfa/PPI/NSAID) for 10 days develops a low-grade fever, maculopapular rash, arthralgias, peripheral eosinophilia, sterile pyuria/WBC casts, and rising serum creatinine. Which type of Intrinsic AKI is suspected?",
+    "options": [
+      "Drug-induced Acute Interstitial Nephritis (AIN)—an immune/hypersensitivity-mediated tubulointerstitial inflammation; the primary management is prompt discontinuation of the offending drug (with corticosteroids considered if renal recovery is delayed)",
+      "Prerenal dehydration from vomiting",
+      "Bilateral staghorn kidney stones",
+      "Acute tubular necrosis from rhabdomyolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Drug-induced Acute Interstitial Nephritis (AIN)—an immune/hypersensitivity-mediated tubulointerstitial inflammation; the primary management is prompt discontinuation of the offending drug (with corticosteroids considered if renal recovery is delayed)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7570,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Tumor Lysis Syndrome (TLS)\", and how does it cause Acute Kidney Injury?",
+    "options": [
+      "Rapid lysis of malignant cells (especially after chemotherapy in high-grade lymphomas/leukemias) releases massive intracellular potassium, phosphorus, and nucleic acids (metabolized to uric acid)—causing uric acid and calcium-phosphate crystal precipitation inside renal tubules alongside severe hyperkalemia and hypocalcemia",
+      "Slow growth of benign lipomas over 20 years",
+      "Loss of serum potassium and uric acid in sweat",
+      "Bacterial infection of the renal pelvis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid lysis of malignant cells (especially after chemotherapy in high-grade lymphomas/leukemias) releases massive intracellular potassium, phosphorus, and nucleic acids (metabolized to uric acid)—causing uric acid and calcium-phosphate crystal precipitation inside renal tubules alongside severe hyperkalemia and hypocalcemia\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7571,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"0.9% Normal Saline\" used cautiously in huge volumes (where balanced crystalloids like Lactated Ringer's or Plasma-Lyte may sometimes be preferred per clinical protocol) during resuscitation of AKI?",
+    "options": [
+      "Large-volume 0.9% NaCl (154 mEq/L chloride) can cause \"hyperchloremic non-anion-gap metabolic acidosis\" and chloride-mediated renal afferent arteriolar vasoconstriction",
+      "Normal saline contains 50 mEq/L of potassium",
+      "Normal saline causes severe hypoglycemia",
+      "Normal saline is hypotonic water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Large-volume 0.9% NaCl (154 mEq/L chloride) can cause \"hyperchloremic non-anion-gap metabolic acidosis\" and chloride-mediated renal afferent arteriolar vasoconstriction\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7572,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte abnormality is classically associated with \"Amphotericin B\" or \"Cisplatin\" nephrotoxicity?",
+    "options": [
+      "Renal tubular wasting of potassium and magnesium (hypokalemia and hypomagnesemia) alongside rising creatinine",
+      "Severe hyperkalemia and hypermagnesemia in every patient",
+      "Hypernatremia of 180 mEq/L",
+      "Elevated serum albumin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Renal tubular wasting of potassium and magnesium (hypokalemia and hypomagnesemia) alongside rising creatinine\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7573,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 74-year-old male with benign prostatic hyperplasia (BPH) who took an over-the-counter antihistamine cold medication presents with lower abdominal pain, inability to void for 14 hours, palpable suprapubic fullness, and serum creatinine elevated to 3.4 mg/dL. Bedside bladder ultrasound shows 950 mL of retained urine. What is the immediate priority nursing/medical intervention?",
+    "options": [
+      "Perform sterile urethral bladder catheterization (Foley catheter) to relieve the bladder outlet obstruction immediately, record the initial drained volume, and monitor closely for post-obstructive diuresis and hematuria",
+      "Administer 80 mg IV furosemide before relieving the obstruction",
+      "Perform immediate renal biopsy",
+      "Give another dose of anticholinergic antihistamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform sterile urethral bladder catheterization (Foley catheter) to relieve the bladder outlet obstruction immediately, record the initial drained volume, and monitor closely for post-obstructive diuresis and hematuria\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7574,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Post-Obstructive Diuresis\" after relieving bilateral ureteral or bladder outlet obstruction, and how is it managed?",
+    "options": [
+      "Marked polyuria (> 200 mL/hr for ≥ 2 consecutive hours or > 3–4 L/day) driven by osmotic urea/sodium excretion and transient tubular concentrating defects; once initial excess retained fluid is cleared, avoid over-replacing 100% of urine output (typically replacing ~50%–75% of hourly output with isotonic/half-normal fluids guided by vitals, weight, and electrolytes) so iatrogenic fluid drive does not prolong polyuria",
+      "Complete permanent anuria lasting 6 months",
+      "Severe hypertension cured by fluid restriction to zero",
+      "Bleeding from the renal artery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked polyuria (> 200 mL/hr for ≥ 2 consecutive hours or > 3–4 L/day) driven by osmotic urea/sodium excretion and transient tubular concentrating defects; once initial excess retained fluid is cleared, avoid over-replacing 100% of urine output (typically replacing ~50%–75% of hourly output with isotonic/half-normal fluids guided by vitals, weight, and electrolytes) so iatrogenic fluid drive does not prolong polyuria\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7575,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which imaging study is preferred first-line to rule out \"postrenal obstruction (hydronephrosis)\" in a patient presenting with Acute Kidney Injury?",
+    "options": [
+      "Non-invasive Renal and Bladder Ultrasound (shows pelvicalyceal dilation/hydronephrosis and post-void residual volume without radiation or nephrotoxic contrast)",
+      "Contrast-enhanced CT angiogram with high-dose iodinated dye",
+      "Intravenous pyelogram (IVP)",
+      "MRI with linear gadolinium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Non-invasive Renal and Bladder Ultrasound (shows pelvicalyceal dilation/hydronephrosis and post-void residual volume without radiation or nephrotoxic contrast)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7576,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Abdominal Compartment Syndrome (ACS)\" as an under-recognized cause of AKI in surgical/trauma/pancreatitis ICU patients?",
+    "options": [
+      "Sustained intra-abdominal pressure (IAP) > 20 mmHg with new organ dysfunction—compressing the inferior vena cava and renal veins/parenchyma, reducing renal perfusion pressure, and causing oliguric AKI (diagnosed via bladder pressure measurement)",
+      "Simple abdominal bloating after drinking soda",
+      "Low intra-abdominal pressure of 0 mmHg",
+      "Gallbladder colic alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sustained intra-abdominal pressure (IAP) > 20 mmHg with new organ dysfunction—compressing the inferior vena cava and renal veins/parenchyma, reducing renal perfusion pressure, and causing oliguric AKI (diagnosed via bladder pressure measurement)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7577,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 62-year-old male with oliguric AKI secondary to sepsis develops severe agitation, tachypnea (RR 34/min), SpO2 84% on room air, pink frothy sputum, and diffuse bilateral inspiratory crackles up to the lung apices, with serum K+ 6.4 mEq/L. What is the priority nursing and medical management?",
+    "options": [
+      "Place the patient in high-Fowler's position, administer high-flow oxygen / non-invasive positive pressure ventilation (BiPAP/CPAP) as ordered, establish continuous ECG monitoring, initiate hyperkalemia stabilization, and prepare for urgent hemodialysis/ultrafiltration to remove refractory fluid overload",
+      "Lay the patient flat and infuse 2 liters of rapid normal saline",
+      "Give oral cough syrup and delay oxygen",
+      "Administer potassium supplements"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place the patient in high-Fowler's position, administer high-flow oxygen / non-invasive positive pressure ventilation (BiPAP/CPAP) as ordered, establish continuous ECG monitoring, initiate hyperkalemia stabilization, and prepare for urgent hemodialysis/ultrafiltration to remove refractory fluid overload\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7578,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"Continuous Renal Replacement Therapy (CRRT)\" preferred over standard intermittent hemodialysis in hemodynamically unstable ICU patients with AKI and septic/cardiogenic shock?",
+    "options": [
+      "CRRT removes fluid and solutes slowly and continuously over 24 hours with lower blood flow rates, avoiding rapid intravascular volume shifts and severe hypotension that occur with rapid 3–4 hour intermittent hemodialysis",
+      "CRRT removes 10 liters of fluid in 15 minutes",
+      "CRRT requires no vascular access",
+      "CRRT is used only in healthy outpatients at home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CRRT removes fluid and solutes slowly and continuously over 24 hours with lower blood flow rates, avoiding rapid intravascular volume shifts and severe hypotension that occur with rapid 3–4 hour intermittent hemodialysis\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7579,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the MOST COMMON cause of death in patients who develop severe Acute Kidney Injury?",
+    "options": [
+      "Sepsis / overwhelming infection (followed by cardiovascular complications and respiratory failure)—making strict aseptic technique for catheters/lines and early infection surveillance top nursing priorities",
+      "Mild hypocalcemia alone",
+      "Skin itching",
+      "Kidney stones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sepsis / overwhelming infection (followed by cardiovascular complications and respiratory failure)—making strict aseptic technique for catheters/lines and early infection surveillance top nursing priorities\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7580,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should \"indwelling Foley catheters\" NOT be left in place routinely throughout oliguric AKI once urinary obstruction is ruled out and the patient is anuric/oliguric without accurate-output shock need?",
+    "options": [
+      "Prolonged unnecessary catheterization increases risk of Catheter-Associated Urinary Tract Infection (CAUTI) and urosepsis in an immunocompromised uremic patient without increasing urine production",
+      "Foley catheters dissolve the bladder wall in 24 hours",
+      "Catheters cause kidney stones",
+      "Leaving a catheter in place cures ATN"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prolonged unnecessary catheterization increases risk of Catheter-Associated Urinary Tract Infection (CAUTI) and urosepsis in an immunocompromised uremic patient without increasing urine production\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7581,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"hypocalcemia\" commonly accompany \"hyperphosphatemia\" in Acute Kidney Injury?",
+    "options": [
+      "Retained serum phosphorus binds free ionized calcium (forming calcium-phosphate precipitates) and reduced renal calcitriol synthesis decreases gut calcium absorption—causing neuromuscular irritability (Chvostek/Trousseau signs, paresthesias, tetany) and QT prolongation",
+      "High phosphorus stimulates massive calcium absorption from bone into blood",
+      "Calcium is excreted exclusively through the lungs",
+      "AKI always causes severe hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Retained serum phosphorus binds free ionized calcium (forming calcium-phosphate precipitates) and reduced renal calcitriol synthesis decreases gut calcium absorption—causing neuromuscular irritability (Chvostek/Trousseau signs, paresthesias, tetany) and QT prolongation\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7582,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does \"Kussmaul respiration\" (deep, rapid, labored breathing) relate to severe AKI?",
+    "options": [
+      "It is a respiratory compensatory response to severe metabolic acidosis—blowing off volatile carbon dioxide (CO2) to raise blood pH toward normal",
+      "It indicates severe metabolic alkalosis",
+      "It is caused by overdose of morphine",
+      "It means the patient is asleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is a respiratory compensatory response to severe metabolic acidosis—blowing off volatile carbon dioxide (CO2) to raise blood pH toward normal\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7583,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should \"total parenteral nutrition (TPN) or enteral nutrition\" in critically ill AKI patients NOT severely restrict protein below basal metabolic needs?",
+    "options": [
+      "Critically ill AKI patients are highly hypercatabolic; adequate protein (~1.2–1.5 g/kg/day, or up to ~1.5–1.7 g/kg/day on CRRT) and calories prevent muscle wasting, support immune defense and tubular repair, and reduce mortality",
+      "Starvation cures acute tubular necrosis faster",
+      "Protein turns into kidney stones",
+      "Critical illness decreases energy requirements to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Critically ill AKI patients are highly hypercatabolic; adequate protein (~1.2–1.5 g/kg/day, or up to ~1.5–1.7 g/kg/day on CRRT) and calories prevent muscle wasting, support immune defense and tubular repair, and reduce mortality\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7584,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which laboratory trend confirms that a patient is entering the \"Recovery Phase\" of Acute Kidney Injury?",
+    "options": [
+      "Progressive decline in serum BUN and creatinine toward baseline alongside stabilization of urine output, electrolytes, and acid-base balance",
+      "Rising serum potassium from 5.0 to 7.2 mEq/L",
+      "Sudden drop in urine output from 1,500 mL/day to 50 mL/day",
+      "Worsening uremic pericardial friction rub"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Progressive decline in serum BUN and creatinine toward baseline alongside stabilization of urine output, electrolytes, and acid-base balance\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7585,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Sodium Zirconium Cyclosilicate (Lokelma)\" or \"Patiromer\" used for in AKI/CKD hyperkalemia management?",
+    "options": [
+      "Modern gastrointestinal potassium-binding agents that exchange hydrogen/sodium or calcium for potassium in the colon to promote fecal potassium excretion with much lower risk of intestinal necrosis than older sodium polystyrene sulfonate (Kayexalate)",
+      "Intravenous calcium preparations that act in 30 seconds",
+      "Loop diuretics injected into the renal artery",
+      "Phosphate supplements"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Modern gastrointestinal potassium-binding agents that exchange hydrogen/sodium or calcium for potassium in the colon to promote fecal potassium excretion with much lower risk of intestinal necrosis than older sodium polystyrene sulfonate (Kayexalate)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7586,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"serum creatinine\" considered a delayed biomarker of Acute Kidney Injury compared with real-time GFR changes?",
+    "options": [
+      "Serum creatinine takes 24–48 hours to accumulate and rise measurably after an acute drop in GFR—meaning kidney injury may already be underway while initial serum creatinine still looks near normal",
+      "Serum creatinine rises within 3 seconds of dehydration",
+      "Creatinine is stored in the gallbladder",
+      "Creatinine drops when GFR drops"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum creatinine takes 24–48 hours to accumulate and rise measurably after an acute drop in GFR—meaning kidney injury may already be underway while initial serum creatinine still looks near normal\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7587,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical sign distinguishes \"Prerenal AKI\" from \"Acute Glomerulonephritis (Intrinsic)\" on basic urinalysis?",
+    "options": [
+      "Prerenal AKI has a bland urine sediment (no/minimal hematuria or proteinuria, few hyaline casts), whereas acute glomerulonephritis presents with hematuria (tea/cola-colored urine), dysmorphic RBCs, red blood cell casts, significant proteinuria, hypertension, and periorbital/peripheral edema",
+      "Prerenal AKI always shows heavy red blood cell casts",
+      "Glomerulonephritis produces completely sterile water with zero RBCs or protein",
+      "Both have identical urinalysis findings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prerenal AKI has a bland urine sediment (no/minimal hematuria or proteinuria, few hyaline casts), whereas acute glomerulonephritis presents with hematuria (tea/cola-colored urine), dysmorphic RBCs, red blood cell casts, significant proteinuria, hypertension, and periorbital/peripheral edema\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7588,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"target Mean Arterial Pressure (MAP) ≥ 65 mmHg\" emphasized in critically ill patients with distributive/septic shock to prevent or limit AKI?",
+    "options": [
+      "Below a MAP of ~65 mmHg (or higher in patients with chronic poorly controlled hypertension), renal blood flow autoregulation fails and glomerular filtration drops linearly with blood pressure",
+      "Kidneys filter blood best at a MAP of 30 mmHg",
+      "MAP above 65 mmHg destroys the renal capsule",
+      "Blood pressure does not affect glomerular filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Below a MAP of ~65 mmHg (or higher in patients with chronic poorly controlled hypertension), renal blood flow autoregulation fails and glomerular filtration drops linearly with blood pressure\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7589,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Hepatorenal Syndrome-AKI (HRS-AKI)\"?",
+    "options": [
+      "Functional prerenal-like kidney failure in advanced cirrhosis/portal hypertension caused by severe splanchnic vasodilation and intense compensatory renal vasoconstriction despite normal kidney histology and bland urine sediment",
+      "Kidney stones caused by eating liver",
+      "Bacterial pyelonephritis of both kidneys",
+      "Renal vein thrombosis from trauma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Functional prerenal-like kidney failure in advanced cirrhosis/portal hypertension caused by severe splanchnic vasodilation and intense compensatory renal vasoconstriction despite normal kidney histology and bland urine sediment\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7590,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which precaution applies when administering \"subcutaneous Enoxaparin (low-molecular-weight heparin)\" in a patient with severe AKI (creatinine clearance < 30 mL/min)?",
+    "options": [
+      "Enoxaparin is cleared primarily by the kidneys and accumulates in severe renal failure, markedly increasing major bleeding risk—so unfractionated heparin (which is cleared reticuloendothelially/hepatically) or renal-adjusted dosing is preferred",
+      "Double the dose of enoxaparin in oliguric AKI",
+      "Enoxaparin is excreted by the lungs",
+      "Anticoagulants never cause bleeding in renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enoxaparin is cleared primarily by the kidneys and accumulates in severe renal failure, markedly increasing major bleeding risk—so unfractionated heparin (which is cleared reticuloendothelially/hepatically) or renal-adjusted dosing is preferred\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7591,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"hyperglycemia control\" (targeting ~110–149 mg/dL per KDIGO guidance while avoiding hypoglycemia) recommended in critically ill patients at risk for AKI?",
+    "options": [
+      "Severe hyperglycemia promotes osmotic diuresis/hypovolemia, oxidative tubular stress, and infection, whereas avoiding severe hypoglycemia protects neurological safety",
+      "Blood glucose of 450 mg/dL protects renal tubules",
+      "Insulin cures postrenal bladder obstruction",
+      "Glucose levels have no impact on critical care outcomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe hyperglycemia promotes osmotic diuresis/hypovolemia, oxidative tubular stress, and infection, whereas avoiding severe hypoglycemia protects neurological safety\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 7592,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"non-oliguric AKI\", and how does its prognosis compare with \"oliguric AKI\"?",
+    "options": [
+      "Acute rise in serum creatinine with preserved urine volume (> 400–500 mL/day, often seen with aminoglycoside or cisplatin toxicity); it generally reflects milder nephron injury and carries easier fluid/electrolyte management and lower mortality than oliguric/anuric AKI",
+      "Complete absence of urine with normal creatinine",
+      "Always fatal within 2 hours",
+      "Never associated with any medication toxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute rise in serum creatinine with preserved urine volume (> 400–500 mL/day, often seen with aminoglycoside or cisplatin toxicity); it generally reflects milder nephron injury and carries easier fluid/electrolyte management and lower mortality than oliguric/anuric AKI\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7593,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing assessment helps detect \"uremic encephalopathy\" early in a hospitalized patient with worsening AKI?",
+    "options": [
+      "Assessing level of consciousness, orientation, attention/concentration, sleep-wake reversal, irritability, and eliciting \"asterixis\" (flapping tremor of dorsiflexed hands)",
+      "Checking visual acuity on a Snellen chart alone",
+      "Measuring knee reflex amplitude once a week",
+      "Asking only about appetite"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assessing level of consciousness, orientation, attention/concentration, sleep-wake reversal, irritability, and eliciting \"asterixis\" (flapping tremor of dorsiflexed hands)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7594,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"invasive vascular lines (central venous catheters, temporary dialysis catheters)\" managed with strict chlorhexidine/aseptic bundle care in AKI?",
+    "options": [
+      "Catheter-related bloodstream infection is a major preventable cause of septic death in AKI patients, and femoral/internal jugular temporary dialysis catheters are easily colonized if aseptic dressings are breached",
+      "Dialysis catheters are immune to bacterial biofilm",
+      "Uremia boosts white blood cell killing power",
+      "Dressings should be left wet and peeling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Catheter-related bloodstream infection is a major preventable cause of septic death in AKI patients, and femoral/internal jugular temporary dialysis catheters are easily colonized if aseptic dressings are breached\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7595,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should \"subclavian vein catheterization\" generally be avoided when placing temporary dialysis access in AKI patients who might progress to CKD?",
+    "options": [
+      "Subclavian venous catheters carry a high risk (~30%–50%) of central venous stenosis/thrombosis, which can permanently ruin the entire ipsilateral arm for future AV fistula creation",
+      "The subclavian vein drains into the bladder",
+      "Right internal jugular catheters have higher stenosis than subclavian catheters",
+      "Subclavian catheters cause immediate kidney stones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Subclavian venous catheters carry a high risk (~30%–50%) of central venous stenosis/thrombosis, which can permanently ruin the entire ipsilateral arm for future AV fistula creation\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7596,
+    "examTags": [
+      "MSN_AKI_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is discharging a 59-year-old patient who recovered from nephrotoxic/ischemic AKI in the hospital. Which discharge teaching point is essential to prevent recurrent AKI and progression to CKD?",
+    "options": [
+      "Maintain adequate daily hydration (especially during hot weather, exercise, or diarrheal/febrile illness), avoid over-the-counter NSAIDs and unverified herbal remedies, inform all clinicians/radiologists of prior AKI before receiving contrast dye or new prescriptions, and attend scheduled renal function follow-up labs",
+      "Take ibuprofen daily for mild muscle soreness and skip follow-up blood tests",
+      "Restrict water intake to 300 mL/day permanently",
+      "Assume kidneys can never be injured a second time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain adequate daily hydration (especially during hot weather, exercise, or diarrheal/febrile illness), avoid over-the-counter NSAIDs and unverified herbal remedies, inform all clinicians/radiologists of prior AKI before receiving contrast dye or new prescriptions, and attend scheduled renal function follow-up labs\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  }
+]

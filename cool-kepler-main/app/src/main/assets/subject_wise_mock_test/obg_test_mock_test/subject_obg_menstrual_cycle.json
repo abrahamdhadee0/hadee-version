@@ -1,0 +1,902 @@
+[
+  {
+    "id": 28812,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 26-year-old woman with a regular 32-day menstrual cycle is tracking ovulation to conceive. On which cycle day does ovulation most reliably occur?",
+    "options": [
+      "Day 14",
+      "Day 16",
+      "Day 18",
+      "Day 22"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The luteal (secretory) phase is relatively constant at 14 days prior to the next menses. Subtracting 14 days from a 32-day cycle places ovulation around Day 18.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28813,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which acute endocrine event directly triggers follicular rupture and ovulation approximately 24–36 hours later?",
+    "options": [
+      "Sustained progesterone withdrawal",
+      "Mid-cycle surge of Luteinizing Hormone (LH)",
+      "Drop in GnRH pulse frequency",
+      "Peak prolactin secretion"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sustained high estradiol (>200 pg/mL for ~48 hours) from the dominant Graafian follicle switches pituitary feedback from negative to positive, inducing the LH surge that triggers ovulation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28814,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "An endometrial biopsy performed on Day 22 of a 28-day menstrual cycle demonstrates tortuous glands, subnuclear glycogen vacuoles, and stromal edema. Which hormone is predominantly responsible for this endometrial appearance?",
+    "options": [
+      "Estrogen",
+      "Progesterone",
+      "Follicle-stimulating hormone (FSH)",
+      "Inhibin B"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "During the secretory (luteal) phase, corpus luteum progesterone converts estrogen-primed endometrium into a receptive, glycogen-rich secretory lining.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28815,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A woman using the basal body temperature (BBT) method notes a sustained temperature rise of 0.3°C to 0.5°C (0.5°F to 1.0°F). What does this thermal shift indicate? NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 1 of 12",
+    "options": [
+      "Ovulation is about to occur in 48 hours",
+      "Ovulation has already occurred and progesterone is elevated",
+      "Menstruation is starting within 6 hours",
+      "An anovulatory cycle is occurring"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Progesterone secreted after ovulation acts on the hypothalamic thermoregulatory center to raise basal body temperature by 0.3°C–0.5°C; thus BBT confirms ovulation retrospectively.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28816,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "During periovulatory cervical mucus assessment, a nurse observes abundant, clear, watery, stretchy mucus that stretches 10 cm without breaking and forms a fern pattern on a glass slide. What is this stretching property called?",
+    "options": [
+      "Mittelschmerz",
+      "Spinnbarkeit",
+      "Decidualization",
+      "Amenorrhea"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "High preovulatory estrogen produces clear, acellular, elastic cervical mucus with marked spinnbarkeit and ferning (arborization) to facilitate sperm transport.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28817,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 21-year-old college student presents with severe spasmodic lower abdominal pain radiating to the thighs starting on Day 1 of menstruation, with normal pelvic examination and ultrasound. What is the primary pathophysiological mechanism of primary dysmenorrhea?",
+    "options": [
+      "Endometrial implants on the uterosacral ligaments",
+      "Excessive endometrial prostaglandin F2α (PGF2α) causing myometrial hypercontractility and ischemia",
+      "Submucosal uterine leiomyoma",
+      "Chronic pelvic inflammatory disease"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Primary dysmenorrhea occurs in ovulatory cycles without pelvic pathology, driven by elevated PGF2α and PGE2 release upon progesterone withdrawal, causing intense uterine contractions and local ischemia.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28818,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which medication class is first-line pharmacotherapy for relieving primary dysmenorrhea?",
+    "options": [
+      "Nonsteroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen or mefenamic acid",
+      "Broad-spectrum cephalosporin antibiotics",
+      "Ergot alkaloids",
+      "Selective serotonin reuptake inhibitors (SSRIs)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NSAIDs inhibit cyclooxygenase (COX), blocking endometrial prostaglandin synthesis and directly reducing uterine cramping.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28819,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 17-year-old girl has never menstruated despite having normal breast development (Tanner stage IV) and absent uterus/upper vagina on pelvic ultrasound, with a 46,XX karyotype. What is the most likely diagnosis? NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 2 of 12",
+    "options": [
+      "Turner syndrome (45,X)",
+      "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome (Müllerian agenesis)",
+      "Androgen insensitivity syndrome (46,XY)",
+      "Kallmann syndrome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "MRKH syndrome involves congenital aplasia of the Müllerian ducts (absent uterus and upper two-thirds of vagina) in a 46,XX female with normal ovarian function and normal secondary sexual characteristics.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28820,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 28-year-old woman presents with oligomenorrhea, hirsutism, acne, and bilateral polycystic ovaries on ultrasound. Laboratory results show an elevated LH:FSH ratio (>2:1) and elevated free testosterone. Which metabolic screening is mandatory?",
+    "options": [
+      "2-hour 75-g oral glucose tolerance test (OGTT) and fasting lipid profile",
+      "Serum ceruloplasmin and 24-hour urine copper",
+      "Bone mineral density DEXA scan immediately",
+      "Serum alpha-fetoprotein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Polycystic ovary syndrome (PCOS) is strongly linked to insulin resistance, type 2 diabetes, and dyslipidemia; screening with a 75-g OGTT and lipid panel is essential.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28821,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "What is the definition of heavy menstrual bleeding (menorrhagia) in terms of objective blood loss per cycle?",
+    "options": [
+      "Greater than 20 mL per cycle",
+      "Greater than 40 mL per cycle",
+      "Greater than 80 mL per cycle",
+      "Greater than 250 mL per cycle"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Normal menstrual blood loss averages 30–40 mL; loss exceeding 80 mL per cycle defines heavy menstrual bleeding and predisposes to iron-deficiency anemia.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28822,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which classification system is internationally used to categorize causes of abnormal uterine bleeding (AUB) in non-pregnant reproductive-age women?",
+    "options": [
+      "PALM-COEIN system",
+      "Bishop scoring system",
+      "Apgar scoring system",
+      "POP-Q staging system"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "FIGO's PALM-COEIN classifies structural causes (Polyp, Adenomyosis, Leiomyoma, Malignancy/hyperplasia) and non-structural causes (Coagulopathy, Ovulatory dysfunction, Endometrial, Iatrogenic, Not yet classified).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28823,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 52-year-old woman asks when she can officially be classified as postmenopausal. How is natural menopause clinically defined?",
+    "options": [
+      "Six consecutive months of amenorrhea with hot flashes",
+      "Twelve consecutive months of amenorrhea without another pathological or physiological cause",
+      "A single serum FSH level above 15 IU/L",
+      "Onset of irregular menstrual cycles after age 45"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Natural menopause is diagnosed retrospectively after 12 consecutive months of permanent cessation of menstruation resulting from loss of ovarian follicular activity. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 3 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28824,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which hormonal profile is characteristic of a postmenopausal woman?",
+    "options": [
+      "Low FSH, low LH, and high estradiol",
+      "Markedly elevated FSH (>30–40 IU/L), elevated LH, and low estradiol",
+      "Low FSH, elevated progesterone, and high inhibin B",
+      "Undetectable gonadotropins with elevated hCG"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Depletion of ovarian follicles reduces estradiol and inhibin B, removing negative feedback on the hypothalamus and pituitary and causing marked elevation of FSH and LH.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28825,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 54-year-old postmenopausal woman with an intact uterus requests menopausal hormone therapy (MHT) for severe vasomotor hot flashes. Why must progestin be combined with systemic estrogen therapy?",
+    "options": [
+      "To prevent estrogen-induced endometrial hyperplasia and endometrial carcinoma",
+      "To enhance calcium excretion in the kidneys",
+      "To increase low-density lipoprotein (LDL) cholesterol",
+      "To stimulate ovulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unopposed systemic estrogen stimulates endometrial proliferation and significantly increases the risk of endometrial hyperplasia and adenocarcinoma in women who still have a uterus.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28826,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 59-year-old woman who has been postmenopausal for 7 years presents with a single episode of painless vaginal spotting. What is the priority diagnostic action?",
+    "options": [
+      "Reassure her that occasional spotting is normal after menopause",
+      "Evaluate promptly to exclude endometrial hyperplasia or endometrial carcinoma",
+      "Prescribe combined oral contraceptives for 3 cycles",
+      "Advise pelvic floor Kegel exercises only"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Postmenopausal bleeding must always be investigated (transvaginal ultrasound for endometrial thickness and endometrial biopsy) to rule out endometrial malignancy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28827,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which long-term skeletal complication accelerates rapidly during the first 5 years after menopause due to estrogen deficiency?",
+    "options": [
+      "Osteomalacia",
+      "Osteoporosis with increased trabecular bone resorption",
+      "Paget's disease of bone",
+      "Osteogenesis imperfecta"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Estrogen inhibits osteoclast activity; its loss at menopause accelerates bone resorption over bone formation, increasing fracture risk at the spine, hip, and wrist.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28828,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 56-year-old postmenopausal woman complains of vaginal dryness, dyspareunia, and recurrent urinary urgency without systemic hot flashes. Which treatment is most targeted and safe?",
+    "options": [
+      "Low-dose local vaginal estrogen (cream, tablet, or ring)",
+      "High-dose systemic oral conjugated estrogens",
+      "Oral danazol",
+      "Intramuscular medroxyprogesterone acetate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Genitourinary syndrome of menopause (atrophic vaginitis) responds effectively to low- dose local vaginal estrogen with minimal systemic absorption. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 4 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28829,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 34-year-old woman presents with 9 months of secondary amenorrhea, hot flashes, and serum FSH levels of 58 IU/L and 62 IU/L measured 4 weeks apart. What is the diagnosis?",
+    "options": [
+      "Normal perimenopause",
+      "Primary ovarian insufficiency (premature ovarian failure)",
+      "Asherman's syndrome",
+      "Sheehan's syndrome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Primary ovarian insufficiency (POI) is defined as loss of ovarian function before age 40, evidenced by oligo/amenorrhea for ≥4 months and elevated FSH in the menopausal range on two occasions at least 4 weeks apart.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28830,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which menstrual abnormality describes uterine bleeding occurring at irregular, frequent intervals of less than 21 days?",
+    "options": [
+      "Oligomenorrhea",
+      "Polymenorrhea",
+      "Hypomenorrhea",
+      "Cryptomenorrhea"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Polymenorrhea refers to cyclic uterine bleeding occurring more frequently than every 21 days; oligomenorrhea denotes intervals greater than 35 days.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28831,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 29-year-old woman experiences cyclic irritability, depressed mood, breast tenderness, and bloating starting 7 days before menses and resolving completely within 2 days of menstrual onset. What is the key diagnostic criterion distinguishing Premenstrual Syndrome (PMS) from major depression?",
+    "options": [
+      "Presence of auditory hallucinations",
+      "A symptom-free interval during the follicular phase after menstruation ends",
+      "Elevation of serum prolactin above 100 ng/mL",
+      "Symptoms occurring exclusively during menstruation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "PMS/PMDD symptoms occur strictly during the luteal phase and resolve shortly after menses begins, leaving a distinct symptom-free follicular phase.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28832,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "According to the two-cell, two-gonadotropin theory of ovarian steroidogenesis, which cells convert cholesterol to androgens under LH stimulation?",
+    "options": [
+      "Granulosa cells",
+      "Theca interna cells",
+      "Syncytiotrophoblast cells",
+      "Sertoli cells"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "LH stimulates theca interna cells to synthesize androstenedione and testosterone, which diffuse into granulosa cells where FSH-induced aromatase converts them into estrone and estradiol. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 5 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28833,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which primary estrogen predominates in a woman's circulation after menopause, derived mainly from peripheral aromatization of adrenal androstenedione in adipose tissue?",
+    "options": [
+      "Estradiol (E2)",
+      "Estrone (E1)",
+      "Estriol (E3)",
+      "Estetrol (E4)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Estradiol (E2) predominates during reproductive years, estriol (E3) predominates in pregnancy, and estrone (E1) becomes the dominant circulating estrogen after menopause.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28834,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 31-year-old woman develops secondary amenorrhea following vigorous uterine curettage for postpartum retained placental tissue. A progesterone challenge test produces no withdrawal bleeding. What is the most likely cause?",
+    "options": [
+      "Asherman's syndrome (intrauterine synechiae)",
+      "Prolactinoma",
+      "Polycystic ovary syndrome",
+      "Turner mosaicism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Trauma to the stratum basalis of the endometrium after curettage causes intrauterine adhesions (Asherman's syndrome), preventing endometrial proliferation and withdrawal bleeding.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28835,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which lifestyle modification helps reduce the frequency and severity of menopausal vasomotor hot flashes?",
+    "options": [
+      "Dressing in breathable layers, maintaining a cool ambient temperature, and avoiding spicy foods/alcohol/caffeine",
+      "Increasing intake of hot caffeinated beverages before bedtime",
+      "Wearing tight synthetic garments to retain heat",
+      "Avoiding all weight-bearing physical activity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Layered clothing, cool environments, paced respiration, and avoiding vasomotor triggers (spicy foods, alcohol, caffeine, smoking) help manage mild-to-moderate hot flashes.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28836,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 15-year-old girl presents with cyclic monthly lower abdominal pain for 6 months, primary amenorrhea, and a bluish, bulging membrane at the vaginal introitus. What is the diagnosis?",
+    "options": [
+      "Imperforate hymen causing hematocolpos (cryptomenorrhea)",
+      "Bartholin gland abscess",
+      "Cervical polyp",
+      "Uterine inversion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Imperforate hymen obstructs menstrual outflow, causing accumulation of menstrual blood in the vagina (hematocolpos) and uterus (hematometra) with cyclic pelvic pain. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 6 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28837,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which hormone secreted by growing ovarian follicles selectively suppresses pituitary FSH secretion during the late follicular phase?",
+    "options": [
+      "Activin",
+      "Inhibin B",
+      "Oxytocin",
+      "Relaxin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Granulosa cells secrete inhibin B in the follicular phase, selectively inhibiting FSH release so that only the single dominant follicle continues maturing while subordinate follicles undergo atresia.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28838,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "In a patient with hyperprolactinemia causing secondary amenorrhea and galactorrhea, elevated prolactin inhibits menstruation primarily by suppressing which hypothalamic hormone?",
+    "options": [
+      "Corticotropin-releasing hormone (CRH)",
+      "Gonadotropin-releasing hormone (GnRH) pulsatility",
+      "Thyrotropin-releasing hormone (TRH)",
+      "Growth hormone-releasing hormone (GHRH)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Excess prolactin suppresses hypothalamic GnRH pulsatile secretion, reducing LH and FSH release and causing hypogonadotropic anovulation and amenorrhea.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28839,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "What is the recommended daily elemental calcium and vitamin D intake for a postmenopausal woman to support bone health?",
+    "options": [
+      "500 mg calcium and 200 IU vitamin D",
+      "1,200 mg calcium and 800–1,000 IU vitamin D",
+      "2,500 mg calcium and 4,000 IU vitamin D",
+      "300 mg calcium and 100 IU vitamin D"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Postmenopausal women require approximately 1,200 mg of elemental calcium daily (diet plus supplements) and 800–1,000 IU of vitamin D daily to optimize intestinal calcium absorption and bone mineralization.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28840,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which endometrial layer is shed during menstruation and regenerated from the underlying stratum basalis during the proliferative phase?",
+    "options": [
+      "Stratum functionale (compactum and spongiosum)",
+      "Perimetrium",
+      "Myometrium",
+      "Endocervical stroma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spiral artery constriction upon progesterone and estrogen withdrawal causes ischemia and shedding of the superficial stratum functionale, while the deep stratum basalis remains intact to regenerate the lining.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28841,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which condition is an absolute contraindication to systemic menopausal hormone therapy (MHT)?",
+    "options": [
+      "History of estrogen-receptor-positive breast cancer or active venous thromboembolism",
+      "Mild vasomotor night sweats",
+      "Surgical menopause at age 44",
+      "Osteopenia on DEXA scan NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 7 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Known or suspected breast cancer, estrogen-dependent neoplasia, active or history of DVT/PE, undiagnosed abnormal genital bleeding, and active liver disease are contraindications to systemic MHT. Part B: Fertilization, Implantation & Early Embryology (Q31–Q50)",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28842,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "In human reproduction, where does fertilization of the secondary oocyte by a spermatozoon normally take place?",
+    "options": [
+      "Isthmus of the fallopian tube",
+      "Ampulla of the fallopian tube",
+      "Fundus of the uterine cavity",
+      "Fimbriated infundibulum"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fertilization almost always occurs in the widest portion of the fallopian tube—the ampulla —within 12–24 hours after ovulation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28843,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Before a spermatozoon can penetrate the corona radiata and zona pellucida of an oocyte, it must undergo physiological conditioning in the female reproductive tract involving removal of glycoprotein coat proteins. What is this process called?",
+    "options": [
+      "Spermiogenesis",
+      "Capacitation",
+      "Gastrulation",
+      "Organogenesis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Capacitation occurs over ~7 hours in the uterus and fallopian tubes, destabilizing the sperm plasma membrane over the acrosome so the acrosome reaction can occur upon binding the zona pellucida.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28844,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Immediately after the first spermatozoon penetrates the oocyte plasma membrane, calcium oscillations trigger release of lysosomal enzymes from cortical granules into the perivitelline space. What is the purpose of this cortical (zona) reaction?",
+    "options": [
+      "Stimulates twin cleavage",
+      "Hardens the zona pellucida to block polyspermy",
+      "Initiates endometrial shedding",
+      "Dissolves the inner cell mass"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The cortical and zona reactions alter ZP2/ZP3 glycoproteins in the zona pellucida, preventing additional sperm from penetrating (slow block to polyspermy).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28845,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "At the moment of ovulation, in which stage of meiotic division is the human secondary oocyte arrested until fertilization occurs?",
+    "options": [
+      "Prophase I (diplotene stage)",
+      "Metaphase II",
+      "Anaphase I",
+      "Telophase II"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Primary oocytes remain arrested in Prophase I until puberty; the LH surge completes Meiosis I, and the secondary oocyte arrests in Metaphase II until sperm entry triggers completion of Meiosis II. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 8 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28846,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Approximately how many days after fertilization does the solid 16-to-32-cell ball of blastomeres (morula) enter the uterine cavity?",
+    "options": [
+      "Day 1",
+      "Day 3 to Day 4",
+      "Day 10",
+      "Day 14"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The morula reaches the uterine cavity 3–4 days post-fertilization, absorbs fluid to form a blastocyst cavity on Day 4–5, and hatches from the zona pellucida before implantation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28847,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "On which days after fertilization does implantation (nidation) of the blastocyst into the posterior upper uterine endometrium normally begin?",
+    "options": [
+      "Day 1 to Day 2",
+      "Day 6 to Day 7",
+      "Day 14 to Day 15",
+      "Day 21 to Day 22"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Implantation begins around Day 6–7 post-fertilization via the embryonic pole (trophoblast) and is typically completed by Day 10–12.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28848,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which structural component of the blastocyst gives rise to the embryo proper, amnion, and yolk sac?",
+    "options": [
+      "Syncytiotrophoblast",
+      "Cytotrophoblast",
+      "Inner cell mass (embryoblast)",
+      "Zona pellucida"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The embryoblast (inner cell mass) differentiates into the bilaminar and trilaminar embryonic disc, whereas the outer trophoblast forms the placenta and chorion.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28849,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 27-year-old woman presents at 6 weeks after her LMP with unilateral sharp pelvic pain, mild vaginal spotting, and a positive urine pregnancy test. Transvaginal ultrasound shows an empty uterus and a complex adnexal mass. Which anatomical site is the most common location for ectopic implantation?",
+    "options": [
+      "Ampulla of the fallopian tube",
+      "Ovary",
+      "Cervical canal",
+      "Abdominal peritoneal cavity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Over 95% of ectopic pregnancies implant in the fallopian tube, with the ampullary segment accounting for ~70% of cases.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28850,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "In a normal intrauterine pregnancy during the first 6 weeks, by what minimum percentage should quantitative serum β-hCG levels rise every 48 hours?",
+    "options": [
+      "10%",
+      "25%",
+      "53% to 66% (roughly doubling)",
+      "300% NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 9 of 12"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "In viable early intrauterine pregnancies, serial β-hCG rises by at least 53–66% every 48 hours; suboptimal rise or plateau suggests ectopic pregnancy or early pregnancy loss.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28851,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "If division of a single fertilized ovum (monozygotic twinning) occurs between Day 4 and Day 8 after fertilization (at the blastocyst stage), what type of placentation results?",
+    "options": [
+      "Dichorionic, diamniotic",
+      "Monochorionic, diamniotic",
+      "Monochorionic, monoamniotic",
+      "Conjoined twins"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Splitting at Days 0–3 yields dichorionic-diamniotic twins; splitting at Days 4–8 (after chorion differentiation but before amnion formation) yields monochorionic-diamniotic twins; Days 9– 12 yields monochorionic-monoamniotic; >Day 13 yields conjoined twins.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28852,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which portion of the maternal endometrium lies directly beneath the implanted blastocyst and contributes to the maternal side of the placenta?",
+    "options": [
+      "Decidua capsularis",
+      "Decidua basalis",
+      "Decidua parietalis (vera)",
+      "Chorion laeve"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The decidua basalis lies deep to the conceptus and interacts with the chorion frondosum to form the definitive placenta.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28853,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "For how long does a released secondary oocyte remain viable and capable of fertilization in the female reproductive tract?",
+    "options": [
+      "2 to 4 hours",
+      "12 to 24 hours",
+      "72 to 96 hours",
+      "7 days"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "An unfertilized oocyte remains viable for roughly 12–24 hours after ovulation, whereas spermatozoa can survive in cervical mucus and tubes for 48–72 hours (up to 5 days).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28854,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which embryonic period (weeks post-fertilization) represents maximal susceptibility to structural congenital malformations from teratogens?",
+    "options": [
+      "Weeks 1 to 2 (pre-implantation period)",
+      "Weeks 3 to 8 (organogenesis period)",
+      "Weeks 20 to 28",
+      "Weeks 32 to 38"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Organogenesis (Weeks 3–8 post-fertilization, corresponding to Weeks 5–10 from LMP) is the critical period of major organ formation when teratogenic exposure causes major structural anomalies. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 10 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28855,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which enzyme released from the sperm acrosomal cap digests a pathway through the zona pellucida during fertilization?",
+    "options": [
+      "Acrosin and hyaluronidase",
+      "Amylase and lipase",
+      "Pepsin and trypsin",
+      "Aromatase and 5α-reductase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hyaluronidase disperses the cumulus/corona radiata cells, and the serine protease acrosin digests the zona pellucida.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28856,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "What is the chromosomal constitution of a normal human zygote formed after syngamy of male and female pronuclei?",
+    "options": [
+      "Haploid (23 chromosomes)",
+      "Diploid (46 chromosomes)",
+      "Triploid (69 chromosomes)",
+      "Tetraploid (92 chromosomes)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fusion of the haploid oocyte pronucleus (23,X) and haploid sperm pronucleus (23,X or 23,Y) restores the diploid number of 46 chromosomes and determines genetic sex.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28857,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A woman reports light pink vaginal spotting approximately 8–10 days after ovulation, accompanied by mild cramping, followed by a positive pregnancy test. How should the nurse explain this benign finding?",
+    "options": [
+      "Placental abruption",
+      "Implantation bleeding as trophoblasts invade endometrial capillaries",
+      "Cervical incompetence",
+      "Complete hydatidiform mole"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Syncytiotrophoblast erosion into maternal endometrial sinusoids around Days 8–10 post- ovulation can cause brief, light implantation spotting around the expected time of menses.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28858,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which structure degenerates around Week 16–20 of pregnancy when the expanding amniotic sac obliterates the uterine cavity and fuses the decidua capsularis with the decidua parietalis?",
+    "options": [
+      "Umbilical cord",
+      "Chorionic cavity (extraembryonic coelom)",
+      "Placental cotyledons",
+      "Ductus venosus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Enlargement of the amnion obliterates the chorionic cavity by 16–20 weeks, fusing the amniochorionic membrane with the decidua parietalis.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28859,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which two vessels carry deoxygenated blood from the fetus back to the placenta in a normal three-vessel umbilical cord?",
+    "options": [
+      "Two umbilical veins",
+      "Two umbilical arteries",
+      "One umbilical artery and one ductus arteriosus",
+      "One umbilical vein and one urachus NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 11 of 12"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A normal umbilical cord contains two umbilical arteries (carrying deoxygenated blood from the fetus to the placenta) and one umbilical vein (carrying oxygenated, nutrient-rich blood to the fetus) surrounded by Wharton's jelly.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28860,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "Which trilaminar germ layer gives rise to the central nervous system, epidermis, and sensory epithelium of the eye and ear?",
+    "options": [
+      "Endoderm",
+      "Mesoderm",
+      "Ectoderm",
+      "Trophoblast"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Ectoderm forms neuroectoderm (CNS/PNS) and surface ectoderm (skin, hair, nails, lens, inner ear), whereas mesoderm forms musculoskeletal/cardiovascular/urogenital systems and endoderm forms GI/respiratory epithelial linings.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28861,
+    "examTags": [
+      "Subject-OBG-Menstrual-Cycle",
+      "subject_obg_menstrual_cycle"
+    ],
+    "subject": "Menstrual Cycle, Menopause & Fertilization",
+    "text": "A 24-year-old woman treated with single-dose intramuscular methotrexate for an unruptured ectopic pregnancy asks which supplement she must avoid during therapy. What is the correct nursing instruction?",
+    "options": [
+      "Calcium carbonate",
+      "Folic acid (folate) supplements and NSAIDs",
+      "Vitamin B12",
+      "Vitamin D3"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Methotrexate is a folate antagonist; exogenous folic acid antagonizes its therapeutic action on rapidly dividing trophoblasts, and NSAIDs can reduce renal clearance of methotrexate. NORCET OBG Scenario Bank — Set 2: Menstrual Cycle, Menopause & Fertilization Page 12 of 12",
+    "difficulty": "MODERATE"
+  }
+]

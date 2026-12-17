@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15412,
+    "text": "According to WHO and UNICEF recommendations, when should breastfeeding be initiated after a normal delivery, and how long should exclusive breastfeeding continue?",
+    "options": [
+      "Initiated within 1 hour of birth; exclusive breastfeeding for the first 6 months (180 days), with continued breastfeeding up to 2 years or beyond alongside complementary foods",
+      "Initiated after 24 hours; exclusive breastfeeding for 2 months",
+      "Initiated after giving honey/sugar water; exclusive breastfeeding for 12 months",
+      "Initiated at 6 hours; water and juice added from week 2"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Initiated within 1 hour of birth; exclusive breastfeeding for the first 6 months (180 days), with continued breastfeeding up to 2 years or beyond alongside complementary foods\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15413,
+    "text": "Which two hormones primarily control milk synthesis and milk ejection (let-down), respectively?",
+    "options": [
+      "Prolactin (milk synthesis from anterior pituitary) and Oxytocin (milk ejection from posterior pituitary)",
+      "Estrogen (milk synthesis) and Progesterone (milk ejection)",
+      "Insulin (milk synthesis) and Glucagon (milk ejection)",
+      "Cortisol (milk synthesis) and Thyroxine (milk ejection)"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Prolactin (milk synthesis from anterior pituitary) and Oxytocin (milk ejection from posterior pituitary)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15414,
+    "text": "Which four clinical signs confirm \"good attachment\" (latch) of an infant at the breast?",
+    "options": [
+      "Chin touching the breast, mouth wide open, lower lip turned outward, and more areola visible above the upper lip than below the lower lip",
+      "Cheeks dimpling inward, clicking/smacking sounds, lower lip tucked in, and mother feeling sharp nipple pain",
+      "Only the nipple tip inside the baby’s lips with chin far away from breast",
+      "Rapid shallow fluttering sucks with no swallowing sounds"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Chin touching the breast, mouth wide open, lower lip turned outward, and more areola visible above the upper lip than below the lower lip\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15415,
+    "text": "Which four signs indicate proper \"positioning\" of the baby’s body during breastfeeding?",
+    "options": [
+      "Baby’s head and body in a straight line, baby held close to mother’s body, baby’s whole body supported (not just head/shoulders), and baby facing the breast with nose opposite the nipple",
+      "Baby’s neck twisted 90 degrees while lying flat on mother’s knees",
+      "Baby held 15 cm away from mother’s abdomen",
+      "Mother leaning forward over the baby in the crib"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Baby’s head and body in a straight line, baby held close to mother’s body, baby’s whole body supported (not just head/shoulders), and baby facing the breast with nose opposite the nipple\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15416,
+    "text": "How does colostrum differ nutritionally and immunologically from mature breast milk?",
+    "options": [
+      "Colostrum is richer in secretory IgA, lactoferrin, leukocytes, protein, and fat-soluble vitamins (A, E, K), and lower in fat and lactose",
+      "Colostrum has double the fat and lactose of mature milk and zero antibodies",
+      "Colostrum is harmful and should be discarded before feeding",
+      "Colostrum consists only of pure water"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Colostrum is richer in secretory IgA, lactoferrin, leukocytes, protein, and fat-soluble vitamins (A, E, K), and lower in fat and lactose\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15417,
+    "text": "Why is it important to allow an infant to finish feeding on one breast before offering the second breast?",
+    "options": [
+      "Hindmilk released later in a feed is rich in fat and calories needed for satiety and steady weight gain, whereas foremilk is richer in water and lactose",
+      "Foremilk contains toxic levels of iron",
+      "The second breast produces no milk until day 30",
+      "Feeding on one breast prevents oxytocin release"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Hindmilk released later in a feed is rich in fat and calories needed for satiety and steady weight gain, whereas foremilk is richer in water and lactose\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15418,
+    "text": "What is the most common cause of sore, cracked nipples in a breastfeeding mother, and what is the primary nursing intervention?",
+    "options": [
+      "Poor attachment/shallow latch; correct positioning and latch, apply a drop of expressed hindmilk to air-dry on the nipple, and avoid harsh soaps",
+      "Excessive milk production; stop breastfeeding for 2 weeks",
+      "Normal newborn saliva acidity; scrub nipples with alcohol swabs",
+      "Feeding every 2 hours; restrict feeds to twice daily"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Poor attachment/shallow latch; correct positioning and latch, apply a drop of expressed hindmilk to air-dry on the nipple, and avoid harsh soaps\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15419,
+    "text": "A postpartum mother on Day 3 develops bilateral warm, firm, painful, swollen breasts with low-grade temperature (37.8°C) and difficulty latching due to tense areolae. What is the best management?",
+    "options": [
+      "Breast engorgement: apply warm compress/shower briefly before feeding, hand-express a little milk to soften the areola (reverse pressure softening), feed frequently, and apply cool compresses between feeds",
+      "Bind the breasts tightly and stop all feeding/expression",
+      "Prescribe immediate bromocriptine to suppress lactation",
+      "Incise and drain both breasts surgically"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Breast engorgement: apply warm compress/shower briefly before feeding, hand-express a little milk to soften the areola (reverse pressure softening), feed frequently, and apply cool compresses between feeds\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15420,
+    "text": "A lactating mother presents on Day 14 with a unilateral red, wedge-shaped tender area on her right breast, fever of 39.2°C, chills, and myalgia. What should the nurse advise regarding breastfeeding from the affected breast?",
+    "options": [
+      "Continue frequent breastfeeding or milk expression from the affected breast (alongside prescribed antibiotics, analgesia, rest, and fluids) unless frank pus/abscess drains from the nipple",
+      "Stop breastfeeding from both breasts immediately and switch to formula permanently",
+      "Discard all milk from the unaffected breast as well",
+      "Apply ice packs continuously and never empty the breast"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Continue frequent breastfeeding or milk expression from the affected breast (alongside prescribed antibiotics, analgesia, rest, and fluids) unless frank pus/abscess drains from the nipple\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15421,
+    "text": "Which condition in a newborn is an absolute medical contraindication to standard breastfeeding (requiring specialized metabolic formula)?",
+    "options": [
+      "Classic galactosemia (galactose-1-phosphate uridyltransferase deficiency)",
+      "Physiological neonatal jaundice",
+      "Cesarean section delivery",
+      "Maternal common cold or mild upper respiratory infection"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Classic galactosemia (galactose-1-phosphate uridyltransferase deficiency)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15422,
+    "text": "Which maternal conditions are contraindications to breastfeeding?",
+    "options": [
+      "Active untreated infectious tuberculosis (until mother has received ≥ 2 weeks of appropriate anti-TB therapy and is non-infectious; expressed milk can be given meanwhile), active herpetic lesions on the breast, and maternal cytotoxic chemotherapy/radiopharmaceuticals",
+      "Maternal Hepatitis B (once infant receives HBIG and Hepatitis B birth dose)",
+      "Maternal hypothyroidism on levothyroxine",
+      "Maternal inverted nipples"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Active untreated infectious tuberculosis (until mother has received ≥ 2 weeks of appropriate anti-TB therapy and is non-infectious; expressed milk can be given meanwhile), active herpetic lesions on the breast, and maternal cytotoxic chemotherapy/radiopharmaceuticals\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15423,
+    "text": "Which sign is the MOST reliable indicator that an exclusively breastfed newborn is receiving adequate milk intake?",
+    "options": [
+      "At least 6 or more wet diapers (pale urine) per 24 hours after Day 4–5 and steady expected weight gain",
+      "Sleeping 10 hours straight without waking to feed in week 1",
+      "Crying after every feed",
+      "Passing 1 dry diaper every 12 hours"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"At least 6 or more wet diapers (pale urine) per 24 hours after Day 4–5 and steady expected weight gain\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15424,
+    "text": "How is the correct hand placement described for manual (hand) expression of breast milk using the Marmet technique?",
+    "options": [
+      "Place thumb and fingers in a \"C\" shape about 2.5–3 cm (1–1.5 inches) back from the base of the nipple, press back gently toward the chest wall, then compress rhythmically without sliding fingers over the skin",
+      "Pinch and pull the tip of the nipple outward forcefully",
+      "Squeeze the outer axillary tail with both palms",
+      "Slide dry fingers harshly across the areola"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Place thumb and fingers in a \"C\" shape about 2.5–3 cm (1–1.5 inches) back from the base of the nipple, press back gently toward the chest wall, then compress rhythmically without sliding fingers over the skin\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15425,
+    "text": "According to standard guidelines, how long can freshly expressed breast milk be safely stored at room temperature (~25°C), in a refrigerator (4°C), and in a deep freezer (−18°C to −20°C)?",
+    "options": [
+      "Up to 4 hours at room temperature, up to 4 days in the refrigerator, and 6–12 months in a deep freezer",
+      "48 hours at room temperature, 3 weeks in the refrigerator, and 5 years in the freezer",
+      "15 minutes at room temperature and 4 hours in the refrigerator",
+      "Must be boiled before placing in the refrigerator"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Up to 4 hours at room temperature, up to 4 days in the refrigerator, and 6–12 months in a deep freezer\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15426,
+    "text": "How should frozen expressed breast milk be thawed and warmed safely before feeding an infant?",
+    "options": [
+      "Thaw overnight in the refrigerator or hold the container under warm running water / warm water bath, swirl gently, and never microwave or boil",
+      "Microwave on high for 2 minutes and shake vigorously",
+      "Boil directly on a stove burner",
+      "Refreeze thawed leftover milk for next week"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Thaw overnight in the refrigerator or hold the container under warm running water / warm water bath, swirl gently, and never microwave or boil\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15427,
+    "text": "Which breastfeeding hold is especially comfortable for a mother recovering from a Cesarean section or breastfeeding twins?",
+    "options": [
+      "Football (clutch) hold or side-lying position",
+      "Standing upright while holding both infants",
+      "Prone hover over the crib",
+      "Reverse Trendelenburg"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Football (clutch) hold or side-lying position\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15428,
+    "text": "Which maternal factors can temporarily inhibit the oxytocin (let-down) reflex?",
+    "options": [
+      "Severe pain, anxiety, stress, embarrassment, or doubt about milk supply",
+      "Hearing the baby cry or looking lovingly at the baby",
+      "Skin-to-skin contact with the newborn",
+      "Warm back massage and relaxed breathing"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Severe pain, anxiety, stress, embarrassment, or doubt about milk supply\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15429,
+    "text": "What is the \"syringe technique\" used prior to feeding in a mother with flat or retracted/inverted nipples?",
+    "options": [
+      "Cutting off the nozzle end of a 10–20 mL syringe, inserting the plunger from the cut end, placing the smooth flange over the nipple, and pulling gently to evert the nipple just before latching",
+      "Injecting saline into the nipple tissue",
+      "Applying suction for 2 hours continuously",
+      "Performing surgical nipple reconstruction during labor"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Cutting off the nozzle end of a 10–20 mL syringe, inserting the plunger from the cut end, placing the smooth flange over the nipple, and pulling gently to evert the nipple just before latching\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15430,
+    "text": "Which step is part of the WHO/UNICEF Baby-Friendly Hospital Initiative (BFHI) Ten Steps to Successful Breastfeeding?",
+    "options": [
+      "Enable mothers and their infants to remain together and practice rooming-in 24 hours a day, and support responsive (cue-based) feeding without artificial teats/pacifiers",
+      "Separate healthy newborns into a central nursery for 12 hours after birth",
+      "Give routine glucose water prelacteal feeds to every term baby",
+      "Distribute free infant formula samples at discharge"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Enable mothers and their infants to remain together and practice rooming-in 24 hours a day, and support responsive (cue-based) feeding without artificial teats/pacifiers\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15431,
+    "text": "Which early feeding cues indicate a newborn is ready to breastfeed before crying begins?",
+    "options": [
+      "Rooting (turning head with open mouth), hand-to-mouth movements, lip smacking/licking, and increased alertness",
+      "Loud inconsolable screaming and turning red",
+      "Deep quiet sleep with closed fists",
+      "Arching back and falling asleep"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Rooting (turning head with open mouth), hand-to-mouth movements, lip smacking/licking, and increased alertness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15432,
+    "text": "How does exclusive breastfeeding support natural postpartum contraception (Lactational Amenorrhea Method — LAM)?",
+    "options": [
+      "Frequent suckling elevates prolactin and suppresses GnRH/LH pulsatility, inhibiting ovulation— effective (~98%) only when all three criteria are met: infant < 6 months, mother remains amenorrheic, and exclusive/nearly exclusive frequent breastfeeding",
+      "Provides 100% contraception for 3 years even after menstruation resumes",
+      "Works even if the baby is fed formula 4 times daily",
+      "Increases FSH and LH surges"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Frequent suckling elevates prolactin and suppresses GnRH/LH pulsatility, inhibiting ovulation— effective (~98%) only when all three criteria are met: infant < 6 months, mother remains amenorrheic, and exclusive/nearly exclusive frequent breastfeeding\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15433,
+    "text": "What is the protein composition difference between human breast milk and unmodified cow’s milk?",
+    "options": [
+      "Human milk has a lower total protein load (~0.9–1.1 g/100 mL) with a whey-dominant ratio (~60:40 whey:casein), forming soft easily digested curds, whereas cow’s milk has high casein (~80%) and high renal solute load",
+      "Human milk has 4 times more casein than cow’s milk",
+      "Cow’s milk contains higher secretory IgA and lactoferrin",
+      "Human milk lacks essential amino acids like taurine"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Human milk has a lower total protein load (~0.9–1.1 g/100 mL) with a whey-dominant ratio (~60:40 whey:casein), forming soft easily digested curds, whereas cow’s milk has high casein (~80%) and high renal solute load\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15434,
+    "text": "Which nursing action is most helpful when a mother’s milk supply seems low due to perceived insufficiency?",
+    "options": [
+      "Assess latch/positioning, encourage more frequent feeding (8–12+ times/24 hrs including night feeds), ensure complete breast emptying, and reassure the mother",
+      "Immediately advise supplementing every feed with infant formula",
+      "Tell the mother to skip night feeds so breasts \"fill up\"",
+      "Restrict maternal fluid intake"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Assess latch/positioning, encourage more frequent feeding (8–12+ times/24 hrs including night feeds), ensure complete breast emptying, and reassure the mother\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15435,
+    "text": "Why should a mother insert a clean finger gently into the corner of the baby’s mouth to break suction before removing the baby from the breast?",
+    "options": [
+      "Pulling the baby off while strong negative suction is active traumatizes the nipple skin",
+      "To stimulate the gag reflex",
+      "To check for teeth eruption",
+      "To push the tongue backward"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Pulling the baby off while strong negative suction is active traumatizes the nipple skin\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15436,
+    "text": "How should expressed breast milk be fed to a preterm or hospitalized infant who cannot yet suckle directly at the breast?",
+    "options": [
+      "By paladai, small cup/spoon, or orogastric/nasogastric tube feeding rather than feeding bottles with artificial nipples",
+      "Using a bottle with a wide fast-flow rubber nipple",
+      "Using a straw",
+      "Giving milk only once every 8 hours"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"By paladai, small cup/spoon, or orogastric/nasogastric tube feeding rather than feeding bottles with artificial nipples\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15437,
+    "text": "Which vitamin supplementation is recommended for exclusively breastfed infants because breast milk contains relatively low concentrations of it?",
+    "options": [
+      "Vitamin D (400 IU/day orally starting in the first days of life, plus single IM Vitamin K1 at birth)",
+      "High-dose Vitamin A weekly",
+      "Vitamin C 500 mg daily",
+      "Vitamin E injections"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Vitamin D (400 IU/day orally starting in the first days of life, plus single IM Vitamin K1 at birth)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15438,
+    "text": "A breastfeeding mother develops white, shiny, burning nipple pain radiating deep into the breast, and her baby has white plaques on the buccal mucosa that do not wipe off easily. What is the likely diagnosis and treatment?",
+    "options": [
+      "Mammary and oral candidiasis (thrush); treat BOTH mother’s nipples/breasts and infant’s mouth simultaneously with prescribed antifungal therapy (e.g., topical nystatin/miconazole) while continuing breastfeeding",
+      "Breast cancer; perform immediate mastectomy",
+      "Normal let-down reflex; no treatment needed",
+      "Bacterial sepsis; stop breastfeeding permanently"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Mammary and oral candidiasis (thrush); treat BOTH mother’s nipples/breasts and infant’s mouth simultaneously with prescribed antifungal therapy (e.g., topical nystatin/miconazole) while continuing breastfeeding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15439,
+    "text": "What is a \"plugged (blocked) milk duct\" and how is it managed?",
+    "options": [
+      "A localized tender firm lump in the breast without high fever/systemic illness; managed with frequent feeding starting on the affected side, positioning baby’s chin toward the lump, gentle massage toward the nipple, and warm compresses",
+      "A systemic bloodstream infection requiring IV vancomycin",
+      "A contraindication to further breastfeeding",
+      "Treated by tight chest binding"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A localized tender firm lump in the breast without high fever/systemic illness; managed with frequent feeding starting on the affected side, positioning baby’s chin toward the lump, gentle massage toward the nipple, and warm compresses\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15440,
+    "text": "Under current WHO / national guidelines for mothers living with HIV on lifelong Antiretroviral Therapy (ART), what is the infant feeding recommendation?",
+    "options": [
+      "Exclusive breastfeeding for the first 6 months alongside maternal ART adherence and infant ARV prophylaxis, followed by complementary feeding with continued breastfeeding up to 12–24 months (or when AFASS replacement criteria are met per national policy)",
+      "Mixed feeding (breast milk plus animal milk/water in the first 6 months)",
+      "Stopping ART during breastfeeding",
+      "Giving prelacteal honey before every breastfeed"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Exclusive breastfeeding for the first 6 months alongside maternal ART adherence and infant ARV prophylaxis, followed by complementary feeding with continued breastfeeding up to 12–24 months (or when AFASS replacement criteria are met per national policy)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15441,
+    "text": "Why is \"mixed feeding\" (combining breast milk with water, animal milk, or formula before 6 months) discouraged?",
+    "options": [
+      "It reduces breast milk supply, introduces pathogens/allergens, damages immature gut integrity, and increases risks of diarrhea, pneumonia, and malnutrition",
+      "It doubles maternal prolactin levels",
+      "Water is required to prevent dehydration in healthy breastfed newborns",
+      "It cures colic immediately"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"It reduces breast milk supply, introduces pathogens/allergens, damages immature gut integrity, and increases risks of diarrhea, pneumonia, and malnutrition\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15442,
+    "text": "Which maternal health benefit is associated with breastfeeding?",
+    "options": [
+      "Faster uterine involution and reduced postpartum hemorrhage (via oxytocin), earlier return to pre- pregnancy weight, and lower lifetime risks of breast cancer, ovarian cancer, and Type 2 diabetes",
+      "Increased risk of postpartum hemorrhage",
+      "Higher lifetime risk of premenopausal breast cancer",
+      "Permanent uterine atony"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Faster uterine involution and reduced postpartum hemorrhage (via oxytocin), earlier return to pre- pregnancy weight, and lower lifetime risks of breast cancer, ovarian cancer, and Type 2 diabetes\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15443,
+    "text": "When a mother returns to work after maternity leave, what is the best advice to sustain exclusive breastfeeding up to 6 months?",
+    "options": [
+      "Express breast milk manually or with a pump during work breaks, store it safely in clean covered containers, have the caregiver feed it by cup/spoon, and breastfeed directly when at home and at night",
+      "Stop breastfeeding completely 1 month before returning to work",
+      "Throw away milk expressed at work",
+      "Switch exclusively to cow’s milk at 3 months"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Express breast milk manually or with a pump during work breaks, store it safely in clean covered containers, have the caregiver feed it by cup/spoon, and breastfeed directly when at home and at night\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15444,
+    "text": "What is the minimum recommended frequency of breastfeeding for a healthy newborn in the first weeks of life?",
+    "options": [
+      "At least 8 to 12 times in 24 hours on demand (whenever the baby shows hunger cues, day and night)",
+      "Strictly every 5 hours by the clock (4–5 feeds/day)",
+      "Only 3 times a day",
+      "Never between 10 PM and 6 AM"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"At least 8 to 12 times in 24 hours on demand (whenever the baby shows hunger cues, day and night)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15445,
+    "text": "Which physical barrier in an infant can impair latch and cause persistent maternal nipple pain despite proper positioning?",
+    "options": [
+      "Ankyloglossia (tongue-tie — tight short lingual frenulum restricting tongue extension and elevation)",
+      "Mongolian spot on the sacrum",
+      "Physiological phimosis",
+      "Umbilical hernia"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Ankyloglossia (tongue-tie — tight short lingual frenulum restricting tongue extension and elevation)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15446,
+    "text": "What does the International Code of Marketing of Breast-milk Substitutes prohibit in healthcare facilities?",
+    "options": [
+      "Promotion of infant formulas, feeding bottles, or teats to the public/mothers, free formula samples, and gifts/sponsorship from formula manufacturers to health workers",
+      "Teaching mothers how to hand-express breast milk",
+      "Providing medical care to formula-fed infants when medically indicated",
+      "Displaying posters promoting exclusive breastfeeding"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Promotion of infant formulas, feeding bottles, or teats to the public/mothers, free formula samples, and gifts/sponsorship from formula manufacturers to health workers\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15447,
+    "text": "Signs of good attachment (latch) during breastfeeding include: (A) Infant’s chin touching the breast (B) Mouth wide open (C) Lower lip turned outward (D) More areola visible above the upper lip than below the lower lip (E) Clicking sounds with indrawn cheeks",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15448,
+    "text": "Properties and benefits of Colostrum include: (A) High concentration of secretory IgA and leukocytes (B) Rich in protein and fat-soluble vitamins (A, E, K) (C) Mild laxative effect aiding meconium passage and reducing jaundice (D) Small volume (roughly 10–40 mL/day initially) matched to newborn stomach capacity (E) Must be discarded because it is stale milk",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15449,
+    "text": "Reliable indicators of adequate breast milk intake in an infant include: (A) ≥ 6 pale wet diapers per 24 hours after Day 4–5 (B) Expected weight gain (regaining birth weight by 10–14 days, gaining ~20–30 g/day in early months) (C) Audible/visible swallowing during feeds and contentedness after feeds (D) Softening of mother’s breasts after feeding (E) Dark concentrated orange urine with weight loss of 18%",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15450,
+    "text": "Differences between Foremilk and Hindmilk include: (A) Foremilk is released at the start of a feed and is higher in water and lactose (B) Hindmilk is released toward the end of a feed and is richer in fat and calories (C) Allowing the baby to finish the first breast ensures adequate hindmilk intake (D) Both are produced by the same breast during a single feed (E) Foremilk comes from the left breast and hindmilk only from the right breast",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15451,
+    "text": "Management of postpartum breast engorgement includes: (A) Frequent, unrestricted breastfeeding (B) Brief warm compress before feeding and gentle hand expression to soften the areola (C) Cool compresses/chilled cabbage leaves between feeds to reduce edema (D) Well-fitting supportive bra without tight constriction (E) Stopping all breastfeeding for 5 days",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15452,
+    "text": "True medical contraindications to direct breastfeeding include: (A) Infant with classic galactosemia (B) Mother receiving cytotoxic chemotherapy or therapeutic radiopharmaceuticals (C) Active untreated contagious maternal tuberculosis (until ≥ 2 weeks of treatment) (D) Active herpes simplex lesions directly on the breast/nipple (E) Maternal Hepatitis B after newborn receives HBIG + Hep B vaccine at birth",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15453,
+    "text": "Oxytocin reflex (let-down) is stimulated by: (A) Infant suckling at the breast (B) Skin-to-skin contact and visual/auditory cues from the baby (C) Maternal confidence, relaxation, and comfort (D) Gentle back massage (E) Severe pain, anxiety, and fear",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15454,
+    "text": "Safe handling and storage rules for Expressed Breast Milk (EBM) include: (A) Store in clean, food-grade, tightly covered BPA-free plastic or glass containers labeled with date and time (B) Safe up to 4 hours at room temperature (~25°C) and up to 4 days in the refrigerator (4°C) (C) Thaw frozen milk in the refrigerator or warm water bath, never in a microwave (D) Never refreeze previously thawed breast milk (E) Boil expressed milk vigorously before feeding",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15455,
+    "text": "Management of lactational mastitis includes: (A) Continued frequent breastfeeding and effective milk drainage from the affected breast (B) Prescribed penicillinase-resistant antibiotic (e.g., dicloxacillin/cephalexin/cloxacillin) (C) Analgesics/anti-inflammatory medication, rest, and hydration (D) Monitoring for localized fluctuant mass suggesting breast abscess (E) Immediate weaning from both breasts",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15456,
+    "text": "Advantages of human breast milk over unmodified cow’s milk include: (A) Whey-dominant easily digestible protein (~60:40) (B) Higher bioavailability of iron, zinc, and calcium (C) Essential long-chain polyunsaturated fatty acids (DHA and ARA) for brain and retinal development (D) Living leukocytes, immunoglobulins, lactoferrin, lysozyme, and prebiotic oligosaccharides (E) Higher sodium and renal solute load",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15457,
+    "text": "Baby-Friendly Hospital Initiative (BFHI) Ten Steps include: (A) Facilitating immediate, uninterrupted skin-to-skin contact and initiating breastfeeding within 1 hour of birth (B) Practicing 24-hour rooming-in (C) Giving no food or drink other than breast milk to newborn infants unless medically indicated (D) Counseling mothers on the use and risks of feeding bottles, teats, and pacifiers (E) Giving routine prelacteal sugar water to all newborns",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15458,
+    "text": "Criteria required for the Lactational Amenorrhea Method (LAM) to be effective include: (A) Infant is less than 6 months old (B) Mother has remained amenorrheic (no bleeding after 56 days postpartum) (C) Infant is exclusively or nearly exclusively breastfed on demand day and night (D) No long intervals (> 4–6 hours) between feeds (E) Infant is 11 months old and eating 3 solid meals daily",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15459,
+    "text": "Maternal health benefits of breastfeeding include: (A) Reduced postpartum blood loss via oxytocin-mediated uterine contraction (B) Reduced lifetime risk of invasive breast cancer (C) Reduced risk of epithelial ovarian cancer (D) Lower risk of postpartum Type 2 diabetes and cardiovascular disease (E) Increased risk of osteoporotic hip fracture in old age",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15460,
+    "text": "Common breastfeeding holds include: (A) Cradle hold (B) Cross-cradle hold (helpful for newborns and guiding head/latch) (C) Football / clutch hold (helpful after Cesarean delivery or for twins) (D) Side-lying position (helpful for night feeds and maternal rest) (E) Upside-down suspension hold",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15461,
+    "text": "Supportive nursing interventions for breastfeeding mothers include: (A) Observing a full feed to assess positioning, attachment, and suck-swallow-breathe rhythm (B) Building maternal confidence using non-judgmental, affirming communication (C) Teaching hand expression before hospital discharge (D) Linking families with community lactation support groups after discharge (E) Telling mothers that small breasts cannot produce enough milk",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_breastfeeding_lactation",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

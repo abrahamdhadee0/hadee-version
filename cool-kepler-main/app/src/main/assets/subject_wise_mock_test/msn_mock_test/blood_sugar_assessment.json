@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8067,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How many hours of fasting (no caloric intake) are generally required prior to a fasting plasma glucose test?",
+    "options": [
+      "At least 8 hours",
+      "30 minutes",
+      "2 hours after a heavy meal",
+      "No fasting is ever associated with fasting glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 8 hours\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8068,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What approximate time period of average blood glucose control does Hemoglobin A1c (HbA1c) reflect?",
+    "options": [
+      "Approximately the past 2 to 3 months (8–12 weeks, matching typical red blood cell lifespan)",
+      "The past 15 minutes",
+      "The past 24 hours only",
+      "The past 5 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately the past 2 to 3 months (8–12 weeks, matching typical red blood cell lifespan)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8069,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Before performing a capillary fingerstick blood glucose check, the nurse wipes the fingertip with an alcohol swab and immediately pricks the skin while still wet. How can this affect the reading?",
+    "options": [
+      "Residual alcohol can dilute the blood sample or cause stinging/hemolysis, potentially altering accuracy; allow the skin to dry completely first",
+      "Wet alcohol turns capillary blood into arterial blood",
+      "It permanently breaks the glucometer",
+      "Alcohol has no effect on testing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Residual alcohol can dilute the blood sample or cause stinging/hemolysis, potentially altering accuracy; allow the skin to dry completely first\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8070,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which diagnostic cutoff is used for fasting plasma glucose in diagnosing diabetes mellitus (when confirmed appropriately)?",
+    "options": [
+      "≥ 126 mg/dL",
+      "≥ 70 mg/dL",
+      "≥ 45 mg/dL",
+      "≥ 90 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"≥ 126 mg/dL\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8071,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which HbA1c value is a standard diagnostic threshold for diabetes mellitus?",
+    "options": [
+      "≥ 6.5%",
+      "3.0%",
+      "4.2%",
+      "1.5%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"≥ 6.5%\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8072,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe anemia and recent blood transfusion has an HbA1c of 5.2% despite frequent elevated fingerstick readings of 210–260 mg/dL. Why might HbA1c be falsely low/unreliable here?",
+    "options": [
+      "Conditions affecting red blood cell turnover, hemolysis, bleeding, or transfusion can skew HbA1c away from actual average glucose",
+      "Fingerstick glucometers always read 200 mg/dL higher than normal",
+      "HbA1c measures white blood cells",
+      "Anemia doubles blood sugar in the lab"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Conditions affecting red blood cell turnover, hemolysis, bleeding, or transfusion can skew HbA1c away from actual average glucose\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8073,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which part of the finger is preferred for routine capillary fingerstick blood sampling?",
+    "options": [
+      "The lateral aspect (side) of the fingertip, rotating fingers and sites",
+      "The central tip pad directly over bone/nerve endings",
+      "The toenail bed",
+      "The earlobe without order"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The lateral aspect (side) of the fingertip, rotating fingers and sites\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8074,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient is scheduled for a fasting blood glucose draw at 7:00 AM, and the nurse notices an IV dextrose infusion is running into the same arm. What should the nurse do?",
+    "options": [
+      "Avoid drawing blood from a vein proximal to or contaminated by a dextrose IV infusion (or follow facility lab protocol for IV line draws/contralateral draw) to prevent falsely elevated glucose",
+      "Draw from the IV line without any concern for contamination",
+      "Cancel the patient’s morning insulin without orders",
+      "Ignore the IV fluid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Avoid drawing blood from a vein proximal to or contaminated by a dextrose IV infusion (or follow facility lab protocol for IV line draws/contralateral draw) to prevent falsely elevated glucose\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8075,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the typical normal fasting plasma glucose range in a non-diabetic adult?",
+    "options": [
+      "Approximately 70 to 99 mg/dL",
+      "140 to 180 mg/dL",
+      "200 to 250 mg/dL",
+      "30 to 50 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 70 to 99 mg/dL\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8076,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient’s point-of-care glucose reads 38 mg/dL, and the patient looks alert and coherent. What should the nurse do first?",
+    "options": [
+      "Treat hypoglycemia promptly per protocol (e.g., 15–20 g fast-acting carbohydrate if able to swallow safely) and recheck blood glucose in 15 minutes (confirming/interpreting alongside clinical status)",
+      "Wait 2 hours to see if it rises on its own",
+      "Give a dose of rapid-acting insulin",
+      "Encourage vigorous exercise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Treat hypoglycemia promptly per protocol (e.g., 15–20 g fast-acting carbohydrate if able to swallow safely) and recheck blood glucose in 15 minutes (confirming/interpreting alongside clinical status)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8077,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which diagnostic cutoff applies to a random plasma glucose when accompanied by classic hyperglycemic symptoms (polyuria, polydipsia, unexplained weight loss)?",
+    "options": [
+      "≥ 200 mg/dL",
+      "≥ 100 mg/dL",
+      "≥ 65 mg/dL",
+      "≥ 80 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"≥ 200 mg/dL\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8078,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When checking a fingerstick glucose, the nurse squeezes the fingertip forcefully right next to the puncture site. Why is forceful \"milking\" discouraged?",
+    "options": [
+      "Excessive squeezing can dilute the blood sample with interstitial/tissue fluid and cause discomfort or bruising",
+      "It increases white blood cells",
+      "It turns venous blood into urine",
+      "It lowers HbA1c instantly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive squeezing can dilute the blood sample with interstitial/tissue fluid and cause discomfort or bruising\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8079,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does a 2-hour plasma glucose value of ≥ 200 mg/dL during a 75-g oral glucose tolerance test (OGTT) indicate?",
+    "options": [
+      "Diabetes mellitus diagnostic threshold (when confirmed per clinical criteria)",
+      "Normal glucose tolerance",
+      "Hypoglycemia",
+      "Normal fasting state"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetes mellitus diagnostic threshold (when confirmed per clinical criteria)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8080,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is admitted with a blood glucose of 340 mg/dL and nausea. Which additional assessment is important to evaluate for impending or active DKA?",
+    "options": [
+      "Check urine or blood ketones, respiratory pattern/acid-base status, hydration/electrolytes, and mental status",
+      "Check only visual acuity",
+      "Check only hair color",
+      "Skip electrolyte and ketone checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check urine or blood ketones, respiratory pattern/acid-base status, hydration/electrolytes, and mental status\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8081,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is quality control / strip lot verification important before point-of-care glucose testing?",
+    "options": [
+      "Expired, improperly stored, or uncalibrated strips/meters can yield inaccurate blood glucose readings",
+      "Strips never expire",
+      "Calibration changes the patient’s insulin need to zero",
+      "It is only done once a decade"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Expired, improperly stored, or uncalibrated strips/meters can yield inaccurate blood glucose readings\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8082,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has an HbA1c of 8.4% and asks what this means for their diabetes care. What is the best nursing response?",
+    "options": [
+      "\"An HbA1c of 8.4% reflects higher-than-target average blood sugars over the past 2–3 months; we should review your glucose logs, medications, diet, and activity with your provider.\"",
+      "\"It means your blood sugar has been perfectly normal every day.\"",
+      "\"It means you have severe hypoglycemia right now.\"",
+      "\"HbA1c does not reflect blood sugar at all.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"An HbA1c of 8.4% reflects higher-than-target average blood sugars over the past 2–3 months; we should review your glucose logs, medications, diet, and activity with your provider.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8083,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When is pre-meal (before-meal) blood glucose typically checked in a patient on basal-bolus or correctional insulin?",
+    "options": [
+      "Prior to meals (before eating) to guide mealtime/correctional insulin dosing and detect pre-meal hypoglycemia",
+      "3 hours after insulin is already injected",
+      "Only while sleeping",
+      "Only once a year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prior to meals (before eating) to guide mealtime/correctional insulin dosing and detect pre-meal hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8084,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in shock with cold, poorly perfused fingers has a fingerstick reading of 52 mg/dL, while a venous/arterial lab sample shows glucose of 118 mg/dL. Why can severe hypoperfusion affect capillary readings?",
+    "options": [
+      "Peripheral vasoconstriction and poor tissue perfusion/edema can cause discrepancies between capillary and central/venous blood glucose",
+      "Capillary blood always has 100 mg/dL more sugar",
+      "Venous blood is always inaccurate",
+      "Shock does not alter blood flow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Peripheral vasoconstriction and poor tissue perfusion/edema can cause discrepancies between capillary and central/venous blood glucose\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8085,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which test is used to screen for or diagnose gestational diabetes mellitus (GDM) during pregnancy?",
+    "options": [
+      "Oral glucose tolerance test (OGTT) / glucose challenge screening per obstetric guidelines",
+      "Serum lipase",
+      "Bleeding time",
+      "Prothrombin time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oral glucose tolerance test (OGTT) / glucose challenge screening per obstetric guidelines\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8086,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient is NPO for a morning procedure and takes long-acting basal insulin. What should the nurse verify before the procedure?",
+    "options": [
+      "Check blood glucose and review specific NPO insulin/medication orders with the provider/anesthesia team to prevent hypoglycemia while fasting",
+      "Give full mealtime bolus insulin without food",
+      "Ignore blood glucose while NPO",
+      "Give 50% dextrose without checking glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check blood glucose and review specific NPO insulin/medication orders with the provider/anesthesia team to prevent hypoglycemia while fasting\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8087,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"postprandial\" blood glucose refer to?",
+    "options": [
+      "Blood glucose measured after a meal (commonly 1–2 hours after starting a meal)",
+      "Blood glucose measured after 12 hours of fasting",
+      "Blood glucose measured in urine only",
+      "Blood glucose before going to bed without food"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood glucose measured after a meal (commonly 1–2 hours after starting a meal)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8088,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient asks why checking bedtime blood glucose is helpful when taking evening or long-acting insulin. Which response is best?",
+    "options": [
+      "\"A bedtime check helps ensure your blood sugar is safe before sleep and reduces the risk of unnoticed nighttime (nocturnal) hypoglycemia.\"",
+      "\"Bedtime checks are done only to wake you up every 10 minutes.\"",
+      "\"Bedtime glucose never changes overnight.\"",
+      "\"It replaces morning checks completely.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"A bedtime check helps ensure your blood sugar is safe before sleep and reduces the risk of unnoticed nighttime (nocturnal) hypoglycemia.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8089,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition can falsely lower HbA1c relative to actual mean blood glucose?",
+    "options": [
+      "Hemolytic anemia, recent blood loss/transfusion, or shortened RBC survival",
+      "Severe iron deficiency in some assays",
+      "Uncontrolled diabetes alone",
+      "High carbohydrate diet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hemolytic anemia, recent blood loss/transfusion, or shortened RBC survival\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8090,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse performs a fingerstick glucose check and sees an error code on the glucometer. What is the safest action?",
+    "options": [
+      "Troubleshoot according to the meter manual/facility policy, use a valid test strip/meter, or obtain a timely laboratory/venous glucose if needed rather than guessing",
+      "Guess a random number and give insulin",
+      "Use a damaged strip forced into the slot",
+      "Ignore the error and proceed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Troubleshoot according to the meter manual/facility policy, use a valid test strip/meter, or obtain a timely laboratory/venous glucose if needed rather than guessing\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8091,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is washing hands with soap and water (and drying thoroughly) recommended before fingerstick glucose testing if sugary fruit/juice was handled?",
+    "options": [
+      "Sugar residue on the skin can falsely elevate capillary blood glucose readings",
+      "Soap increases red blood cell count",
+      "Water lowers venous blood sugar to zero",
+      "Handwashing is only for doctors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sugar residue on the skin can falsely elevate capillary blood glucose readings\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8092,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a fasting plasma glucose of 112 mg/dL (normal < 100 mg/dL; diabetes ≥ 126 mg/dL). How is this fasting level generally categorized?",
+    "options": [
+      "Impaired fasting glucose (prediabetes range, 100–125 mg/dL)",
+      "Confirmed diabetes mellitus",
+      "Severe hypoglycemia",
+      "Normal fasting glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired fasting glucose (prediabetes range, 100–125 mg/dL)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8093,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which specimen is used for a standard laboratory plasma glucose test?",
+    "options": [
+      "Venous blood collected in an appropriate tube (such as gray-top sodium fluoride/potassium oxalate per lab protocol) and processed promptly",
+      "Saliva swab",
+      "Stool sample",
+      "Hair clipping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Venous blood collected in an appropriate tube (such as gray-top sodium fluoride/potassium oxalate per lab protocol) and processed promptly\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8094,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is ill with fever and vomiting. How often should blood glucose and ketone monitoring be considered per sick-day guidance/provider orders?",
+    "options": [
+      "More frequently (e.g., every 2–4 hours or per sick-day protocol), along with urine/blood ketones and hydration/provider contact",
+      "Once a year",
+      "Only when feeling completely well",
+      "Never during illness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"More frequently (e.g., every 2–4 hours or per sick-day protocol), along with urine/blood ketones and hydration/provider contact\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8095,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the purpose of continuous glucose monitoring (CGM) sensors?",
+    "options": [
+      "To measure interstitial glucose trends continuously and provide alerts for highs/lows (often confirmed by fingerstick when symptoms/trends warrant or per device labeling)",
+      "To measure blood pressure",
+      "To replace all medical visits",
+      "To measure INR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To measure interstitial glucose trends continuously and provide alerts for highs/lows (often confirmed by fingerstick when symptoms/trends warrant or per device labeling)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8096,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient’s CGM shows a downward trend arrow and glucose of 74 mg/dL, while the patient feels shaky and sweaty. What should the nurse do?",
+    "options": [
+      "Verify with a fingerstick blood glucose check and treat promptly per hypoglycemia protocol if low/symptomatic",
+      "Ignore the trend arrow and symptoms",
+      "Give extra insulin",
+      "Turn off all alerts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Verify with a fingerstick blood glucose check and treat promptly per hypoglycemia protocol if low/symptomatic\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8097,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which factor can cause a falsely low blood glucose reading on a specimen if delayed in reaching the lab without an antiglycolytic preservative?",
+    "options": [
+      "Ongoing cellular glycolysis (red/white blood cells consuming glucose in vitro)",
+      "High room temperature only",
+      "High hemoglobin",
+      "High serum sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ongoing cellular glycolysis (red/white blood cells consuming glucose in vitro)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8098,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Before giving rapid-acting mealtime insulin (such as insulin aspart or lispro), the nurse checks the blood glucose and sees it is 195 mg/dL, and the patient’s meal tray has just arrived. What is appropriate?",
+    "options": [
+      "Administer rapid-acting insulin per order in relation to meal timing (typically within ~0–15 minutes of starting the meal) so onset matches carbohydrate absorption",
+      "Give rapid-acting insulin 3 hours after the meal is finished",
+      "Give insulin when the patient is NPO with no correction order",
+      "Skip checking glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer rapid-acting insulin per order in relation to meal timing (typically within ~0–15 minutes of starting the meal) so onset matches carbohydrate absorption\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8099,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which classic triad of symptoms is associated with uncontrolled hyperglycemia / diabetes?",
+    "options": [
+      "Polyuria (frequent urination), polydipsia (excessive thirst), and polyphagia (excessive hunger, often with unexplained weight loss)",
+      "Bradycardia, hypothermia, and constipation",
+      "Nystagmus, ataxia, and gingival hyperplasia",
+      "Brudzinski, Kernig, and nuchal rigidity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Polyuria (frequent urination), polydipsia (excessive thirst), and polyphagia (excessive hunger, often with unexplained weight loss)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8100,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is taking systemic corticosteroids (such as prednisone) for an asthma flare. What effect on blood glucose should the nurse anticipate?",
+    "options": [
+      "Corticosteroids increase insulin resistance and hepatic gluconeogenesis, often raising blood glucose (especially later in the day/postprandially)",
+      "Corticosteroids lower blood glucose to 25 mg/dL in everyone",
+      "Corticosteroids have no effect on glucose",
+      "Corticosteroids cure diabetes permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Corticosteroids increase insulin resistance and hepatic gluconeogenesis, often raising blood glucose (especially later in the day/postprandially)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8101,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should sharps/lancets be disposed of immediately after use?",
+    "options": [
+      "To prevent needlestick injuries and bloodborne pathogen transmission",
+      "To save money on strips",
+      "Because lancets dissolve in water",
+      "Sharps disposal is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To prevent needlestick injuries and bloodborne pathogen transmission\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8102,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient’s blood glucose is 260 mg/dL before lunch, and the ordered sliding/correctional scale calls for 4 units of regular insulin. After injecting, when is regular insulin’s typical onset and peak?",
+    "options": [
+      "Onset roughly 30–60 minutes after subcutaneous injection, peaking around 2–4 hours (duration ~5–8 hours)",
+      "Onset 12 hours later with no peak",
+      "Onset in 1 second with 1-minute duration",
+      "Peak at 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Onset roughly 30–60 minutes after subcutaneous injection, peaking around 2–4 hours (duration ~5–8 hours)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8103,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which statement is true about HbA1c versus daily blood glucose checks?",
+    "options": [
+      "HbA1c shows the 2–3 month average but does not show day-to-day highs, lows, or glycemic variability",
+      "HbA1c shows exact blood sugar every minute",
+      "HbA1c replaces blood glucose checks during acute insulin titration",
+      "HbA1c is measured in urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HbA1c shows the 2–3 month average but does not show day-to-day highs, lows, or glycemic variability\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8104,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient asks why their blood glucose is higher in the early morning before breakfast (\"dawn phenomenon\"). What is a common physiological contributor?",
+    "options": [
+      "Early-morning surge of counter-regulatory hormones (such as cortisol and growth hormone) increasing insulin resistance and glucose output",
+      "Drinking 5 liters of ice water at midnight",
+      "Low blood pressure",
+      "High platelet count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Early-morning surge of counter-regulatory hormones (such as cortisol and growth hormone) increasing insulin resistance and glucose output\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8105,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a standard hospital point-of-care glucose target range for many non-critically ill patients (individualized by provider orders)?",
+    "options": [
+      "Generally around 100–180 mg/dL (avoiding both severe hyperglycemia and hypoglycemia, per clinical guidelines and provider orders)",
+      "20–40 mg/dL",
+      "350–450 mg/dL",
+      "< 50 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Generally around 100–180 mg/dL (avoiding both severe hyperglycemia and hypoglycemia, per clinical guidelines and provider orders)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8106,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a capillary glucose check of 46 mg/dL and is drowsy and unable to swallow safely. Which nursing action is appropriate?",
+    "options": [
+      "Do not give oral fluids/food (aspiration risk); administer prescribed IV dextrose (per protocol) or glucagon if IV access is unavailable, recheck glucose, and notify the provider",
+      "Force orange juice into the mouth of a drowsy patient",
+      "Give long-acting insulin",
+      "Wait 1 hour before acting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do not give oral fluids/food (aspiration risk); administer prescribed IV dextrose (per protocol) or glucagon if IV access is unavailable, recheck glucose, and notify the provider\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8107,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which anatomical site is typically used for subcutaneous insulin injection to ensure consistent absorption?",
+    "options": [
+      "Abdomen (avoiding ~2 inches around the umbilicus), outer upper arm, anterior/lateral thigh, or upper buttock—rotating sites systematically",
+      "Intramuscular deltoid with a 2-inch needle",
+      "Direct intravenous push for NPH or glargine",
+      "Intradermal forearm skin test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abdomen (avoiding ~2 inches around the umbilicus), outer upper arm, anterior/lateral thigh, or upper buttock—rotating sites systematically\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8108,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse notices firm, lumpy subcutaneous tissue (lipohypertrophy) at a site where a patient injects insulin repeatedly. Why is rotating sites important?",
+    "options": [
+      "Injecting into lipohypertrophic tissue can cause erratic/delayed insulin absorption and unpredictable blood glucose control",
+      "Lipohypertrophy makes insulin work twice as fast every time",
+      "It turns fat into bone",
+      "Site rotation is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Injecting into lipohypertrophic tissue can cause erratic/delayed insulin absorption and unpredictable blood glucose control\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8109,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which insulin type has NO pronounced peak and provides roughly 20–24+ hours of basal coverage?",
+    "options": [
+      "Long-acting basal insulin (such as insulin glargine or detemir, depending on formulation/dose)",
+      "Regular (short-acting) insulin",
+      "Insulin lispro",
+      "Insulin aspart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Long-acting basal insulin (such as insulin glargine or detemir, depending on formulation/dose)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8110,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is admitted with a blood glucose of 620 mg/dL, serum osmolality 335 mOsm/kg, severe dehydration, lethargy, and negative/minimal ketones. Which hyperglycemic crisis is most consistent with this picture?",
+    "options": [
+      "Hyperosmolar Hyperglycemic State (HHS)",
+      "Hypoglycemic coma",
+      "Diabetes insipidus alone",
+      "SIADH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperosmolar Hyperglycemic State (HHS)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8111,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which breathing pattern is classic in Diabetic Ketoacidosis (DKA) as the lungs attempt to compensate for metabolic acidosis?",
+    "options": [
+      "Kussmaul respirations (deep, rapid, labored breathing)",
+      "Apneustic holding for 2 minutes",
+      "Slow shallow breathing at 4/min",
+      "Cheyne-Stokes apnea only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kussmaul respirations (deep, rapid, labored breathing)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8112,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During DKA treatment with IV regular insulin and fluids, a patient’s serum potassium drops from 4.4 mEq/L to 3.1 mEq/L. Why does potassium fall during insulin therapy?",
+    "options": [
+      "Insulin drives potassium back into cells along with glucose, and correction of acidosis/hydration further shifts or clears potassium",
+      "Insulin destroys potassium in the stomach",
+      "Potassium leaves cells when insulin is absent only",
+      "Low potassium never occurs in DKA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin drives potassium back into cells along with glucose, and correction of acidosis/hydration further shifts or clears potassium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8113,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which fruity odor on the breath is classically associated with ketoacidosis?",
+    "options": [
+      "Fruity / acetone odor from ketone bodies (such as acetone)",
+      "Foul fish odor",
+      "Sweet maple syrup odor of normal sweat",
+      "Mint odor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fruity / acetone odor from ketone bodies (such as acetone)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8114,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes asks why checking blood glucose before driving is a good safety habit. Which nursing response is best?",
+    "options": [
+      "\"Checking blood sugar before driving helps ensure you aren’t starting out hypoglycemic, which can impair concentration, vision, and reaction time.\"",
+      "\"Low blood sugar makes driving safer and faster.\"",
+      "\"Blood sugar only matters after an accident.\"",
+      "\"Drivers with diabetes never need to check glucose.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Checking blood sugar before driving helps ensure you aren’t starting out hypoglycemic, which can impair concentration, vision, and reaction time.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8115,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which organ secretes glucagon to raise blood glucose when levels fall?",
+    "options": [
+      "Alpha cells of the pancreatic islets of Langerhans",
+      "Thyroid gland",
+      "Parathyroid gland",
+      "Spleen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alpha cells of the pancreatic islets of Langerhans\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8116,
+    "examTags": [
+      "MSN_BLOOD_SUGAR_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse reviews a patient’s glucose log showing values of 58 mg/dL, 64 mg/dL, and 55 mg/dL over 3 days while taking a sulfonylurea. What is the priority action?",
+    "options": [
+      "Notify the healthcare provider promptly so the sulfonylurea dose/regimen can be reviewed to prevent recurrent hypoglycemia, and educate the patient on hypoglycemia recognition and treatment",
+      "Tell the patient low sugars of 55 mg/dL are ideal",
+      "Double the sulfonylurea dose",
+      "Stop checking glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the healthcare provider promptly so the sulfonylurea dose/regimen can be reviewed to prevent recurrent hypoglycemia, and educate the patient on hypoglycemia recognition and treatment\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "745564515378",
+    "project_id": "com-nursingexam-mcq",
+    "storage_bucket": "com-nursingexam-mcq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745564515378:android:4ae642f7a5e855d6db202b",
+        "android_client_info": {
+          "package_name": "com.nursingexam.mcq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745564515378-5m9b91agbv3f17qlg8c0a7r2v77j89cc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nursingexam.mcq",
+            "certificate_hash": "1ff4ca509fd7307ca5cb39f4a83046fa8510a024"
+          }
+        },
+        {
+          "client_id": "745564515378-os1s0a2u7eq3987vmgsvtood5ld3eh6d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nursingexam.mcq",
+            "certificate_hash": "31c12071882b13be7d9327bee2c748e5598abd2d"
+          }
+        },
+        {
+          "client_id": "745564515378-4t6m0visnn96830qo5ghgmsh2q697nas.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqXe_kXbl7JZe7xQnlWBzM0G-t-Bwma7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745564515378-4t6m0visnn96830qo5ghgmsh2q697nas.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

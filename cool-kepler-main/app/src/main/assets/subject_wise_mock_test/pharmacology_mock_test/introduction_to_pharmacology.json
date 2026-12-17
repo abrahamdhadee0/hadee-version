@@ -1,0 +1,938 @@
+[
+  {
+    "id": 11949,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A nurse administers an oral medication that undergoes extensive first-pass hepatic metabolism. Which pharmacokinetic parameter is most directly reduced as a result of this process?",
+    "options": [
+      "Volume of distribution (Vd)",
+      "Bioavailability (F)",
+      "Plasma protein binding",
+      "Glomerular filtration rate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Bioavailability (F)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11950,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which route of drug administration provides 100% bioavailability and bypasses the absorption phase entirely?",
+    "options": [
+      "Sublingual",
+      "Intramuscular",
+      "Intravenous",
+      "Subcutaneous"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Intravenous\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11951,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient is prescribed a drug with a plasma half-life (t1/2) of 8 hours via continuous intravenous infusion without a loading dose. Approximately how long will it take to reach steady-state plasma concentration?",
+    "options": [
+      "8 to 16 hours",
+      "16 to 24 hours",
+      "32 to 40 hours",
+      "64 to 72 hours"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"32 to 40 hours\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11952,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A drug that follows zero-order kinetics (saturation kinetics) exhibits which of the following characteristics?",
+    "options": [
+      "A constant fraction of the drug is eliminated per unit time",
+      "Half-life remains constant regardless of plasma concentration",
+      "A constant amount of the drug is eliminated per unit time",
+      "Plasma concentration increases linearly with dose across all ranges"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A constant amount of the drug is eliminated per unit time\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11953,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following drugs famously follows zero-order elimination kinetics at therapeutic or slightly supra-therapeutic concentrations?",
+    "options": [
+      "Phenytoin",
+      "Gentamicin",
+      "Atenolol",
+      "Amoxicillin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phenytoin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11954,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "The Therapeutic Index (TI) of a medication is mathematically expressed as:",
+    "options": [
+      "ED50 / LD50",
+      "LD50 / ED50",
+      "TD99 / ED1",
+      "Cmax / Tmax"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"LD50 / ED50\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11955,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A nurse is monitoring a patient receiving a drug with a narrow therapeutic index. Which medication requires mandatory therapeutic drug monitoring (TDM) to prevent severe toxicity?",
+    "options": [
+      "Pantoprazole",
+      "Lithium carbonate",
+      "Cetirizine",
+      "Metformin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Lithium carbonate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11956,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering a medication via the Z-track intramuscular technique, what is the primary nursing rationale?",
+    "options": [
+      "To accelerate systemic absorption into the bloodstream",
+      "To seal the medication deep within muscle tissue and prevent subcutaneous irritation",
+      "To reduce the risk of hitting the sciatic nerve",
+      "To allow administration of volumes greater than 5 mL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"To seal the medication deep within muscle tissue and prevent subcutaneous irritation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11957,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which angle of needle insertion is recommended for administering an intradermal Mantoux test?",
+    "options": [
+      "10° to 15°",
+      "30° to 45°",
+      "60°",
+      "90°"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"10° to 15°\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11958,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient with severe hypoalbuminemia is prescribed a highly protein-bound drug such as warfarin. What clinical consequence should the nurse anticipate?",
+    "options": [
+      "Decreased free active drug fraction and therapeutic failure",
+      "Increased unbound free drug fraction leading to heightened risk of toxicity",
+      "Rapid hepatic clearance and shortened half-life",
+      "Complete inability of the drug to cross cell membranes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Increased unbound free drug fraction leading to heightened risk of toxicity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11959,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which phase of clinical trials primarily evaluates drug safety, tolerability, and pharmacokinetics in a small group of healthy human volunteers?",
+    "options": [
+      "Phase I",
+      "Phase II",
+      "Phase III",
+      "Phase IV"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phase I\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11960,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Post-marketing surveillance conducted after a drug is approved and released to the general public to detect rare or long-term adverse effects corresponds to:",
+    "options": [
+      "Preclinical animal testing",
+      "Phase II clinical trial",
+      "Phase III randomized controlled trial",
+      "Phase IV clinical trial"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Phase IV clinical trial\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11961,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A loading dose of a medication is primarily determined by which pharmacokinetic parameter?",
+    "options": [
+      "Clearance (CL)",
+      "Volume of distribution (Vd)",
+      "Elimination rate constant (ke)",
+      "Bioavailability alone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Volume of distribution (Vd)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11962,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Maintenance dosing of a medication at steady state is governed primarily by:",
+    "options": [
+      "Volume of distribution",
+      "Drug clearance",
+      "Receptor affinity",
+      "First-pass effect"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Drug clearance\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11963,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which enzyme system in the liver is most responsible for Phase I oxidative drug metabolism?",
+    "options": [
+      "Glucuronyl transferase",
+      "Cytochrome P450 (CYP450)",
+      "Monoamine oxidase",
+      "Acetylcholinesterase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Cytochrome P450 (CYP450)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11964,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Grapefruit juice inhibits which specific intestinal and hepatic enzyme, leading to increased bioavailability and toxicity of drugs like felodipine and simvastatin?",
+    "options": [
+      "CYP2D6",
+      "CYP3A4",
+      "CYP1A2",
+      "CYP2C9"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"CYP3A4\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11965,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following agents is a potent hepatic microsomal enzyme inducer that can cause failure of oral contraceptives?",
+    "options": [
+      "Erythromycin",
+      "Ketoconazole",
+      "Rifampicin",
+      "Cimetidine"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Rifampicin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11966,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A drug binds to a receptor and produces a maximal biological response that mimics the endogenous ligand. This drug is classified as a:",
+    "options": [
+      "Full agonist",
+      "Partial agonist",
+      "Competitive antagonist",
+      "Inverse agonist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Full agonist\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11967,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does a competitive antagonist affect the dose-response curve of an agonist?",
+    "options": [
+      "Decreases maximal efficacy (Emax) without changing potency",
+      "Shifts the agonist dose-response curve to the right without reducing Emax",
+      "Shifts the agonist dose-response curve to the left",
+      "Permanently destroys the receptor protein"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Shifts the agonist dose-response curve to the right without reducing Emax\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11968,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rapidly diminishing responsiveness to a drug after repeated administration over a short period (such as with nitrates or ephedrine) is termed:",
+    "options": [
+      "Idiosyncrasy",
+      "Tachyphylaxis",
+      "Teratogenicity",
+      "Supersensitivity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Tachyphylaxis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11969,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "An genetically determined abnormal reactivity to a drug, such as primaquine-induced hemolytic anemia in G6PD deficiency, is known as:",
+    "options": [
+      "Drug allergy",
+      "Idiosyncratic reaction",
+      "Cumulative toxicity",
+      "Pharmacodynamic tolerance"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Idiosyncratic reaction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11970,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which FDA pregnancy risk category historically indicated positive evidence of human fetal risk where potential benefits may still warrant use in pregnant women despite potential risks?",
+    "options": [
+      "Category A",
+      "Category B",
+      "Category D",
+      "Category X"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Category D\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 11971,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "The physician orders 750 mg of cefuroxime IV. The vial contains 1.5 g of powder to be reconstituted with 15 mL of sterile water. How many milliliters should the nurse administer?",
+    "options": [
+      "5.0 mL",
+      "7.5 mL",
+      "10.0 mL",
+      "12.5 mL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"7.5 mL\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11972,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "An IV infusion of 1,000 mL Normal Saline is ordered to run over 8 hours using a macrodrip set with a drop factor of 15 drops/mL. What is the correct flow rate in drops per minute?",
+    "options": [
+      "21 drops/min",
+      "31 drops/min",
+      "42 drops/min",
+      "62 drops/min"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"31 drops/min\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11973,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A pediatric patient weighing 20 kg is prescribed amoxicillin at 45 mg/kg/day in three divided doses. How many milligrams should the child receive per single dose?",
+    "options": [
+      "150 mg",
+      "300 mg",
+      "450 mg",
+      "900 mg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"300 mg\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11974,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which parenteral route is preferred for administering irritating iron dextran preparations in adults?",
+    "options": [
+      "Deltoid muscle via standard IM injection",
+      "Ventrogluteal site via Z-track technique",
+      "Subcutaneous abdominal tissue",
+      "Dorsogluteal site at a 45-degree angle"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Ventrogluteal site via Z-track technique\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11975,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Weakly acidic drugs like aspirin are best absorbed from which region of the gastrointestinal tract due to remaining predominantly in their non-ionized, lipid-soluble form?",
+    "options": [
+      "Acidic environment of the stomach",
+      "Alkaline environment of the colon",
+      "Neutral environment of the oral mucosa",
+      "Rectal ampulla"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acidic environment of the stomach\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11976,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Alkalinization of urine using intravenous sodium bicarbonate enhances the renal excretion of which toxic substance?",
+    "options": [
+      "Amphetamine",
+      "Phenobarbital",
+      "Morphine",
+      "Diazepam"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Phenobarbital\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 11977,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the maximum volume of medication safely administered into a single intramuscular injection site in a well-developed adult?",
+    "options": [
+      "1 mL",
+      "2 mL",
+      "3 to 5 mL",
+      "8 mL"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"3 to 5 mL\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11978,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intramuscular injection site is considered the safest and preferred site for adults and children over 7 months of age due to absence of major nerves and blood vessels?",
+    "options": [
+      "Dorsogluteal",
+      "Ventrogluteal",
+      "Deltoid",
+      "Rectus femoris"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Ventrogluteal\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11979,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intramuscular site is recommended for administering vaccines to infants under 12 months of age?",
+    "options": [
+      "Dorsogluteal",
+      "Deltoid",
+      "Vastus lateralis",
+      "Ventrogluteal"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Vastus lateralis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11980,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A prodrug is best defined as an inactive pharmacological compound that:",
+    "options": [
+      "Is excreted unchanged by the kidneys",
+      "Requires biotransformation in the body to become pharmacologically active",
+      "Binds irreversibly to albumin",
+      "Blocks hepatic enzyme activity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Requires biotransformation in the body to become pharmacologically active\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11981,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following medications is a classic example of a prodrug?",
+    "options": [
+      "Enalapril",
+      "Lisinopril",
+      "Captopril",
+      "Atenolol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enalapril\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11982,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When instilling ear drops in an adult patient, how should the nurse position the pinna to straighten the external auditory canal?",
+    "options": [
+      "Downward and backward",
+      "Upward and backward",
+      "Downward and forward",
+      "Straight outward"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Upward and backward\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11983,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When instilling otic drops in a 2-year-old child, the nurse pulls the pinna:",
+    "options": [
+      "Upward and backward",
+      "Downward and backward",
+      "Upward and forward",
+      "Horizontally"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Downward and backward\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11984,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "After instilling ophthalmic drops, the nurse applies gentle pressure to the nasolacrimal duct (punctal occlusion) for 1–2 minutes primarily to:",
+    "options": [
+      "Increase corneal tearing",
+      "Prevent systemic absorption and minimize systemic adverse effects",
+      "Dilate the pupil rapidly",
+      "Prevent eyelid spasms"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Prevent systemic absorption and minimize systemic adverse effects\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11985,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient is prescribed both an ophthalmic solution and an ophthalmic ointment. In what sequence should the nurse administer them?",
+    "options": [
+      "Ointment first, followed immediately by the drops",
+      "Drops first, wait 5 minutes, then apply the ointment",
+      "Mix both together on a sterile applicator",
+      "Apply ointment to the upper lid and drops to the lower lid simultaneously"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Drops first, wait 5 minutes, then apply the ointment\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11986,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which pharmacodynamic term describes the degree to which a drug is able to induce maximal biological response once bound to its receptor?",
+    "options": [
+      "Potency",
+      "Intrinsic efficacy",
+      "Affinity",
+      "Selectivity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Intrinsic efficacy\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11987,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Drug A achieves 50% maximal analgesia at a dose of 5 mg, whereas Drug B achieves 50% maximal analgesia at 50 mg. Which statement is accurate?",
+    "options": [
+      "Drug A has greater efficacy than Drug B",
+      "Drug A is 10 times more potent than Drug B",
+      "Drug B has a higher therapeutic index",
+      "Drug B is a competitive antagonist"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Drug A is 10 times more potent than Drug B\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11988,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following is a Phase II hepatic conjugation reaction that requires UDP-glucuronosyltransferase and is deficient in premature neonates (causing Gray Baby Syndrome with chloramphenicol)?",
+    "options": [
+      "Acetylation",
+      "Glucuronidation",
+      "Sulfation",
+      "Methylation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Glucuronidation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11989,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What does the medical abbreviation \"PRN\" on a medication order signify?",
+    "options": [
+      "Immediately",
+      "Before meals",
+      "As needed",
+      "At bedtime"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"As needed\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11990,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A prescription reads \"Tab. Digoxin 0.25 mg OD PO\". What does \"OD\" instruct in standard clinical prescription terminology?",
+    "options": [
+      "Right eye",
+      "Once daily",
+      "Every other day",
+      "Left ear"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Once daily\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11991,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following is considered a \"High-Alert Medication\" by the Institute for Safe Medication Practices (ISMP) requiring independent double-checking prior to administration?",
+    "options": [
+      "Concentrated Potassium Chloride (KCl) injection",
+      "Oral calcium carbonate",
+      "Normal saline flush",
+      "Oral multivitamin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Concentrated Potassium Chloride (KCl) injection\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11992,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Concentrated potassium chloride must never be administered via which route due to the immediate risk of fatal cardiac arrest?",
+    "options": [
+      "Diluted IV piggyback infusion",
+      "Undiluted IV push (bolus)",
+      "Oral elixir diluted in juice",
+      "Central venous line via infusion pump"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Undiluted IV push (bolus)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 11993,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which term describes an adverse drug reaction characterized by an immediate, IgE-mediated systemic hypersensitivity response involving bronchospasm and hypotension?",
+    "options": [
+      "Type I anaphylactic reaction",
+      "Type II cytotoxic reaction",
+      "Type III immune complex reaction",
+      "Type IV delayed hypersensitivity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type I anaphylactic reaction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11994,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering sublingual nitroglycerin, the nurse instructs the patient to place the tablet under the tongue and avoid swallowing it because:",
+    "options": [
+      "Gastric acid completely destroys nitroglycerin",
+      "Sublingual venous drainage bypasses hepatic first-pass metabolism",
+      "Swallowing causes severe esophageal ulceration",
+      "Absorption is slower via the oral mucosa"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Sublingual venous drainage bypasses hepatic first-pass metabolism\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11995,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following transdermal patch instructions is essential for patient safety?",
+    "options": [
+      "Apply heat directly over the patch to enhance absorption",
+      "Cut the matrix patch in half if a lower dose is desired",
+      "Remove the old patch before applying a new patch to a rotated hairless site",
+      "Massage the skin vigorously over the patch after application"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Remove the old patch before applying a new patch to a rotated hairless site\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11996,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which physiological change in older adults most significantly prolongs the half-life of water-soluble, renally excreted drugs like digoxin and aminoglycosides?",
+    "options": [
+      "Increased gastric pH",
+      "Decreased glomerular filtration rate (GFR) and renal blood flow",
+      "Increased total body water",
+      "Increased hepatic blood flow"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Decreased glomerular filtration rate (GFR) and renal blood flow\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11997,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In clinical pharmacokinetics, \"trough level\" blood sampling for vancomycin or gentamicin should be drawn:",
+    "options": [
+      "30 minutes after the infusion completes",
+      "Immediately before the next scheduled dose",
+      "Midway between two doses",
+      "Simultaneously with the loading dose"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Immediately before the next scheduled dose\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11998,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which type of drug interaction occurs when two drugs with similar actions produce an effect equal to the sum of their individual effects (1 + 1 = 2)?",
+    "options": [
+      "Synergism",
+      "Additive effect",
+      "Potentiation",
+      "Antagonism"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Additive effect\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11999,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "An order reads: Dopamine 400 mg in 250 mL D5W to infuse at 5 mcg/kg/min for a 60 kg patient. What is the required infusion rate in mL/hr?",
+    "options": [
+      "11.25 mL/hr",
+      "22.5 mL/hr",
+      "15.0 mL/hr",
+      "30.0 mL/hr"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"11.25 mL/hr\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12000,
+    "examTags": [
+      "PHARM_INTRO_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following is the national pharmacovigilance program in India responsible for monitoring Adverse Drug Reactions (ADRs)?",
+    "options": [
+      "PvPI (Pharmacovigilance Programme of India)",
+      "NACO",
+      "RNTCP",
+      "ICMR-NICED"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PvPI (Pharmacovigilance Programme of India)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": 9731,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How are \"Community-Acquired Pneumonia (CAP)\", \"Hospital-Acquired Pneumonia (HAP)\", and \"Ventilator-Associated Pneumonia (VAP)\" defined by timing of onset?",
+    "options": [
+      "CAP develops outside the hospital (or within < 48 hours of hospital admission); HAP develops >= 48 hours after hospital admission (not incubating at admission); VAP develops > 48 hours after endotracheal intubation and mechanical ventilation",
+      "CAP develops 10 days after mechanical ventilation",
+      "HAP develops 1 hour after hospital arrival",
+      "VAP develops only in outpatients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CAP develops outside the hospital (or within < 48 hours of hospital admission); HAP develops >= 48 hours after hospital admission (not incubating at admission); VAP develops > 48 hours after endotracheal intubation and mechanical ventilation\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9732,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the MOST COMMON bacterial cause of Community-Acquired Pneumonia (CAP) in adults worldwide?",
+    "options": [
+      "Streptococcus pneumoniae (pneumococcus), followed by atypical bacteria (Mycoplasma pneumoniae, Chlamydophila pneumoniae, Legionella pneumophila), Haemophilus influenzae, and respiratory viruses",
+      "Clostridium tetani",
+      "Helicobacter pylori",
+      "Neisseria gonorrhoeae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Streptococcus pneumoniae (pneumococcus), followed by atypical bacteria (Mycoplasma pneumoniae, Chlamydophila pneumoniae, Legionella pneumophila), Haemophilus influenzae, and respiratory viruses\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9733,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which classic sputum colors/descriptions correspond to specific pneumonia pathogens in nursing exam questions?",
+    "options": [
+      "Rust-colored sputum = Streptococcus pneumoniae; Thick red \"currant-jelly\" mucoid sputum = Klebsiella pneumoniae (classic in alcohol use disorder/diabetes); Foul-smelling putrid sputum = Anaerobic aspiration pneumonia; Greenish/musty sputum = Pseudomonas aeruginosa",
+      "Clear watery sputum = Anaerobic lung abscess",
+      "Pink frothy sputum = Uncomplicated Mycoplasma bronchitis",
+      "Black coal sputum = Viral influenza"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rust-colored sputum = Streptococcus pneumoniae; Thick red \"currant-jelly\" mucoid sputum = Klebsiella pneumoniae (classic in alcohol use disorder/diabetes); Foul-smelling putrid sputum = Anaerobic aspiration pneumonia; Greenish/musty sputum = Pseudomonas aeruginosa\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9734,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physical examination findings are classic over an area of \"lobar pneumonia consolidation\" (and how do they differ from pleural effusion)?",
+    "options": [
+      "Dullness to percussion, INCREASED tactile/vocal fremitus, bronchial breath sounds, bronchophony/egophony/whispered pectoriloquy, and late-inspiratory crackles (because consolidated fluid-filled alveoli conduct sound better than air—whereas pleural effusion DECREASES fremitus and breath sounds)",
+      "Hyperresonance and absent fremitus",
+      "Decreased tactile fremitus and tracheal shift away from the lobe",
+      "Normal vesicular breath sounds with tympany"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dullness to percussion, INCREASED tactile/vocal fremitus, bronchial breath sounds, bronchophony/egophony/whispered pectoriloquy, and late-inspiratory crackles (because consolidated fluid-filled alveoli conduct sound better than air—whereas pleural effusion DECREASES fremitus and breath sounds)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9735,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 57-year-old male returning from a hotel convention with hot tubs/cooling towers presents with high fever (39.8 °C), dry cough, watery diarrhea, headache/confusion, relative bradycardia (pulse-temperature dissociation), hyponatremia (Na+ 127 mEq/L), and bilateral patchy infiltrates. Which atypical pneumonia pathogen is most likely, and what antibiotic class treats it?",
+    "options": [
+      "Legionella pneumophila (Legionnaires' disease—acquired by inhaling aerosolized contaminated water, NOT person-to-person)—treated with a respiratory fluoroquinolone (levofloxacin/moxifloxacin) or macrolide (azithromycin), NOT beta-lactams alone (since Legionella is intracellular)",
+      "Streptococcus pyogenes treated with oral penicillin V alone",
+      "Pneumocystis jirovecii treated with acyclovir",
+      "Mycobacterium leprae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Legionella pneumophila (Legionnaires' disease—acquired by inhaling aerosolized contaminated water, NOT person-to-person)—treated with a respiratory fluoroquinolone (levofloxacin/moxifloxacin) or macrolide (azithromycin), NOT beta-lactams alone (since Legionella is intracellular)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9736,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lung lobes/segments are MOST COMMONLY affected in \"Aspiration Pneumonia\" when a supine or semi-recumbent patient aspirates oropharyngeal/gastric contents?",
+    "options": [
+      "The posterior segments of the upper lobes and superior/basal segments of the lower lobes—most often on the RIGHT lung (because the right mainstem bronchus is wider, shorter, and more vertical than the left)",
+      "Exclusively the anterior tip of the left lingula",
+      "Only the trachea without reaching any bronchus",
+      "Equal bilateral apical bullae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The posterior segments of the upper lobes and superior/basal segments of the lower lobes—most often on the RIGHT lung (because the right mainstem bronchus is wider, shorter, and more vertical than the left)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9737,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Walking Pneumonia\", which pathogen causes it, and how does its chest X-ray compare with its clinical appearance?",
+    "options": [
+      "Mild-to-moderate atypical CAP caused by Mycoplasma pneumoniae (common in young adults/students/military barracks)—classically showing bilateral diffuse interstitial/reticulonodular infiltrates on chest X-ray that look much worse than the patient's relatively mild ambulatory symptoms (accompanied by dry hacking cough, sore throat, and sometimes bullous myringitis or cold agglutinin hemolysis)",
+      "Fulminant necrotizing cavitary pneumonia in ICU patients",
+      "Fungal pneumonia from bird droppings",
+      "Post-traumatic hemothorax"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mild-to-moderate atypical CAP caused by Mycoplasma pneumoniae (common in young adults/students/military barracks)—classically showing bilateral diffuse interstitial/reticulonodular infiltrates on chest X-ray that look much worse than the patient's relatively mild ambulatory symptoms (accompanied by dry hacking cough, sore throat, and sometimes bullous myringitis or cold agglutinin hemolysis)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9738,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which pneumonia pathogen classically causes severe necrotizing pneumonia with pneumatoceles and empyema following influenza viral infection?",
+    "options": [
+      "Staphylococcus aureus (including MRSA)",
+      "Bordetella pertussis",
+      "Vibrio cholerae",
+      "Treponema pallidum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Staphylococcus aureus (including MRSA)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9739,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which opportunistic fungal/atypical pathogen causes subacute hypoxia, dry cough, elevated serum LDH, and bilateral diffuse ground-glass/perihilar \"bat-wing\" infiltrates in patients with advanced HIV/AIDS (CD4 < 200 cells/mm3)?",
+    "options": [
+      "Pneumocystis jirovecii pneumonia (PCP / PJP)—treated first-line with high-dose Trimethoprim-Sulfamethoxazole (TMP-SMX) plus adjunctive corticosteroids if hypoxemic (PaO2 < 70 mmHg or A-a gradient >= 35 mmHg)",
+      "Streptococcus agalactiae",
+      "Coxiella burnetii",
+      "Corynebacterium diphtheriae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pneumocystis jirovecii pneumonia (PCP / PJP)—treated first-line with high-dose Trimethoprim-Sulfamethoxazole (TMP-SMX) plus adjunctive corticosteroids if hypoxemic (PaO2 < 70 mmHg or A-a gradient >= 35 mmHg)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9740,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is an \"air bronchogram\" on a chest X-ray or CT scan, and what does it signify?",
+    "options": [
+      "Dark air-filled branching bronchi silhouetted against surrounding white, fluid/exudate-filled consolidated alveoli—confirming an intrapulmonary alveolar process (such as pneumonia) rather than a pleural effusion or mediastinal mass",
+      "Air inside the pleural cavity compressing the lung",
+      "Fluid inside the stomach",
+      "Normal rib shadows"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dark air-filled branching bronchi silhouetted against surrounding white, fluid/exudate-filled consolidated alveoli—confirming an intrapulmonary alveolar process (such as pneumonia) rather than a pleural effusion or mediastinal mass\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9741,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does each letter of the \"CURB-65\" pneumonia severity score represent?",
+    "options": [
+      "C = Confusion (new-onset disorientation), U = Urea > 7 mmol/L (BUN > 19–20 mg/dL), R = Respiratory rate >= 30 breaths/min, B = Blood pressure (Systolic < 90 mmHg or Diastolic <= 60 mmHg), and 65 = Age >= 65 years (1 point each; 0–1 = outpatient consideration, 2 = inpatient hospitalization, >= 3 = severe pneumonia / ICU evaluation)",
+      "Cough, Urticaria, Rash, Bradycardia, and 65 kg weight",
+      "Cyanosis, Ulcer, Rigors, Bleeding, and 65% SpO2",
+      "Creatinine, Uric acid, Reticulocytes, Bilirubin, and 65 bpm HR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"C = Confusion (new-onset disorientation), U = Urea > 7 mmol/L (BUN > 19–20 mg/dL), R = Respiratory rate >= 30 breaths/min, B = Blood pressure (Systolic < 90 mmHg or Diastolic <= 60 mmHg), and 65 = Age >= 65 years (1 point each; 0–1 = outpatient consideration, 2 = inpatient hospitalization, >= 3 = severe pneumonia / ICU evaluation)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9742,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 72-year-old male admitted with severe community-acquired pneumonia has new confusion, respiratory rate 32/min, BP 86/54 mmHg, BUN 28 mg/dL, and SpO2 87% on room air. Blood cultures, sputum culture, and empiric IV antibiotics (ceftriaxone + azithromycin) are ordered. In what exact sequence should the nurse execute these orders?",
+    "options": [
+      "Apply supplemental oxygen immediately to stabilize airway/oxygenation, draw blood cultures (and obtain sputum specimen if readily produced without delaying therapy), and then administer the first doses of empiric IV antibiotics promptly—NEVER delaying antibiotics for hours waiting for a difficult sputum sample",
+      "Wait 6 hours until the patient coughs up sputum before drawing blood cultures or giving antibiotics",
+      "Give antibiotics first and draw blood cultures 4 hours later",
+      "Withhold oxygen until chest X-ray is printed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply supplemental oxygen immediately to stabilize airway/oxygenation, draw blood cultures (and obtain sputum specimen if readily produced without delaying therapy), and then administer the first doses of empiric IV antibiotics promptly—NEVER delaying antibiotics for hours waiting for a difficult sputum sample\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9743,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which microscopic criteria confirm that an expectorated \"sputum specimen\" comes from the lower respiratory tract rather than upper-airway saliva contamination?",
+    "options": [
+      "> 25 polymorphonuclear leukocytes (neutrophils) and < 10 squamous epithelial cells per low-power field (100×)",
+      "> 50 squamous epithelial cells and zero neutrophils",
+      "Purely clear saliva collected immediately after drinking milk",
+      "Presence of food particles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"> 25 polymorphonuclear leukocytes (neutrophils) and < 10 squamous epithelial cells per low-power field (100×)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9744,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why can an initial chest X-ray appear falsely normal (or minimal) in a patient with early pneumonia who is severely dehydrated or neutropenic?",
+    "options": [
+      "Severe volume depletion reduces alveolar exudation (which becomes visible after IV rehydration), and severe neutropenia impairs white blood cell migration needed to form a visible radiographic infiltrate",
+      "X-rays cannot pass through dehydrated ribs",
+      "Neutropenia increases lung air volume tenfold",
+      "Chest X-ray is always 100% normal in all pneumonias"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe volume depletion reduces alveolar exudation (which becomes visible after IV rehydration), and severe neutropenia impairs white blood cell migration needed to form a visible radiographic infiltrate\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9745,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the core evidence-based nursing components of the \"Ventilator-Associated Pneumonia (VAP) Prevention Bundle\"?",
+    "options": [
+      "(1) Elevate Head of Bed (HOB) to 30°–45° (unless contraindicated), (2) Daily \"sedation vacations\" (spontaneous awakening trials) and daily readiness-to-extubate assessments (spontaneous breathing trials), (3) Regular oral care with antiseptic/chlorhexidine (per institutional ICU protocol) and toothbrushing, (4) Subglottic secretion drainage endotracheal tubes and maintaining adequate ETT cuff pressure (~20–30 cm H2O), and (5) Peptic ulcer & DVT prophylaxis plus avoiding routine ventilator circuit changes unless visibly soiled/malfunctioning",
+      "Keep the patient flat supine at 0° with deep continuous sedation for 14 days",
+      "Change ventilator tubing every 4 hours and deflate the ETT cuff during enteral feeds",
+      "Avoid all oral care while intubated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(1) Elevate Head of Bed (HOB) to 30°–45° (unless contraindicated), (2) Daily \"sedation vacations\" (spontaneous awakening trials) and daily readiness-to-extubate assessments (spontaneous breathing trials), (3) Regular oral care with antiseptic/chlorhexidine (per institutional ICU protocol) and toothbrushing, (4) Subglottic secretion drainage endotracheal tubes and maintaining adequate ETT cuff pressure (~20–30 cm H2O), and (5) Peptic ulcer & DVT prophylaxis plus avoiding routine ventilator circuit changes unless visibly soiled/malfunctioning\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9746,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a mechanically ventilated ICU patient receiving continuous enteral tube feeding. During morning care, the nurse finds the head of the bed lowered to 10° and the endotracheal tube cuff pressure at 12 cm H2O. What is the priority nursing action?",
+    "options": [
+      "Elevate the head of the bed to 30°–45° immediately, perform subglottic/oropharyngeal suctioning before adjusting the cuff, and inflate/verify ETT cuff pressure to 20–30 cm H2O using a cuff manometer to prevent microaspiration and VAP",
+      "Increase the enteral feeding rate while keeping the bed at 10°",
+      "Deflate the ETT cuff completely",
+      "Leave the cuff pressure at 12 cm H2O so secretions drain into the trachea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevate the head of the bed to 30°–45° immediately, perform subglottic/oropharyngeal suctioning before adjusting the cuff, and inflate/verify ETT cuff pressure to 20–30 cm H2O using a cuff manometer to prevent microaspiration and VAP\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9747,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"subglottic secretion drainage\" (via specialized ETTs with a dorsal suction port above the cuff) effective in reducing VAP?",
+    "options": [
+      "It evacuates contaminated oral/gastric secretions that pool directly on top of the inflated endotracheal tube cuff before they can seep into the trachea",
+      "It sterilizes the ventilator humidifier",
+      "It eliminates the need for hand hygiene",
+      "It delivers bronchodilators into the esophagus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It evacuates contaminated oral/gastric secretions that pool directly on top of the inflated endotracheal tube cuff before they can seep into the trachea\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9748,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should ventilator circuits NOT be changed routinely every 24–48 hours?",
+    "options": [
+      "Frequent disconnection of the ventilator circuit increases condensate spillage into the airway and introduces exogenous bacterial contamination—circuits should be changed only when visibly soiled or mechanically malfunctioning",
+      "Ventilator tubing becomes stronger after 1 year without cleaning",
+      "Disconnecting the ventilator increases PEEP",
+      "Bacteria cannot grow in water condensate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Frequent disconnection of the ventilator circuit increases condensate spillage into the airway and introduces exogenous bacterial contamination—circuits should be changed only when visibly soiled or mechanically malfunctioning\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9749,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does \"adequate hydration\" (typically ~2.5–3 L/day orally or IV unless contraindicated by heart failure/renal failure) assist a patient with acute bacterial pneumonia?",
+    "options": [
+      "Replaces insensible fluid losses from fever and tachypnea and helps thin tenacious tracheobronchial secretions so they can be mobilized and coughed out more easily",
+      "Water directly kills Streptococcus pneumoniae bacteria",
+      "Hydration suppresses the cough reflex",
+      "Fluids thicken mucus plugs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Replaces insensible fluid losses from fever and tachypnea and helps thin tenacious tracheobronchial secretions so they can be mobilized and coughed out more easily\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9750,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 64-year-old patient with severe unilateral right lower lobe pneumonia is profoundly hypoxemic (PaO2 56 mmHg on oxygen). Which lateral positioning strategy can improve oxygenation in unilateral pneumonia (\"good lung down\" rule)?",
+    "options": [
+      "Position the patient on the LEFT side (\"good/healthy lung down\"), allowing gravity to direct greater blood perfusion to the well-ventilated healthy left lung and improving ventilation-perfusion (V/Q) matching (while still repositioning every 2 hours to mobilize secretions from the affected right lung)",
+      "Keep the patient strictly on the affected right side 24 hours a day",
+      "Place the patient in Trendelenburg head-down position",
+      "Position never affects V/Q matching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Position the patient on the LEFT side (\"good/healthy lung down\"), allowing gravity to direct greater blood perfusion to the well-ventilated healthy left lung and improving ventilation-perfusion (V/Q) matching (while still repositioning every 2 hours to mobilize secretions from the affected right lung)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9751,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"strong cough suppressants (such as codeine)\" generally avoided during the productive phase of bacterial pneumonia?",
+    "options": [
+      "Suppressing a productive cough causes retention of purulent secretions, worsening airway obstruction, atelectasis, and hypoxemia",
+      "Codeine causes severe hypertension of 240/140 mmHg",
+      "Coughing ruptures healthy alveoli in every patient",
+      "Suppressing cough speeds bacterial clearance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Suppressing a productive cough causes retention of purulent secretions, worsening airway obstruction, atelectasis, and hypoxemia\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9752,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Incentive Spirometry\" coaching technique for preventing and treating pneumonia-related atelectasis?",
+    "options": [
+      "Sit upright, exhale normally, seal lips tightly around the mouthpiece, inhale SLOWLY and DEEPLY to raise the piston/ball to the target level, hold breath for 3–5 seconds at peak inspiration to recruit collateral alveolar pores of Kohn, exhale slowly, and repeat ~10 times every hour while awake",
+      "Blow forcefully and rapidly into the spirometer like blowing up a balloon",
+      "Use once a week while lying flat",
+      "Hyperventilate 50 times in 30 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sit upright, exhale normally, seal lips tightly around the mouthpiece, inhale SLOWLY and DEEPLY to raise the piston/ball to the target level, hold breath for 3–5 seconds at peak inspiration to recruit collateral alveolar pores of Kohn, exhale slowly, and repeat ~10 times every hour while awake\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9753,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "An 84-year-old nursing home resident is brought to the hospital because she suddenly became acutely confused, lethargic, stopped eating, and fell out of bed—yet she has NO fever (temperature 36.6 °C) and minimal cough. Her respiratory rate is 28/min and SpO2 is 89%. What clinical principle applies to pneumonia in frail older adults?",
+    "options": [
+      "Older adults frequently present with \"atypical\" non-respiratory symptoms—especially acute confusion/delirium, lethargy, anorexia, falls, or worsening heart failure—with blunted or absent fever, while tachypnea (RR > 24–28/min) and hypoxemia are often the earliest vital-sign clues",
+      "Absence of fever proves an 84-year-old cannot have pneumonia",
+      "Acute delirium in the elderly is always normal dementia progression",
+      "Chest X-ray is unnecessary without high fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Older adults frequently present with \"atypical\" non-respiratory symptoms—especially acute confusion/delirium, lethargy, anorexia, falls, or worsening heart failure—with blunted or absent fever, while tachypnea (RR > 24–28/min) and hypoxemia are often the earliest vital-sign clues\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9754,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which serious complications can develop if acute bacterial pneumonia fails to respond to initial therapy or progresses?",
+    "options": [
+      "Parapneumonic pleural effusion / Empyema, Lung abscess, Sepsis / Septic shock, Acute Respiratory Distress Syndrome (ARDS), and Bacteremia/meningitis/endocarditis",
+      "Chronic migraine and cataracts",
+      "Hyperthyroidism and gout",
+      "Psoriasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Parapneumonic pleural effusion / Empyema, Lung abscess, Sepsis / Septic shock, Acute Respiratory Distress Syndrome (ARDS), and Bacteremia/meningitis/endocarditis\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9755,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which two key adult vaccinations help prevent community-acquired pneumonia and invasive pneumococcal disease in adults >= 65 years and younger adults with chronic heart/lung/liver/kidney disease, diabetes, or immunocompromise?",
+    "options": [
+      "Pneumococcal conjugate vaccine (PCV20 / PCV21, or PCV15 followed by PPSV23 per national immunization schedule) AND Annual Influenza vaccine (plus COVID-19/RSV vaccines per age/risk guidelines)",
+      "BCG and Rabies vaccine annually",
+      "Yellow fever vaccine every month",
+      "Rotavirus oral vaccine at age 70"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pneumococcal conjugate vaccine (PCV20 / PCV21, or PCV15 followed by PPSV23 per national immunization schedule) AND Annual Influenza vaccine (plus COVID-19/RSV vaccines per age/risk guidelines)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 9756,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"Procalcitonin\" sometimes measured in hospitalized patients with lower respiratory tract infection?",
+    "options": [
+      "Serum procalcitonin rises in bacterial infections (stimulated by bacterial endotoxins/IL-1β/TNF-α) and remains low in viral infections (suppressed by interferon-γ)—helping guide antibiotic stewardship and safe de-escalation/discontinuation alongside clinical judgment",
+      "Procalcitonin measures bone mineral density",
+      "Procalcitonin replaces chest X-ray completely",
+      "Procalcitonin rises only in pure viral colds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum procalcitonin rises in bacterial infections (stimulated by bacterial endotoxins/IL-1β/TNF-α) and remains low in viral infections (suppressed by interferon-γ)—helping guide antibiotic stewardship and safe de-escalation/discontinuation alongside clinical judgment\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9757,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does a \"Lung Abscess\" differ from simple pneumonia on chest X-ray/CT and clinical presentation?",
+    "options": [
+      "Cavitary parenchymal necrosis containing pus and air—classic \"air-fluid level\" inside a thick-walled cavity on chest X-ray/CT, often following aspiration of anaerobic oral flora in patients with poor dental hygiene/alcoholism/seizures, causing foul-smelling putrid sputum, night sweats, and weight loss",
+      "Bilateral basilar Kerley B lines without fever",
+      "Hyperlucent lung without vascular markings",
+      "Simple dry cough lasting 1 day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cavitary parenchymal necrosis containing pus and air—classic \"air-fluid level\" inside a thick-walled cavity on chest X-ray/CT, often following aspiration of anaerobic oral flora in patients with poor dental hygiene/alcoholism/seizures, causing foul-smelling putrid sputum, night sweats, and weight loss\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9758,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must patients receiving \"fluoroquinolones (levofloxacin/moxifloxacin)\" or \"macrolides (azithromycin)\" for pneumonia be monitored for cardiac rhythm safety?",
+    "options": [
+      "Both classes can prolong the ECG QTc interval and increase risk of Torsades de Pointes arrhythmia in susceptible patients (hypokalemia, hypomagnesemia, structural heart disease, or concurrent QT-prolonging drugs)",
+      "They shorten the QT interval to zero",
+      "They cause severe hyperkalemia of 8.5 mEq/L",
+      "They block insulin release completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Both classes can prolong the ECG QTc interval and increase risk of Torsades de Pointes arrhythmia in susceptible patients (hypokalemia, hypomagnesemia, structural heart disease, or concurrent QT-prolonging drugs)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9759,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which bedside nursing interventions prevent \"aspiration pneumonia\" in stroke, dysphagia, or tube-fed patients?",
+    "options": [
+      "Perform dysphagia screening before giving oral food/fluids/pills; seat upright at 90° during meals and for 30–45 minutes afterward; follow speech-language pathology diet/thickened-liquid recommendations; provide meticulous oral hygiene; and keep tube-fed patients at >= 30°–45° head-of-bed elevation",
+      "Feed thin water through a straw while lying flat at 0°",
+      "Give oral pills immediately after stroke before swallow screening",
+      "Skip oral hygiene in NPO patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform dysphagia screening before giving oral food/fluids/pills; seat upright at 90° during meals and for 30–45 minutes afterward; follow speech-language pathology diet/thickened-liquid recommendations; provide meticulous oral hygiene; and keep tube-fed patients at >= 30°–45° head-of-bed elevation\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9760,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is a follow-up chest radiograph (typically 6–8 weeks after treatment) recommended in older smokers (> 50 years) recovering from lobar pneumonia?",
+    "options": [
+      "To confirm complete radiographic resolution and exclude an underlying endobronchial lung cancer (post-obstructive pneumonia) that could have triggered the infection",
+      "Radiographic infiltrates disappear completely within 2 hours of the first antibiotic pill",
+      "To measure rib calcium",
+      "Follow-up imaging is never needed in smokers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To confirm complete radiographic resolution and exclude an underlying endobronchial lung cancer (post-obstructive pneumonia) that could have triggered the infection\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9761,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Bronchophony\" and \"Whispered Pectoriloquy\" over consolidated lung tissue?",
+    "options": [
+      "Increased clarity and loudness of spoken words (\"ninety-nine\") and whispered syllables (\"one-two-three\") heard through the stethoscope over airless, fluid-consolidated lung parenchyma",
+      "Complete silence over a pneumothorax",
+      "Bowel sounds heard in the chest",
+      "Normal vesicular breath sounds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased clarity and loudness of spoken words (\"ninety-nine\") and whispered syllables (\"one-two-three\") heard through the stethoscope over airless, fluid-consolidated lung parenchyma\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9762,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which isolation precaution is required for a hospitalized patient confirmed to have \"Influenza pneumonia\" or \"Mycoplasma / Adenovirus / Pertussis\"?",
+    "options": [
+      "Droplet Precautions (surgical mask within 3–6 feet, private room/cohorting, standard precautions) in addition to Standard Precautions (and Airborne + Contact precautions if Tuberculosis, SARS-CoV-2, Varicella, or Measles is suspected)",
+      "Protective neutropenic reverse isolation only",
+      "No hand hygiene or mask required",
+      "Airborne negative-pressure room for simple pneumococcal pneumonia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Droplet Precautions (surgical mask within 3–6 feet, private room/cohorting, standard precautions) in addition to Standard Precautions (and Airborne + Contact precautions if Tuberculosis, SARS-CoV-2, Varicella, or Measles is suspected)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9763,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"activity pacing and rest periods\" prioritized during acute pneumonia recovery?",
+    "options": [
+      "Impaired gas exchange and systemic inflammation reduce oxygen delivery; pacing activities and spacing nursing care conserve oxygen consumption and prevent severe exertional desaturation",
+      "Vigorous sprint exercise cures lobar consolidation",
+      "Oxygen consumption drops to zero during fever",
+      "Rest causes pulmonary embolism within 10 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired gas exchange and systemic inflammation reduce oxygen delivery; pacing activities and spacing nursing care conserve oxygen consumption and prevent severe exertional desaturation\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9764,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which vital sign change is often the EARLIEST clinical indicator of worsening pneumonia or impending respiratory decompensation?",
+    "options": [
+      "Tachypnea (rising respiratory rate > 24–30 breaths/min) and tachycardia, often appearing before severe hypotension or cyanosis",
+      "Bradycardia of 42 bpm",
+      "Respiratory rate of 12 breaths/min",
+      "Hypothermia of 34.0 °C in a young adult"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachypnea (rising respiratory rate > 24–30 breaths/min) and tachycardia, often appearing before severe hypotension or cyanosis\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9765,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must patients prescribed oral antibiotics for CAP be instructed to complete the ENTIRE prescribed course even if fever and cough improve within 48–72 hours?",
+    "options": [
+      "Stopping antibiotics early allows partially suppressed bacteria to relapse and promotes antimicrobial resistance",
+      "Antibiotics work only on the last tablet",
+      "Fever improvement means all bacteria vanished in 6 hours",
+      "Leftover antibiotics should be saved for viral colds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stopping antibiotics early allows partially suppressed bacteria to relapse and promotes antimicrobial resistance\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9766,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which chest physiotherapy technique uses rhythmic cupped-hand percussion and vibration over affected lung segments (combined with postural drainage) to loosen thick secretions?",
+    "options": [
+      "Chest Percussion and Postural Drainage (performed before meals or at least 1–2 hours after meals to prevent vomiting/aspiration, and avoided over rib fractures, severe osteoporosis, hemoptysis, or unstable intracranial/cardiac status)",
+      "Slapping the chest with flat open palms immediately after a full meal",
+      "Percussion directly over the spine and kidneys",
+      "Performing postural drainage in Trendelenburg on patients with increased ICP"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chest Percussion and Postural Drainage (performed before meals or at least 1–2 hours after meals to prevent vomiting/aspiration, and avoided over rib fractures, severe osteoporosis, hemoptysis, or unstable intracranial/cardiac status)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9767,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Mendelson Syndrome\"?",
+    "options": [
+      "Acute chemical aspiration pneumonitis caused by aspiration of sterile acidic gastric juice (pH < 2.5) during anesthesia, impaired consciousness, or obstetrics—producing rapid bronchospasm, hypoxemia, and non-cardiogenic pulmonary edema within hours (initially non-infectious, so routine prophylactic antibiotics are NOT indicated unless bacterial superinfection develops)",
+      "Chronic tuberculous meningitis",
+      "Fungal otitis externa",
+      "Benign pleural plaque"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute chemical aspiration pneumonitis caused by aspiration of sterile acidic gastric juice (pH < 2.5) during anesthesia, impaired consciousness, or obstetrics—producing rapid bronchospasm, hypoxemia, and non-cardiogenic pulmonary edema within hours (initially non-infectious, so routine prophylactic antibiotics are NOT indicated unless bacterial superinfection develops)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9768,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"splinting the chest with a pillow\" taught to patients with pneumonia and pleuritic pain?",
+    "options": [
+      "Stabilizing the painful chest wall reduces stretching of inflamed parietal pleura during deep breathing and coughing, enabling effective airway clearance",
+      "Pressing a pillow hard over the face increases oxygen",
+      "Splinting stops all diaphragmatic movement",
+      "It cures bacterial infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stabilizing the painful chest wall reduces stretching of inflamed parietal pleura during deep breathing and coughing, enabling effective airway clearance\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9769,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which urinary antigen tests provide rapid bedside/lab diagnosis within minutes to hours in severe Community-Acquired Pneumonia?",
+    "options": [
+      "Urinary antigen tests for Streptococcus pneumoniae and Legionella pneumophila (serogroup 1)",
+      "Urinary antigen for Staphylococcus epidermidis",
+      "Urinary antigen for rhinovirus",
+      "Urinary antigen for asthma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urinary antigen tests for Streptococcus pneumoniae and Legionella pneumophila (serogroup 1)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9770,
+    "examTags": [
+      "MSN_PNEUMONIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 68-year-old male admitted for community-acquired pneumonia is receiving IV ceftriaxone, azithromycin, supplemental oxygen at 4 L/min via nasal cannula, and IV fluids. On day 2, his respiratory rate rises from 20 to 34/min, SpO2 drops from 95% to 86%, he uses intercostal accessory muscles, and becomes restless. What is the priority nursing action?",
+    "options": [
+      "Place the patient in high-Fowler's position, escalate oxygen delivery (such as non-rebreather mask or high-flow nasal cannula per protocol), assess breath sounds/vital signs/mental status, notify the physician/rapid response team immediately for arterial blood gas, repeat chest X-ray, and potential NIV/intubation evaluation",
+      "Reassure him that restlessness is normal and recheck in 4 hours",
+      "Administer a sedative sleeping pill to calm his restlessness",
+      "Lower the head of the bed flat"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place the patient in high-Fowler's position, escalate oxygen delivery (such as non-rebreather mask or high-flow nasal cannula per protocol), assess breath sounds/vital signs/mental status, notify the physician/rapid response team immediately for arterial blood gas, repeat chest X-ray, and potential NIV/intubation evaluation\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

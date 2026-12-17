@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 27247,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A 63-year-old patient with infective endocarditis has fever, a new heart murmur, petechiae, Osler nodes/Janeway lesions, and risk of septic emboli. Which diagnostic test is most important to identify causative microorganisms and guide antibiotic therapy?",
+    "options": [
+      "Multiple sets of blood cultures obtained prior to starting antimicrobials (per infectious disease protocol) along with echocardiography",
+      "Routine urine pregnancy test alone",
+      "Nail polish color check",
+      "Fasting lipid panel only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is Option A.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27248,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with acute respiratory distress syndrome (ARDS) has severe refractory hypoxemia, bilateral diffuse infiltrates on chest imaging not explained by heart failure/fluid overload alone, and reduced lung compliance. Why is lung-protective low- tidal-volume ventilation used?",
+    "options": [
+      "Lower tidal volumes (typically ~6 mL/kg predicted body weight) with appropriate PEEP help prevent ventilator-induced alveolar overdistension (volutrauma/barotrauma) and cyclic atelectasis",
+      "High 20 mL/kg tidal volumes prevent lung injury",
+      "ARDS never affects oxygenation",
+      "PEEP reduces alveolar recruitment completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is Option A.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27249,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with Cushing's syndrome (excess cortisol) has central/truncal obesity, \"moon face, \" buffalo hump, purple abdominal striae, thin fragile skin, hypertension, hyperglycemia, hypokalemia, and immunosuppression risk. Which nursing care focus is essential?",
+    "options": [
+      "Monitor blood pressure, blood glucose, and electrolytes; protect fragile skin and prevent infection; support bone/fall safety; and avoid abrupt discontinuation of exogenous corticosteroids",
+      "Stop prescribed long-term steroids cold turkey at home",
+      "Encourage high-sodium processed foods",
+      "Ignore signs of infection or hyperglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is Option A.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27250,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with acute appendicitis presents with periumbilical/epigastric pain that migrates to the right lower quadrant (McBurney's point), rebound tenderness, nausea/anorexia, and low-grade fever. What should be avoided while appendicitis is being evaluated?",
+    "options": [
+      "Avoid administering laxatives/enemas (which can increase intraluminal pressure and risk perforation), avoid heat to the abdomen, keep NPO as ordered, and avoid masking acute surgical signs with strong analgesics before surgical assessment unless ordered",
+      "Give a strong laxative and hot water bottle to the abdomen",
+      "Serve a heavy meal right before surgery",
+      "Ignore sudden relief of pain followed by generalized rigidity (which may suggest perforation/peritonitis)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is Option A.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27251,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with diverticulitis has left lower quadrant pain, fever, leukocytosis, and altered bowel habits during an acute flare. Which diet is typically used during an acute flare versus after recovery?",
+    "options": [
+      "Clear liquid / low-residue diet during acute flare per order to rest the bowel, advancing gradually as tolerated, and transitioning to a high-fiber diet with adequate fluids after recovery to help prevent future diverticular flares",
+      "Eating raw nuts, seeds, and heavy bran during acute severe diverticulitis",
+      "Zero fluids ever",
+      "High-fiber diet has no role after recovery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blood cultures before antibiotics and echocardiography are essential to diagnose infective endocarditis and guide targeted antimicrobials. Low tidal volumes (~6 mL/kg PBW) with appropriate PEEP reduce ventilator-induced lung injury in ARDS. Cushing's syndrome care monitors BP/glucose/electrolytes, protects skin/bones, prevents infection, and avoids abrupt steroid withdrawal. Avoid laxatives/enemas and abdominal heat in suspected appendicitis due to perforation risk. Bowel rest/low-residue diet during acute diverticulitis flare transitions to high-fiber diet with fluids after recovery.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27252,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with acute glomerulonephritis (such as post-streptococcal glomerulonephritis) has hematuria (cola/tea-colored urine), periorbital/peripheral edema, and hypertension. Why are blood pressure and daily weights closely tracked?",
+    "options": [
+      "Glomerular inflammation reduces filtration and promotes sodium/water retention, causing volume overload, hypertension, and risk of encephalopathy or heart failure",
+      "Glomerulonephritis causes severe hypotension in every patient",
+      "Urine color never changes in glomerulonephritis",
+      "Edema only occurs in the ears"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glomerulonephritis can cause fluid retention, hypertension, and volume overload requiring BP and weight monitoring.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27253,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with Parkinson's disease has resting tremor (\"pill-rolling\"), bradykinesia, rigidity, postural instability (shuffling/festinating gait), and masked facies. Which nursing safety measure reduces falls?",
+    "options": [
+      "Allow extra time for movement without rushing, keep walkways clear of clutter/rugs, use assistive devices/stable footwear, cue heel-to-toe walking with upright posture, and monitor for orthostatic hypotension",
+      "Rush the patient quickly across wet floors",
+      "Place loose throw rugs in hallways",
+      "Dim all lights completely during walking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unrushed movement, clear pathways, assistive devices, and upright posture cueing reduce fall risk in Parkinson's disease.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27254,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with osteoporosis is taught lifestyle and medication measures to reduce fracture risk. Which recommendations support bone health?",
+    "options": [
+      "Adequate dietary/supplemental calcium and vitamin D as advised, regular weight-bearing/muscle- strengthening exercise, fall prevention at home, avoiding smoking and excessive alcohol, and taking bisphosphonates properly (such as upright with plain water on an empty stomach per label)",
+      "Lying flat immediately after taking an oral bisphosphonate tablet",
+      "Avoiding all weight-bearing activity forever",
+      "Smoking cigarettes to strengthen bones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Calcium/vitamin D, weight-bearing exercise, fall prevention, and proper bisphosphonate administration support bone health.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27255,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient has a permanent tracheostomy. What is essential during routine tracheostomy care and suctioning?",
+    "options": [
+      "Maintain sterile/aseptic technique during suctioning and inner cannula/stoma care, pre-oxygenate if indicated, limit suction passes to brief duration (~10–15 seconds) with oxygenation recovery between passes, keep an obturator and spare same-size/smaller tracheostomy tube at bedside, and secure ties snugly (allowing one finger-width space)",
+      "Suction continuously for 3 minutes without oxygen",
+      "Leave no spare tracheostomy tube at the bedside",
+      "Tie tracheostomy tapes so tight the skin blanches and cuts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aseptic tracheostomy care/suctioning, brief suction passes, bedside spare tube/obturator, and safe ties maintain airway safety.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27256,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient receiving chemotherapy develops extravasation of a vesicant chemotherapy drug at the peripheral IV site (pain, burning, swelling, or redness at the catheter tip). What is the immediate nursing priority?",
+    "options": [
+      "Stop the infusion immediately, leave the IV catheter in place initially so antidote/aspiration can be performed per oncology extravasation protocol, mark the site, elevate the extremity as ordered, apply cold or warm compress per specific drug protocol, and notify the provider/oncology team promptly",
+      "Continue infusing the vesicant rapidly at 500 mL/hr",
+      "Massage the swelling forcefully to spread it",
+      "Ignore pain and redness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stop vesicant infusion immediately and follow extravasation protocol before removing the catheter.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27257,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with a recent ischemic stroke has right-sided hemiparesis and expressive/receptive aphasia. Which action is safest before offering oral food or liquids?",
+    "options": [
+      "Perform or ensure a formal dysphagia/swallowing screen before giving any oral food, fluids, or oral medications—keep NPO until swallowing safety is confirmed",
+      "Give a large cup of thin water immediately while the patient is drowsy",
+      "Tilt the head backward when swallowing",
+      "Feed rapidly while the patient is lying down"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dysphagia screening is required before oral intake after stroke to prevent aspiration.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27258,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with inflammatory bowel disease (Crohn's disease or ulcerative colitis) has frequent bloody/mucoid stools, abdominal cramping, weight loss, and anemia. How do Crohn's disease and ulcerative colitis typically differ?",
+    "options": [
+      "Ulcerative colitis is continuous inflammation limited to the colonic mucosa/rectum, whereas Crohn's disease can cause transmural (full-thickness) patchy \"skip\" lesions anywhere along the GI tract from mouth to anus (most commonly terminal ileum/colon) with fistula/stricture risk",
+      "Ulcerative colitis affects only the stomach",
+      "Crohn's disease never affects the intestines",
+      "They are identical in distribution and depth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ulcerative colitis involves continuous colonic mucosal inflammation; Crohn's disease causes transmural skip lesions anywhere in the GI tract.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27259,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with benign prostatic hyperplasia (BPH) has urinary hesitancy, weak stream, nocturia, frequency, and incomplete bladder emptying. Which nursing/self-care advice helps?",
+    "options": [
+      "Encourage double voiding (voiding, waiting briefly, and trying again to empty more completely), limit fluids shortly before bedtime to reduce nocturia, avoid holding urine too long, and review medications (such as anticholinergics/decongestants that can worsen urinary retention)",
+      "Drink 2 liters of fluid right at bedtime",
+      "Hold urine for 14 hours at a time",
+      "Take strong anticholinergics freely without provider review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Double voiding, limiting late evening fluids, and avoiding anticholinergic/decongestant triggers help BPH symptoms.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27260,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with a retinal detachment presents with sudden onset of numerous new floaters, flashes of light (photopsia), and a dark \"curtain\" or shadow over part of the visual field. What is a critical nursing priority?",
+    "options": [
+      "Retinal detachment requires prompt ophthalmic evaluation/repair to preserve vision—maintain calm/safe positioning per surgeon's instructions and prevent sudden jarring movements or increased intraocular pressure",
+      "Rub the eye hard to clear floaters",
+      "Ignore a curtain over the vision for 3 months",
+      "Apply heavy pressure over the eyeball"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sudden floaters/flashes/curtain suggest retinal detachment requiring urgent ophthalmic care and safe head/eye protection.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27261,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with Addison's disease (primary adrenocortical insufficiency) presents with fatigue, weight loss, hypotension, hyponatremia, hyperkalemia, and hyperpigmentation of skin/creases. What happens during an \"Addisonian crisis\" (acute adrenal crisis)?",
+    "options": [
+      "Severe hypotension/shock, severe hyponatremia, hyperkalemia, hypoglycemia, nausea/vomiting, and abdominal/flank pain—requiring urgent IV hydrocortisone, IV isotonic fluids with dextrose as indicated, and electrolyte/hemodynamic monitoring",
+      "Mild sneezing with normal blood pressure",
+      "Excessive weight gain overnight",
+      "Normal potassium and blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Addisonian crisis causes shock, hyponatremia, hyperkalemia, and hypoglycemia requiring IV hydrocortisone and fluids.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27262,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with systemic lupus erythematosus (SLE) has malar (\"butterfly\") rash across the cheeks and nose, photosensitivity, arthralgia, and potential renal/serosal involvement. Which advice helps prevent SLE flares?",
+    "options": [
+      "Protect skin from ultraviolet (UV) sunlight (broad-spectrum sunscreen, protective clothing, hats, avoiding peak UV exposure), balance rest and activity, take prescribed immunosuppressants/anti- inflammatories consistently, and report fever/infection or renal changes early",
+      "Sunbathe without sunscreen at noon for 3 hours",
+      "Stop prescribed medications when feeling slightly better",
+      "Ignore fever in an immunosuppressed patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "UV protection, balanced rest, adherence to therapy, and early infection/renal monitoring help prevent SLE flares.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27263,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with peripheral arterial disease (PAD) of the lower extremities has intermittent claudication (cramping calf/leg pain during walking relieved by rest), cool pale/shiny skin, diminished/absent pedal pulses, and arterial ulcers on toes/feet. How does leg positioning for PAD differ from chronic venous insufficiency?",
+    "options": [
+      "In PAD, avoid elevating legs above heart level (which further reduces arterial inflow); instead, keep legs neutral or slightly dependent/level as ordered to aid gravity-assisted arterial blood flow, while avoiding cold and smoking",
+      "Elevate PAD legs high on pillows 24 hours a day",
+      "Apply tight compression stockings without arterial assessment",
+      "Encourage smoking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In PAD, avoid elevating legs high above heart level; keep neutral/slightly dependent to support arterial perfusion.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27264,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient taking warfarin for mechanical heart valve or venous thromboembolism has an elevated INR and signs of bleeding (epistaxis, hematuria, melena, or bruising). Which lab test monitors warfarin therapy?",
+    "options": [
+      "International Normalized Ratio (INR) / Prothrombin Time (PT)",
+      "Activated Partial Thromboplastin Time (aPTT) alone (used to monitor unfractionated heparin)",
+      "Serum amylase",
+      "Fasting lipid panel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "INR/PT monitors warfarin anticoagulation therapy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27265,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A nurse is preparing to administer an ophthalmic (eye) drop medication. Where should the drop be instilled?",
+    "options": [
+      "Into the lower conjunctival sac (pulling the lower lid gently downward to form a small pocket) without touching the dropper tip to the eye, eyelid, or eyelashes, followed by gentle nasolacrimal duct occlusion/punctal pressure if ordered to reduce systemic absorption",
+      "Directly onto the center of the cornea with the tip touching the eyeball",
+      "Into the ear canal",
+      "Under the tongue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Instill eye drops into the lower conjunctival sac without touching the dropper tip to ocular structures.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27266,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient is prescribed 750 mL of IV fluid to infuse over 5 hours via an infusion pump. What is the flow rate in mL/hr?",
+    "options": [
+      "150 mL/hr",
+      "125 mL/hr",
+      "100 mL/hr",
+      "75 mL/hr"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "750 mL ÷ 5 hr = 150 mL/hr.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27267,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "When measuring blood pressure manually with a sphygmomanometer, what can cause a falsely high blood pressure reading?",
+    "options": [
+      "Using a cuff that is too narrow/small for the arm, unsupported arm or legs crossed, anxiety/pain/full bladder, or cuff placed over thick clothing",
+      "Using an appropriately sized cuff with arm supported at heart level and back supported",
+      "Resting quietly for 5 minutes beforehand",
+      "Placing the cuff on bare skin properly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Too-small cuffs, unsupported limbs, crossed legs, or anxiety/pain/full bladder can falsely elevate BP readings.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27268,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A nurse is caring for a patient receiving enteral tube feeding via a nasogastric (NG) or gastrostomy tube. How should the patient be positioned during and after feeding?",
+    "options": [
+      "Elevate the head of the bed (typically at least 30°–45° in semi-Fowler's/Fowler's position) during feeding and for at least 30–60 minutes afterward (or per protocol) to reduce regurgitation and pulmonary aspiration risk, and verify tube placement/patency per policy",
+      "Lie completely flat (0°) during and immediately after feeding",
+      "Turn upside down",
+      "Administer cold frozen food through a narrow tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Keep head of bed elevated (30°–45°) during and after enteral feedings to reduce aspiration risk.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27269,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which precaution is used for airborne infections (such as pulmonary tuberculosis, measles, or varicella/disseminated zoster)?",
+    "options": [
+      "Airborne precautions (negative-pressure Airborne Infection Isolation Room — AIIR — with door closed, fit-tested N95/respirator worn by healthcare workers, and surgical mask on patient if transported)",
+      "Standard room with open window and no mask",
+      "Shoe covers only",
+      "Skipping hand hygiene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Airborne precautions require negative-pressure isolation and N95 respirators for pathogens like TB and measles.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27270,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is an \"unstageable\" pressure injury?",
+    "options": [
+      "Full-thickness skin and tissue loss in which the extent/base of tissue damage is obscured/concealed by slough (yellow/tan/gray) or eschar (tan/brown/black) in the wound bed (stable dry eschar on an ischemic heel often serves as natural cover unless signs of infection/ischemia require debridement per provider)",
+      "Intact pink skin",
+      "A tiny paper cut",
+      "Healthy healed scar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unstageable pressure injuries have full-thickness loss obscured by slough or eschar.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27271,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What does the medical abbreviation \"BID\" and \"PC\" mean?",
+    "options": [
+      "BID = twice daily (bis in die); PC = after meals (post cibum)",
+      "BID = once a month; PC = before birth",
+      "BID = into the vein only; PC = per ear",
+      "BID = every 72 hours; PC = at bedtime only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "BID means twice daily; PC means after meals.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27272,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What does the medical abbreviation \"STAT\" mean?",
+    "options": [
+      "Immediately / at once (statim)",
+      "Next week",
+      "Only after discharge",
+      "Once every leap year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "STAT means immediately/at once.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27273,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient is ordered 250 mg of an oral medication. Available tablets are 125 mg each. How many tablets should be given?",
+    "options": [
+      "2 tablets",
+      "1 tablet",
+      "3 tablets",
+      "4 tablets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "250 mg ÷ 125 mg/tablet = 2 tablets.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27274,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which ethical principle requires keeping promises, honoring commitments, and being loyal/dependable to patients and professional duties?",
+    "options": [
+      "Fidelity",
+      "Maleficence",
+      "Veracity",
+      "Coercion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fidelity is faithfulness to commitments, promises, and professional duties.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27275,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "When documenting in a patient's medical record, which documentation practice is best?",
+    "options": [
+      "Record objective, accurate, complete, timely, and legible entries using approved abbreviations, state facts/observations rather than biased opinions, sign/identify entries properly, and follow proper error- correction rules without obliterating original text",
+      "Backdate or falsify records after an incident",
+      "Write vague guesses without times or observations",
+      "Leave blank gaps to fill in weeks later"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate, objective, timely documentation without alteration or falsification is essential.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27276,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which nursing action best supports fall prevention in an inpatient unit?",
+    "options": [
+      "Assess fall risk on admission and with status changes, keep call light and personal items within easy reach, maintain low bed height when appropriate with brakes locked, provide non-skid footwear and assistive devices, assist with ambulation/toileting, and orient confused patients",
+      "Leave bed wheels unlocked and bed raised to maximum height at all times",
+      "Place call light across the room out of reach",
+      "Leave spills on the floor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fall prevention combines risk screening, accessible call light/items, locked low bed, footwear, and assisted mobility.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27277,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which hormone causes relaxation of pelvic ligaments and fibrocartilage of the symphysis pubis and sacroiliac joints during pregnancy to accommodate fetal passage?",
+    "options": [
+      "Relaxin",
+      "Melatonin",
+      "Glucagon",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Relaxin promotes relaxation of pelvic ligaments and symphysis pubis during pregnancy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27278,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which Leopold's maneuver faces toward the woman's feet and palpates the lower pelvis with both hands to determine the degree of fetal descent/engagement and attitude of the cephalic prominence?",
+    "options": [
+      "Fourth maneuver (pelvic grip)",
+      "First maneuver (fundal grip)",
+      "Second maneuver (lateral grip)",
+      "Third maneuver (Pawlik's grip)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leopold's fourth maneuver assesses fetal descent/engagement in the lower pelvis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27279,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A pregnant woman at 32 weeks gestation has painless bright red vaginal bleeding without contractions or uterine tenderness (classic presentation of placenta previa). Why is a digital vaginal examination contraindicated when placenta previa is suspected?",
+    "options": [
+      "Digital vaginal examination can disrupt placental tissue covering/near the internal cervical os and trigger severe, life-threatening hemorrhage",
+      "Vaginal exam cures placenta previa",
+      "Placenta previa causes zero bleeding",
+      "Vaginal exam strengthens the placenta"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Avoid digital vaginal exam in suspected placenta previa to prevent catastrophic hemorrhage.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27280,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is \"quickening\"?",
+    "options": [
+      "The mother's first perception/awareness of fetal movements, typically felt around 16 to 20 weeks of gestation (sometimes slightly earlier in multiparas and slightly later in primiparas)",
+      "Delivery of the placenta",
+      "Cessation of menstruation at age 50",
+      "Onset of postpartum lochia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quickening is maternal perception of first fetal movements, usually around 16–20 weeks.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27281,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A pregnant woman is Rh-negative (Rh(D)-negative) and her partner/fetus is Rh- positive. Why is Rho(D) immune globulin (anti-D) given?",
+    "options": [
+      "To prevent maternal Rh sensitization and hemolytic disease of the fetus and newborn (HDFN / erythroblastosis fetalis) after potential fetomaternal hemorrhage (typically antenatally around 28 weeks and postnatally within 72 hours if the infant is Rh-positive, or after bleeding/procedures/loss per guidelines)",
+      "To turn Rh-negative blood into Rh-positive blood",
+      "To treat migraine headaches",
+      "Only needed if both parents are Rh-negative"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rho(D) immune globulin prevents Rh sensitization and hemolytic disease of the fetus/newborn.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27282,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What are the three stages of labor?",
+    "options": [
+      "First stage: onset of true labor contractions to full cervical dilation (10 cm); Second stage: full dilation (10 cm) to birth of the baby; Third stage: birth of the baby to complete delivery of the placenta and membranes (sometimes fourth stage / first 1–4 hours postpartum recovery is noted)",
+      "Ovulation, implantation, lactation",
+      "Infancy, childhood, adolescence",
+      "Morning, afternoon, evening"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The three stages of labor cover dilation to 10 cm, birth of baby, and delivery of placenta/membranes.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27283,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A woman in active labor has late decelerations on electronic fetal heart rate monitoring (decelerations beginning after the peak of a contraction and recovering after the contraction ends). What do late decelerations typically indicate?",
+    "options": [
+      "Uteroplacental insufficiency (reduced uteroplacental blood flow/oxygenation during contractions)— turn the woman to a lateral position, administer oxygen if indicated, check maternal BP/vital signs, reduce/stop oxytocin if infusing, increase IV maintenance fluids if ordered, and notify the obstetric provider promptly",
+      "Normal fetal sleep with no need for evaluation",
+      "Umbilical cord compression alone (classic for variable decelerations)",
+      "Head compression alone (classic for early decelerations)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Late decelerations indicate uteroplacental insufficiency requiring lateral positioning, oxygen/IV support, stopping oxytocin if running, and urgent provider notification.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27284,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What do \"variable decelerations\" on a fetal heart rate monitor typically suggest?",
+    "options": [
+      "Umbilical cord compression (abrupt drops in FHR varying in timing, shape, and depth with contractions)—reposition the mother (e.g., lateral or knee-chest/Trendelenburg if cord prolapse suspected), check for cord prolapse, oxygen/IV support per protocol, and notify the provider",
+      "Normal baseline heart rate",
+      "Maternal deep sleep",
+      "Placental detachment only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Variable decelerations suggest umbilical cord compression.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27285,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which lochia stage typically occurs around days 4 to 10 postpartum and has a pinkish/brownish or serosanguineous appearance?",
+    "options": [
+      "Lochia serosa",
+      "Lochia rubra",
+      "Lochia alba",
+      "Amniotic fluid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lochia serosa is pinkish/brownish discharge typically seen around days 4–10 postpartum.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27286,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which lochia stage typically occurs from around day 10/11 up to 2–6 weeks postpartum and has a yellowish-white to creamy color?",
+    "options": [
+      "Lochia alba",
+      "Lochia rubra",
+      "Lochia serosa",
+      "Meconium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lochia alba is yellowish-white discharge occurring later in the postpartum period.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27287,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which hormone causes milk ejection (\"let-down\" reflex) from mammary alveoli into the lactiferous ducts during nursing and stimulates uterine contraction postpartum?",
+    "options": [
+      "Oxytocin",
+      "Prolactin",
+      "Estrogen",
+      "Insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oxytocin triggers milk let-down and uterine contraction.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27288,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A newborn delivered vaginally has a soft, edematous scalp swelling over the presenting part that crosses suture lines and is present at birth. What is this called?",
+    "options": [
+      "Caput succedaneum (typically resolves over a few days without treatment)",
+      "Cephalohematoma",
+      "Meningocele",
+      "Craniosynostosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Caput succedaneum is edematous scalp swelling that crosses suture lines and is present at birth.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27289,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A 6-year-old child has acute rheumatic fever following group A streptococcal pharyngitis. Which major Jones criteria / features can occur in acute rheumatic fever?",
+    "options": [
+      "Carditis (heart murmur/valvulitis), migratory polyarthritis, erythema marginatum rash, subcutaneous nodules, and Sydenham chorea (involuntary purposeless movements)",
+      "Ingrown toenail only",
+      "Cataracts only",
+      "Dental caries only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acute rheumatic fever features include carditis, polyarthritis, erythema marginatum, subcutaneous nodules, and Sydenham chorea.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27290,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A newborn infant has cleft lip and/or cleft palate. Why is feeding support and careful burping important before and after surgical repair?",
+    "options": [
+      "Infants with cleft lip/palate may swallow excess air and have difficulty creating suction, increasing risk of nasal regurgitation, choking, and aspiration—feed upright/semi-upright with appropriate cleft nipples/syringes/haberman feeders, burp frequently, and follow post-op lip/palate protective precautions (such as avoiding hard/sharp objects in mouth, straws/pacifiers if restricted, and elbow restraints if ordered)",
+      "Feed lying flat on the back with no burping",
+      "Insert a rigid metal spoon into the cleft palate",
+      "Withhold milk for 5 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Upright feeding, frequent burping, specialized cleft feeding techniques, and post-op oral/restraint precautions support cleft care.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27291,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "According to Erikson's stages of psychosocial development, what is the primary developmental task of a school-age child (ages 6 to 12 years)?",
+    "options": [
+      "Industry versus inferiority",
+      "Initiative versus guilt",
+      "Autonomy versus shame and doubt",
+      "Identity versus role confusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Erikson's school-age stage (6–12 years) centers on industry versus inferiority.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27292,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A 2-year-old toddler is brought for a checkup. Which milestones are typically expected around 2 years of age?",
+    "options": [
+      "Running/kicking a ball, climbing stairs with support/holding rail, using 2-word phrases (\"more milk, \" \"go car\"), following simple 2-step commands, parallel play, and beginning toilet training readiness signs",
+      "Writing a thesis",
+      "Driving a scooter on highways",
+      "Going through puberty"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Running/kicking, 2-word phrases, 2-step commands, and parallel play are typical around 2 years.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27293,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A 10-month-old infant has acute bronchiolitis (commonly caused by respiratory syncytial virus — RSV) with tachypnea, wheezing, nasal flaring, subcostal retractions, and poor feeding. Why is hydration and gentle nasal suctioning important?",
+    "options": [
+      "Infants are obligate/preferential nasal breathers and work hard to breathe with nasal congestion— gentle suctioning before feeds/sleep, small frequent feeds or IV fluids if tachypneic/fatigued, and pulse oximetry/respiratory monitoring support oxygenation and hydration",
+      "Feed large volumes forcefully while infant is severely tachypneic",
+      "Ignore nasal congestion",
+      "Give aspirin for viral fever in children (avoid aspirin in children/adolescents due to Reye syndrome risk)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nasal suctioning, hydration/small feeds, and respiratory monitoring support infants with bronchiolitis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27294,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which newborn reflex causes the infant's head and mouth to turn toward a cheek/corner of the mouth that is stroked or touched?",
+    "options": [
+      "Rooting reflex",
+      "Tonic neck (fencing) reflex",
+      "Babinski reflex",
+      "Stepping reflex"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The rooting reflex turns the infant's head toward cheek/mouth stimulation to aid feeding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27295,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Under WHO/IMNCI diarrhea management, a child has severe dehydration (lethargic/unconscious, sunken eyes, unable to drink or drinks poorly, skin pinch goes back very slowly). Which treatment plan applies?",
+    "options": [
+      "Plan C: urgent IV fluid resuscitation (such as Ringer's lactate per WHO/IMNCI protocol) and close monitoring, transitioning to ORS once able to drink",
+      "No fluids for 12 hours",
+      "Sending home with no follow-up",
+      "Giving sugary soda only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Plan C provides urgent IV fluid resuscitation for severe dehydration.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27296,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which cyanotic congenital heart defect classically consists of four features: ventricular septal defect (VSD), overriding aorta, right ventricular outflow obstruction / pulmonary stenosis, and right ventricular hypertrophy?",
+    "options": [
+      "Tetralogy of Fallot (TOF)",
+      "Atrial septal defect (ASD)",
+      "Patent ductus arteriosus (PDA)",
+      "Mitral valve prolapse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tetralogy of Fallot comprises VSD, overriding aorta, right ventricular outflow/pulmonary obstruction, and RV hypertrophy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27297,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Under India's Universal Immunization Programme (UIP), what is the dose and route of Measles-Rubella (MR) vaccine (first dose at 9–12 months)?",
+    "options": [
+      "0.5 mL subcutaneously in the right upper arm",
+      "2 drops orally",
+      "0.05 mL intradermally in the left forearm",
+      "Intramuscularly in the gluteus maximus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MR vaccine (0.5 mL SC) is given in the right upper arm.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27298,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Around what age is complementary feeding (semisolid/mashed/family foods alongside continued breastfeeding) recommended to begin for most infants?",
+    "options": [
+      "At 6 completed months (180 days) of age, while continuing breastfeeding up to 2 years or beyond",
+      "At 2 weeks of age",
+      "At 3 years of age",
+      "At 6 years of age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Complementary feeding starts at 6 completed months alongside continued breastfeeding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27299,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is \"herd immunity\" (community immunity)?",
+    "options": [
+      "Indirect protection from an infectious disease that happens when a high proportion of a population is immune (through vaccination or prior infection), reducing transmission and protecting susceptible individuals as well",
+      "Immunity of a single cow only",
+      "Immunity lasting 2 seconds",
+      "Lack of vaccination in a village"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Herd immunity reduces disease spread across a community when immunity levels are high.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27300,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which vaccine in India's UIP is given as a fractional intradermal dose (0.1 mL ID in the right upper arm) at 6 and 14 weeks (alongside additional doses per current UIP schedule)?",
+    "options": [
+      "Fractional Inactivated Polio Vaccine (fIPV)",
+      "OPV",
+      "BCG",
+      "Rotavirus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fractional IPV (0.1 mL ID) is administered in the right upper arm per UIP schedule.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27301,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What does the Vaccine Vial Monitor (VVM) on a vaccine vial indicate?",
+    "options": [
+      "Cumulative heat exposure over time—if the inner square is lighter than the outer circle, the vaccine can generally be used (if unexpired/not frozen when freeze-sensitive); once the inner square matches or is darker than the outer circle, discard the vial",
+      "Exact expiration year printed on the label only",
+      "Dose volume in milliliters",
+      "Syringe needle gauge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "VVM tracks cumulative heat exposure; discard when inner square is as dark or darker than outer circle.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27302,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which vector transmits lymphatic filariasis (elephantiasis caused by Wuchereria bancrofti)?",
+    "options": [
+      "Culex mosquito (especially Culex quinquefasciatus)",
+      "Aedes aegypti mosquito",
+      "Sandfly",
+      "Housefly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lymphatic filariasis is transmitted by Culex mosquitoes.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27303,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Deficiency of which vitamin causes scurvy (bleeding/swollen gums, petechiae/bruising, poor wound healing, perifollicular hemorrhage, anemia)?",
+    "options": [
+      "Vitamin C (ascorbic acid)",
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin B12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin C deficiency causes scurvy (bleeding gums, poor wound healing, petechiae).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27304,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Infant Mortality Rate (IMR) is defined as:",
+    "options": [
+      "Number of deaths of infants under 1 year of age (0–364 days) per 1,000 live births in a given year",
+      "Number of deaths of people over 80 years per 100 population",
+      "Number of hospital admissions per day",
+      "Number of nurses per district"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IMR is infant deaths (<1 year) per 1,000 live births.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27305,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is \"incidence\" in epidemiology?",
+    "options": [
+      "The number/rate of NEW cases of a disease or health event developing in a population at risk during a specified time period",
+      "Total existing cases (old plus new) at a point or period in time (which is prevalence)",
+      "Total deaths from all causes",
+      "Population density per square kilometer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Incidence measures new cases occurring over a defined period in a population at risk.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27306,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which national health programme in India focuses on comprehensive tuberculosis control, free diagnostics (including molecular tests/CBNAAT), daily drug regimens, and nutritional/patient support?",
+    "options": [
+      "National Tuberculosis Elimination Programme (NTEP)",
+      "National Guinea Worm Eradication Programme",
+      "National Yaws Control Programme",
+      "National Trachoma Control Programme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NTEP leads tuberculosis prevention, diagnosis, treatment, and patient support in India.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27307,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is the standard population norm for a Primary Health Centre (PHC) in rural plain areas versus hilly/tribal/difficult areas in India?",
+    "options": [
+      "30,000 in plain areas and 20,000 in hilly/tribal/difficult areas",
+      "5,000 in plain areas and 3,000 in hilly/tribal areas",
+      "1,20,000 in plain areas and 80,000 in hilly/tribal areas",
+      "500 population"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A PHC serves 30,000 population in plain areas and 20,000 in hilly/tribal areas.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27308,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which bacterial disease causes acute profuse watery \"rice-water\" stools, rapid dehydration, electrolyte loss, and shock, transmitted primarily via contaminated water/food?",
+    "options": [
+      "Cholera (Vibrio cholerae)",
+      "Measles",
+      "Mumps",
+      "Rubella"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholera causes profuse watery diarrhea and rapid dehydration via water/food contamination.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27309,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with obsessive-compulsive disorder (OCD) experiences recurrent intrusive unwanted thoughts/urges (obsessions) and repetitive behaviors or mental acts (compulsions) performed to reduce anxiety. Why is abruptly stopping compulsions through punishment unhelpful?",
+    "options": [
+      "Compulsions are driven by intense anxiety/distress; punitive restriction increases distress— evidence-based care uses exposure and response prevention (ERP) / CBT and prescribed SSRIs/clomipramine while supporting gradual coping",
+      "Yelling at the patient cures obsessions instantly",
+      "Obsessions mean the patient is lying",
+      "Compulsions never cause distress"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "OCD responds to ERP/CBT and serotonergic pharmacotherapy rather than punishment.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27310,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient with major depressive disorder has persistent depressed mood or anhedonia (loss of interest/pleasure) for at least 2 weeks, sleep/appetite/weight changes, fatigue, worthlessness/guilt, poor concentration, and possible suicidal ideation. What is the highest-priority nursing assessment?",
+    "options": [
+      "Assess suicide risk directly, openly, and compassionately (ideation, intent, plan, means, protective factors) and implement safety precautions per policy",
+      "Avoid asking about suicide so you don't \"put the idea in their head\"",
+      "Tell the patient to \"just cheer up\"",
+      "Leave sharp objects and cords unsecured"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Assessing suicidal ideation, intent, plan, and safety is the highest priority in depression.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27311,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient taking lithium carbonate for bipolar disorder has coarse hand tremor, persistent nausea/vomiting/diarrhea, slurred speech (dysarthria), ataxia/unsteady gait, confusion, or blurred vision. What should the nurse suspect?",
+    "options": [
+      "Lithium toxicity — hold lithium per protocol, obtain urgent serum lithium level and renal/electrolyte panel, assess hydration/neurological status, and notify the provider",
+      "Normal mild morning thirst",
+      "Take a double dose of lithium",
+      "Normal therapeutic effect requiring no check"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Coarse tremor, GI upset, ataxia, dysarthria, and confusion signal possible lithium toxicity.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27312,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which defense mechanism involves attributing one's own unacceptable thoughts, feelings, or impulses onto another person?",
+    "options": [
+      "Projection",
+      "Sublimation",
+      "Compensation",
+      "Rationalization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Projection attributes one's own unacceptable feelings/impulses to others.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27313,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient in an acute manic episode is hyperactive, talkative, intrusive, sleep-deprived, and irritable. Which milieu/nursing approach helps?",
+    "options": [
+      "Provide a low-stimulus, calm environment with clear firm consistent limits, offer high-calorie finger foods/fluids (since manic patients may be too active to sit for long meals), encourage rest/sleep hygiene, and administer mood stabilizers/antipsychotics as ordered",
+      "Place the patient in a loud, chaotic group activity with no limits",
+      "Argue loudly with grandiose claims",
+      "Allow zero food and zero rest for 4 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low-stimulus milieu, clear limits, finger foods/fluids, rest support, and medications help in mania.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27314,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is \"hallucination\"?",
+    "options": [
+      "A false sensory perception (auditory, visual, olfactory, gustatory, or tactile) occurring in the absence of an external physical stimulus",
+      "A false fixed belief",
+      "A sudden rapid shift of speech topics",
+      "A fear of closed spaces"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A hallucination is a sensory perception without an external stimulus.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27315,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "When a patient has auditory hallucinations (such as hearing critical or commanding voices), how should the nurse respond?",
+    "options": [
+      "Acknowledge how distressing or real the experience feels to the patient without validating the voices as real (\"I know you hear voices telling you things, even though I don't hear them\"), assess for command hallucinations/safety risk, and redirect toward reality-based activities/coping",
+      "Claim that you also hear the voices in the room",
+      "Tell the patient the voices are stupid and ridicule them",
+      "Obey command hallucinations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Validate feelings without validating hallucinations as real, assess safety, and redirect.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27316,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which phase of the nurse-patient relationship establishes trust, confidentiality, roles/boundaries, and mutual goals after initial preparation?",
+    "options": [
+      "Orientation phase",
+      "Termination phase",
+      "Post-discharge phase",
+      "Billing phase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The orientation phase establishes rapport, boundaries, confidentiality, and goals.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27317,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Anatomy & Physiology) Which structure of the heart serves as the natural pacemaker of the heart under normal resting conditions?",
+    "options": [
+      "Sinoatrial (SA) node",
+      "Purkinje fibers",
+      "Mitral valve",
+      "Coronary sinus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The SA node normally initiates the cardiac electrical impulse (pacemaker).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27318,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Anatomy & Physiology) Which functional unit of the kidney filters blood plasma to form glomerular filtrate?",
+    "options": [
+      "Nephron (glomerulus / renal corpuscle and renal tubule)",
+      "Alveolus",
+      "Sarcomere",
+      "Islet of Langerhans"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The nephron is the functional filtration and reabsorption unit of the kidney.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27319,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Pharmacology & Antidotes) Which medication is the specific antidote used to reverse heparin anticoagulation / bleeding when ordered?",
+    "options": [
+      "Protamine sulfate",
+      "Naloxone",
+      "Flumazenil",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protamine sulfate neutralizes/reverses heparin anticoagulation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27320,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Pharmacology & Antidotes) Which antitubercular medication commonly turns body fluids (such as urine, sweat, tears, saliva) reddish-orange and can induce hepatic enzymes (reducing effectiveness of some drugs like oral contraceptives)?",
+    "options": [
+      "Rifampicin (rifampin)",
+      "Ethambutol",
+      "Pyrazinamide",
+      "Streptomycin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rifampicin causes reddish-orange body fluids and induces hepatic metabolism.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27321,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Nursing Research) What is \"reliability\" of a research instrument/scale?",
+    "options": [
+      "Consistency, stability, and repeatability of measurements across time, items, or raters",
+      "Whether a tool measures what it actually claims to measure (which is validity)",
+      "Printing cost of a questionnaire",
+      "Number of pages in a thesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reliability refers to consistency/stability of measurement.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27322,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Biostatistics) What is \"validity\" of a measurement instrument?",
+    "options": [
+      "The degree to which an instrument accurately measures the intended construct or variable it claims to measure",
+      "Font size of a survey",
+      "Number of participants who quit",
+      "Alphabetical order of names"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Validity refers to accuracy in measuring the intended variable/construct.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27323,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Biostatistics) What is the \"median\" of an ordered dataset?",
+    "options": [
+      "The middle value when data are arranged in ascending or descending order (or average of the two middle numbers if there is an even number of values)",
+      "The sum of all numbers",
+      "The highest number minus the lowest number",
+      "The most frequent number only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The median is the middle value of ordered data.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27324,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Nursing Education) Which learning domain involves attitudes, values, beliefs, empathy, and professional feelings?",
+    "options": [
+      "Affective domain",
+      "Psychomotor domain",
+      "Cognitive domain",
+      "Anatomical domain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The affective domain covers attitudes, values, and emotions.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27325,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Nursing Management) Which nursing care delivery model divides tasks/procedures (such as medication nurse, wound nurse, vitals nurse) among staff members?",
+    "options": [
+      "Functional nursing",
+      "Primary nursing",
+      "Self-care only",
+      "Unregulated care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Functional nursing divides care tasks among team members.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27326,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "(Nursing Management) During a disaster using START triage, a casualty who is deceased or has injuries incompatible with survival under current mass-casualty conditions is assigned which tag?",
+    "options": [
+      "Black (Deceased / Expectant)",
+      "Red (Immediate)",
+      "Yellow (Delayed)",
+      "Green (Minor)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Black triage tags designate deceased or expectant casualties.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27327,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which national programme in India supports comprehensive newborn care, early detection of birth defects/deficiencies/diseases/developmental delays in children (0–18 years), and adolescent health?",
+    "options": [
+      "Rashtriya Bal Swasthya Karyakram (RBSK) / Rashtriya Kishor Swasthya Karyakram (RKSK)",
+      "National Guinea Worm Eradication Programme",
+      "National Yaws Control Programme",
+      "National Trachoma Control Programme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "RBSK/RKSK support child and adolescent health screening and care.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27328,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which trace element is an essential component of hemoglobin and myoglobin for oxygen transport and storage?",
+    "options": [
+      "Iron",
+      "Mercury",
+      "Barium",
+      "Aluminum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iron is essential for hemoglobin and myoglobin oxygen transport.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27329,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "World Health Day is observed globally every year on:",
+    "options": [
+      "April 7",
+      "December 1",
+      "May 12",
+      "January 24"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "World Health Day is celebrated annually on April 7.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27330,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Which organ produces insulin and glucagon from the islets of Langerhans to help regulate blood glucose levels?",
+    "options": [
+      "Pancreas",
+      "Spleen",
+      "Appendix",
+      "Gallbladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The pancreas produces insulin and glucagon in the islets of Langerhans.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27331,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What does the acronym 'PPE' stand for in infection prevention and control?",
+    "options": [
+      "Personal Protective Equipment",
+      "Patient Pharmacy Evaluation",
+      "Public Policy Education",
+      "Pediatric Pulse Examination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PPE stands for Personal Protective Equipment.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27332,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Find the next number in the series: 4, 9, 16, 25, 36, ?",
+    "options": [
+      "45",
+      "49",
+      "64",
+      "42"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Squares of consecutive integers: 22=4, 32=9, 42=16, 52=25, 62=36, 72=49.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27333,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "If 'CARE' is coded by shifting each letter forward by +1 in the alphabet, how is 'CARE' written?",
+    "options": [
+      "DBSF",
+      "BZQD",
+      "DBTF",
+      "EBTF"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each letter shifts +1 alphabetically: C→D, A→B, R→S, E→F = DBSF.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27334,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A person walks 12 km North, turns left and walks 5 km West. What is the shortest distance from the starting point?",
+    "options": [
+      "13 km",
+      "17 km",
+      "15 km",
+      "7 km"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "By Pythagoras' theorem: √(122 + 52) = √(144 + 25) = √169 = 13 km.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27335,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Pointing to a man, Meena said, the man related to Meena? \"His mother is the only daughter of my mother. \" How is",
+    "options": [
+      "Son (Meena's mother's only daughter is Meena; the man's mother is Meena, so he is Meena's son)",
+      "Brother",
+      "Father",
+      "Uncle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Meena's mother's only daughter is Meena; his mother is Meena, so he is Meena's son.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27336,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Select the odd one out:",
+    "options": [
+      "Aorta",
+      "Carotid artery",
+      "Femoral artery",
+      "Trachea"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Aorta, carotid, and femoral are arteries; trachea is the windpipe/airway.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27337,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Statements: Some clinics are hospitals. All hospitals have pharmacies. Conclusions: I. Some clinics have pharmacies. II. No clinic has a pharmacy. Which is correct?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Since some clinics are hospitals and all hospitals have pharmacies, some clinics have pharmacies (I follows).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27338,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "In a row of 50 students, Ravi is 20th from the left. What is his position from the right?",
+    "options": [
+      "30th",
+      "31st",
+      "32nd",
+      "29th"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Position from right = (50 − 20) + 1 = 31st.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27339,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "If '+' means '×' , '−' means '÷' , '×' means '+' , and '÷' means '−' , evaluate: 24 − 6 + 2 × 8 ÷ 3",
+    "options": [
+      "13",
+      "15",
+      "11",
+      "17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Substituting: 24 ÷ 6 × 2 + 8 − 3. BODMAS: (4 × 2) + 8 − 3 = 8 + 8 − 3 = 13.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27340,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A patient receives 500 mg of an oral antibiotic twice daily. What is the total daily dose in mg?",
+    "options": [
+      "500 mg",
+      "1,000 mg",
+      "1,500 mg",
+      "250 mg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "500 mg × 2 = 1,000 mg daily.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27341,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "What is 15% of 200?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "40"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "15% of 200 = 0.15 × 200 = 30.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27342,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "If 6 nurses complete a shift handover in 5 hours, how many hours will 10 nurses take working at the same pace?",
+    "options": [
+      "3 hours",
+      "4 hours",
+      "5 hours",
+      "2 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Total nurse-hours = 6 × 5 = 30 nurse-hours. With 10 nurses: 30 ÷ 10 = 3 hours.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27343,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A stethoscope priced at ₹1,600 is sold at a 25% discount. What is the selling price?",
+    "options": [
+      "₹1,200",
+      "₹1,300",
+      "₹1,400",
+      "₹1,100"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Discount = 25% of ₹1,600 = ₹400. Selling price = 1,600 − 400 = ₹1,200.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27344,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Find the average of 12, 16, 20, and 24.",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sum = 12 + 16 + 20 + 24 = 72. Average = 72 ÷ 4 = 18.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27345,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "A train travels 240 km in 4 hours. What is its average speed?",
+    "options": [
+      "50 km/hr",
+      "60 km/hr",
+      "70 km/hr",
+      "40 km/hr"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Speed = 240 km ÷ 4 hr = 60 km/hr.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 27346,
+    "category": "TARGET_NORCET_SET_14",
+    "question": "Simplify: 90 ÷ 9 + 6 × 2 − 5",
+    "options": [
+      "15",
+      "17",
+      "19",
+      "13"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "BODMAS: (90 ÷ 9) + (6 × 2) − 5 = 10 + 12 − 5 = 17.",
+    "difficulty": "Hard"
+  }
+]

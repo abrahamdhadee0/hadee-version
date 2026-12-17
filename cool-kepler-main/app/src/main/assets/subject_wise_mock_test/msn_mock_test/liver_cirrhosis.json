@@ -1,0 +1,974 @@
+[
+  {
+    "id": 9169,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the two defining histopathological hallmarks of Liver Cirrhosis?",
+    "options": [
+      "Diffuse hepatic fibrosis (scarring) and conversion of normal liver architecture into structurally abnormal regenerative nodules",
+      "Simple reversible fatty infiltration of the gallbladder without fibrosis",
+      "Acute viral inflammation of the pancreas alone",
+      "Calcification of the renal cortex"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diffuse hepatic fibrosis (scarring) and conversion of normal liver architecture into structurally abnormal regenerative nodules\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9170,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which major chronic liver conditions commonly progress to liver cirrhosis?",
+    "options": [
+      "Chronic alcohol-associated liver disease, chronic Hepatitis B (HBV) and Hepatitis C (HCV) infection, and metabolic dysfunction-associated steatotic liver disease / steatohepatitis (MASLD/MASH), alongside autoimmune hepatitis, primary biliary cholangitis (PBC), primary sclerosing cholangitis (PSC), Wilson disease, and hemochromatosis",
+      "Acute streptococcal pharyngitis alone",
+      "Mild seasonal rhinitis",
+      "Simple ingrown toenail"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic alcohol-associated liver disease, chronic Hepatitis B (HBV) and Hepatitis C (HCV) infection, and metabolic dysfunction-associated steatotic liver disease / steatohepatitis (MASLD/MASH), alongside autoimmune hepatitis, primary biliary cholangitis (PBC), primary sclerosing cholangitis (PSC), Wilson disease, and hemochromatosis\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9171,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why do patients with cirrhosis and impaired hepatic synthetic function develop \"coagulopathy and bleeding tendencies\" (prolonged PT/INR)?",
+    "options": [
+      "Because the liver synthesizes most coagulation factors (Factors II, VII, IX, X, V, fibrinogen) and requires bile salts for intestinal absorption of fat-soluble Vitamin K—and impaired synthetic capacity can cause a prolonged PT/INR that may respond poorly to Vitamin K alone when parenchymal failure is severe",
+      "Because the liver produces excess platelets in cirrhosis",
+      "Vitamin K is water-soluble and does not require bile",
+      "Cirrhosis increases fibrinogen synthesis tenfold"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because the liver synthesizes most coagulation factors (Factors II, VII, IX, X, V, fibrinogen) and requires bile salts for intestinal absorption of fat-soluble Vitamin K—and impaired synthetic capacity can cause a prolonged PT/INR that may respond poorly to Vitamin K alone when parenchymal failure is severe\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9172,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"hypoalbuminemia\" (low serum albumin) occur in decompensated liver cirrhosis, and what effect does it have on fluid distribution?",
+    "options": [
+      "Hepatocytes synthesize albumin; low serum albumin lowers plasma oncotic pressure, allowing fluid to shift from the intravascular space into interstitial/peritoneal spaces (contributing to ascites and peripheral edema)",
+      "Albumin is synthesized by the spleen and increases plasma oncotic pressure to 150 mmHg",
+      "Low albumin prevents fluid from ever leaving blood vessels",
+      "Albumin is a digestive enzyme secreted by the stomach"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hepatocytes synthesize albumin; low serum albumin lowers plasma oncotic pressure, allowing fluid to shift from the intravascular space into interstitial/peritoneal spaces (contributing to ascites and peripheral edema)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9173,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 49-year-old male with chronic alcohol-associated liver disease presents with jaundice, spider angiomata on the upper chest, palmar erythema, gynecomastia, testicular atrophy, and caput medusae on the abdomen. Which physical findings reflect \"hyperestrogenism\" from reduced hepatic estrogen metabolism/clearance in cirrhosis?",
+    "options": [
+      "Spider angiomata (spider telangiectasias), palmar erythema, gynecomastia, and spider nevi",
+      "Caput medusae and esophageal varices (which reflect portal hypertension and portosystemic collateral shunting)",
+      "Bilateral ankle clonus alone",
+      "Normal skin without any vascular changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Spider angiomata (spider telangiectasias), palmar erythema, gynecomastia, and spider nevi\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9174,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In alcohol-associated liver injury, what AST-to-ALT ratio pattern is classically described?",
+    "options": [
+      "AST is often elevated out of proportion to ALT (frequently AST:ALT > 2:1), often with values < 300–500 IU/L (due in part to pyridoxal-5'-phosphate/vitamin B6 depletion affecting ALT synthesis more than AST)",
+      "ALT is always 10,000 IU/L while AST is 0 IU/L",
+      "Liver enzymes never rise in alcohol-related liver disease",
+      "AST is measured in grams per deciliter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"AST is often elevated out of proportion to ALT (frequently AST:ALT > 2:1), often with values < 300–500 IU/L (due in part to pyridoxal-5'-phosphate/vitamin B6 depletion affecting ALT synthesis more than AST)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9175,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which blood test helps evaluate \"hepatic synthetic function\" rather than just hepatocellular injury?",
+    "options": [
+      "Serum Albumin and Prothrombin Time / INR (clotting factor synthesis)",
+      "Serum sodium alone",
+      "Fasting blood glucose only",
+      "Serum uric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum Albumin and Prothrombin Time / INR (clotting factor synthesis)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9176,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"caput medusae\" on the anterior abdominal wall represent in a patient with cirrhosis?",
+    "options": [
+      "Distended, tortuous superficial periumbilical/abdominal veins radiating outward from the umbilicus due to portosystemic collateral blood flow around a high-pressure portal venous system",
+      "A fungal rash around the navel",
+      "Normal abdominal muscle contraction",
+      "A surgical scar from appendectomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Distended, tortuous superficial periumbilical/abdominal veins radiating outward from the umbilicus due to portosystemic collateral blood flow around a high-pressure portal venous system\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9177,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"splenomegaly\" occur in portal hypertension secondary to cirrhosis?",
+    "options": [
+      "Back-pressure and venous congestion in the splenic vein draining into the portal system cause splenic enlargement, which can lead to hypersplenism and sequestration of platelets and white/red blood cells (cytopenias)",
+      "The spleen grows larger to produce extra insulin",
+      "Splenomegaly only occurs after splenectomy",
+      "Portal hypertension shrinks the spleen to 1 gram"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Back-pressure and venous congestion in the splenic vein draining into the portal system cause splenic enlargement, which can lead to hypersplenism and sequestration of platelets and white/red blood cells (cytopenias)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9178,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"foetor hepaticus\" in severe liver disease / portosystemic shunting?",
+    "options": [
+      "A sweet, musty, or feculent breath odor caused by volatile sulfur-containing compounds (such as dimethyl sulfide) reaching the lungs via portosystemic shunts due to impaired hepatic metabolism",
+      "Bad breath caused solely by eating garlic",
+      "Fruity ketone breath of diabetic ketoacidosis",
+      "Mint-scented breath from mouthwash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A sweet, musty, or feculent breath odor caused by volatile sulfur-containing compounds (such as dimethyl sulfide) reaching the lungs via portosystemic shunts due to impaired hepatic metabolism\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9179,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"acetaminophen (paracetamol)\" dose caution important in patients with liver cirrhosis?",
+    "options": [
+      "While low/moderate doses (typically up to ~2 g/day in compensated cirrhosis if alcohol is avoided and approved by the clinician) are often safer than NSAIDs, impaired hepatic metabolism/glutathione stores increase hepatotoxicity risk with higher or repeated doses or concurrent alcohol use",
+      "Acetaminophen is excreted unchanged by the lungs in 2 seconds",
+      "NSAIDs are always safer than acetaminophen in cirrhotic ascites and renal dysfunction",
+      "Acetaminophen cures liver fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"While low/moderate doses (typically up to ~2 g/day in compensated cirrhosis if alcohol is avoided and approved by the clinician) are often safer than NSAIDs, impaired hepatic metabolism/glutathione stores increase hepatotoxicity risk with higher or repeated doses or concurrent alcohol use\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9180,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the clinical difference between \"compensated\" cirrhosis and \"decompensated\" cirrhosis?",
+    "options": [
+      "Compensated cirrhosis means cirrhosis without major decompensation complications (such as ascites, variceal hemorrhage, hepatic encephalopathy, or jaundice); decompensated cirrhosis is defined by the development of one or more of these major complications and carries a markedly higher mortality risk",
+      "Decompensated cirrhosis means the liver has completely healed",
+      "Compensated cirrhosis always requires immediate ICU mechanical ventilation",
+      "Both terms have identical prognosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Compensated cirrhosis means cirrhosis without major decompensation complications (such as ascites, variceal hemorrhage, hepatic encephalopathy, or jaundice); decompensated cirrhosis is defined by the development of one or more of these major complications and carries a markedly higher mortality risk\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9181,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 52-year-old male with known cirrhosis and portal hypertension suddenly vomits a large volume of bright red blood (hematemesis) and passes dark maroon/melena stools, with BP 86/50 mmHg, HR 126 bpm, and cool clammy skin. What is the IMMEDIATE nursing priority?",
+    "options": [
+      "Protect the airway/prevent aspiration (lateral/semi-recumbent positioning as safe, suction ready), establish two large-bore IV lines for urgent fluid/blood resuscitation per protocol, monitor vital signs/ECG/oxygenation, and prepare for urgent vasoactive therapy (e.g., octreotide/terlipressin), IV antibiotic prophylaxis, and emergency upper endoscopy (EGD with variceal band ligation)",
+      "Give the patient oral hot soup and a laxative",
+      "Leave the patient flat on their back without suction while vomiting",
+      "Discharge home with oral antacids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Protect the airway/prevent aspiration (lateral/semi-recumbent positioning as safe, suction ready), establish two large-bore IV lines for urgent fluid/blood resuscitation per protocol, monitor vital signs/ECG/oxygenation, and prepare for urgent vasoactive therapy (e.g., octreotide/terlipressin), IV antibiotic prophylaxis, and emergency upper endoscopy (EGD with variceal band ligation)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9182,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How do \"vasoactive agents\" (such as Octreotide, Terlipressin, or Vasopressin) help control acute esophageal variceal bleeding?",
+    "options": [
+      "They cause splanchnic vasoconstriction, reducing portal venous inflow and portal pressure",
+      "They dilate splanchnic arteries to increase variceal blood flow",
+      "They dissolve gallstones",
+      "They increase serum ammonia levels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They cause splanchnic vasoconstriction, reducing portal venous inflow and portal pressure\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9183,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"prophylactic antibiotics\" (such as ceftriaxone or norfloxacin/fluoroquinolone per local protocol) routinely administered in patients presenting with acute variceal GI bleeding in cirrhosis?",
+    "options": [
+      "Bacterial infections (including SBP and bacteremia) occur frequently during/after GI bleeding in cirrhosis and increase risk of rebleeding, hepatic encephalopathy, and mortality; prophylactic antibiotics reduce infections and improve survival",
+      "Antibiotics directly clot esophageal varices by turning blood solid",
+      "Cirrhotic bleeding patients never get bacterial infections",
+      "Antibiotics cure portal fibrosis in 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bacterial infections (including SBP and bacteremia) occur frequently during/after GI bleeding in cirrhosis and increase risk of rebleeding, hepatic encephalopathy, and mortality; prophylactic antibiotics reduce infections and improve survival\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9184,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which non-selective beta-blockers (NSBBs) are used for primary or secondary prophylaxis of variceal bleeding in portal hypertension?",
+    "options": [
+      "Propranolol, Nadolol, or Carvedilol (which also has mild alpha-1-blocking vasodilatory action)",
+      "Insulin glargine and metformin",
+      "Warfarin and heparin",
+      "Atropine and epinephrine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Propranolol, Nadolol, or Carvedilol (which also has mild alpha-1-blocking vasodilatory action)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9185,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Endoscopic Variceal Ligation (EVL / Banding)\"?",
+    "options": [
+      "Placing small elastic rubber bands around bleeding or high-risk esophageal varices during upper endoscopy to occlude them and induce thrombosis/obliteration",
+      "Surgical removal of the entire stomach",
+      "Inserting a urinary catheter",
+      "Performing a lumbar puncture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Placing small elastic rubber bands around bleeding or high-risk esophageal varices during upper endoscopy to occlude them and induce thrombosis/obliteration\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9186,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a \"TIPS\" (Transjugular Intrahepatic Portosystemic Shunt) procedure used for in refractory portal hypertension complications?",
+    "options": [
+      "Creating an intrahepatic tract/stent connection between the portal vein and hepatic vein to decompress high portal venous pressure—used in refractory variceal bleeding or refractory ascites in selected patients, though it increases risk of hepatic encephalopathy",
+      "Removing the gallbladder through the nose",
+      "Dialyzing blood through the skin",
+      "Transplanting the cornea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Creating an intrahepatic tract/stent connection between the portal vein and hepatic vein to decompress high portal venous pressure—used in refractory variceal bleeding or refractory ascites in selected patients, though it increases risk of hepatic encephalopathy\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9187,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"restrictive/targeted red blood cell transfusion\" (typically targeting hemoglobin around ~7 g/dL in stable acute variceal hemorrhage unless major comorbidities/shock dictate otherwise) preferred over over-transfusion?",
+    "options": [
+      "Over-transfusion/excessive intravascular volume expansion can abruptly raise portal venous pressure and precipitate rebleeding from fragile varices",
+      "Blood transfusion lowers portal pressure to zero",
+      "Red blood cells dissolve esophageal varices",
+      "Transfusion prevents all infections"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Over-transfusion/excessive intravascular volume expansion can abruptly raise portal venous pressure and precipitate rebleeding from fragile varices\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9188,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with known esophageal varices has a balloon tamponade tube (such as a Sengstaken-Blakemore tube) placed as a temporary rescue measure for uncontrolled bleeding. What crucial safety/nursing precautions apply?",
+    "options": [
+      "Maintain continuous airway/aspiration readiness (have scissors at bedside for emergent deflation/removal if airway compromise occurs), keep traction/pressure per protocol, monitor for chest pain/dyspnea/esophageal injury, and ensure continuous nursing observation",
+      "Leave the patient unattended for 4 hours with no suction",
+      "Inflate the esophageal balloon to maximum pressure indefinitely without monitoring",
+      "Place the tube inside the urethra"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain continuous airway/aspiration readiness (have scissors at bedside for emergent deflation/removal if airway compromise occurs), keep traction/pressure per protocol, monitor for chest pain/dyspnea/esophageal injury, and ensure continuous nursing observation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9189,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"SAAG\" (Serum-Ascites Albumin Gradient), and what does a SAAG ≥ 1.1 g/dL indicate?",
+    "options": [
+      "SAAG = (Serum Albumin) − (Ascitic Fluid Albumin); a SAAG ≥ 1.1 g/dL indicates portal hypertension (such as cirrhosis, heart failure, or Budd-Chiari syndrome) with ~97% accuracy",
+      "SAAG = Serum Potassium + Ascitic Sodium; indicates kidney stones",
+      "A SAAG ≥ 1.1 g/dL rules out portal hypertension",
+      "SAAG is measured in millimeters of mercury"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SAAG = (Serum Albumin) − (Ascitic Fluid Albumin); a SAAG ≥ 1.1 g/dL indicates portal hypertension (such as cirrhosis, heart failure, or Budd-Chiari syndrome) with ~97% accuracy\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9190,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is assisting with a large-volume abdominal paracentesis (removing 5 liters of ascitic fluid) in a patient with cirrhotic ascites. Before the procedure, what essential nursing preparation should be completed?",
+    "options": [
+      "Have the patient empty their bladder (to reduce risk of bladder perforation during needle insertion), obtain baseline vital signs and weight/abdominal girth, verify informed consent and coagulation/platelet status per protocol, and position comfortably (typically supine with head slightly elevated or turned slightly left)",
+      "Instruct the patient to hold urine for 8 hours before needle insertion",
+      "Skip baseline blood pressure measurement",
+      "Place the patient standing on one foot"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Have the patient empty their bladder (to reduce risk of bladder perforation during needle insertion), obtain baseline vital signs and weight/abdominal girth, verify informed consent and coagulation/platelet status per protocol, and position comfortably (typically supine with head slightly elevated or turned slightly left)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9191,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"Intravenous Albumin\" commonly administered during/after large-volume paracentesis (e.g., when removing > 4–5 liters of ascitic fluid)?",
+    "options": [
+      "To prevent Post-Paracentesis Circulatory Dysfunction (PPCD)—effective arterial hypovolemia, hypotension, activation of RAAS/sympathetic tone, and acute kidney injury/hyponatremia after rapid fluid removal",
+      "Albumin acts as a strong loop diuretic",
+      "Albumin cures viral hepatitis in 10 minutes",
+      "Albumin prevents all future weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To prevent Post-Paracentesis Circulatory Dysfunction (PPCD)—effective arterial hypovolemia, hypotension, activation of RAAS/sympathetic tone, and acute kidney injury/hyponatremia after rapid fluid removal\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9192,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Spontaneous Bacterial Peritonitis (SBP)\" in a patient with cirrhotic ascites, and how is it diagnosed?",
+    "options": [
+      "Bacterial infection of ascitic fluid WITHOUT an evident intra-abdominal surgically treatable source (such as perforation or abscess); diagnosed by diagnostic paracentesis showing ascitic fluid absolute polymorphonuclear (PMN / neutrophil) count ≥ 250 cells/mm³ (alongside ascitic fluid culture and Gram stain)",
+      "Peritonitis caused solely by a ruptured appendix with a large abscess",
+      "Normal sterile clear fluid with 0 WBCs",
+      "Inflammation of the outer ear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bacterial infection of ascitic fluid WITHOUT an evident intra-abdominal surgically treatable source (such as perforation or abscess); diagnosed by diagnostic paracentesis showing ascitic fluid absolute polymorphonuclear (PMN / neutrophil) count ≥ 250 cells/mm³ (alongside ascitic fluid culture and Gram stain)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9193,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which diuretic regimen and sodium restriction are classically used for chronic management of cirrhotic ascites?",
+    "options": [
+      "Dietary sodium restriction (typically ~2 g/day [~88 mEq/day] of sodium) combined with oral diuretics—traditionally Spironolactone (aldosterone antagonist, often started first or combined with Furosemide at roughly a 100:40 mg ratio) while monitoring weight, electrolytes, and renal function",
+      "High-sodium diet (15 g/day of salt) with zero diuretics",
+      "Furosemide alone at maximum dose with 6 liters of plain water daily",
+      "Daily enemas without diet changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dietary sodium restriction (typically ~2 g/day [~88 mEq/day] of sodium) combined with oral diuretics—traditionally Spironolactone (aldosterone antagonist, often started first or combined with Furosemide at roughly a 100:40 mg ratio) while monitoring weight, electrolytes, and renal function\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9194,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During diuretic therapy for cirrhotic ascites, what is a generally recommended maximum target rate of weight loss in patients WITH ascites (without peripheral edema) to avoid intravascular volume depletion and renal impairment?",
+    "options": [
+      "Up to ~0.5 kg (about 1 lb) per day in patients with ascites alone (and up to ~1 kg/day if significant peripheral edema is also present)",
+      "5 kg per day",
+      "10 kg per week",
+      "Weight should never be measured during diuretic therapy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Up to ~0.5 kg (about 1 lb) per day in patients with ascites alone (and up to ~1 kg/day if significant peripheral edema is also present)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9195,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is daily weight measurement (at the same time each morning, after voiding, before breakfast, in similar clothing, on the same scale) a key nursing assessment in cirrhotic ascites?",
+    "options": [
+      "Daily weight is the most accurate practical bedside measure of fluid retention or diuretic/ascites response",
+      "Body weight reflects serum cholesterol directly",
+      "Weight only changes once a year",
+      "Daily weight replaces blood pressure monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Daily weight is the most accurate practical bedside measure of fluid retention or diuretic/ascites response\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9196,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why can large tense ascites cause shortness of breath (dyspnea) and early satiety?",
+    "options": [
+      "Increased intra-abdominal pressure pushes the diaphragm upward (restricting lung expansion) and compresses the stomach (causing early fullness/nausea)",
+      "Ascitic fluid enters the alveoli directly through the ribs",
+      "Ascites increases lung compliance to 100%",
+      "Ascites shrinks the stomach to 5 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased intra-abdominal pressure pushes the diaphragm upward (restricting lung expansion) and compresses the stomach (causing early fullness/nausea)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9197,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 57-year-old male with decompensated cirrhosis has new confusion, disorientation to time/place, drowsiness, slurred speech, and a coarse \"flapping\" tremor of the outstretched hands when wrists are dorsiflexed. What neuropsychiatric sign and condition are present?",
+    "options": [
+      "\"Asterixis\" (flapping tremor) due to Hepatic Encephalopathy (HE)—a potentially reversible neuropsychiatric syndrome caused by liver dysfunction and portosystemic shunting with neurotoxins such as ammonia affecting the brain",
+      "Parkinsonian resting pill-rolling tremor from brain tumor alone",
+      "Myasthenia gravis",
+      "Normal awake neurological exam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Asterixis\" (flapping tremor) due to Hepatic Encephalopathy (HE)—a potentially reversible neuropsychiatric syndrome caused by liver dysfunction and portosystemic shunting with neurotoxins such as ammonia affecting the brain\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9198,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does \"Lactulose\" work in the treatment and prevention of Hepatic Encephalopathy?",
+    "options": [
+      "Lactulose is a non-absorbable disaccharide metabolized by colonic bacteria into organic/lactic and acetic acids, lowering colonic pH—which converts absorbable ammonia (NH3) into non-absorbable ammonium (NH4+) (\"ion trapping\"), reduces ammonia absorption, and exerts an osmotic laxative effect to clear nitrogenous waste",
+      "Lactulose dissolves liver scar tissue into healthy hepatocytes",
+      "Lactulose is given intravenously to raise blood sugar",
+      "Lactulose blocks all potassium excretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lactulose is a non-absorbable disaccharide metabolized by colonic bacteria into organic/lactic and acetic acids, lowering colonic pH—which converts absorbable ammonia (NH3) into non-absorbable ammonium (NH4+) (\"ion trapping\"), reduces ammonia absorption, and exerts an osmotic laxative effect to clear nitrogenous waste\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9199,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which non-absorbable antibiotic is commonly added to lactulose to prevent or treat recurrent Hepatic Encephalopathy by reducing ammonia-producing gut bacteria?",
+    "options": [
+      "Rifaximin",
+      "Vancomycin orally for 10 years",
+      "Aspirin",
+      "Acetaminophen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rifaximin\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9200,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are common precipitating triggers that can provoke or worsen an episode of Hepatic Encephalopathy in a patient with cirrhosis?",
+    "options": [
+      "Gastrointestinal bleeding (blood in the gut is a rich protein/nitrogen load), infection (such as SBP, UTI, or pneumonia), constipation, dehydration/electrolyte imbalance (especially hypokalemia or hyponatremia), sedatives/opioids/benzodiazepines, or TIPS placement",
+      "Drinking plain water without vomiting",
+      "Sleeping in a quiet room",
+      "Mild sun exposure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gastrointestinal bleeding (blood in the gut is a rich protein/nitrogen load), infection (such as SBP, UTI, or pneumonia), constipation, dehydration/electrolyte imbalance (especially hypokalemia or hyponatremia), sedatives/opioids/benzodiazepines, or TIPS placement\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9201,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"severe protein restriction\" NO LONGER recommended routinely in patients with cirrhosis and hepatic encephalopathy?",
+    "options": [
+      "Patients with cirrhosis already have high rates of malnutrition and sarcopenia (muscle wasting); prolonged protein restriction worsens muscle loss and catabolism (and skeletal muscle helps clear ammonia), whereas adequate daily protein intake (typically ~1.2–1.5 g/kg/day as tolerated per clinical guidance) is encouraged",
+      "Protein turns directly into pure ammonia in the bloodstream even in healthy people",
+      "Cirrhotic patients need 0 grams of protein for life",
+      "Protein causes immediate kidney stones in everyone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Patients with cirrhosis already have high rates of malnutrition and sarcopenia (muscle wasting); prolonged protein restriction worsens muscle loss and catabolism (and skeletal muscle helps clear ammonia), whereas adequate daily protein intake (typically ~1.2–1.5 g/kg/day as tolerated per clinical guidance) is encouraged\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9202,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should sedatives, narcotics/opioids, and benzodiazepines be used with extreme caution (or avoided when possible) in patients with cirrhosis?",
+    "options": [
+      "Impaired hepatic drug metabolism and increased cerebral sensitivity can cause prolonged sedation, respiratory depression, and precipitation or worsening of hepatic encephalopathy",
+      "Benzodiazepines cure portal hypertension",
+      "Opioids increase liver albumin synthesis",
+      "Sedatives have zero effect on consciousness in liver failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired hepatic drug metabolism and increased cerebral sensitivity can cause prolonged sedation, respiratory depression, and precipitation or worsening of hepatic encephalopathy\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9203,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What early subtle behavioral or sleep changes may precede overt confusion or stupor in Hepatic Encephalopathy?",
+    "options": [
+      "Reversal of sleep-wake cycle (insomnia at night with daytime somnolence/lethargy), mild personality changes, irritability, forgetfulness, or difficulty with concentration/fine motor tasks (such as handwriting changes or constructional apraxia)",
+      "Sudden blindness in one eye only",
+      "Severe toothache",
+      "Rapid hair growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reversal of sleep-wake cycle (insomnia at night with daytime somnolence/lethargy), mild personality changes, irritability, forgetfulness, or difficulty with concentration/fine motor tasks (such as handwriting changes or constructional apraxia)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9204,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"airway protection\" a critical nursing priority in a patient with advanced/Grade III–IV Hepatic Encephalopathy (stupor or coma)?",
+    "options": [
+      "Obtunded or comatose patients have diminished gag/cough reflexes and are at high risk for pulmonary aspiration of gastric contents or secretions",
+      "Comatose patients cannot absorb oxygen through skin",
+      "Airway protection is only needed during dental cleaning",
+      "Hepatic encephalopathy stops the heart in 2 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Obtunded or comatose patients have diminished gag/cough reflexes and are at high risk for pulmonary aspiration of gastric contents or secretions\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9205,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 60-year-old male with decompensated cirrhosis and ascites develops progressive oliguria (urine output < 20 mL/hr), rising serum creatinine, and low urine sodium without shock, nephrotoxic drugs, or structural kidney disease on ultrasound, and fails to improve after volume expansion/albumin withdrawal challenge. What severe complication is suspected?",
+    "options": [
+      "Hepatorenal Syndrome / Hepatorenal-type Acute Kidney Injury (HRS-AKI)—functional kidney failure occurring in advanced cirrhosis/portal hypertension due to severe splanchnic vasodilation and intense renal vasoconstriction despite intrinsically normal kidney histology",
+      "Acute kidney stone passing into the bladder",
+      "Simple urinary tract infection cured by drinking water alone",
+      "Polycystic kidney disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hepatorenal Syndrome / Hepatorenal-type Acute Kidney Injury (HRS-AKI)—functional kidney failure occurring in advanced cirrhosis/portal hypertension due to severe splanchnic vasodilation and intense renal vasoconstriction despite intrinsically normal kidney histology\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9206,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which five clinical and laboratory parameters make up the classic \"Child-Turcotte-Pugh (Child-Pugh) Score\" used to assess prognosis in cirrhosis?",
+    "options": [
+      "(1) Total Bilirubin, (2) Serum Albumin, (3) INR / Prothrombin Time, (4) Ascites, and (5) Hepatic Encephalopathy (classifying severity into Class A, B, or C)",
+      "(1) Heart rate, (2) Respiratory rate, (3) Blood glucose, (4) Hemoglobin A1c, and (5) Calcium",
+      "(1) Height, (2) Weight, (3) Eye color, (4) Shoe size, and (5) Pulse pressure",
+      "(1) Amylase, (2) Lipase, (3) Troponin, (4) CK-MB, and (5) BNP"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(1) Total Bilirubin, (2) Serum Albumin, (3) INR / Prothrombin Time, (4) Ascites, and (5) Hepatic Encephalopathy (classifying severity into Class A, B, or C)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 9207,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is a \"late-evening snack\" (e.g., complex carbohydrate + protein snack before bedtime) often recommended in patients with cirrhosis?",
+    "options": [
+      "Because patients with cirrhosis enter an \"accelerated starvation\" state overnight (glycogen depletion and protein catabolism occur much faster than in healthy people); a bedtime snack reduces overnight muscle breakdown and gluconeogenic stress",
+      "Because late-evening snacks cure portal hypertension in 1 night",
+      "Late snacks prevent all blood clotting",
+      "Cirrhotic patients never use glycogen stores"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because patients with cirrhosis enter an \"accelerated starvation\" state overnight (glycogen depletion and protein catabolism occur much faster than in healthy people); a bedtime snack reduces overnight muscle breakdown and gluconeogenic stress\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9208,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are patients with cirrhosis at risk for deficiencies of \"fat-soluble vitamins (A, D, E, K)\" and water-soluble micronutrients such as \"thiamine (Vitamin B1) and zinc\"?",
+    "options": [
+      "Reduced bile salt secretion/cholestasis impairs micellar absorption of fat-soluble vitamins (A, D, E, K), while poor intake, malabsorption, and alcohol use deplete thiamine (risking Wernicke encephalopathy) and zinc",
+      "The liver stores 50 years of thiamine even during heavy drinking",
+      "Fat-soluble vitamins dissolve directly in plain water without bile",
+      "Vitamin D deficiency only occurs in summer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced bile salt secretion/cholestasis impairs micellar absorption of fat-soluble vitamins (A, D, E, K), while poor intake, malabsorption, and alcohol use deplete thiamine (risking Wernicke encephalopathy) and zinc\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9209,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"Hepatocellular Carcinoma (HCC)\" surveillance (typically abdominal ultrasound every 6 months, often with or without serum AFP per clinical protocol) recommended in patients with cirrhosis?",
+    "options": [
+      "Cirrhosis is a major premalignant risk factor for primary liver cancer (HCC); periodic surveillance aims to detect tumors at an earlier, potentially curable/treatable stage",
+      "Cirrhosis makes liver cancer impossible",
+      "Ultrasound prevents all infections",
+      "Surveillance is only done once every 20 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cirrhosis is a major premalignant risk factor for primary liver cancer (HCC); periodic surveillance aims to detect tumors at an earlier, potentially curable/treatable stage\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9210,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should patients with cirrhosis be vaccinated against preventable hepatotropic and respiratory pathogens (such as Hepatitis A, Hepatitis B if non-immune, annual influenza, pneumococcal, and COVID-19 vaccines per guidelines)?",
+    "options": [
+      "Acute superinfection with another hepatitis virus or severe respiratory/systemic infections can trigger acute-on-chronic liver failure (ACLF), decompensation, or high mortality in a cirrhotic liver",
+      "Vaccines reverse established cirrhosis completely in 1 day",
+      "Cirrhotic patients have stronger immunity than healthy adults",
+      "Hepatitis A cannot worsen chronic liver disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute superinfection with another hepatitis virus or severe respiratory/systemic infections can trigger acute-on-chronic liver failure (ACLF), decompensation, or high mortality in a cirrhotic liver\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9211,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"complete abstinence from alcohol\" essential in alcohol-associated cirrhosis (and advisable to avoid/limit in other chronic liver diseases)?",
+    "options": [
+      "Continued alcohol intake accelerates hepatocellular injury, inflammation, fibrosis, portal hypertension, variceal bleeding, hepatic encephalopathy, and mortality—whereas abstinence can improve survival and even allow partial clinical stabilization in some patients",
+      "Small amounts of hard liquor heal cirrhotic nodules",
+      "Alcohol lowers portal venous pressure permanently",
+      "Abstinence only matters for 1 week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continued alcohol intake accelerates hepatocellular injury, inflammation, fibrosis, portal hypertension, variceal bleeding, hepatic encephalopathy, and mortality—whereas abstinence can improve survival and even allow partial clinical stabilization in some patients\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9212,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient with decompensated cirrhosis who has ascites, peripheral edema, and serum Na+ 124 mEq/L (dilutional hyponatremia). Why is \"fluid restriction\" typically considered only when serum sodium is markedly low (e.g., severe hyponatremia such as < 120–125 mEq/L) rather than in every patient with mild ascites?",
+    "options": [
+      "In cirrhosis, excess free water retention is driven by non-osmotic ADH release from reduced effective arterial volume; restricting free water helps correct severe dilutional hyponatremia, whereas routine water restriction in mild hyponatremia/uncomplicated ascites has limited benefit and can worsen thirst/discomfort without improving ascites",
+      "Cirrhotic patients have zero antidiuretic hormone (ADH)",
+      "Serum sodium of 124 mEq/L is above normal",
+      "Fluid restriction cures all liver scarring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"In cirrhosis, excess free water retention is driven by non-osmotic ADH release from reduced effective arterial volume; restricting free water helps correct severe dilutional hyponatremia, whereas routine water restriction in mild hyponatremia/uncomplicated ascites has limited benefit and can worsen thirst/discomfort without improving ascites\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9213,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which red-flag symptoms in a patient with known cirrhosis at home warrant prompt/urgent medical evaluation?",
+    "options": [
+      "Hematemesis or coffee-ground emesis / melena (GI bleeding), new or worsening confusion/lethargy/asterixis (hepatic encephalopathy), fever or new/worsening abdominal pain (possible SBP), rapidly increasing abdominal girth/weight or shortness of breath, or decreasing urine output (possible AKI/HRS)",
+      "Mild normal appetite improvement",
+      "Sleeping peacefully through the night",
+      "Normal soft stool without blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hematemesis or coffee-ground emesis / melena (GI bleeding), new or worsening confusion/lethargy/asterixis (hepatic encephalopathy), fever or new/worsening abdominal pain (possible SBP), rapidly increasing abdominal girth/weight or shortness of breath, or decreasing urine output (possible AKI/HRS)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9214,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"orthotopic liver transplantation\" considered the definitive treatment for end-stage decompensated cirrhosis?",
+    "options": [
+      "It replaces the diseased, fibrotic, non-functioning liver with a healthy donor graft, restoring hepatic synthetic, metabolic, and detoxification functions and relieving portal hypertension",
+      "It eliminates the need for post-transplant follow-up or medications",
+      "It is performed only for mild fatty liver without fibrosis",
+      "Liver transplantation removes the kidneys instead of the liver"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It replaces the diseased, fibrotic, non-functioning liver with a healthy donor graft, restoring hepatic synthetic, metabolic, and detoxification functions and relieving portal hypertension\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9215,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which skin/brushing precaution helps prevent bleeding complications in a patient with cirrhosis who has thrombocytopenia and coagulopathy?",
+    "options": [
+      "Use a soft-bristled toothbrush, avoid straight/safety razors (use an electric shaver if shaving), avoid blowing nose forcefully or picking nasal mucosa, and apply firm prolonged pressure over venipuncture or injection sites",
+      "Use a stiff wire brush on gums and shave with a single-edge razor blade",
+      "Give frequent intramuscular injections into the deltoid",
+      "Take daily high-dose aspirin without medical order"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Use a soft-bristled toothbrush, avoid straight/safety razors (use an electric shaver if shaving), avoid blowing nose forcefully or picking nasal mucosa, and apply firm prolonged pressure over venipuncture or injection sites\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9216,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"pruritus\" (itching) common in cholestatic liver diseases such as Primary Biliary Cholangitis (PBC) or cirrhosis with cholestasis?",
+    "options": [
+      "Impaired biliary excretion and accumulation of pruritogenic substances (such as bile acids/lysophosphatidic acid/opioid tone changes) stimulate itch receptors; skin care (cool baths, gentle moisturizers, avoiding hot water/scratching) and prescribed therapies (such as cholestyramine—spaced from other drugs so it doesn't bind them—rifampin, or ursodeoxycholic acid per indication) help manage it",
+      "Pruritus is caused by high blood oxygen",
+      "Hot baths cure cholestatic itching permanently",
+      "Scratching fingernails heals cholestasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired biliary excretion and accumulation of pruritogenic substances (such as bile acids/lysophosphatidic acid/opioid tone changes) stimulate itch receptors; skin care (cool baths, gentle moisturizers, avoiding hot water/scratching) and prescribed therapies (such as cholestyramine—spaced from other drugs so it doesn't bind them—rifampin, or ursodeoxycholic acid per indication) help manage it\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9217,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"jaundice\" (icterus—yellowing of sclerae, skin, and mucous membranes) occur in advanced liver disease?",
+    "options": [
+      "Impaired hepatic uptake, conjugation, and/or biliary excretion of bilirubin leads to hyperbilirubinemia and deposition of bilirubin in tissues (typically clinically noticeable when serum total bilirubin exceeds ~2–3 mg/dL)",
+      "Bilirubin is produced solely by hair follicles",
+      "Jaundice occurs when serum bilirubin is 0.1 mg/dL",
+      "Jaundice only affects the fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired hepatic uptake, conjugation, and/or biliary excretion of bilirubin leads to hyperbilirubinemia and deposition of bilirubin in tissues (typically clinically noticeable when serum total bilirubin exceeds ~2–3 mg/dL)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9218,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In a patient with cirrhosis, why is \"peripheral arterial vasodilation\" (especially in the splanchnic circulation) considered central to the pathophysiology of ascites, sodium/water retention, and hepatorenal physiology?",
+    "options": [
+      "Splanchnic vasodilation lowers systemic vascular resistance and effective arterial blood volume, triggering baroreceptor activation of RAAS (aldosterone/angiotensin II), sympathetic nervous system, and ADH—leading to avid renal sodium and water retention and peritoneal fluid accumulation",
+      "Splanchnic vasodilation stops all blood flow to the brain",
+      "Cirrhosis causes extreme splanchnic vasoconstriction that cures ascites",
+      "Vasodilation only happens in the fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Splanchnic vasodilation lowers systemic vascular resistance and effective arterial blood volume, triggering baroreceptor activation of RAAS (aldosterone/angiotensin II), sympathetic nervous system, and ADH—leading to avid renal sodium and water retention and peritoneal fluid accumulation\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9219,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is monitoring \"blood glucose\" important in patients with severe cirrhosis or acute liver decompensation?",
+    "options": [
+      "Reduced hepatic glycogen stores and impaired gluconeogenesis can predispose patients with severe liver dysfunction to hypoglycemia—especially during fasting, poor intake, infection, or alcohol use (while \"hepatogenous diabetes\"/insulin resistance can also occur in chronic liver disease)",
+      "The liver never stores glycogen",
+      "Blood glucose is always 500 mg/dL in cirrhosis",
+      "Hypoglycemia cannot cause confusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced hepatic glycogen stores and impaired gluconeogenesis can predispose patients with severe liver dysfunction to hypoglycemia—especially during fasting, poor intake, infection, or alcohol use (while \"hepatogenous diabetes\"/insulin resistance can also occur in chronic liver disease)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 9220,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"hepatic hydrothorax\" in a patient with cirrhotic ascites?",
+    "options": [
+      "A significant pleural effusion (usually right-sided) in a patient with cirrhosis and portal hypertension—typically caused by passage of ascitic fluid from the peritoneal cavity into the pleural space through small diaphragmatic defects/pores—without primary cardiac, pulmonary, or pleural disease",
+      "Fluid inside the knee joint",
+      "Air trapped inside the stomach",
+      "Fluid inside the gallbladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A significant pleural effusion (usually right-sided) in a patient with cirrhosis and portal hypertension—typically caused by passage of ascitic fluid from the peritoneal cavity into the pleural space through small diaphragmatic defects/pores—without primary cardiac, pulmonary, or pleural disease\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9221,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"palmar erythema\" (\"liver palms\") seen in chronic liver disease?",
+    "options": [
+      "Redness/erythema over the thenar and hypothenar eminences of the palms caused by cutaneous vasodilation and altered sex-hormone/vasoactive mediator metabolism in chronic liver disease",
+      "Sunburn from holding a flashlight",
+      "Bacterial gangrene of the fingers",
+      "Normal pale cold hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Redness/erythema over the thenar and hypothenar eminences of the palms caused by cutaneous vasodilation and altered sex-hormone/vasoactive mediator metabolism in chronic liver disease\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9222,
+    "examTags": [
+      "MSN_LIVER_CIRRHOSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is planning comprehensive discharge education for a patient with decompensated liver cirrhosis who has ascites and a history of hepatic encephalopathy. Which care plan best integrates safety, nutrition, and complication prevention?",
+    "options": [
+      "Provide clear instructions on prescribed medications (including lactulose titrated to bowel movement goals, rifaximin/diuretics/beta-blockers if prescribed, avoiding nephrotoxins/NSAIDs and unapproved sedatives), low-sodium diet with adequate protein and small frequent/bedtime snacks, daily morning weights, alcohol avoidance, bleeding/infection precautions, red-flag warning signs, and scheduled follow-up/transplant evaluation",
+      "Advise a high-salt diet, zero protein for life, stopping lactulose when constipated, and taking NSAIDs daily for aches",
+      "Tell the family that confusion and black stools can wait 2 weeks before evaluation",
+      "Omit medication teaching because family members will guess dosing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provide clear instructions on prescribed medications (including lactulose titrated to bowel movement goals, rifaximin/diuretics/beta-blockers if prescribed, avoiding nephrotoxins/NSAIDs and unapproved sedatives), low-sodium diet with adequate protein and small frequent/bedtime snacks, daily morning weights, alcohol avoidance, bleeding/infection precautions, red-flag warning signs, and scheduled follow-up/transplant evaluation\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  }
+]

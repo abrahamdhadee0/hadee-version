@@ -1,0 +1,938 @@
+[
+  {
+    "id": 12053,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the standard adult intravenous dose and concentration of epinephrine administered during cardiac arrest (ACLS protocol)?",
+    "options": [
+      "1 mg of 1:1,000 solution every 3–5 minutes",
+      "1 mg of 1:10,000 (0.1 mg/mL) solution every 3–5 minutes",
+      "0.3 mg of 1:1,000 solution every 15 minutes",
+      "5 mg of 1:10,000 solution as a single dose"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"1 mg of 1:10,000 (0.1 mg/mL) solution every 3–5 minutes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12054,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In a patient presenting with acute anaphylactic shock, what is the first-line route, dose, and concentration of epinephrine?",
+    "options": [
+      "0.3 to 0.5 mg of 1:1,000 (1 mg/mL) intramuscularly into the mid-outer thigh (vastus lateralis)",
+      "1 mg of 1:10,000 subcutaneously in the deltoid",
+      "0.1 mg of 1:1,000 via nebulizer",
+      "2 mg of 1:10,000 intravenously push"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.3 to 0.5 mg of 1:1,000 (1 mg/mL) intramuscularly into the mid-outer thigh (vastus lateralis)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12055,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which vasopressor is recommended as the first-line agent to restore mean arterial pressure (MAP ≥ 65 mmHg) in septic shock?",
+    "options": [
+      "Dopamine",
+      "Norepinephrine",
+      "Isoproterenol",
+      "Dobutamine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Norepinephrine\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12056,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient receiving a continuous intravenous infusion of norepinephrine develops blanching, coolness, and induration at the peripheral IV site due to extravasation. Which local antidote should the nurse prepare to infiltrate into the ischemic tissue?",
+    "options": [
+      "Phentolamine mesylate",
+      "Hyaluronidase",
+      "Sodium thiosulfate",
+      "Calcium gluconate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phentolamine mesylate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12057,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the first-line pharmacologic treatment for a patient with symptomatic bradycardia (heart rate 36/min, BP 78/46 mmHg) per ACLS guidelines?",
+    "options": [
+      "Adenosine 6 mg rapid IV push",
+      "Atropine sulfate 1 mg IV bolus every 3–5 minutes (maximum 3 mg)",
+      "Amiodarone 150 mg IV over 10 minutes",
+      "Metoprolol 5 mg IV push"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Atropine sulfate 1 mg IV bolus every 3–5 minutes (maximum 3 mg)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12058,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Atropine is generally ineffective and should not delay transcutaneous pacing in which type of cardiac conduction block?",
+    "options": [
+      "Sinus bradycardia",
+      "First-degree AV block",
+      "Mobitz Type II second-degree AV block and third-degree (complete) heart block with wide QRS",
+      "Wenckebach (Mobitz Type I) AV block"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Mobitz Type II second-degree AV block and third-degree (complete) heart block with wide QRS\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12059,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiarrhythmic drug is administered during refractory ventricular fibrillation (VF) or pulseless ventricular tachycardia (pVT) after the third defibrillation shock?",
+    "options": [
+      "Amiodarone 300 mg IV/IO bolus",
+      "Adenosine 12 mg IV bolus",
+      "Verapamil 5 mg IV bolus",
+      "Digoxin 0.5 mg IV bolus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Amiodarone 300 mg IV/IO bolus\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12060,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "If a second dose of amiodarone is required during persistent VF/pVT cardiac arrest, what is the correct ACLS dose?",
+    "options": [
+      "75 mg IV/IO",
+      "150 mg IV/IO",
+      "300 mg IV/IO",
+      "450 mg IV/IO"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"150 mg IV/IO\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12061,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is the alternative antiarrhythmic to amiodarone in shock-refractory VF/pVT cardiac arrest?",
+    "options": [
+      "Lidocaine (1 to 1.5 mg/kg IV/IO)",
+      "Procainamide",
+      "Diltiazem",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lidocaine (1 to 1.5 mg/kg IV/IO)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12062,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient presents with stable, regular narrow-complex supraventricular tachycardia (SVT) unresponsive to vagal maneuvers. How must adenosine be administered?",
+    "options": [
+      "Diluted in 100 mL normal saline and infused over 30 minutes",
+      "6 mg rapid IV push over 1–3 seconds via a proximal vein, immediately followed by a 20 mL normal saline flush",
+      "Intramuscularly into the deltoid",
+      "12 mg slow IV push over 5 minutes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"6 mg rapid IV push over 1–3 seconds via a proximal vein, immediately followed by a 20 mL normal saline flush\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12063,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Immediately after administering rapid IV adenosine, the cardiac monitor shows a 5-second period of sinus arrest/asystole while the patient reports chest flushing and impending doom. What is the nurse's priority action?",
+    "options": [
+      "Initiate chest compressions immediately",
+      "Reassure the patient and continue continuous ECG monitoring, as adenosine has a half-life under 10 seconds",
+      "Administer 1 mg epinephrine IV",
+      "Defibrillate at 200 Joules"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Reassure the patient and continue continuous ECG monitoring, as adenosine has a half-life under 10 seconds\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12064,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is the treatment of choice for Torsades de Pointes (polymorphic ventricular tachycardia associated with prolonged QT interval)?",
+    "options": [
+      "Amiodarone",
+      "Magnesium sulfate (1 to 2 g IV diluted in D5W over 5–20 minutes)",
+      "Procainamide",
+      "Sotalol"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Magnesium sulfate (1 to 2 g IV diluted in D5W over 5–20 minutes)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12065,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering intravenous calcium gluconate or calcium chloride during emergency hyperkalemia, the nurse must:",
+    "options": [
+      "Infuse rapidly over 10 seconds through a small hand vein",
+      "Administer slowly with continuous ECG monitoring to prevent bradycardia, heart block, or asystole",
+      "Mix it in the same syringe with sodium bicarbonate",
+      "Administer subcutaneously"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Administer slowly with continuous ECG monitoring to prevent bradycardia, heart block, or asystole\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12066,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In severe hyperkalemia (Serum K+ 7.2 mEq/L) with peaked T waves and widened QRS complexes, what is the immediate mechanism of action of IV calcium gluconate?",
+    "options": [
+      "Shifts potassium into intracellular fluid",
+      "Enhances renal potassium excretion",
+      "Antagonizes cardiac membrane excitability without lowering serum potassium levels",
+      "Binds potassium in the gastrointestinal tract"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Antagonizes cardiac membrane excitability without lowering serum potassium levels\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12067,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which emergency combination is administered intravenously to rapidly shift extracellular potassium into cells during acute hyperkalemia?",
+    "options": [
+      "Regular insulin (10 units IV) with 50% Dextrose (25–50 g IV)",
+      "NPH insulin subcutaneously with lactated Ringer's",
+      "Spironolactone with normal saline",
+      "Kayexalate with atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Regular insulin (10 units IV) with 50% Dextrose (25–50 g IV)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12068,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dobutamine is primarily used in acute decompensated heart failure and cardiogenic shock because it acts predominantly as a:",
+    "options": [
+      "Selective beta-1 adrenergic agonist that increases myocardial contractility (positive inotrope)",
+      "Potent alpha-1 vasoconstrictor",
+      "Pure muscarinic antagonist",
+      "Non-selective beta-blocker"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Selective beta-1 adrenergic agonist that increases myocardial contractility (positive inotrope)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12069,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which receptor activation profile explains the dose-dependent effects of intravenous dopamine?",
+    "options": [
+      "Low dose (1–3 mcg/kg/min): D1 renal vasodilation; Moderate (3–10): Beta-1 inotropy; High (>10): Alpha-1 vasoconstriction",
+      "Low dose: Alpha-1 vasoconstriction; High dose: Beta-2 bronchodilation",
+      "All doses purely block beta-1 receptors",
+      "Low dose: Muscarinic stimulation; High dose: Nicotinic blockade"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low dose (1–3 mcg/kg/min): D1 renal vasodilation; Moderate (3–10): Beta-1 inotropy; High (>10): Alpha-1 vasoconstriction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12070,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sodium nitroprusside is infused in hypertensive emergencies to rapidly lower blood pressure. Prolonged high-dose infusion (>2 mcg/kg/min) places the patient at risk for:",
+    "options": [
+      "Cyanide and thiocyanate toxicity",
+      "Severe hypercalcemia",
+      "Methemoglobinemia only",
+      "Acute hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cyanide and thiocyanate toxicity\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12071,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What special nursing precaution is required when preparing and infusing intravenous sodium nitroprusside?",
+    "options": [
+      "Protect the IV bag and tubing from light using an opaque covering because light degrades the drug into cyanide",
+      "Warm the solution to 40°C prior to infusion",
+      "Administer via gravity drip without an infusion pump",
+      "Dilute only in 0.9% sodium chloride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Protect the IV bag and tubing from light using an opaque covering because light degrades the drug into cyanide\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12072,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous antihypertensive agent acts as a combined alpha-1 and non-selective beta-adrenergic blocker, making it ideal for hypertensive emergencies including preeclampsia and aortic dissection?",
+    "options": [
+      "Labetalol",
+      "Hydralazine",
+      "Diazoxide",
+      "Fenoldopam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Labetalol\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12073,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In acute aortic dissection, which intravenous medication class must be administered FIRST to reduce shear stress (dP/dt) before starting a pure vasodilator?",
+    "options": [
+      "Intravenous beta-blocker (esmolol or labetalol)",
+      "Intravenous hydralazine",
+      "Intravenous atropine",
+      "Intravenous dopamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous beta-blocker (esmolol or labetalol)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12074,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Vasopressin (antidiuretic hormone) is added as a second-line vasopressor in refractory septic shock at a fixed non-titrated dose of:",
+    "options": [
+      "0.03 units/minute",
+      "5 units/minute",
+      "20 units/hour",
+      "100 units/minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.03 units/minute\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12075,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is the first-line agent to terminate active status epilepticus in the emergency department?",
+    "options": [
+      "Intravenous lorazepam (0.1 mg/kg, up to 4 mg per dose)",
+      "Oral phenytoin",
+      "Intravenous haloperidol",
+      "Oral carbamazepine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous lorazepam (0.1 mg/kg, up to 4 mg per dose)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12076,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "If intravenous access is not immediately established in a patient experiencing status epilepticus, what is the preferred first-line benzodiazepine and route?",
+    "options": [
+      "Intramuscular midazolam (10 mg in adults > 40 kg)",
+      "Subcutaneous lorazepam",
+      "Oral diazepam",
+      "Intravenous phenobarbital"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intramuscular midazolam (10 mg in adults > 40 kg)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12077,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering intravenous phenytoin for status epilepticus, why must it be diluted strictly in Normal Saline (0.9% NaCl) and infused at ≤ 50 mg/min?",
+    "options": [
+      "Dextrose solutions cause phenytoin precipitation, and rapid infusion causes severe hypotension and cardiac arrhythmias",
+      "Dextrose causes immediate drug inactivation via oxidation",
+      "Rapid infusion induces malignant hyperthermia",
+      "Normal saline enhances blood-brain barrier penetration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dextrose solutions cause phenytoin precipitation, and rapid infusion causes severe hypotension and cardiac arrhythmias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12078,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fosphenytoin offers which clinical advantage over intravenous phenytoin in neuro-emergencies?",
+    "options": [
+      "It is water-soluble, does not require propylene glycol solvent, can be infused faster (up to 150 mg PE/min), and prevents purple glove syndrome",
+      "It requires no cardiac monitoring",
+      "It is given orally",
+      "It does not cause sedation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is water-soluble, does not require propylene glycol solvent, can be infused faster (up to 150 mg PE/min), and prevents purple glove syndrome\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12079,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In an unconscious hypoglycemic patient without intravenous access, what emergency medication should the nurse administer?",
+    "options": [
+      "Glucagon 1 mg intramuscularly or subcutaneously",
+      "Regular insulin 10 units subcutaneously",
+      "Oral glucose gel into the pharynx",
+      "50% Dextrose intramuscularly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glucagon 1 mg intramuscularly or subcutaneously\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12080,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Upon regaining consciousness after emergency glucagon administration for severe hypoglycemia, the nurse must immediately provide:",
+    "options": [
+      "Fast-acting oral carbohydrates followed by a complex carbohydrate and protein snack",
+      "A repeat dose of insulin",
+      "Intravenous furosemide",
+      "NPO status for 12 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fast-acting oral carbohydrates followed by a complex carbohydrate and protein snack\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12081,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous osmotic diuretic is administered in emergency traumatic brain injury to rapidly reduce acutely elevated intracranial pressure (ICP)?",
+    "options": [
+      "Mannitol (0.25 to 1 g/kg IV bolus via an in-line filter)",
+      "Spironolactone",
+      "Hydrochlorothiazide",
+      "Acetazolamide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mannitol (0.25 to 1 g/kg IV bolus via an in-line filter)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12082,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must intravenous mannitol be inspected for crystals and administered using a micron filter tubing set?",
+    "options": [
+      "Mannitol crystallizes at low room temperatures, and infusing crystals causes pulmonary/renal microemboli",
+      "The filter removes bacterial endotoxins",
+      "Mannitol reacts with polyvinyl chloride tubing",
+      "Filtration activates the osmotic molecules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mannitol crystallizes at low room temperatures, and infusing crystals causes pulmonary/renal microemboli\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12083,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is the fibrinolytic agent of choice for acute ischemic stroke within 4.5 hours of symptom onset (once hemorrhage is excluded)?",
+    "options": [
+      "Alteplase (rt-PA) 0.9 mg/kg IV (maximum 90 mg)",
+      "Streptokinase",
+      "Enoxaparin",
+      "Clopidogrel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alteplase (rt-PA) 0.9 mg/kg IV (maximum 90 mg)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12084,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prior to administering intravenous alteplase (tPA) for acute ischemic stroke, blood pressure must be maintained below which threshold to prevent hemorrhagic transformation?",
+    "options": [
+      "< 185/110 mmHg",
+      "< 220/120 mmHg",
+      "< 140/90 mmHg",
+      "< 160/100 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 185/110 mmHg\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12085,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "During acute ST-elevation myocardial infarction (STEMI), what initial antiplatelet dose of non-enteric-coated aspirin should the patient chew immediately?",
+    "options": [
+      "162 to 325 mg chewed",
+      "75 mg swallowed whole",
+      "500 mg intravenous",
+      "81 mg enteric-coated swallowed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"162 to 325 mg chewed\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12086,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication should be avoided in a patient with an inferior wall myocardial infarction complicated by right ventricular infarction and hypotension?",
+    "options": [
+      "Nitroglycerin and morphine (preload-reducing vasodilators)",
+      "Aspirin",
+      "Normal saline fluid bolus",
+      "Oxygen if SpO2 < 90%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nitroglycerin and morphine (preload-reducing vasodilators)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12087,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In the emergency management of acute cardiogenic pulmonary edema (\"flash pulmonary edema\"), which intravenous diuretic provides rapid venodilation followed by diuresis?",
+    "options": [
+      "Furosemide (40 to 80 mg IV)",
+      "Amiloride",
+      "Chlorthalidone",
+      "Triamterene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Furosemide (40 to 80 mg IV)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12088,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Milrinone is an intravenous inodilator used in refractory cardiogenic shock that acts by inhibiting:",
+    "options": [
+      "Phosphodiesterase-3 (PDE-3), increasing intracellular cAMP",
+      "Sodium-potassium ATPase",
+      "Angiotensin-converting enzyme",
+      "Beta-1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phosphodiesterase-3 (PDE-3), increasing intracellular cAMP\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12089,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is administered in acute severe asthma exacerbation (status asthmaticus) to relax bronchial smooth muscle when inhaled beta-agonists and corticosteroids are insufficient?",
+    "options": [
+      "Intravenous Magnesium Sulfate (2 g IV over 20 minutes)",
+      "Intravenous propranolol",
+      "Intravenous morphine",
+      "Intravenous adenosine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Magnesium Sulfate (2 g IV over 20 minutes)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12090,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In a patient with acute upper gastrointestinal bleeding from ruptured esophageal varices, which vasoactive infusion is started immediately to reduce portal venous pressure?",
+    "options": [
+      "Octreotide (50 mcg IV bolus followed by 50 mcg/hr infusion) or terlipressin",
+      "Dobutamine",
+      "Alteplase",
+      "Heparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Octreotide (50 mcg IV bolus followed by 50 mcg/hr infusion) or terlipressin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12091,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous medication is used to reverse severe symptomatic methemoglobinemia induced by local anesthetics (benzocaine/prilocaine) or dapsone?",
+    "options": [
+      "Methylene blue (1 to 2 mg/kg IV over 5 minutes)",
+      "Deferoxamine",
+      "Flumazenil",
+      "N-acetylcysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Methylene blue (1 to 2 mg/kg IV over 5 minutes)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12092,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the pediatric weight-based intravenous epinephrine dose during pediatric cardiac arrest (PALS guidelines)?",
+    "options": [
+      "0.01 mg/kg (0.1 mL/kg of 1:10,000 concentration) every 3–5 minutes",
+      "0.1 mg/kg of 1:1,000 concentration",
+      "1 mg/kg of 1:10,000 concentration",
+      "0.5 mg/kg of 1:1,000 concentration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.01 mg/kg (0.1 mL/kg of 1:10,000 concentration) every 3–5 minutes\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 12093,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which paralytic agent is most commonly used for Rapid Sequence Intubation (RSI) due to its ultra-rapid onset (45–60 seconds) and short duration (6–10 minutes)?",
+    "options": [
+      "Succinylcholine (1 to 1.5 mg/kg IV)",
+      "Pancuronium",
+      "Cisatracurium",
+      "Dantrolene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Succinylcholine (1 to 1.5 mg/kg IV)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12094,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Succinylcholine is strictly contraindicated in patients with major burns (>24–48 hours post-injury), crush injuries, or severe hyperkalemia because it causes:",
+    "options": [
+      "Massive extracellular potassium efflux leading to fatal hyperkalemic cardiac arrest",
+      "Profound hypokalemia",
+      "Severe hypoglycemia",
+      "Acute bronchospasm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Massive extracellular potassium efflux leading to fatal hyperkalemic cardiac arrest\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12095,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which non-depolarizing neuromuscular blocker is preferred for Rapid Sequence Intubation when succinylcholine is contraindicated, and can be rapidly reversed by sugammadex?",
+    "options": [
+      "Rocuronium (1.2 mg/kg IV)",
+      "Atracurium",
+      "Mivacurium",
+      "Tubocurarine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rocuronium (1.2 mg/kg IV)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12096,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which induction agent is preferred for Rapid Sequence Intubation in a hypotensive trauma or septic patient because it preserves hemodynamic stability?",
+    "options": [
+      "Etomidate (0.3 mg/kg IV) or Ketamine (1–2 mg/kg IV)",
+      "Propofol (2.5 mg/kg IV)",
+      "Thiopental sodium",
+      "High-dose midazolam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Etomidate (0.3 mg/kg IV) or Ketamine (1–2 mg/kg IV)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12097,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Esmolol is uniquely suited for acute perioperative hypertension or supraventricular tachyarrhythmias because it is:",
+    "options": [
+      "An ultra-short-acting cardioselective beta-1 blocker metabolized by red blood cell esterases (half-life ~9 minutes)",
+      "A long-acting non-selective beta-blocker excreted unchanged by the kidneys",
+      "An alpha-1 agonist",
+      "A calcium channel opener"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An ultra-short-acting cardioselective beta-1 blocker metabolized by red blood cell esterases (half-life ~9 minutes)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12098,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sodium bicarbonate (1 mEq/kg IV) is specifically indicated during resuscitation in which clinical scenario?",
+    "options": [
+      "Tricyclic antidepressant (TCA) overdose with QRS widening (>100 ms) or severe pre-existing metabolic acidosis/hyperkalemia",
+      "Routine cardiac arrest in all patients",
+      "Respiratory acidosis due to hypoventilation",
+      "Acute hypocalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tricyclic antidepressant (TCA) overdose with QRS widening (>100 ms) or severe pre-existing metabolic acidosis/hyperkalemia\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12099,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which emergency drug is administered to treat acute dystonic reactions (oculogyric crisis, torticollis) triggered by haloperidol or metoclopramide?",
+    "options": [
+      "Diphenhydramine (25–50 mg IV/IM) or Benztropine (1–2 mg IV/IM)",
+      "Naloxone",
+      "Flumazenil",
+      "Protamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diphenhydramine (25–50 mg IV/IM) or Benztropine (1–2 mg IV/IM)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12100,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering intravenous tranexamic acid (TXA) in severe hemorrhagic trauma, within what time window from injury must the initial 1 g bolus be given for survival benefit?",
+    "options": [
+      "Within 3 hours of injury",
+      "Between 6 and 12 hours after injury",
+      "After 24 hours",
+      "Only after blood transfusion is completed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 3 hours of injury\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12101,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Phenylephrine is a pure alpha-1 adrenergic agonist used in emergency medicine and anesthesia. What reflex cardiovascular response does it typically provoke?",
+    "options": [
+      "Reflex bradycardia due to baroreceptor activation from elevated blood pressure",
+      "Severe tachycardia",
+      "Vasodilation and hypotension",
+      "Bronchospasm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reflex bradycardia due to baroreceptor activation from elevated blood pressure\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12102,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which inhaled medication is administered in the emergency department to reduce subglottic edema in severe pediatric croup (laryngotracheobronchitis)?",
+    "options": [
+      "Nebulized racemic epinephrine (or L-epinephrine) alongside systemic dexamethasone",
+      "Nebulized ipratropium alone",
+      "Inhaled salmeterol",
+      "Nebulized acetylcysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nebulized racemic epinephrine (or L-epinephrine) alongside systemic dexamethasone\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12103,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How long must a child be observed in the emergency department after receiving nebulized epinephrine for croup before safe discharge?",
+    "options": [
+      "At least 2 to 4 hours to monitor for rebound airway edema",
+      "15 minutes",
+      "24 hours in the ICU",
+      "Immediate discharge upon nebulizer completion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 2 to 4 hours to monitor for rebound airway edema\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12104,
+    "examTags": [
+      "PHARM_EMERGENCY_DRUGS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is administered to rapidly reverse severe bradycardia and hypotension caused by beta-blocker overdose refractory to atropine?",
+    "options": [
+      "High-dose intravenous Glucagon (3 to 5 mg IV bolus followed by infusion)",
+      "Naloxone",
+      "Flumazenil",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-dose intravenous Glucagon (3 to 5 mg IV bolus followed by infusion)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

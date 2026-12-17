@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15337,
+    "text": "Which instrument and posture are required to measure stature accurately in a 14-month-old child versus a 30-month-old child?",
+    "options": [
+      "Infantometer with child lying supine (recumbent length) for the 14-month-old (< 24 months); stadiometer with child standing upright (standing height) for the 30-month-old (≥ 24 months)",
+      "Stadiometer with child standing for both ages",
+      "Flexible cloth tape held horizontally over the child’s head",
+      "Pediatric beam balance scale"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Infantometer with child lying supine (recumbent length) for the 14-month-old (< 24 months); stadiometer with child standing upright (standing height) for the 30-month-old (≥ 24 months)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15338,
+    "text": "When measuring recumbent length on an infantometer, what must the assistant do while the primary measurer aligns the head?",
+    "options": [
+      "Hold both knees flat/extended gently and bring the sliding footboard firmly against the soles of both feet (with toes pointing upward at 90°)",
+      "Flex the knees tightly against the abdomen",
+      "Pull the infant’s ankles forcefully upward off the board",
+      "Tilt the infantometer at a 45° angle"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Hold both knees flat/extended gently and bring the sliding footboard firmly against the soles of both feet (with toes pointing upward at 90°)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15339,
+    "text": "When measuring standing height on a stadiometer in a child aged ≥ 2 years, which four body points should ideally touch or align with the vertical board?",
+    "options": [
+      "Back of the head (occiput), shoulder blades (scapulae), buttocks, and heels (with feet flat together, knees straight, arms relaxed at sides, and looking straight ahead)",
+      "Tip of the nose, chin, chest, and knees only",
+      "Standing on tiptoes wearing thick platform shoes",
+      "Leaning backward against a wall with shoulders hunched"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Back of the head (occiput), shoulder blades (scapulae), buttocks, and heels (with feet flat together, knees straight, arms relaxed at sides, and looking straight ahead)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15340,
+    "text": "Which WHO Z-score threshold defines severe wasting (or severe underweight/stunting) on standard growth charts?",
+    "options": [
+      "Z-score < −3 SD (more than 3 standard deviations below the WHO median)",
+      "Z-score between −1 SD and +1 SD",
+      "Z-score of 0 SD (the median)",
+      "Z-score > +0.5 SD"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Z-score < −3 SD (more than 3 standard deviations below the WHO median)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15341,
+    "text": "What is the \"Frankfort horizontal plane\" during head or height/length measurement?",
+    "options": [
+      "An imaginary line from the lower margin of the bony orbit (eye socket) to the upper margin of the external auditory meatus (ear canal) kept horizontal/perpendicular to the long axis of the body",
+      "A line connecting the two hip bones",
+      "A line across the soles of the feet",
+      "A diagonal line from forehead to chin"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"An imaginary line from the lower margin of the bony orbit (eye socket) to the upper margin of the external auditory meatus (ear canal) kept horizontal/perpendicular to the long axis of the body\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15342,
+    "text": "Which step is essential before weighing any child on a digital or beam scale?",
+    "options": [
+      "Place the scale on a hard, flat, level surface (never soft carpet/uneven floor) and zero/tare it to 0.0 kg before the child steps or lies on it",
+      "Place the scale on a thick folded blanket",
+      "Leave heavy shoes and coins in pockets on",
+      "Read the scale while looking from a sharp angle below the display"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Place the scale on a hard, flat, level surface (never soft carpet/uneven floor) and zero/tare it to 0.0 kg before the child steps or lies on it\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15343,
+    "text": "How is chest circumference measured accurately in an infant?",
+    "options": [
+      "Pass a non-stretchable tape horizontally around the chest at the level of the nipples (xiphisternal/nipple line), taking the reading at the end of normal expiration / midpoint of quiet breathing",
+      "Pull the tape tightly around the waist below the umbilicus",
+      "Measure only after taking the deepest possible breath and holding it",
+      "Measure diagonally from shoulder to hip"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Pass a non-stretchable tape horizontally around the chest at the level of the nipples (xiphisternal/nipple line), taking the reading at the end of normal expiration / midpoint of quiet breathing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15344,
+    "text": "Which anthropometric index is most sensitive to recent/acute weight loss or acute illness/starvation?",
+    "options": [
+      "Weight-for-length/height (wasting) and weight-for-age",
+      "Height/length-for-age alone",
+      "Adult arm span",
+      "Permanent tooth count"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Weight-for-length/height (wasting) and weight-for-age\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15345,
+    "text": "Which anthropometric index identifies \"stunting\" (chronic malnutrition)?",
+    "options": [
+      "Length/height-for-age Z-score < −2 SD (moderate stunting: −2 to −3 SD; severe stunting: < −3 SD)",
+      "Weight-for-height Z-score > +1 SD",
+      "Mid-upper arm circumference > 130 mm",
+      "Head circumference at the 50th percentile"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Length/height-for-age Z-score < −2 SD (moderate stunting: −2 to −3 SD; severe stunting: < −3 SD)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15346,
+    "text": "If a 1-year-old boy’s length is measured as 74.5 cm on an infantometer but plotted on a standing height chart without adjustment, what error occurs?",
+    "options": [
+      "Recumbent length is ~0.7 cm greater than standing height; plotting supine length on a standing- height curve without adjustment can slightly overestimate height-for-age (or under-identify stunting)",
+      "His weight automatically doubles",
+      "His head circumference shrinks by 10 cm",
+      "No difference exists between supine and standing height"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Recumbent length is ~0.7 cm greater than standing height; plotting supine length on a standing- height curve without adjustment can slightly overestimate height-for-age (or under-identify stunting)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15347,
+    "text": "Which finding on head circumference measurement in an infant warrants urgent pediatric neurological evaluation?",
+    "options": [
+      "Head circumference < −2 SD (or < −3 SD) for age/sex (microcephaly), > +2 SD (macrocephaly), or rapid crossing across Z-score/percentile lines",
+      "Head circumference growing ~1–2 cm/month in the first 3 months along the median curve",
+      "Equal head and chest circumference at 11 months",
+      "Fontanelle flat and soft while calm"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Head circumference < −2 SD (or < −3 SD) for age/sex (microcephaly), > +2 SD (macrocephaly), or rapid crossing across Z-score/percentile lines\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15348,
+    "text": "In children aged 5–19 years, what WHO BMI-for-age Z-score defines overweight and obesity?",
+    "options": [
+      "Overweight: > +1 SD (equivalent to BMI ~25 at 19 yrs); Obesity: > +2 SD (equivalent to BMI ~30 at 19 yrs)",
+      "Overweight: < −2 SD; Obesity: < −3 SD",
+      "Overweight: > +10 SD",
+      "BMI is not used after age 2"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Overweight: > +1 SD (equivalent to BMI ~25 at 19 yrs); Obesity: > +2 SD (equivalent to BMI ~30 at 19 yrs)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15349,
+    "text": "Why should a nurse measure a child’s anthropometric parameters using standardized equipment and then plot/interpret them immediately during the clinic visit?",
+    "options": [
+      "Immediate plotting allows real-time identification of growth faltering, immediate re-measurement if an outlier/error occurs while the child is still present, and timely caregiver counseling",
+      "Plotting can wait 6 months until the next visit",
+      "Measurements do not need to be recorded in the child’s health record",
+      "Only one parameter ever matters"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Immediate plotting allows real-time identification of growth faltering, immediate re-measurement if an outlier/error occurs while the child is still present, and timely caregiver counseling\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15350,
+    "text": "Which precaution prevents \"parallax error\" when reading a measurement scale or ruler/stadiometer?",
+    "options": [
+      "Position the observer’s eyes directly level with the indicator mark/cursor/scale line rather than viewing from above or below",
+      "Tilt the scale display away from the observer",
+      "Read numbers from 4 meters away",
+      "Guess the digit after the decimal point"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Position the observer’s eyes directly level with the indicator mark/cursor/scale line rather than viewing from above or below\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15351,
+    "text": "When weighing a toddler who refuses to lie down or stand still alone on a floor scale, what is the \"tared weighing\" method?",
+    "options": [
+      "Weigh the parent alone first (or use the scale’s tare function while holding the child), then weigh parent and child together and subtract parent’s weight (or read the tared child weight directly)",
+      "Estimate the child’s weight by adding 5 kg to the parent’s weight",
+      "Weigh the child while the parent lifts the child’s feet off the floor",
+      "Skip weight measurement until age 10"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Weigh the parent alone first (or use the scale’s tare function while holding the child), then weigh parent and child together and subtract parent’s weight (or read the tared child weight directly)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15352,
+    "text": "Which error occurs if a child’s head is tilted backward (chin up) or forward (chin down) against the stadiometer/infantometer?",
+    "options": [
+      "Standing height or recumbent length is artificially altered (tilting chin up or down distorts crown-to- heel alignment)",
+      "Blood pressure rises by 40 mmHg",
+      "Weight increases by 2 kg",
+      "Head circumference changes"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Standing height or recumbent length is artificially altered (tilting chin up or down distorts crown-to- heel alignment)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15353,
+    "text": "Which parameter is a key component of the Apgar score at birth rather than a longitudinal growth measurement?",
+    "options": [
+      "Heart rate, respiratory effort, muscle tone, reflex irritability, and skin color at 1 and 5 minutes",
+      "Weight-for-length Z-score at 18 months",
+      "Mid-upper arm circumference at 24 months",
+      "Standing height Z-score at 8 years"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Heart rate, respiratory effort, muscle tone, reflex irritability, and skin color at 1 and 5 minutes\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15354,
+    "text": "Why is it important to check for bilateral pitting edema before interpreting weight-for-age or weight-for-height in a child?",
+    "options": [
+      "Edema fluid artificially inflates body weight, potentially masking underlying severe muscle/fat wasting and automatically classifying the child as SAM",
+      "Edema makes length measurement impossible",
+      "Edema lowers Z-scores to +5 SD",
+      "Edema only occurs in obese children"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Edema fluid artificially inflates body weight, potentially masking underlying severe muscle/fat wasting and automatically classifying the child as SAM\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15355,
+    "text": "What is the normal approximate birth weight and birth length of a healthy full-term newborn?",
+    "options": [
+      "Birth weight ~2.5 to 3.8 kg (average ~2.8–3.2 kg in India; ~3.2–3.5 kg globally) and birth length ~48 to 52 cm (average ~50 cm)",
+      "Birth weight ~8 kg and birth length ~80 cm",
+      "Birth weight ~1.0 kg and birth length ~25 cm",
+      "Birth weight ~15 kg and birth length ~110 cm"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Birth weight ~2.5 to 3.8 kg (average ~2.8–3.2 kg in India; ~3.2–3.5 kg globally) and birth length ~48 to 52 cm (average ~50 cm)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15356,
+    "text": "Which measurement is obtained by measuring from the fingertip of one outstretched middle finger to the fingertip of the other outstretched middle finger across the back?",
+    "options": [
+      "Arm span (useful as a proxy for stature when standing height or recumbent length cannot be measured accurately due to spinal curvature or contractures)",
+      "Chest circumference",
+      "Abdominal girth",
+      "Occipitofrontal circumference"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Arm span (useful as a proxy for stature when standing height or recumbent length cannot be measured accurately due to spinal curvature or contractures)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15357,
+    "text": "How often should anthropometric equipment (scales, infantometers, stadiometers, MUAC tapes) be checked for calibration and condition?",
+    "options": [
+      "Daily before clinic/screening sessions (using known test weights/rod check) and periodically with formal calibration maintenance",
+      "Once every 10 years",
+      "Only after the scale breaks completely",
+      "Never calibrated"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Daily before clinic/screening sessions (using known test weights/rod check) and periodically with formal calibration maintenance\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15358,
+    "text": "In pediatric growth assessment, what does a Weight-for-Age Z-score (WAZ) < −2 SD indicate?",
+    "options": [
+      "Underweight (low weight for age, which can reflect wasting, stunting, or both)",
+      "High height-for-age",
+      "Normal weight",
+      "Macrocephaly"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Underweight (low weight for age, which can reflect wasting, stunting, or both)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15359,
+    "text": "Why must infants have shoes, socks, and heavy diapers removed or accounted for during anthropometric measurement?",
+    "options": [
+      "Footwear and bulky diapers add weight and interfere with flat heel/foot placement against the footboard or stadiometer base",
+      "Diapers conduct electricity into digital scales",
+      "Socks shrink length by 10 cm",
+      "Shoes are required for accurate head circumference"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Footwear and bulky diapers add weight and interfere with flat heel/foot placement against the footboard or stadiometer base\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15360,
+    "text": "Which statement is TRUE regarding sex-specific growth charts?",
+    "options": [
+      "Boys and girls have distinct WHO growth reference curves because boys average slightly higher weight, length/height, and head circumference at most ages",
+      "Boys and girls are plotted on the exact same single curve",
+      "Girls’ charts use inches only and boys’ charts use centimeters only",
+      "Sex does not affect growth charts"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Boys and girls have distinct WHO growth reference curves because boys average slightly higher weight, length/height, and head circumference at most ages\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15361,
+    "text": "What is the normal rate of linear growth (height velocity) in a healthy prepubertal child after age 4 years until puberty?",
+    "options": [
+      "Roughly 5 to 6 cm per year",
+      "Roughly 35 cm per year",
+      "Roughly 0.1 cm per year",
+      "Roughly 25 cm per month"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Roughly 5 to 6 cm per year\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15362,
+    "text": "Which precision standard is recommended when recording weight, length/height, and head circumference in clinical/research anthropometry?",
+    "options": [
+      "Weight to the nearest 0.1 kg (or 10–100 g depending on scale precision); length, height, and head circumference to the nearest 0.1 cm (1 mm)",
+      "Round all measurements to the nearest 5 kg or 10 cm",
+      "Record without units",
+      "Estimate to the nearest half meter"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Weight to the nearest 0.1 kg (or 10–100 g depending on scale precision); length, height, and head circumference to the nearest 0.1 cm (1 mm)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15363,
+    "text": "When a sliding footboard on an infantometer is moved toward the infant’s feet, how should the soles of the feet be positioned?",
+    "options": [
+      "Flat and perpendicular (at a 90° angle) to the footboard with toes pointing straight up",
+      "Pointed flat along the horizontal board like a ballerina",
+      "Crossed one over the other",
+      "Tucked under the thighs"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Flat and perpendicular (at a 90° angle) to the footboard with toes pointing straight up\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15364,
+    "text": "Which condition presents with a disproportionately large head circumference (> +2 SD) and bulging anterior fontanelle in an infant?",
+    "options": [
+      "Hydrocephalus or increased intracranial pressure",
+      "Normal teething",
+      "Mild physiological constipation",
+      "Resolved diaper rash"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Hydrocephalus or increased intracranial pressure\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15365,
+    "text": "What is the first step when a nurse suspects a child’s plotted growth measurement looks implausible or inconsistent with prior visits?",
+    "options": [
+      "Re-check the child’s exact age/date of birth calculation, verify scale zero/equipment alignment, and repeat the measurement carefully before acting on a single outlier",
+      "Ignore the child’s age and plot at a random age",
+      "Erase all previous valid growth points",
+      "Prescribe high-dose insulin immediately"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Re-check the child’s exact age/date of birth calculation, verify scale zero/equipment alignment, and repeat the measurement carefully before acting on a single outlier\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15366,
+    "text": "Why is exact age calculation important when plotting weight-for-age or height-for-age?",
+    "options": [
+      "Growth rate changes rapidly in early life, so plotting at the wrong age in months shifts the point horizontally onto an incorrect reference column/line",
+      "Age does not appear on growth charts",
+      "Growth charts are identical for a 2-month-old and a 24-month-old",
+      "Age only matters after age 60"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Growth rate changes rapidly in early life, so plotting at the wrong age in months shifts the point horizontally onto an incorrect reference column/line\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15367,
+    "text": "Which measurement requires a non-stretchable tape placed around the widest part of the head?",
+    "options": [
+      "Head circumference (occipitofrontal circumference)",
+      "Hemoglobin concentration",
+      "Capillary refill time",
+      "Peak expiratory flow rate"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Head circumference (occipitofrontal circumference)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15368,
+    "text": "Which combination of anthropometric findings describes a child who is both wasted and stunted?",
+    "options": [
+      "Both low weight-for-length/height (WHZ < −2 SD) and low length/height-for-age (HAZ < −2 SD), representing concurrent acute and chronic undernutrition with very high mortality risk",
+      "High weight-for-height and tall stature",
+      "Normal weight, normal length, and normal head size",
+      "Stunting only without any weight deficit"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Both low weight-for-length/height (WHZ < −2 SD) and low length/height-for-age (HAZ < −2 SD), representing concurrent acute and chronic undernutrition with very high mortality risk\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15369,
+    "text": "When using a wall-mounted stadiometer, why should the movable headboard be brought down firmly onto the top of the head?",
+    "options": [
+      "To compress thick/fluffy hair and reach the true vertex (top) of the skull without pressing hard enough to hurt or depress the scalp",
+      "To push the child’s neck down into the chest",
+      "To measure shoulder width",
+      "To test cervical spine strength"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"To compress thick/fluffy hair and reach the true vertex (top) of the skull without pressing hard enough to hurt or depress the scalp\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15370,
+    "text": "Which anthropometric parameter is measured in infants to compare with head circumference during the first year of life?",
+    "options": [
+      "Chest circumference",
+      "Ankle circumference",
+      "Finger length",
+      "Neck length"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Chest circumference\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15371,
+    "text": "What is the primary role of the nurse when documenting anthropometric measurements in a child’s health record?",
+    "options": [
+      "Record accurate values with units, date, age, and clinical observations (such as edema or illness), plot on the growth chart, and share clear feedback with the family",
+      "Record only a smiley face without numbers",
+      "Keep measurements secret from parents",
+      "Change values to make a child look taller"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Record accurate values with units, date, age, and clinical observations (such as edema or illness), plot on the growth chart, and share clear feedback with the family\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15372,
+    "text": "Standard pediatric anthropometric measurements include: (A) Weight (kg) (B) Recumbent length (< 2 years) or standing height (≥ 2 years) (cm) (C) Head circumference (occipitofrontal circumference) and chest circumference (cm) (D) Mid-upper arm circumference (MUAC) (cm/mm) (E) Electrocardiogram ST-segment amplitude",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15373,
+    "text": "WHO Z-score classifications for nutritional status in children under 5 years include: (A) Z-score < −2 SD to −3 SD indicates moderate deficit (wasting, stunting, or underweight depending on indicator) (B) Z-score < −3 SD indicates severe deficit (e.g., severe wasting WHZ < −3 SD) (C) Z-score between −2 SD and +2 SD generally falls within the normal range for most indicators (with > +2 SD / > +3 SD indicating overweight/obesity for WHZ/BMI-for-age) (D) Serial longitudinal trends are as important as a single Z-score (E) Z-score of −4 SD indicates superior nutritional health",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15374,
+    "text": "Proper posture during standing height measurement on a stadiometer includes: (A) Shoes and bulky headwear/hair ornaments removed (B) Heels together and flat on the floor/baseplate, knees straight, arms hanging loosely at sides (C) Occiput, shoulder blades, and buttocks aligned near/against the vertical board (D) Head aligned in the Frankfort horizontal plane looking straight ahead (E) Standing on tiptoes to add extra centimeters",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15375,
+    "text": "Proper technique during recumbent length measurement on an infantometer includes: (A) Placing the infantometer on a firm, flat, level surface (B) Holding the head gently against the fixed headboard in the Frankfort horizontal plane (C) Straightening the legs gently by pressing knees down softly so toes point straight up (D) Moving the sliding footboard snugly against the soles of both feet and reading at eye level (E) Measuring with knees bent and feet dangling off the board",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15376,
+    "text": "Common sources of error in pediatric anthropometry include: (A) Uncalibrated scale or scale placed on a soft carpet/uneven surface (B) Incorrect age calculation or plotting on the wrong sex chart (C) Measuring supine length in a < 2-year-old vs. standing height in a ≥ 2-year-old inconsistently (D) Parallax error from viewing the scale at an angle or rounding inaccurately (E) Zeroing the scale before weighing",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15377,
+    "text": "Differences between recumbent length and standing height include: (A) Recumbent length is measured lying down (< 24 months); standing height is measured standing upright (≥ 24 months) (B) Recumbent length is on average ~0.7 cm greater than standing height in the same child (C) WHO charts use length-for-age up to 24 months and height-for-age from 24 months (D) Switching posture at 24 months reflects the child’s ability to stand reliably (E) Standing height is always 15 cm taller than lying length",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15378,
+    "text": "Clinical conditions that alter body weight or stature interpretation include: (A) Bilateral pitting edema (falsely inflates weight) (B) Severe dehydration (acutely lowers weight) (C) Prematurity (requires corrected age up to 24 months) (D) Spinal curvature/contractures (may require arm span or segmental proxies) (E) Normal hydration with no edema",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15379,
+    "text": "Accurate head circumference (occipitofrontal circumference) measurement requires: (A) Non-stretchable tape placed around the largest circumference of the head (B) Passing above the supraorbital ridges (eyebrows) anteriorly and over the most prominent part of the occiput posteriorly (C) Taking 2–3 measurements and recording the largest value to the nearest 0.1 cm (D) Plotting on a sex-specific head circumference-for-age chart (E) Wrapping the tape around the chin and neck",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15380,
+    "text": "Key nutritional indices derived from anthropometry in children under 5 years include: (A) Weight-for-length/height (WHZ) — assesses wasting / acute malnutrition (B) Length/height-for-age (HAZ) — assesses stunting / chronic malnutrition (C) Weight-for-age (WAZ) — assesses underweight (D) MUAC and bilateral pitting edema — assess acute wasting / kwashiorkor risk (E) Blood pressure percentile alone",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15381,
+    "text": "Best practices when weighing an infant or toddler include: (A) Calibrating/zeroing the scale before use (B) Weighing nude or in minimal light clothing/dry diaper (C) Keeping a hand hovering safely near the infant on an infant scale without touching the infant or scale pan (D) Reading at eye level and recording immediately (E) Leaving the infant unattended on a high table scale",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15382,
+    "text": "Normal head vs. chest circumference milestones include: (A) At birth, head circumference is larger than chest circumference by ~2–3 cm (B) Head and chest circumferences become approximately equal around 9–12 months of age (C) After ~1 year of age, chest circumference exceeds head circumference (D) Rapid brain growth in infancy drives early head circumference increase (E) Chest circumference is normally 10 cm larger than head circumference at birth",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15383,
+    "text": "Signs of a potentially concerning growth curve on a child’s chart include: (A) Flattening or horizontal plateau of the weight curve over consecutive visits (B) Downward crossing across Z-score/percentile lines (C) Persistent linear height deceleration (D) Abrupt disproportionate head enlargement or failure of head growth (E) Smooth tracking along a consistent growth channel with good clinical health",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15384,
+    "text": "Maintenance of anthropometric equipment includes: (A) Keeping scales and measuring boards clean and dry (B) Checking battery status on electronic scales (C) Ensuring headboard/footboard/cursor slides smoothly without play or warping (D) Replacing worn, stretched, or torn tapes (E) Storing heavy weights permanently resting on top of the weighing pan",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15385,
+    "text": "Why is combined interpretation of weight, length/height, and clinical exam superior to a single number? (A) Helps distinguish acute wasting from chronic stunting or concurrent deficits (B) Detects edema that masks weight loss (C) Identifies endocrine vs. nutritional growth patterns (D) Guides targeted nutritional and medical interventions (E) Eliminates the need for clinical history",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15386,
+    "text": "Effective caregiver communication after anthropometric measurement includes: (A) Showing the plotted growth chart and explaining what the curve means in plain language (B) Highlighting strengths and offering practical, culturally appropriate feeding advice (C) Explaining clearly when to return for routine or urgent follow-up (D) Answering caregiver questions respectfully (E) Using intimidating medical jargon without explanation",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_anthropometric_measurement",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

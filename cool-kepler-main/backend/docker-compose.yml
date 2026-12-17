@@ -1,0 +1,65 @@
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    deploy:
+      replicas: 8
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1536M
+    environment:
+      PORT: 8080
+      WORKERS: 2
+      REDIS_URL: redis://redis:6379
+      DATABASE_URL: postgres://examuser:exampass@postgres:5432/nursing_exam
+      RATE_LIMIT_MAX: 5000
+      RATE_LIMIT_WINDOW_MS: 60000
+      SUBMISSION_BATCH_SIZE: 2000
+      SUBMISSION_FLUSH_INTERVAL_MS: 100
+    depends_on:
+      redis:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--maxmemory", "2gb", "--maxmemory-policy", "allkeys-lru", "--tcp-backlog", "4096", "--save", ""]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nursing_exam
+      POSTGRES_USER: examuser
+      POSTGRES_PASSWORD: exampass
+    volumes:
+      - ./src/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U examuser -d nursing_exam"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  pgdata:

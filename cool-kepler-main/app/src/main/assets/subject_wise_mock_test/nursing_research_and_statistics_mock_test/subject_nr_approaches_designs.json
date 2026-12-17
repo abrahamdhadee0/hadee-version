@@ -1,0 +1,902 @@
+[
+  {
+    "id": 29284,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which three hallmark elements define a “True Experimental Design”?",
+    "options": [
+      "Manipulation (intervention), control/comparison group, and randomization (random assignment of subjects to groups)",
+      "Convenience sampling, no control group, and qualitative interviews",
+      "Retrospective chart review only without intervention",
+      "Observing without any intervention or comparison"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Randomization is the hallmark distinguishing true experimental designs from quasi- experimental designs.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29285,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "A nurse tests a new patient-education app in Ward A (intervention) and compares it with Ward B (routine care) without randomizing individual patients or wards to groups. Which research design is this?",
+    "options": [
+      "Quasi-experimental design (lacks true randomization despite having an intervention and comparison group)",
+      "Double-blind randomized controlled trial",
+      "Grounded theory qualitative design",
+      "Cross-sectional prevalence survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quasi-experimental designs manipulate an independent variable/intervention without random assignment of subjects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29286,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which observational study follows a disease-free group (exposed vs. unexposed) forward over time to compare incidence of an outcome?",
+    "options": [
+      "Cohort study (prospective cohort)",
+      "Case-control study",
+      "Experimental crossover trial",
+      "Case report"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cohort studies move from exposure/risk factor forward to outcome and can calculate incidence rates and relative risk (RR).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29287,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Researchers identify patients who already have deep vein thrombosis (“cases”) and compare their past exposure history with matched patients without DVT (“controls”). Which observational design is this? NORCET & PGI Topic Bank — Research Approaches and Designs Page 1 of 11",
+    "options": [
+      "Case-control study (retrospective from outcome back to prior exposure)",
+      "Randomized controlled trial",
+      "Prospective cohort study",
+      "Phenomenological study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Case-control studies start with outcome status (cases vs. controls) and look back at prior exposures, typically calculating odds ratios (OR) and well-suited for rare diseases.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29288,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which study design measures exposure and outcome simultaneously at a single point in time (a “snapshot”)?",
+    "options": [
+      "Cross-sectional study",
+      "Longitudinal cohort study",
+      "True experimental RCT",
+      "Time-series quasi-experiment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cross-sectional studies estimate prevalence efficiently at one time point but generally cannot establish temporal cause-and-effect sequence.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29289,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "A qualitative nurse researcher immerses herself in a rural community health center for several months, observing cultural beliefs, rituals, and daily care practices around childbirth. Which qualitative design is this?",
+    "options": [
+      "Ethnography (studying culture/cultural patterns of a group)",
+      "Randomized controlled trial",
+      "Case-control study",
+      "Cross-sectional survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethnography focuses on culture and shared behaviors/beliefs within a social or cultural group.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29290,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which qualitative design aims to generate or discover a theory grounded systematically in data collected from participants experiencing a social process (e.g., adapting to chronic dialysis)?",
+    "options": [
+      "Grounded theory",
+      "Posttest-only control group design",
+      "Cohort incidence design",
+      "Factorial experiment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Grounded theory develops an explanatory theoretical model of a basic social process directly from empirical data.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29291,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which qualitative design focuses on understanding the subjective “lived experience” of individuals regarding a phenomenon (such as living with ostomy or bereavement)?",
+    "options": [
+      "Phenomenology",
+      "Case-control study",
+      "True experiment",
+      "Meta-analysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phenomenology captures how individuals subjectively experience and make meaning of a phenomenon. NORCET & PGI Topic Bank — Research Approaches and Designs Page 2 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29292,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "In a longitudinal study lasting 6 months, participants' anxiety scores improve partly because some participants drop out before posttesting or because external events occurred during the 6 months. Which threats to internal validity are illustrated?",
+    "options": [
+      "Attrition/mortality (differential dropout) and History (unplanned external events occurring between pretest and posttest)",
+      "Randomization and blinding",
+      "Operational definition",
+      "Generalizability"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "History (events outside treatment), Maturation (natural internal changes like growth/fatigue/recovery over time), Testing (practice effect from repeated tests), Instrumentation, Regression to the mean, Selection, and Attrition are classic threats to internal validity.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29293,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "A patient with an unusually high blood pressure reading on one clinic visit has a lower reading on the next visit simply because extreme values tend to move toward the average on repeat measurement. What is this phenomenon called?",
+    "options": [
+      "Regression to the mean",
+      "Ethnography",
+      "Informed consent",
+      "Systematic review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Selecting subjects based on extreme baseline scores risks mistaking natural regression toward the mean for a treatment effect unless a control group is used.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29294,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is a “Pretest-Posttest Control Group Design”?",
+    "options": [
+      "A design where both intervention and control groups are measured before (pretest) and after (posttest) the intervention is given to the experimental group",
+      "A design with no posttest",
+      "A design with zero participants",
+      "A qualitative diary study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pretest-posttest comparison assesses baseline equivalence and within-group/between- group change. for?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29295,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "What is a “Posttest-Only Control Group Design” (when randomized) advantageous",
+    "options": [
+      "Avoiding pretest sensitization/testing effects while using randomization to establish baseline group comparability",
+      "Eliminating the control group",
+      "Avoiding statistical analysis",
+      "Studying historical artifacts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When randomization is sound, a posttest-only control group avoids pretest influence on posttest behavior. NORCET & PGI Topic Bank — Research Approaches and Designs Page 3 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29296,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is a “Solomon Four-Group Design” intended to control?",
+    "options": [
+      "Both pretest sensitization/testing effects AND baseline/intervention interactions by combining two groups with pretests and two groups without pretests across experimental and control conditions",
+      "Blood pressure in neonates",
+      "Lochia stages",
+      "Bishop scoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Solomon four-group design pairs experimental and control groups with and without pretests.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29297,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "What is a “Crossover Design” in a clinical trial?",
+    "options": [
+      "Each participant receives both treatment A and treatment B in sequence (separated by a washout period if needed), serving as their own control",
+      "Participants switch hospitals every hour",
+      "No treatment is given",
+      "Only retrospective charts are reviewed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Crossover designs reduce between-subject variability and are best suited for chronic/stable conditions with reversible effects and adequate washout.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29298,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is a “Descriptive Study” primarily designed to do?",
+    "options": [
+      "Observe, describe, and document characteristics, frequencies, or patterns of a phenomenon/population as it naturally exists without manipulating variables",
+      "Randomly assign drugs",
+      "Prove surgical efficacy via RCT",
+      "Calculate odds ratios from case-control data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Descriptive designs answer “what is/how frequent is” rather than testing causal interventions.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29299,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which design examines relationships/associations among two or more variables in a group WITHOUT manipulating any variable?",
+    "options": [
+      "Correlational design (non-experimental)",
+      "True experimental RCT",
+      "Solomon four-group experiment",
+      "Factorial experiment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correlation measures degree/direction of association and does not by itself prove causation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29300,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What does “Mixed-Methods Research” combine?",
+    "options": [
+      "Both quantitative and qualitative data collection and analysis within a single study or program of inquiry to gain fuller understanding",
+      "Two identical questionnaires",
+      "Two identical blood tests",
+      "Only secondary textbooks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mixed methods can measure outcomes quantitatively while exploring lived experiences or implementation barriers qualitatively. NORCET & PGI Topic Bank — Research Approaches and Designs Page 4 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29301,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which threat to internal validity occurs when a pretest itself sensitizes subjects or alerts them to the focus of the study, altering their posttest response?",
+    "options": [
+      "Testing effect / pretest sensitization",
+      "Maturation",
+      "Randomization",
+      "Blinding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Taking a pretest on knowledge or anxiety can prime awareness or practice effects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29302,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is “Maturation” as a threat to internal validity?",
+    "options": [
+      "Biological or psychological changes occurring within subjects over time (such as fatigue, hunger, healing, growth, or aging) independent of the intervention",
+      "Changes in the printing press",
+      "Random allocation",
+      "Ethical review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A control group helps distinguish intervention effects from natural time-related recovery or maturation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29303,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which threat to internal validity occurs if the weighing scale or questionnaire scoring changes mid-study?",
+    "options": [
+      "Instrumentation threat",
+      "Maturation threat",
+      "Crossover effect",
+      "Sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inconsistent calibration, changed observers, or modified instruments can create artificial score shifts.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29304,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which design is a “Time-Series Design”?",
+    "options": [
+      "A design collecting multiple repeated measurements over time before and after an intervention (such as weekly infection rates)",
+      "A single interview of one person",
+      "A case report of one patient",
+      "A cross-sectional one-day survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Repeated baseline observations help reveal underlying trends before the intervention begins.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29305,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Why is “Selection Bias” a concern in non-randomized or observational designs?",
+    "options": [
+      "Groups being compared may differ systematically at baseline in age, severity, comorbidities, or risk factors that influence the outcome",
+      "Randomization never works",
+      "Control groups never exist",
+      "Data cannot be analyzed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Randomization minimizes selection bias in true experiments, whereas observational studies use matching, stratification, or multivariable adjustment. NORCET & PGI Topic Bank — Research Approaches and Designs Page 5 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29306,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is “Attrition (Loss to Follow-Up)”?",
+    "options": [
+      "Participants dropping out of or being lost from a longitudinal study before completion",
+      "Recruiting extra volunteers",
+      "Increasing sample size",
+      "Improving response rate to 100%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Differential dropout between study arms can bias results if leavers differ systematically from completers.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29307,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which design investigates events or conditions from the past to understand current status or historical evolution (such as past nursing practice or historical epidemics)?",
+    "options": [
+      "Historical research design",
+      "Randomized controlled trial",
+      "Cross-sectional survey",
+      "Factorial RCT"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Historical research evaluates primary and secondary archival records systematically, checking authenticity and credibility.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29308,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What does “Methodological Research” focus on?",
+    "options": [
+      "Developing, validating, testing, or refining research instruments, scales, protocols, or measurement methods",
+      "Treating acute shock",
+      "Performing surgery",
+      "Delivering babies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Methodological studies establish reliability and validity of tools used in nursing practice and research.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29309,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "What is a “Factorial Design” in experimental research?",
+    "options": [
+      "An experimental design testing two or more independent variables (factors) simultaneously to evaluate both main effects and interaction effects",
+      "A study with only one variable and zero groups",
+      "A single case description",
+      "A literature review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Factorial designs examine how independent variables act independently or interact together.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29310,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is “Data Saturation” in qualitative research?",
+    "options": [
+      "The point during data collection/analysis when additional interviews or observations yield no new themes, insights, or categories",
+      "When a spreadsheet runs out of rows",
+      "When p < 0.001 is reached",
+      "When blood pressure reaches 200 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Qualitative sample size is often guided by informational adequacy and data saturation rather than statistical power formulas. NORCET & PGI Topic Bank — Research Approaches and Designs Page 6 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29311,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which design is most appropriate to measure disease prevalence in a clinic population in one month?",
+    "options": [
+      "Cross-sectional descriptive/analytical design",
+      "Randomized double-blind drug trial",
+      "Phenomenological interview",
+      "Historical archival study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cross-sectional designs assess existing status/prevalence across a population at a point or short window in time.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29312,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is a “Case Report / Case Series”?",
+    "options": [
+      "Detailed clinical description of one patient (case report) or a small group of patients (case series) with unusual presentation, rare condition, or novel clinical observation",
+      "A randomized trial of 5,000 subjects",
+      "A meta-analysis",
+      "A cohort study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Case reports/series generate hypotheses and alert clinicians to rare conditions, though they lack a control group for causal proof.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29313,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Why is a “Control Group” essential in many intervention studies?",
+    "options": [
+      "It provides a baseline comparison for what happens without the experimental intervention, helping separate true intervention effects from natural course or background changes",
+      "To give harmful placebo instead of standard care when effective therapy exists",
+      "To double expenses unnecessarily",
+      "To avoid random assignment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Control groups (standard care, usual practice, or placebo where ethically appropriate) anchor causal comparison.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29314,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What does “Diffusion / Contamination of Treatment” mean in a controlled trial?",
+    "options": [
+      "Control-group participants inadvertently receive or adopt components of the experimental intervention (e.g., sharing educational materials on the same ward)",
+      "Bacterial contamination of a Petri dish",
+      "Randomization error",
+      "High consent rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Contamination dilutes observed differences between experimental and control groups.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29315,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which qualitative design is best suited to exploring how newly graduated nurses adapt socially and professionally during their first year of hospital practice?",
+    "options": [
+      "Grounded theory (or longitudinal qualitative process study)",
+      "Case-control odds ratio study",
+      "Cross-sectional census",
+      "Factorial lab trial"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Grounded theory excels at explaining ongoing social/psychological processes and stages over time. NORCET & PGI Topic Bank — Research Approaches and Designs Page 7 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29316,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which design is a “One-Group Pretest-Posttest Design”?",
+    "options": [
+      "A pre-experimental design measuring one group before and after an intervention WITHOUT a separate control group",
+      "A double-blind RCT",
+      "A cohort study",
+      "A case-control study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because it lacks a control group and randomization, internal validity is vulnerable to history, maturation, and testing threats.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29317,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which observational design is most efficient when studying a rare disease or outcome with a long latency period?",
+    "options": [
+      "Case-control design",
+      "Longitudinal cohort of 100,000 healthy people over 30 years when budget is tiny",
+      "Posttest-only one-group study",
+      "Cross-sectional opinion poll"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sampling existing cases and controls avoids waiting years or screening huge cohorts for a rare outcome.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29318,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is the key difference between “Prospective” and “Retrospective” cohort studies?",
+    "options": [
+      "Prospective identifies cohorts by exposure and follows them forward for future outcomes; retrospective reconstructs historical cohorts from past records to outcomes",
+      "Retrospective has no exposure",
+      "Prospective looks backward in time only",
+      "They never compare groups"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both are cohort designs comparing exposed vs. unexposed groups over time, differing in timing of outcome ascertainment relative to study start.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29319,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Why is “Intention-to-Treat (ITT)” analysis important in randomized controlled trials?",
+    "options": [
+      "It analyzes participants in the groups to which they were originally randomized regardless of non- adherence or dropout, preserving the benefit of randomization",
+      "It deletes non-compliant subjects to exaggerate benefits",
+      "It ignores randomization",
+      "It applies only to qualitative studies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intention-to-treat analysis prevents selection/attrition bias introduced when patients stop treatment or switch groups.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29320,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What does “Hawthorne Effect” refer to in behavioral/observational studies?",
+    "options": [
+      "Participants altering their behavior or performance simply because they know they are being observed or studied",
+      "Drug allergy",
+      "Random sampling",
+      "Preeclampsia NORCET & PGI Topic Bank — Research Approaches and Designs Page 8 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Awareness of observation can temporarily boost compliance (e.g., hand hygiene during direct observation).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29321,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which study design is “Non-Experimental / Ex Post Facto”?",
+    "options": [
+      "A study examining relationships or differences where the independent variable/characteristic already occurred naturally and is not manipulated by the researcher",
+      "A randomized controlled trial",
+      "A crossover clinical trial",
+      "A factorial experiment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ex post facto designs investigate existing exposures/attributes without experimental manipulation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29322,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which research approach uses words, narratives, themes, and meaning rather than primarily numbers and statistical inference?",
+    "options": [
+      "Qualitative research approach",
+      "Quantitative experimental approach",
+      "Epidemiological incidence calculation",
+      "Biostatistical hypothesis testing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Qualitative inquiry explores depth, context, and subjective human meaning.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29323,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "What is a “Cluster Randomized Controlled Trial”?",
+    "options": [
+      "An RCT where intact clusters/groups (such as hospital wards, clinics, or schools)—rather than individual patients—are randomly allocated to intervention or control arms",
+      "A trial with zero randomization",
+      "A single case report",
+      "A cross-sectional poll"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cluster randomization is practical for ward-wide protocols or community programs and reduces within-ward contamination.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29324,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which design is “Longitudinal”?",
+    "options": [
+      "A design collecting data from the same group or cohort across multiple time points over an extended period",
+      "A single one-day snapshot",
+      "A cross-sectional poll",
+      "A dictionary lookup"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Longitudinal designs track trajectories or incidence over time.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29325,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Why is a “Qualitative Study” appropriate when little is known about a sensitive patient experience or cultural barrier?",
+    "options": [
+      "Open-ended exploration allows participants to voice unanticipated meanings and perspectives in their own words without rigid predetermined categories",
+      "Numbers cannot be written",
+      "Ethics approval is skipped",
+      "Samples must be 100,000"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Qualitative methods illuminate nuanced human experiences that closed-ended questionnaires may miss. NORCET & PGI Topic Bank — Research Approaches and Designs Page 9 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29326,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What does “Randomization” accomplish in a true experiment?",
+    "options": [
+      "Gives every eligible subject a known (often equal) chance of assignment to study groups, minimizing selection bias and balancing baseline confounders on average",
+      "Guarantees identical p-values in every subgroup",
+      "Replaces informed consent",
+      "Eliminates need for outcome measurement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Random assignment protects group comparability at baseline.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29327,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "What is a “Placebo” in a clinical trial?",
+    "options": [
+      "An inactive substance or procedure resembling the active intervention given to control participants (used only when withholding active treatment is ethically acceptable)",
+      "A high-dose chemotherapy drug",
+      "A surgical scalpel",
+      "A consent signature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Placebo controls help separate specific pharmacological/intervention effects from expectancy or placebo effects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29328,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is “Double-Blinding” in a clinical trial?",
+    "options": [
+      "Neither the participants nor the investigators/outcome assessors know who receives which intervention until unblinding/analysis",
+      "Both eyes of the patient are covered",
+      "No data is recorded",
+      "Two control groups exist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Double-blinding reduces expectation and reporting/assessment bias in both subjects and investigators.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29329,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which design best suits studying whether a new 1-day staff workshop improves hand-hygiene audit scores across 4 consecutive months in a single ICU?",
+    "options": [
+      "Interrupted time-series / repeated-measures design (with appropriate audit/Hawthorne awareness)",
+      "Phenomenology",
+      "Case-control study of rare genetic disease",
+      "Historical biography"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Multiple time points before and after an intervention track trend shifts over time.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29330,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: Which threat to internal validity arises when participants in a control group feel resentful or discouraged and drop out or change behavior?",
+    "options": [
+      "Compensatory rivalry / resentful demoralization",
+      "Randomization",
+      "Operational definition",
+      "Informed consent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Behavioral reactions to group assignment can affect comparability if not monitored. NORCET & PGI Topic Bank — Research Approaches and Designs Page 10 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29331,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Why must researchers match research design to the research question and objectives?",
+    "options": [
+      "Different questions require different designs—descriptive for prevalence/characteristics, correlational for associations, cohort/case-control for exposures/risks, experimental for causal effects, and qualitative for lived experience/meaning",
+      "One design fits every single question",
+      "Design is chosen at random after data analysis",
+      "Design does not affect validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alignment between question and design is essential for valid, credible conclusions.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29332,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "One-liner: What is “Triangulation” in qualitative or mixed-methods research?",
+    "options": [
+      "Using multiple data sources, methods, investigators, or theoretical perspectives to corroborate findings and strengthen trustworthiness",
+      "Drawing three triangles on a chart",
+      "Sampling three patients only",
+      "Using three p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Triangulation enhances credibility and depth by converging evidence across multiple perspectives or methods.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29333,
+    "examTags": [
+      "Subject-NR-Designs",
+      "subject_nr_approaches_designs"
+    ],
+    "subject": "Research Approaches & Designs",
+    "text": "Which summary rule best guides NORCET/PGI questions on Research Approaches and Designs?",
+    "options": [
+      "True experiment = manipulation + control + randomization; Quasi-experiment = manipulation without randomization; Cohort = exposure → outcome; Case-control = outcome → past exposure; Cross-sectional = snapshot; Phenomenology/Grounded theory/Ethnography = lived experience/process/culture",
+      "Confuse cohort with case-control",
+      "Treat quasi-experimental as randomized",
+      "Ignore threats to internal validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear classification of quantitative, observational, and qualitative designs resolves most design-identification questions directly. NORCET & PGI Topic Bank — Research Approaches and Designs Page 11 of 11",
+    "difficulty": "MODERATE"
+  }
+]

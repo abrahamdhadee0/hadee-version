@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12457,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which insulin preparation is the ONLY insulin that can be administered intravenously (for DKA, HHS, and perioperative glycemic control)?",
+    "options": [
+      "Regular insulin (short-acting, clear solution)",
+      "NPH insulin (cloudy suspension)",
+      "Insulin glargine",
+      "Insulin detemir"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Regular insulin (short-acting, clear solution)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12458,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rapid-acting insulin analogs (lispro, aspart, glulisine) have an onset of 10–15 minutes and peak at 1–2 hours. How should the nurse time subcutaneous administration?",
+    "options": [
+      "Within 15 minutes before or immediately with a meal (ensure food tray is present at bedside)",
+      "60 minutes before eating",
+      "At bedtime without snacks",
+      "Once every 48 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 15 minutes before or immediately with a meal (ensure food tray is present at bedside)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12459,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intermediate-acting insulin peaks at 4–12 hours (highest risk of mid-afternoon or nocturnal hypoglycemia) and is cloudy in appearance?",
+    "options": [
+      "NPH (Neutral Protamine Hagedorn) insulin",
+      "Insulin glargine",
+      "Insulin lispro",
+      "Regular insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NPH (Neutral Protamine Hagedorn) insulin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12460,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When mixing Regular insulin and NPH insulin in the same syringe, what is the correct sequence (\"Clear before Cloudy\")?",
+    "options": [
+      "Inject air into NPH vial, inject air into Regular vial, withdraw Regular insulin first, then withdraw NPH insulin",
+      "Withdraw NPH first, then Regular",
+      "Mix insulin glargine with NPH in one syringe",
+      "Shake the NPH vial vigorously before drawing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inject air into NPH vial, inject air into Regular vial, withdraw Regular insulin first, then withdraw NPH insulin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12461,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must long-acting basal insulins (glargine, detemir, degludec) NEVER be mixed in the same syringe with any other insulin?",
+    "options": [
+      "Altering their acidic/specific formulation pH precipitates the insulin and destroys its 24-hour peakless release profile",
+      "They explode upon contact with NPH",
+      "They turn into glucagon",
+      "They become inactive in plastic syringes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Altering their acidic/specific formulation pH precipitates the insulin and destroys its 24-hour peakless release profile\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12462,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the Somogyi phenomenon in insulin-treated patients, and how is it differentiated from the Dawn phenomenon?",
+    "options": [
+      "Somogyi is rebound morning hyperglycemia triggered by nocturnal hypoglycemia (2–3 AM blood glucose < 60 mg/dL), whereas Dawn is morning hyperglycemia from nocturnal growth hormone/cortisol surge without hypoglycemia",
+      "Both are treated by doubling evening NPH",
+      "Somogyi occurs only in Type 2 diabetes",
+      "Dawn phenomenon is caused by insulin overdose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Somogyi is rebound morning hyperglycemia triggered by nocturnal hypoglycemia (2–3 AM blood glucose < 60 mg/dL), whereas Dawn is morning hyperglycemia from nocturnal growth hormone/cortisol surge without hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12463,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Metformin is the first-line oral medication for Type 2 Diabetes Mellitus. Its primary mechanism of action is:",
+    "options": [
+      "Decreasing hepatic gluconeogenesis and improving peripheral insulin sensitivity via AMPK activation (causes no hypoglycemia or weight gain)",
+      "Stimulating pancreatic beta-cell insulin secretion",
+      "Blocking intestinal alpha-glucosidase",
+      "Increasing renal glucose reabsorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreasing hepatic gluconeogenesis and improving peripheral insulin sensitivity via AMPK activation (causes no hypoglycemia or weight gain)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12464,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Metformin must be temporarily withheld prior to and for 48 hours after procedures involving iodinated IV contrast dye to prevent:",
+    "options": [
+      "Contrast-induced nephropathy leading to metformin accumulation and fatal lactic acidosis",
+      "Severe hypoglycemia",
+      "Thyroid storm",
+      "Acute pancreatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Contrast-induced nephropathy leading to metformin accumulation and fatal lactic acidosis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12465,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Long-term metformin therapy requires periodic monitoring of which vitamin level due to impaired ileal absorption?",
+    "options": [
+      "Vitamin B12 (cobalamin)",
+      "Vitamin K",
+      "Vitamin A",
+      "Vitamin D"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vitamin B12 (cobalamin)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12466,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sulfonylureas (glimepiride, glipizide, glyburide) lower blood glucose by:",
+    "options": [
+      "Closing ATP-sensitive K+ channels on pancreatic beta cells, stimulating endogenous insulin release (risk of hypoglycemia and weight gain)",
+      "Decreasing hepatic glucose production",
+      "Blocking renal SGLT2 transporters",
+      "Activating PPAR-gamma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Closing ATP-sensitive K+ channels on pancreatic beta cells, stimulating endogenous insulin release (risk of hypoglycemia and weight gain)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12467,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which oral antidiabetic class (empagliflozin, dapagliflozin, canagliflozin) lowers blood glucose by promoting glucosuria and also reduces heart failure hospitalization and CKD progression?",
+    "options": [
+      "SGLT2 (Sodium-Glucose Cotransporter-2) inhibitors",
+      "DPP-4 inhibitors",
+      "Thiazolidinediones",
+      "Meglitinides"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SGLT2 (Sodium-Glucose Cotransporter-2) inhibitors\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12468,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patients taking SGLT2 inhibitors (empagliflozin) should be counseled regarding which common adverse effects and rare metabolic emergency?",
+    "options": [
+      "Genital mycotic infections, UTIs, volume depletion, and euglycemic diabetic ketoacidosis (euDKA)",
+      "Severe weight gain and fluid overload",
+      "Hypothyroidism",
+      "Lactic acidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Genital mycotic infections, UTIs, volume depletion, and euglycemic diabetic ketoacidosis (euDKA)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12469,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "GLP-1 receptor agonists (liraglutide, semaglutide, dulaglutide) promote weight loss and glycemic control by:",
+    "options": [
+      "Enhancing glucose-dependent insulin secretion, suppressing glucagon, slowing gastric emptying, and increasing central satiety",
+      "Increasing appetite",
+      "Blocking intestinal glucose transporters",
+      "Stimulating cortisol synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enhancing glucose-dependent insulin secretion, suppressing glucagon, slowing gastric emptying, and increasing central satiety\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12470,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "GLP-1 receptor agonists carry an FDA black box warning contraindication in patients with a personal or family history of:",
+    "options": [
+      "Medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "Hypothyroidism",
+      "Osteoporosis",
+      "Hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12471,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pioglitazone (a thiazolidinedione / PPAR-gamma agonist) is contraindicated in patients with:",
+    "options": [
+      "NYHA Class III or IV symptomatic heart failure (causes renal sodium/fluid retention and edema)",
+      "Insulin resistance",
+      "Chronic kidney disease",
+      "Hypothyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NYHA Class III or IV symptomatic heart failure (causes renal sodium/fluid retention and edema)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12472,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acarbose and miglitol reduce postprandial glucose spikes by inhibiting intestinal brush-border alpha-glucosidase. If hypoglycemia occurs while taking acarbose with insulin, what MUST be administered?",
+    "options": [
+      "Pure glucose (dextrose tablets, milk, or IV dextrose) — sucrose (table sugar) cannot be broken down due to alpha-glucosidase blockade",
+      "Cane sugar cubes",
+      "Complex starch crackers",
+      "Diet soda"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pure glucose (dextrose tablets, milk, or IV dextrose) — sucrose (table sugar) cannot be broken down due to alpha-glucosidase blockade\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12473,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How should a patient take oral levothyroxine (T4) for optimal absorption?",
+    "options": [
+      "On an empty stomach with a full glass of water 30 to 60 minutes before breakfast, separated by 4 hours from calcium, iron, and antacids",
+      "With morning calcium and iron supplements",
+      "At bedtime with milk",
+      "Only when feeling fatigued"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"On an empty stomach with a full glass of water 30 to 60 minutes before breakfast, separated by 4 hours from calcium, iron, and antacids\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12474,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which laboratory test is the gold standard for monitoring and titrating levothyroxine replacement in primary hypothyroidism?",
+    "options": [
+      "Serum Thyroid-Stimulating Hormone (TSH) checked 6–8 weeks after dose changes",
+      "Serum calcitonin",
+      "Random cortisol",
+      "Fasting insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum Thyroid-Stimulating Hormone (TSH) checked 6–8 weeks after dose changes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12475,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In elderly patients or those with coronary artery disease, levothyroxine must be initiated at a low dose (\"start low, go slow\") to prevent:",
+    "options": [
+      "Precipitating angina pectoris, myocardial infarction, or atrial fibrillation",
+      "Myxedema coma",
+      "Severe hypoglycemia",
+      "Hypotension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Precipitating angina pectoris, myocardial infarction, or atrial fibrillation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12476,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Methimazole and propylthiouracil (PTU) treat hyperthyroidism (Graves' disease) by inhibiting:",
+    "options": [
+      "Thyroid peroxidase (blocking iodide organification and coupling of MIT/DIT)",
+      "TSH secretion from the pituitary",
+      "Adrenal cortisol synthesis",
+      "Parathyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thyroid peroxidase (blocking iodide organification and coupling of MIT/DIT)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12477,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is propylthiouracil (PTU) preferred over methimazole during the FIRST trimester of pregnancy and in thyroid storm?",
+    "options": [
+      "Methimazole causes aplasia cutis/embryopathy in the first trimester, and PTU additionally inhibits peripheral conversion of T4 to active T3",
+      "PTU has a 7-day half-life",
+      "Methimazole is ineffective in Graves' disease",
+      "PTU causes zero side effects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Methimazole causes aplasia cutis/embryopathy in the first trimester, and PTU additionally inhibits peripheral conversion of T4 to active T3\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12478,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Both methimazole and PTU carry a rare but life-threatening risk of agranulocytosis. Which symptom requires immediate discontinuation and a STAT CBC?",
+    "options": [
+      "Sudden fever and sore throat",
+      "Mild weight gain",
+      "Cold intolerance",
+      "Constipation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sudden fever and sore throat\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12479,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In the management of acute Thyroid Storm, in what sequence must PTU and Lugol's iodine solution be administered?",
+    "options": [
+      "Administer PTU (and propranolol) FIRST, then wait at least 1 hour before giving Lugol's iodine (to prevent iodine from serving as substrate for new hormone synthesis)",
+      "Give Lugol's iodine 2 hours before PTU",
+      "Give aspirin to lower fever (aspirin displaces T4 from TBG and worsens storm)",
+      "Administer levothyroxine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer PTU (and propranolol) FIRST, then wait at least 1 hour before giving Lugol's iodine (to prevent iodine from serving as substrate for new hormone synthesis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12480,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Radioactive iodine (131I) ablation for hyperthyroidism is strictly contraindicated in:",
+    "options": [
+      "Pregnancy and breastfeeding (destroys fetal/infant thyroid gland)",
+      "Adults over age 50",
+      "Patients with toxic multinodular goiter",
+      "Patients allergic to methimazole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pregnancy and breastfeeding (destroys fetal/infant thyroid gland)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12481,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Desmopressin (DDAVP), a synthetic analog of vasopressin selective for V2 receptors, is the treatment of choice for:",
+    "options": [
+      "Central Diabetes Insipidus and nocturnal enuresis (plus mild Hemophilia A / von Willebrand disease)",
+      "Nephrogenic Diabetes Insipidus",
+      "SIADH",
+      "Diabetic ketoacidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central Diabetes Insipidus and nocturnal enuresis (plus mild Hemophilia A / von Willebrand disease)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12482,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tolvaptan and conivaptan treat euvolemic/hypervolemic hyponatremia in SIADH by antagonizing:",
+    "options": [
+      "Renal collecting duct vasopressin V2 receptors (aquaresis — free water excretion without electrolyte loss)",
+      "Aldosterone receptors",
+      "Loop Na+/K+/2Cl- cotransporters",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Renal collecting duct vasopressin V2 receptors (aquaresis — free water excretion without electrolyte loss)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12483,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must serum sodium correction with tolvaptan or hypertonic saline in chronic SIADH NOT exceed 8 to 10 mEq/L in 24 hours?",
+    "options": [
+      "Rapid osmotic shifts trigger Osmotic Demyelination Syndrome (central pontine myelinolysis)",
+      "Causes cerebral edema",
+      "Induces hyperkalemia",
+      "Causes acute renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid osmotic shifts trigger Osmotic Demyelination Syndrome (central pontine myelinolysis)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12484,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cabergoline and bromocriptine shrink prolactin-secreting pituitary adenomas (prolactinomas) by acting as:",
+    "options": [
+      "Dopamine D2 receptor agonists (dopamine is the physiological prolactin-inhibiting factor)",
+      "Dopamine antagonists",
+      "Somatostatin antagonists",
+      "Estrogen agonists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dopamine D2 receptor agonists (dopamine is the physiological prolactin-inhibiting factor)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12485,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Octreotide treats acromegaly, carcinoid syndrome, and VIPomas by mimicking which hypothalamic inhibitory hormone?",
+    "options": [
+      "Somatostatin (inhibits growth hormone, glucagon, insulin, and GI peptides)",
+      "Oxytocin",
+      "Corticotropin-releasing hormone",
+      "Thyrotropin-releasing hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Somatostatin (inhibits growth hormone, glucagon, insulin, and GI peptides)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12486,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oral bisphosphonates (alendronate, risedronate) treat osteoporosis by inhibiting osteoclastic bone resorption. What essential administration instructions prevent severe esophagitis?",
+    "options": [
+      "Take first thing in the morning on an empty stomach with 8 oz of plain water and remain upright (sitting or standing) for at least 30–60 minutes",
+      "Take at bedtime right before lying down",
+      "Take with orange juice or coffee",
+      "Chew tablets thoroughly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Take first thing in the morning on an empty stomach with 8 oz of plain water and remain upright (sitting or standing) for at least 30–60 minutes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12487,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Long-term bisphosphonate or denosumab therapy is associated with which two rare skeletal complications?",
+    "options": [
+      "Osteonecrosis of the jaw (ONJ) and atypical subtrochanteric femur fractures",
+      "Hypercalcemia and gout",
+      "Rickets and scurvy",
+      "Acromegaly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Osteonecrosis of the jaw (ONJ) and atypical subtrochanteric femur fractures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12488,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Teriparatide (recombinant PTH 1–34) is an anabolic osteoporosis therapy that stimulates osteoblastic bone formation when administered as:",
+    "options": [
+      "Intermittent once-daily subcutaneous injection (continuous PTH causes bone resorption)",
+      "Continuous IV infusion",
+      "Oral tablet",
+      "Transdermal patch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intermittent once-daily subcutaneous injection (continuous PTH causes bone resorption)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12489,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Denosumab is a monoclonal antibody for osteoporosis that inhibits osteoclast formation by binding to:",
+    "options": [
+      "RANKL (Receptor Activator of Nuclear Factor Kappa-B Ligand)",
+      "Calcitonin receptors",
+      "Vitamin D receptors",
+      "Estrogen receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"RANKL (Receptor Activator of Nuclear Factor Kappa-B Ligand)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12490,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Raloxifene is a Selective Estrogen Receptor Modulator (SERM) approved for postmenopausal osteoporosis and breast cancer risk reduction because it acts as an:",
+    "options": [
+      "Estrogen agonist in bone and antagonist in breast and endometrial tissue (unlike tamoxifen, does not increase endometrial cancer risk)",
+      "Estrogen agonist in breast tissue",
+      "Pure androgen",
+      "Progestin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Estrogen agonist in bone and antagonist in breast and endometrial tissue (unlike tamoxifen, does not increase endometrial cancer risk)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12491,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cinacalcet treats secondary hyperparathyroidism in CKD and parathyroid carcinoma by acting as a calcimimetic that sensitizes:",
+    "options": [
+      "Calcium-sensing receptors (CaSR) on parathyroid chief cells, suppressing PTH secretion",
+      "Vitamin D receptors",
+      "Renal phosphate transporters",
+      "Calcitonin receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium-sensing receptors (CaSR) on parathyroid chief cells, suppressing PTH secretion\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12492,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In primary adrenal insufficiency (Addison's disease), why is fludrocortisone added to hydrocortisone replacement?",
+    "options": [
+      "Hydrocortisone lacks sufficient mineralocorticoid potency at physiologic doses; fludrocortisone replaces aldosterone to maintain Na+/K+ balance and blood pressure",
+      "Fludrocortisone suppresses ACTH",
+      "Fludrocortisone lowers blood glucose",
+      "Hydrocortisone causes hypernatremia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hydrocortisone lacks sufficient mineralocorticoid potency at physiologic doses; fludrocortisone replaces aldosterone to maintain Na+/K+ balance and blood pressure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12493,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patients with Addison's disease on chronic glucocorticoid replacement must be taught \"sick-day rules\" (doubling or tripling their oral hydrocortisone dose during fever/illness) to prevent:",
+    "options": [
+      "Acute life-threatening Adrenal Crisis (hypotensive shock, hyponatremia, hyperkalemia, hypoglycemia)",
+      "Cushing syndrome",
+      "Thyroid storm",
+      "Diabetic ketoacidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute life-threatening Adrenal Crisis (hypotensive shock, hyponatremia, hyperkalemia, hypoglycemia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12494,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mifepristone (RU-486) is used for medical termination of pregnancy and Cushing syndrome hyperglycemia by antagonizing:",
+    "options": [
+      "Progesterone receptors and glucocorticoid (cortisol) receptors",
+      "Estrogen receptors",
+      "Oxytocin receptors",
+      "LH receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Progesterone receptors and glucocorticoid (cortisol) receptors\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12495,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Combined oral contraceptive pills (estrogen + progestin) are strictly contraindicated in women over age 35 who smoke ≥ 15 cigarettes/day due to high risk of:",
+    "options": [
+      "Venous thromboembolism (DVT/PE), myocardial infarction, and ischemic stroke",
+      "Osteoporosis",
+      "Ovarian cancer",
+      "Iron-deficiency anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Venous thromboembolism (DVT/PE), myocardial infarction, and ischemic stroke\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12496,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oxytocin is administered intravenously to induce or augment labor. What is the priority nursing assessment to prevent uterine rupture and fetal hypoxia?",
+    "options": [
+      "Continuous electronic fetal heart rate and uterine contraction monitoring (stop infusion if tachysystole > 5 contractions in 10 minutes or fetal distress occurs)",
+      "Hourly blood glucose checks",
+      "Deep tendon reflexes every 15 minutes",
+      "Serum potassium every hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continuous electronic fetal heart rate and uterine contraction monitoring (stop infusion if tachysystole > 5 contractions in 10 minutes or fetal distress occurs)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12497,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "High-dose oxytocin infused in electrolyte-free water (D5W) can cause severe hyponatremia and seizures because oxytocin:",
+    "options": [
+      "Shares structural homology with vasopressin (ADH) and exerts weak antidiuretic water-retaining effects",
+      "Stimulates aldosterone",
+      "Causes osmotic diuresis",
+      "Blocks renal sodium channels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Shares structural homology with vasopressin (ADH) and exerts weak antidiuretic water-retaining effects\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12498,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Misoprostol (prostaglandin E1 analog) and carboprost (PGF2α) are used in postpartum hemorrhage to promote uterine contraction. Carboprost is contraindicated in patients with:",
+    "options": [
+      "Bronchial asthma (PGF2α causes severe bronchoconstriction)",
+      "Hypothyroidism",
+      "Gestational diabetes",
+      "Anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bronchial asthma (PGF2α causes severe bronchoconstriction)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12499,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a selective oxytocin receptor antagonist (or beta-2 agonist terbutaline / nifedipine) used as a tocolytic to delay preterm labor?",
+    "options": [
+      "Atosiban (or Nifedipine / Terbutaline)",
+      "Ergometrine",
+      "Dinoprostone",
+      "Misoprostol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Atosiban (or Nifedipine / Terbutaline)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12500,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Finasteride treats Benign Prostatic Hyperplasia (BPH) and male pattern baldness by inhibiting:",
+    "options": [
+      "5-alpha-reductase (blocking conversion of testosterone to potent dihydrotestosterone, DHT)",
+      "Alpha-1A adrenergic receptors",
+      "Aromatase",
+      "PDE-5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"5-alpha-reductase (blocking conversion of testosterone to potent dihydrotestosterone, DHT)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12501,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must pregnant women NEVER handle crushed or broken finasteride tablets?",
+    "options": [
+      "Transdermal absorption inhibits DHT and causes external genital abnormalities (hypospadias) in a male fetus",
+      "Causes maternal hypertension",
+      "Induces preterm labor",
+      "Causes maternal liver failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Transdermal absorption inhibits DHT and causes external genital abnormalities (hypospadias) in a male fetus\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12502,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tamsulosin relieves urinary hesitancy in BPH within days (unlike finasteride which takes 6 months) by selectively blocking:",
+    "options": [
+      "Alpha-1A adrenergic receptors in prostatic and bladder neck smooth muscle",
+      "Muscarinic M3 receptors",
+      "Beta-3 adrenergic receptors",
+      "5-alpha-reductase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alpha-1A adrenergic receptors in prostatic and bladder neck smooth muscle\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12503,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mirabegron treats Overactive Bladder (urge incontinence) without anticholinergic dry mouth/constipation by acting as a selective agonist at:",
+    "options": [
+      "Beta-3 adrenergic receptors (relaxing detrusor smooth muscle)",
+      "Muscarinic M3 receptors",
+      "Alpha-1 receptors",
+      "Nicotinic receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Beta-3 adrenergic receptors (relaxing detrusor smooth muscle)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12504,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which insulin site rotation practice ensures the most consistent absorption rate for daily subcutaneous insulin injections?",
+    "options": [
+      "Rotate injection sites systematically within the SAME anatomical region (e.g., abdomen) spaced 1 inch apart to avoid lipohypertrophy",
+      "Switch randomly between arm, thigh, and abdomen every day",
+      "Inject directly into lipohypertrophic lumps",
+      "Massage the site vigorously after injecting glargine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rotate injection sites systematically within the SAME anatomical region (e.g., abdomen) spaced 1 inch apart to avoid lipohypertrophy\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12505,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Repaglinide and nateglinide (meglitinides) are rapid-acting insulin secretagogues taken immediately before meals. What should the patient do if they skip a meal?",
+    "options": [
+      "Skip that dose of meglitinide to prevent rapid hypoglycemia",
+      "Double the dose at the next meal",
+      "Take it at bedtime",
+      "Take it with insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Skip that dose of meglitinide to prevent rapid hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12506,
+    "examTags": [
+      "PHARM_ENDOCRINOLOGY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Calcitonin salmon nasal spray relieves acute pain from osteoporotic vertebral compression fractures and lowers serum calcium by:",
+    "options": [
+      "Directly inhibiting osteoclastic bone resorption and increasing renal calcium excretion",
+      "Stimulating intestinal calcium absorption",
+      "Activating osteoblasts",
+      "Increasing PTH secretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Directly inhibiting osteoclastic bone resorption and increasing renal calcium excretion\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  }
+]

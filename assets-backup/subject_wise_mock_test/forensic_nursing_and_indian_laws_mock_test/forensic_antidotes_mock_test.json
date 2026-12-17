@@ -1,0 +1,752 @@
+[
+  {
+    "id": 25027,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent is the specific physiological and pharmacological antidote for severe opioid toxicity?",
+    "options": [
+      "Flumazenil",
+      "Naloxone",
+      "Atropine",
+      "Physostigmine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Naloxone is a competitive opioid receptor antagonist that reverses respiratory and central nervous system depression."
+  },
+  {
+    "id": 25028,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "N-acetylcysteine prevents hepatotoxicity in acetaminophen overdose primarily by:",
+    "options": [
+      "Accelerating renal excretion of unmetabolized acetaminophen",
+      "Replenishing hepatic glutathione stores and detoxifying NAPQI",
+      "Inhibiting cytochrome P450 2E1 irreversibly",
+      "Alkalinizing the urine to trap weak acids"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "N-acetylcysteine provides cysteine for glutathione synthesis and binds N-acetyl-p-benzoquinone imine (NAPQI)."
+  },
+  {
+    "id": 25029,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "In organophosphate poisoning, which drug reactivates phosphorylated acetylcholinesterase when given early?",
+    "options": [
+      "Pralidoxime",
+      "Glycopyrrolate",
+      "Biperiden",
+      "Succinylcholine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oximes such as pralidoxime cleave the phosphoryl-enzyme bond before aging occurs."
+  },
+  {
+    "id": 25030,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Atropine treats muscarinic excess in organophosphate poisoning by acting as:",
+    "options": [
+      "A cholinesterase regenerator",
+      "A competitive muscarinic acetylcholine receptor antagonist",
+      "A nicotinic neuromuscular blocker",
+      "A monoamine oxidase inhibitor"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Atropine competitively blocks acetylcholine at postganglionic muscarinic receptors, drying secretions and reversing bradycardia. Antidotes — 50 Multiple Choice Questions Page 1 of 11"
+  },
+  {
+    "id": 25031,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent is a competitive antagonist at the benzodiazepine site of the GABA-A receptor?",
+    "options": [
+      "Baclofen",
+      "Flumazenil",
+      "Naltrexone",
+      "Cyproheptadine mixed overdoses."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Flumazenil selectively reverses benzodiazepine sedation but requires caution due to seizure risk in"
+  },
+  {
+    "id": 25032,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Methanol and ethylene glycol poisonings are treated using fomepizole because fomepizole:",
+    "options": [
+      "Chelates oxalate crystals in renal tubules",
+      "Inhibits alcohol dehydrogenase, blocking formation of toxic metabolites",
+      "Directly neutralizes formic acid in plasma",
+      "Induces hepatic glucuronidation of parent alcohols"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Blocking alcohol dehydrogenase prevents conversion of methanol to formaldehyde/formic acid and ethylene glycol to glycolic/oxalic acid."
+  },
+  {
+    "id": 25033,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which compound is a classic chelating agent used in heavy metal intoxication such as arsenic and mercury?",
+    "options": [
+      "Dimercaprol (BAL)",
+      "Deferasirox",
+      "Protamine sulfate",
+      "Vitamin K1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dimercaprol has sulfhydryl groups that bind heavy metals to form stable, excretable complexes."
+  },
+  {
+    "id": 25034,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Succimer (DMSA) is preferred over dimercaprol for oral chelation in mild-to- moderate lead poisoning because:",
+    "options": [
+      "It redistributes lead into the central nervous system",
+      "It is water-soluble, orally active, and has a wider therapeutic index",
+      "It increases intestinal absorption of dietary lead",
+      "It requires concurrent iron supplementation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Succimer is an oral dithiol chelator with fewer adverse effects than dimercaprol."
+  },
+  {
+    "id": 25035,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Calcium disodium edetate (CaNa2EDTA) is used in lead encephalopathy alongside dimercaprol. What is a key precaution?",
+    "options": [
+      "Administer CaNa2EDTA several hours before dimercaprol",
+      "Administer dimercaprol at least 4 hours before CaNa2EDTA to avoid mobilizing lead into the brain",
+      "Avoid hydration during therapy",
+      "Use disodium edetate instead of calcium disodium edetate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Initiating dimercaprol prior to CaNa2EDTA reduces tissue redistribution and CNS lead elevation. Antidotes — 50 Multiple Choice Questions Page 2 of 11"
+  },
+  {
+    "id": 25036,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which antidote reverses methemoglobinemia by donating electrons via NADPH- dependent methemoglobin reductase?",
+    "options": [
+      "Methylene blue",
+      "Prussian blue",
+      "Dantrolene",
+      "Octreotide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Methylene blue is reduced to leukomethylene blue, which reduces ferric iron (Fe3+) back to ferrous iron (Fe2+)."
+  },
+  {
+    "id": 25037,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Methylene blue is contraindicated or ineffective in patients with which enzyme deficiency?",
+    "options": [
+      "Glucose-6-phosphate dehydrogenase (G6PD) deficiency",
+      "Xanthine oxidase deficiency",
+      "Pseudocholinesterase deficiency",
+      "Carbonic anhydrase deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "G6PD deficiency limits NADPH production needed to reduce methylene blue and increases hemolysis risk."
+  },
+  {
+    "id": 25038,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Hydroxocobalamin treats cyanide poisoning primarily by:",
+    "options": [
+      "Binding cyanide ions to form non-toxic cyanocobalamin",
+      "Inhibiting cytochrome oxidase to block cyanide uptake",
+      "Inducing severe methemoglobinemia",
+      "Increasing urinary acidification"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hydroxocobalamin complexes with cyanide to form cyanocobalamin (vitamin B12), which is excreted in urine without inducing methemoglobinemia."
+  },
+  {
+    "id": 25039,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Sodium thiosulfate acts as a cyanide antidote by serving as a sulfur donor for which enzyme?",
+    "options": [
+      "Rhodanese (thiosulfate sulfurtransferase)",
+      "Catalase",
+      "Aldehyde dehydrogenase",
+      "Monoamine oxidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rhodanese transfers sulfur from thiosulfate to cyanide, converting it to less toxic thiocyanate."
+  },
+  {
+    "id": 25040,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Deferoxamine is specifically indicated for acute poisoning with:",
+    "options": [
+      "Iron",
+      "Thallium",
+      "Copper",
+      "Lithium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Deferoxamine chelates free ferric iron in blood and tissues to form ferrioxamine, excreted renally. Antidotes — 50 Multiple Choice Questions Page 3 of 11"
+  },
+  {
+    "id": 25041,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent enhances elimination of thallium and cesium by interrupting enterohepatic circulation?",
+    "options": [
+      "Prussian blue (ferric hexacyanoferrate)",
+      "Penicillamine",
+      "Physostigmine",
+      "Leucovorin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prussian blue exchanges potassium ions for thallium ions in the gut lumen, preventing reabsorption."
+  },
+  {
+    "id": 25042,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "D-penicillamine is classically used in chelation therapy for toxicity involving:",
+    "options": [
+      "Copper",
+      "Carbon monoxide",
+      "Digoxin",
+      "Organophosphates"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "D-penicillamine chelates copper and promotes its urinary excretion, also used in Wilson disease."
+  },
+  {
+    "id": 25043,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which antidote is used for severe, life-threatening digoxin or digitoxin poisoning?",
+    "options": [
+      "Digoxin immune Fab (antidigoxin antibodies)",
+      "Atropine alone",
+      "Protamine sulfate",
+      "Calcium gluconate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Digoxin immune Fab fragments bind free cardiac glycosides in serum, reversing dysrhythmias and hyperkalemia."
+  },
+  {
+    "id": 25044,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Protamine sulfate reverses the anticoagulant effect of unfractionated heparin by:",
+    "options": [
+      "Activating antithrombin III",
+      "Acting as a positively charged base that binds negatively charged heparin",
+      "Stimulating hepatic synthesis of clotting factors II, VII, IX, and X",
+      "Inhibiting plasminogen activation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Protamine forms a stable, inactive salt complex with anionic heparin molecules."
+  },
+  {
+    "id": 25045,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Warfarin-induced coagulopathy is reversed by administering:",
+    "options": [
+      "Phytonadione (Vitamin K1) and/or prothrombin complex concentrate",
+      "Protamine sulfate",
+      "Methylene blue",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin K1 restores gamma-carboxylation of vitamin K-dependent clotting factors, while PCC provides immediate factors. Antidotes — 50 Multiple Choice Questions Page 4 of 11"
+  },
+  {
+    "id": 25046,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent is a specific reversal agent for dabigatran?",
+    "options": [
+      "Idarucizumab",
+      "Andexanet alfa",
+      "Sugammadex",
+      "Cyproheptadine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Idarucizumab is a humanized monoclonal antibody fragment that binds dabigatran with high affinity."
+  },
+  {
+    "id": 25047,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Andexanet alfa functions as a decoy recombinant protein to reverse:",
+    "options": [
+      "Direct factor Xa inhibitors such as apixaban and rivaroxaban",
+      "Beta-adrenergic blockers",
+      "Tricyclic antidepressants",
+      "Calcium channel blockers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Andexanet alfa sequesters factor Xa inhibitors, restoring endogenous factor Xa activity."
+  },
+  {
+    "id": 25048,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Physostigmine is a tertiary amine cholinesterase inhibitor used in severe central anticholinergic syndrome because:",
+    "options": [
+      "It cannot cross the blood-brain barrier",
+      "It crosses the blood-brain barrier to increase CNS acetylcholine",
+      "It blocks muscarinic receptors centrally",
+      "It chelates anticholinergic drugs"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Unlike quaternary amines such as neostigmine, physostigmine enters the central nervous system to reverse delirium."
+  },
+  {
+    "id": 25049,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which drug is used to treat malignant hyperthermia and neuroleptic malignant syndrome by inhibiting ryanodine receptors?",
+    "options": [
+      "Dantrolene",
+      "Bromocriptine",
+      "Cyproheptadine",
+      "Amantadine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dantrolene depresses excitation-contraction coupling by reducing calcium release from the sarcoplasmic reticulum."
+  },
+  {
+    "id": 25050,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Serotonin syndrome with prominent 5-HT2A receptor overactivity may be treated with which antagonist?",
+    "options": [
+      "Cyproheptadine",
+      "Atropine",
+      "Naloxone",
+      "Pralidoxime"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cyproheptadine is a non-selective 5-HT1A and 5-HT2A antagonist used as adjunctive therapy in moderate serotonin toxicity. Antidotes — 50 Multiple Choice Questions Page 5 of 11"
+  },
+  {
+    "id": 25051,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "High-dose insulin euglycemia therapy is utilized in severe calcium channel blocker and beta-blocker toxicity primarily to:",
+    "options": [
+      "Improve myocardial contractility and carbohydrate metabolism in stressed myocytes",
+      "Cause profound hypoglycemia",
+      "Chelate calcium ions in serum",
+      "Accelerate renal filtration of lipophilic drugs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High-dose insulin supports myocardial inotropy and glucose uptake during shock states induced by CCBs or beta-blockers."
+  },
+  {
+    "id": 25052,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Intravenous lipid emulsion (20% lipid) is used as rescue therapy in severe systemic toxicity from:",
+    "options": [
+      "Lipophilic local anesthetics such as bupivacaine",
+      "Elementary phosphorus",
+      "Arsenic trioxide",
+      "Hydrochloric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intravenous lipid emulsion helps sequester lipophilic drugs and supports cardiac resuscitation in local anesthetic systemic toxicity."
+  },
+  {
+    "id": 25053,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent reduces toxicity from high-dose methotrexate by bypassing dihydrofolate reductase inhibition?",
+    "options": [
+      "Leucovorin (folinic acid)",
+      "Pyridoxine (Vitamin B6)",
+      "Thiamine (Vitamin B1)",
+      "Riboflavin (Vitamin B2)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leucovorin supplies reduced folate directly to rescue normal cells from methotrexate cytotoxicity."
+  },
+  {
+    "id": 25054,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Pyridoxine (Vitamin B6) is the specific antidote for seizures and metabolic acidosis caused by:",
+    "options": [
+      "Isoniazid (INH) overdose",
+      "Theophylline overdose",
+      "Salicylate overdose",
+      "Paraquat ingestion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Isoniazid depletes pyridoxal-5-phosphate, reducing GABA synthesis; pyridoxine restores GABA formation."
+  },
+  {
+    "id": 25055,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Octreotide is used in sulfonylurea-induced refractory hypoglycemia because it:",
+    "options": [
+      "Inhibits insulin secretion from pancreatic beta cells via somatostatin receptors",
+      "Stimulates glucagon secretion from alpha cells",
+      "Blocks glucose reabsorption in the kidney",
+      "Accelerates hepatic glycogenolysis directly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Octreotide suppresses calcium influx in beta cells, decreasing sulfonylurea-stimulated insulin release. Antidotes — 50 Multiple Choice Questions Page 6 of 11"
+  },
+  {
+    "id": 25056,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent reverses neuromuscular blockade caused by rocuronium or vecuronium by encapsulation?",
+    "options": [
+      "Sugammadex",
+      "Edrophonium",
+      "Neostigmine",
+      "Succinylcholine blockers in plasma."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sugammadex is a modified gamma-cyclodextrin that encapsulates steroidal neuromuscular"
+  },
+  {
+    "id": 25057,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which of the following is considered a universal gastrointestinal adsorbant rather than a chemical antidote?",
+    "options": [
+      "Activated charcoal",
+      "Pralidoxime",
+      "Fomepizole",
+      "Deferoxamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Activated charcoal provides a large surface area to adsorb many ingested toxins in the gastrointestinal tract."
+  },
+  {
+    "id": 25058,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Activated charcoal is generally poorly effective or not indicated for ingestion of:",
+    "options": [
+      "Strong acids, alkalis, iron salts, or lithium",
+      "Carbamazepine or phenobarbital",
+      "Theophylline",
+      "Amitriptyline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Corrosives do not adsorb well and risk mucosal injury, while metals/ions like iron and lithium bind poorly to charcoal."
+  },
+  {
+    "id": 25059,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Sodium bicarbonate is used in severe tricyclic antidepressant cardiotoxicity primarily because:",
+    "options": [
+      "Sodium loading and mild serum alkalization overcome fast sodium channel blockade",
+      "It chelates tricyclic molecules in blood",
+      "It acts as a direct beta-1 agonist",
+      "It induces rapid vomiting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sodium ions and alkalization help narrow a widened QRS complex and reduce ventricular arrhythmias from sodium channel blockade."
+  },
+  {
+    "id": 25060,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Glucagon is classically administered in severe beta-blocker poisoning because it:",
+    "options": [
+      "Increases intracellular cAMP via glucagon receptors independently of beta-adrenergic receptors",
+      "Blocks alpha-1 adrenergic receptors",
+      "Accelerates hepatic metabolism of propranolol",
+      "Chelates beta-blockers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucagon activates adenylyl cyclase through its own receptor pathway, promoting inotropy and chronotropy. Antidotes — 50 Multiple Choice Questions Page 7 of 11"
+  },
+  {
+    "id": 25061,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "In carbon monoxide poisoning, the primary definitive treatment to accelerate carboxyhemoglobin clearance is:",
+    "options": [
+      "100% oxygen (and hyperbaric oxygen in selected severe cases)",
+      "Methylene blue",
+      "Atropine",
+      "Calcium gluconate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High inspired oxygen partial pressure hastens dissociation of carbon monoxide from hemoglobin."
+  },
+  {
+    "id": 25062,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which statement correctly distinguishes a chemical antidote from a physiological antidote?",
+    "options": [
+      "A chemical antidote reacts with the poison to form a less toxic or easily excreted compound; a physiological antidote opposes its effects via another pathway",
+      "A physiological antidote binds the poison directly in the stomach; a chemical antidote blocks receptors",
+      "Chemical antidotes only work for gases; physiological antidotes only work for metals",
+      "There is no distinction between chemical and physiological antidotes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chemical antidotes neutralize or chelate the toxin directly, whereas physiological/pharmacological antidotes counteract its actions."
+  },
+  {
+    "id": 25063,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which agent is used to reduce mesna-preventable hemorrhagic cystitis? Trick check: which drug prevents ifosfamide/cyclophosphamide hemorrhagic cystitis?",
+    "options": [
+      "Mesna",
+      "Disulfiram",
+      "Amifostine",
+      "Dexrazoxane"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mesna binds acrolein, the urotoxic metabolite of cyclophosphamide and ifosfamide, in the bladder."
+  },
+  {
+    "id": 25064,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Dexrazoxane is used as a cardioprotectant against cumulative cardiotoxicity from:",
+    "options": [
+      "Anthracyclines such as doxorubicin",
+      "Organochlorine insecticides",
+      "Cholera toxin",
+      "Botulinum toxin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dexrazoxane chelates intracellular iron and reduces iron-mediated free radical damage associated with anthracyclines."
+  },
+  {
+    "id": 25065,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which drug acts as an aldehyde dehydrogenase inhibitor and is used as an aversive deterrent in chronic alcohol use disorder?",
+    "options": [
+      "Disulfiram",
+      "Naloxone",
+      "Fomepizole",
+      "Leucovorin Antidotes — 50 Multiple Choice Questions Page 8 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Disulfiram inhibits aldehyde dehydrogenase, causing acetaldehyde accumulation and unpleasant flushing/nausea if alcohol is consumed."
+  },
+  {
+    "id": 25066,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "In hydrofluoric acid burns, calcium gluconate is applied topically or injected locally/intra-arterially because:",
+    "options": [
+      "Calcium binds fluoride ions to form insoluble calcium fluoride, preventing tissue destruction and hypocalcemia",
+      "Calcium neutralizes the pH to 7.0 immediately",
+      "Fluoride is oxidized to elemental fluorine",
+      "Calcium inhibits cholinesterase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fluoride penetrates tissues deeply and binds calcium and magnesium; supplemental calcium precipitates fluoride and prevents systemic hypocalcemia."
+  },
+  {
+    "id": 25067,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "What is the term for \"aging\" of the phosphorylated acetylcholinesterase complex after organophosphate exposure?",
+    "options": [
+      "Loss of an alkyl group from the bound organophosphate, rendering the enzyme resistant to oxime reactivation",
+      "Spontaneous hydrolysis that restores normal enzyme activity",
+      "Binding of atropine to the active site",
+      "Conversion of organophosphate to a carbamate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Once dealkylation (\"aging\") occurs, oximes such as pralidoxime cannot regenerate active acetylcholinesterase."
+  },
+  {
+    "id": 25068,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Compared with organophosphate poisoning, carbamate insecticide poisoning typically has:",
+    "options": [
+      "More rapidly reversible carbamylation of cholinesterase and shorter duration of action",
+      "Permanent irreversible enzyme aging within minutes",
+      "No muscarinic signs",
+      "Requirement for lifelong chelation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Carbamates dissociate more rapidly from cholinesterase and do not undergo classic aging like organophosphates."
+  },
+  {
+    "id": 25069,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Silibinin (silymarin) is investigated and used in some regions as an adjunctive hepatoprotective agent following ingestion of:",
+    "options": [
+      "Amanita phalloides (amatoxin-containing mushrooms)",
+      "Paraquat dichloride",
+      "Boric acid",
+      "Camphor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Amatoxins inhibit RNA polymerase II in hepatocytes; silibinin helps limit hepatocyte uptake and oxidative injury alongside supportive care. Antidotes — 50 Multiple Choice Questions Page 9 of 11"
+  },
+  {
+    "id": 25070,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which of the following is NOT a specific antidote for a single toxin class?",
+    "options": [
+      "Hemodialysis",
+      "Naloxone",
+      "Flumazenil",
+      "Idarucizumab"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hemodialysis is an extracorporeal elimination modality used for selected dialyzable poisons, not a pharmacological antidote."
+  },
+  {
+    "id": 25071,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Why is supplemental oxygen titrated carefully in paraquat ingestion?",
+    "options": [
+      "High oxygen fractions can exacerbate paraquat-induced redox cycling and pulmonary superoxide injury",
+      "Oxygen converts paraquat into a volatile gas",
+      "Oxygen prevents gastric emptying",
+      "Oxygen causes immediate methemoglobinemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Paraquat generates reactive oxygen species in lung tissue, so excessive oxygen may worsen oxidative lung damage."
+  },
+  {
+    "id": 25072,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Naltrexone differs from naloxone in that naltrexone:",
+    "options": [
+      "Has a longer duration of action and is used orally/intramuscularly for relapse prevention rather than acute overdose reversal",
+      "Is a mu-opioid agonist",
+      "Is administered intravenously for respiratory arrest",
+      "Reverses benzodiazepine toxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naltrexone is a long-acting opioid antagonist used for maintenance/relapse prevention after detoxification."
+  },
+  {
+    "id": 25073,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which antidote kit component induces methemoglobinemia deliberately in cyanide poisoning?",
+    "options": [
+      "Amyl nitrite / sodium nitrite",
+      "Prussian blue",
+      "Calcium gluconate",
+      "Protamine sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nitrites oxidize hemoglobin to methemoglobin (Fe3+), which has a high affinity for cyanide and pulls it off cytochrome oxidase."
+  },
+  {
+    "id": 25074,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which general clinical principle applies before administering any antidote?",
+    "options": [
+      "Prioritize airway, breathing, circulation, and supportive stabilization alongside targeted history/examination",
+      "Delay airway management until antidotes are obtained",
+      "Administer multiple antidotes empirically regardless of clinical presentation",
+      "Rely solely on antidotes without monitoring vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Resuscitation and supportive care are foundational; antidotes complement, rather than replace, stabilization. Antidotes — 50 Multiple Choice Questions Page 10 of 11"
+  },
+  {
+    "id": 25075,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Urinary alkalinization with sodium bicarbonate enhances elimination of weak acids with high renal clearance by:",
+    "options": [
+      "Converting the drug into its ionized form (\"ion trapping\"), reducing tubular reabsorption",
+      "Increasing plasma protein binding of the drug",
+      "Decreasing glomerular filtration rate",
+      "Converting weak acids into lipid-soluble bases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ionized molecules cross lipid membranes poorly, keeping the drug in tubular fluid for excretion."
+  },
+  {
+    "id": 25076,
+    "examCategory": "subject_forensic_antidotes",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Antidotes",
+    "question": "Which pairing of toxin and antidote is accurate?",
+    "options": [
+      "Acetaminophen — N-acetylcysteine",
+      "Opioids — Flumazenil",
+      "Heparin — Vitamin K1",
+      "Warfarin — Protamine sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acetaminophen is treated with N-acetylcysteine; opioids with naloxone; heparin with protamine; warfarin with vitamin K1/PCC. Quick Reference Summary Toxin / Class Primary Antidote / Agent Core Mechanism Opioids Naloxone Competitive opioid receptor antagonism Acetaminophen N-acetylcysteine Glutathione repletion & NAPQI detoxification Organophosphates Atropine + Pralidoxime Muscarinic blockade + cholinesterase reactivation Methanol / Ethylene Glycol Fomepizole (or ethanol) Alcohol dehydrogenase inhibition Cyanide Hydroxocobalamin / Nitrites + Thiosulfate Cyanocobalamin binding / methemoglobin & rhodanese pathway Antidotes — 50 Multiple Choice Questions Page 11 of 11"
+  }
+]

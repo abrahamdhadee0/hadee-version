@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8117,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Type 1 diabetes mellitus is primarily characterized by:",
+    "options": [
+      "Autoimmune destruction of pancreatic beta cells leading to absolute insulin deficiency and lifelong need for exogenous insulin",
+      "Normal insulin secretion with zero glucose in blood",
+      "Excessive insulin production by beta cells alone",
+      "Lack of growth hormone only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Autoimmune destruction of pancreatic beta cells leading to absolute insulin deficiency and lifelong need for exogenous insulin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8118,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Type 2 diabetes mellitus is primarily characterized by:",
+    "options": [
+      "Insulin resistance in target tissues accompanied by progressive relative insulin secretory dysfunction",
+      "Complete absence of pancreas at birth in all cases",
+      "Excess ADH secretion",
+      "Low serum potassium from thyroid storm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin resistance in target tissues accompanied by progressive relative insulin secretory dysfunction\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8119,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 19-year-old with Type 1 diabetes misses insulin doses during a viral illness and presents with blood glucose 430 mg/dL, Kussmaul respirations, fruity breath, nausea/vomiting, arterial pH 7.22, HCO3− 11 mEq/L, and positive serum/urine ketones. What is the diagnosis?",
+    "options": [
+      "Diabetic Ketoacidosis (DKA)",
+      "Hyperosmolar Hyperglycemic State (HHS)",
+      "Diabetes insipidus",
+      "SIADH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetic Ketoacidosis (DKA)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8120,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 71-year-old with Type 2 diabetes has had poor fluid intake for 4 days and presents with blood glucose 780 mg/dL, serum osmolality 348 mOsm/kg, severe dehydration, confusion, pH 7.38, HCO3− 22 mEq/L, and negative ketones. Which condition is present?",
+    "options": [
+      "Hyperosmolar Hyperglycemic State (HHS)",
+      "Diabetic Ketoacidosis (DKA)",
+      "Hypoglycemia",
+      "Hypothyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperosmolar Hyperglycemic State (HHS)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8121,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which oral antihyperglycemic medication is commonly first-line in Type 2 diabetes (unless contraindicated) and reduces hepatic glucose output?",
+    "options": [
+      "Metformin",
+      "Regular insulin IV",
+      "Glucagon",
+      "Propylthiouracil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Metformin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8122,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking metformin is scheduled for a CT scan with IV iodinated contrast and has an eGFR of 24 mL/min. What should the nurse verify with the provider/radiology team?",
+    "options": [
+      "Whether metformin should be held at the time of or before/after the contrast procedure and renal function monitored per guidelines to reduce lactic acidosis risk",
+      "Give triple dose of metformin right before contrast",
+      "Ignore kidney function",
+      "Stop all blood pressure checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Whether metformin should be held at the time of or before/after the contrast procedure and renal function monitored per guidelines to reduce lactic acidosis risk\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8123,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which chronic microvascular complications of diabetes mellitus are commonly remembered as retinopathy, nephropathy, and neuropathy?",
+    "options": [
+      "Small-vessel eye (retina), kidney (glomeruli), and peripheral/autonomic nerve damage",
+      "Coronary, carotid, and peripheral large-artery atherosclerosis only",
+      "Gallstones and pancreatitis only",
+      "Thyroid goiter only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Small-vessel eye (retina), kidney (glomeruli), and peripheral/autonomic nerve damage\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8124,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with long-standing diabetes has numbness and tingling (paresthesia) and decreased sensation in both feet. Which foot care teaching is essential?",
+    "options": [
+      "Inspect feet daily (using a mirror or help if needed), wear well-fitting shoes/clean socks (never walk barefoot), test bath water temperature with hand/thermometer rather than insensate feet, and avoid heating pads/hot water bottles on feet",
+      "Walk barefoot outdoors to toughen the soles",
+      "Use a hot heating pad on numb feet",
+      "Cut corns and calluses with a razor blade"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspect feet daily (using a mirror or help if needed), wear well-fitting shoes/clean socks (never walk barefoot), test bath water temperature with hand/thermometer rather than insensate feet, and avoid heating pads/hot water bottles on feet\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8125,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which macrovascular complications are associated with diabetes mellitus?",
+    "options": [
+      "Coronary artery disease (myocardial infarction), cerebrovascular disease (stroke), and peripheral arterial disease (PAD)",
+      "Diabetic ketoacidosis only",
+      "Cataracts only",
+      "Nephrogenic diabetes insipidus only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Coronary artery disease (myocardial infarction), cerebrovascular disease (stroke), and peripheral arterial disease (PAD)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8126,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During initial resuscitation of DKA, why is isotonic IV fluid replacement (such as 0.9% sodium chloride per protocol) typically started promptly?",
+    "options": [
+      "To restore intravascular volume, improve tissue/renal perfusion, and help lower blood glucose alongside insulin therapy",
+      "To cause intentional fluid overload and pulmonary edema",
+      "Because DKA patients have excess intravascular fluid",
+      "Fluids are never used in DKA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To restore intravascular volume, improve tissue/renal perfusion, and help lower blood glucose alongside insulin therapy\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8127,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which laboratory finding helps differentiate DKA from HHS?",
+    "options": [
+      "DKA features prominent ketoacidosis (low arterial pH, low serum bicarbonate, positive ketones), whereas HHS has marked hyperosmolality/hyperglycemia with minimal/absent ketoacidosis",
+      "HHS always has pH of 6.8",
+      "DKA always has blood glucose below 70 mg/dL",
+      "There is no difference in pH or ketones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DKA features prominent ketoacidosis (low arterial pH, low serum bicarbonate, positive ketones), whereas HHS has marked hyperosmolality/hyperglycemia with minimal/absent ketoacidosis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8128,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA is on an IV regular insulin infusion and blood glucose falls to 220 mg/dL while the anion gap/acidosis is still resolving. What change in IV fluid is often ordered?",
+    "options": [
+      "Adding dextrose (such as D5-containing IV fluid per protocol) once glucose drops below ~200–250 mg/dL so insulin can continue clearing ketoacidosis without causing hypoglycemia",
+      "Stopping IV insulin while acidosis is still present",
+      "Giving pure free water IV push",
+      "Stopping all blood glucose checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adding dextrose (such as D5-containing IV fluid per protocol) once glucose drops below ~200–250 mg/dL so insulin can continue clearing ketoacidosis without causing hypoglycemia\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8129,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which insulin is the standard choice for continuous intravenous infusion in DKA and HHS?",
+    "options": [
+      "Short-acting regular insulin",
+      "Insulin glargine (long-acting)",
+      "NPH insulin",
+      "Oral glipizide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Short-acting regular insulin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8130,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes asks how regular aerobic exercise affects blood glucose. What is an accurate nursing explanation?",
+    "options": [
+      "\"Physical activity increases glucose uptake by muscles and improves insulin sensitivity, though you should monitor blood glucose and carry fast-acting carbs if taking insulin or insulin secretagogues.\"",
+      "\"Exercise permanently raises blood sugar to 500 mg/dL.\"",
+      "\"People with diabetes should never exercise.\"",
+      "\"Exercise eliminates the need to check glucose.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Physical activity increases glucose uptake by muscles and improves insulin sensitivity, though you should monitor blood glucose and carry fast-acting carbs if taking insulin or insulin secretagogues.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8131,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which renal screening test is used annually in diabetes to detect early diabetic kidney disease (albuminuria)?",
+    "options": [
+      "Urine albumin-to-creatinine ratio (UACR) along with serum creatinine and eGFR",
+      "Serum amylase",
+      "Bleeding time",
+      "Sputum culture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urine albumin-to-creatinine ratio (UACR) along with serum creatinine and eGFR\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8132,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes has an infected foot ulcer with redness, warmth, purulent drainage, and blood glucose of 310 mg/dL. Why does infection worsen blood glucose?",
+    "options": [
+      "Infection triggers stress hormones (cortisol, epinephrine, glucagon) and inflammatory cytokines that increase insulin resistance and blood glucose",
+      "Infection lowers insulin needs to zero",
+      "Bacteria consume all glucose in the bloodstream instantly",
+      "Infection has no metabolic effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infection triggers stress hormones (cortisol, epinephrine, glucagon) and inflammatory cytokines that increase insulin resistance and blood glucose\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8133,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the purpose of regular dilated retinal eye exams in patients with diabetes mellitus?",
+    "options": [
+      "Early detection and treatment of diabetic retinopathy and macular edema to prevent vision loss",
+      "To measure serum potassium",
+      "To check lung crackles",
+      "To measure clotting time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Early detection and treatment of diabetic retinopathy and macular edema to prevent vision loss\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8134,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes is sick with flu symptoms and has a blood glucose of 285 mg/dL. The nurse checks urine ketones and finds moderate-to-large ketones. What should the nurse do?",
+    "options": [
+      "Notify the healthcare provider promptly per sick-day protocol, monitor glucose/ketones/hydration/vitals closely, and follow ordered insulin and fluid instructions",
+      "Tell the patient ketones are harmless and do nothing",
+      "Give a large meal of candy",
+      "Stop all insulin doses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the healthcare provider promptly per sick-day protocol, monitor glucose/ketones/hydration/vitals closely, and follow ordered insulin and fluid instructions\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8135,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which hormone deficiency causes Type 1 diabetes mellitus?",
+    "options": [
+      "Insulin (produced by pancreatic islet beta cells)",
+      "Thyroxine (T4)",
+      "Aldosterone",
+      "Antidiuretic hormone (ADH)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin (produced by pancreatic islet beta cells)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8136,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is drawing up NPH insulin and regular insulin in the same syringe. What is the standard order of drawing up insulins?",
+    "options": [
+      "Inject air into NPH vial first, inject air into regular vial, draw up clear/short-acting regular insulin first, then draw up cloudy/intermediate-acting NPH insulin (follow current institutional policy)",
+      "Draw cloudy insulin first and push it into the clear vial",
+      "Draw up regular insulin only after injecting into the patient",
+      "Shake NPH violently into foam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inject air into NPH vial first, inject air into regular vial, draw up clear/short-acting regular insulin first, then draw up cloudy/intermediate-acting NPH insulin (follow current institutional policy)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8137,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which abdominal symptom can occur in DKA and often improves as ketoacidosis and dehydration resolve?",
+    "options": [
+      "Diffuse abdominal pain, nausea, and vomiting",
+      "Isolated left big toe pain",
+      "Painless clubbing",
+      "Ear discharge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diffuse abdominal pain, nausea, and vomiting\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8138,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes is prescribed a sulfonylurea (such as glimepiride or glipizide). Which side effect must the nurse emphasize in patient teaching?",
+    "options": [
+      "Risk of hypoglycemia (especially if meals are skipped, delayed, or combined with alcohol/excess exercise)",
+      "Severe hair growth on palms only",
+      "Complete inability to urinate",
+      "Yellow-green vision halos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Risk of hypoglycemia (especially if meals are skipped, delayed, or combined with alcohol/excess exercise)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8139,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lifestyle modification is foundational across diabetes prevention and management?",
+    "options": [
+      "Balanced nutrition/carbohydrate awareness, regular physical activity, weight management as appropriate, tobacco avoidance, and medication adherence",
+      "Eliminating all carbohydrates and fluids",
+      "Stopping all physical activity",
+      "Ignoring blood pressure and lipids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Balanced nutrition/carbohydrate awareness, regular physical activity, weight management as appropriate, tobacco avoidance, and medication adherence\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8140,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes has a blood glucose of 290 mg/dL and is ordered IV fluids and IV insulin for DKA. Why is potassium often added to IV fluids once serum potassium is in a safe range with adequate urine output?",
+    "options": [
+      "To prevent or treat dangerous hypokalemia as insulin shifts potassium intracellularly and potassium is lost in urine/vomiting",
+      "Because DKA causes potassium to vanish into air",
+      "Potassium cures hyperglycemia by itself",
+      "Potassium is given to stop breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To prevent or treat dangerous hypokalemia as insulin shifts potassium intracellularly and potassium is lost in urine/vomiting\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8141,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Gestational diabetes mellitus (GDM) is defined as diabetes first diagnosed during:",
+    "options": [
+      "Pregnancy (typically in the second or third trimester, not clearly overt diabetes prior to pregnancy)",
+      "Menopause",
+      "Infancy only",
+      "Post-thyroidectomy recovery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pregnancy (typically in the second or third trimester, not clearly overt diabetes prior to pregnancy)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8142,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes has gastroparesis (delayed gastric emptying from autonomic neuropathy) and reports early fullness, bloating, and erratic post-meal blood sugars. Why does timing mealtime insulin require care?",
+    "options": [
+      "Delayed stomach emptying slows nutrient absorption, which can cause mismatch with rapid-acting insulin if given too early before food leaves the stomach",
+      "Gastroparesis speeds digestion to 1 second",
+      "Insulin is absorbed in the stomach acid only",
+      "Timing has no effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Delayed stomach emptying slows nutrient absorption, which can cause mismatch with rapid-acting insulin if given too early before food leaves the stomach\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8143,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is a classic sign of autonomic neuropathy in long-standing diabetes?",
+    "options": [
+      "Orthostatic hypotension (dizziness/BP drop upon standing), resting tachycardia, gastroparesis, or bladder dysfunction",
+      "Stiff neck with Brudzinski sign",
+      "Exophthalmos",
+      "Painless rash on knees only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Orthostatic hypotension (dizziness/BP drop upon standing), resting tachycardia, gastroparesis, or bladder dysfunction\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8144,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HHS is severely dehydrated with dry mucous membranes, poor skin turgor, and low urine output. Why is gradual, controlled fluid and glucose correction important in HHS?",
+    "options": [
+      "To restore volume and perfusion safely while avoiding rapid osmolality shifts and fluid overload/cerebral complications",
+      "To cause rapid water intoxication",
+      "Because dehydration is beneficial in HHS",
+      "Fluids are contraindicated in HHS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To restore volume and perfusion safely while avoiding rapid osmolality shifts and fluid overload/cerebral complications\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8145,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which type of insulin is cloudy and must be gently rolled/inverted (not shaken vigorously) before drawing up?",
+    "options": [
+      "NPH (intermediate-acting insulin)",
+      "Insulin glargine",
+      "Regular insulin",
+      "Insulin lispro"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NPH (intermediate-acting insulin)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8146,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes asks why they still need basal insulin even when they cannot eat due to nausea. What is the best nursing response?",
+    "options": [
+      "\"The liver continuously releases glucose even when you aren’t eating; basal insulin helps regulate background glucose and prevent DKA, though you should check blood sugar/ketones and follow your provider’s sick-day plan.\"",
+      "\"The body makes zero glucose when not eating.\"",
+      "\"Skipping all insulin when nauseous prevents DKA.\"",
+      "\"Basal insulin only works if you eat 500 grams of sugar.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"The liver continuously releases glucose even when you aren’t eating; basal insulin helps regulate background glucose and prevent DKA, though you should check blood sugar/ketones and follow your provider’s sick-day plan.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8147,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"polyuria\" in uncontrolled diabetes mellitus primarily result from?",
+    "options": [
+      "Osmotic diuresis when filtered blood glucose exceeds the renal tubular transport maximum for reabsorption",
+      "Excessive ADH secretion",
+      "Complete kidney failure with zero urine",
+      "Low blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Osmotic diuresis when filtered blood glucose exceeds the renal tubular transport maximum for reabsorption\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8148,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is undergoing foot examination and has a callus with erythema and warmth around the edges. What should the nurse do?",
+    "options": [
+      "Report the erythema/warmth to the provider promptly, avoid weight-bearing pressure on the area per orders, keep clean/dressed per protocol, and monitor for infection",
+      "Ignore redness because calluses are harmless",
+      "Soak the foot in very hot water for 2 hours",
+      "Trim the inflamed skin with nail clippers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Report the erythema/warmth to the provider promptly, avoid weight-bearing pressure on the area per orders, keep clean/dressed per protocol, and monitor for infection\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8149,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which blood test helps evaluate acid-base status and severity of acidosis in DKA?",
+    "options": [
+      "Arterial or venous blood gas (pH and HCO3−) and serum electrolytes (including anion gap)",
+      "Bleeding time",
+      "Serum lipase",
+      "TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Arterial or venous blood gas (pH and HCO3−) and serum electrolytes (including anion gap)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8150,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes has an HbA1c of 7.0% and reports no hypoglycemic episodes or bothersome symptoms. How is this generally viewed?",
+    "options": [
+      "Close to or within many standard glycemic targets (individualized by age, comorbidities, and hypoglycemia risk), supporting continuation of current plan and regular follow-up",
+      "A sign of immediate fatal coma",
+      "Proof that diabetes is cured without care",
+      "A reason to stop all monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Close to or within many standard glycemic targets (individualized by age, comorbidities, and hypoglycemia risk), supporting continuation of current plan and regular follow-up\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8151,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is medical identification (such as a medical alert card/bracelet) recommended for patients taking insulin or insulin secretagogues?",
+    "options": [
+      "So emergency responders and clinicians quickly recognize diabetes and hypoglycemia/hyperglycemia risk if the patient becomes confused or unresponsive",
+      "It replaces blood glucose checks",
+      "It prevents insulin from expiring",
+      "It lowers HbA1c automatically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"So emergency responders and clinicians quickly recognize diabetes and hypoglycemia/hyperglycemia risk if the patient becomes confused or unresponsive\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8152,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes has a blood glucose of 380 mg/dL, serum bicarbonate of 14 mEq/L, and pH of 7.26. Which nursing assessment is essential during hourly care?",
+    "options": [
+      "Vital signs, respiratory rate/pattern, mental status/GCS, hourly urine output, fluid balance, blood glucose, and electrolytes/potassium",
+      "Pupil size only once a shift",
+      "Nail bed color only",
+      "Stool guaiac only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vital signs, respiratory rate/pattern, mental status/GCS, hourly urine output, fluid balance, blood glucose, and electrolytes/potassium\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8153,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which hormone lowers blood glucose by promoting cellular glucose uptake and glycogen/lipid storage?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Epinephrine",
+      "Growth hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8154,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes is admitted with HHS and has a serum sodium of 148 mEq/L and glucose of 740 mg/dL. Why is evaluating both glucose and sodium/osmolality important?",
+    "options": [
+      "High glucose draws water out of cells (osmotic shift), affecting measured sodium and creating marked hyperosmolality and cellular/extracellular dehydration",
+      "Sodium has no relation to water balance",
+      "Glucose lowers serum osmolality",
+      "Dehydration does not occur in HHS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High glucose draws water out of cells (osmotic shift), affecting measured sodium and creating marked hyperosmolality and cellular/extracellular dehydration\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8155,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which drug class promotes urinary glucose excretion by inhibiting SGLT2 in the proximal renal tubule?",
+    "options": [
+      "SGLT2 inhibitors (gliflozins, such as empagliflozin or dapagliflozin)",
+      "Sulfonylureas",
+      "Alpha-blockers",
+      "Loop diuretics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SGLT2 inhibitors (gliflozins, such as empagliflozin or dapagliflozin)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8156,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes asks about proper storage of unopened insulin vials/pens. What is standard nursing guidance?",
+    "options": [
+      "Store unopened insulin refrigerated (typically ~2–8°C / 36–46°F), never freeze it or expose it to extreme heat/direct sunlight, and follow in-use room-temperature/expiration rules per product labeling",
+      "Freeze insulin in the freezer compartment",
+      "Leave vials on a hot radiator",
+      "Use insulin years after expiration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Store unopened insulin refrigerated (typically ~2–8°C / 36–46°F), never freeze it or expose it to extreme heat/direct sunlight, and follow in-use room-temperature/expiration rules per product labeling\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8157,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"polydipsia\" mean?",
+    "options": [
+      "Excessive/abnormally increased thirst",
+      "Excessive urination",
+      "Excessive hunger",
+      "Low blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive/abnormally increased thirst\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8158,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes is started on an insulin pump (continuous subcutaneous insulin infusion). What should the nurse advise if blood glucose rises unexpectedly or ketones appear?",
+    "options": [
+      "Check blood glucose and ketones, inspect the infusion site/tubing/reservoir for kinks or dislodgement, follow provider sick-day/correction guidance, and be prepared to give insulin by syringe/pen if pump delivery is interrupted",
+      "Ignore high glucose and ketones for 24 hours",
+      "Never use a syringe/pen if the pump has an issue",
+      "Drink sugary soda to treat ketones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check blood glucose and ketones, inspect the infusion site/tubing/reservoir for kinks or dislodgement, follow provider sick-day/correction guidance, and be prepared to give insulin by syringe/pen if pump delivery is interrupted\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8159,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition is a common precipitating trigger for DKA or HHS?",
+    "options": [
+      "Infection (such as pneumonia or UTI), missed/inadequate insulin therapy, myocardial infarction/stroke, or acute illness/stress",
+      "Sleeping 8 hours",
+      "Normal daily walking",
+      "Drinking plain water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infection (such as pneumonia or UTI), missed/inadequate insulin therapy, myocardial infarction/stroke, or acute illness/stress\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8160,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 2 diabetes asks why blood pressure and cholesterol control are important alongside blood sugar control. What is the best nursing response?",
+    "options": [
+      "\"Controlling blood pressure and lipids alongside blood glucose significantly reduces the risk of heart attack, stroke, kidney disease, and eye complications in diabetes.\"",
+      "\"Blood pressure and cholesterol have no connection to diabetes complications.\"",
+      "\"Only blood sugar matters for heart health.\"",
+      "\"Cholesterol medications cause Type 1 diabetes.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Controlling blood pressure and lipids alongside blood glucose significantly reduces the risk of heart attack, stroke, kidney disease, and eye complications in diabetes.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8161,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is NOT a classic feature of Diabetic Ketoacidosis (DKA)?",
+    "options": [
+      "Bradycardia with hypothermia and absence of ketones in all cases",
+      "Kussmaul respirations",
+      "Fruity breath odor",
+      "Hyperglycemia with metabolic acidosis and ketonemia/ketonuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bradycardia with hypothermia and absence of ketones in all cases\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8162,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A pregnant patient with gestational diabetes is learning to monitor blood glucose at home. Why is glycemic control important during pregnancy?",
+    "options": [
+      "Managing blood glucose helps reduce risks such as fetal macrosomia, birth injury, neonatal hypoglycemia, and maternal hypertensive disorders",
+      "High blood sugar makes delivery shorter and painless",
+      "Monitoring is only needed after the baby turns 10",
+      "Gestational diabetes never affects the baby"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Managing blood glucose helps reduce risks such as fetal macrosomia, birth injury, neonatal hypoglycemia, and maternal hypertensive disorders\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8163,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"polyphagia\" mean?",
+    "options": [
+      "Excessive / increased hunger or appetite",
+      "Excessive thirst",
+      "Excessive urination",
+      "Absence of urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive / increased hunger or appetite\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8164,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is being discharged after DKA hospitalization. Which education topic helps prevent recurrence?",
+    "options": [
+      "Never omitting prescribed insulin without medical guidance, sick-day glucose/ketone monitoring and hydration rules, proper insulin storage/injection technique, and timely follow-up",
+      "Stopping insulin when feeling better",
+      "Skipping ketone checks when sick",
+      "Avoiding all follow-up appointments"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Never omitting prescribed insulin without medical guidance, sick-day glucose/ketone monitoring and hydration rules, proper insulin storage/injection technique, and timely follow-up\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8165,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which complication in a child or adolescent being treated for DKA requires immediate attention if severe headache, vomiting, lethargy, or sudden neurological changes occur?",
+    "options": [
+      "Cerebral edema",
+      "Ingrown toenail",
+      "Seasonal rhinitis",
+      "Normal sleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cerebral edema\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8166,
+    "examTags": [
+      "MSN_DIABETES_MELLITUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient with Type 2 diabetes who takes a GLP-1 receptor agonist and reports mild nausea early in therapy. What is a helpful nursing point?",
+    "options": [
+      "Gastrointestinal symptoms like nausea/fullness can occur early and are often eased by eating smaller meals and avoiding overly fatty/heavy foods, while reporting severe/persistent abdominal pain to the provider",
+      "Take double doses to stop nausea",
+      "Ignore severe persistent abdominal pain with vomiting",
+      "Stop checking blood glucose completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gastrointestinal symptoms like nausea/fullness can occur early and are often eased by eating smaller meals and avoiding overly fatty/heavy foods, while reporting severe/persistent abdominal pain to the provider\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  }
+]

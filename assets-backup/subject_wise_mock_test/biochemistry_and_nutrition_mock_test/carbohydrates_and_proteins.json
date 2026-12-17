@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23451,
+    "question": "A client with lactase deficiency develops abdominal cramps, bloating, flatulence, and osmotic diarrhea after drinking milk. Which disaccharide is not properly digested in the small intestine?",
+    "options": [
+      "Lactose (composed of glucose and galactose)",
+      "Maltose (composed of two glucose units)",
+      "Sucrose (composed of glucose and fructose)",
+      "Cellulose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lactose is a disaccharide of D-glucose and D-galactose linked by a beta-1,4-glycosidic bond. Lactase deficiency leaves unabsorbed lactose in the intestinal lumen, drawing water osmotically and undergoing bacterial fermentation to gases and short-chain acids.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23452,
+    "question": "Which carbohydrates are reducing sugars capable of reducing Benedict's or Fehling's reagent because they possess a free aldehyde or ketone group (hemiacetal/hemiketal in equilibrium)? Select all that apply.",
+    "options": [
+      "Glucose",
+      "Maltose",
+      "Lactose",
+      "Sucrose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucose, maltose, and lactose have a free anomeric carbon capable of ring-opening to a reducing group. Sucrose is a non-reducing disaccharide because its glycosidic bond links the anomeric carbons of both glucose (C1) and fructose (C2).",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23453,
+    "question": "Why does human digestion break down starch (amylose and amylopectin) but not dietary cellulose?",
+    "options": [
+      "Humans lack cellulase to hydrolyze the beta-1,4-glycosidic linkages of cellulose, whereas salivary and pancreatic alpha-amylases hydrolyze alpha-1,4 bonds in starch",
+      "Cellulose is a protein rather than a carbohydrate",
+      "Starch is absorbed intact in the stomach without enzymes",
+      "Cellulose increases blood glucose faster than table sugar Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 1 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Starch contains alpha-1,4 and alpha-1,6 glucose linkages cleaved by human amylases and brush-border enzymes, whereas cellulose consists of beta-1,4-linked glucose chains that humans cannot digest, acting instead as insoluble dietary fiber.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23454,
+    "question": "Which carbohydrate is the primary storage polysaccharide in human liver and skeletal muscle?",
+    "options": [
+      "Glycogen",
+      "Amylose",
+      "Chitin",
+      "Inulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glycogen is a highly branched polymer of D-glucose with alpha-1,4 glycosidic chains and alpha-1,6 branch points (occurring every ~8–12 residues), allowing rapid mobilization of glucose when blood sugar drops (liver) or during muscle contraction (muscle).",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23455,
+    "question": "During prolonged fasting (> 18–24 hours), how does the body maintain blood glucose levels after hepatic glycogen stores are depleted?",
+    "options": [
+      "Gluconeogenesis (primarily in the liver and renal cortex from non-carbohydrate precursors such as lactate, glycerol, and glucogenic amino acids like alanine)",
+      "Glycogenesis",
+      "Lipogenesis",
+      "Increased insulin secretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gluconeogenesis synthesizes glucose from pyruvate, lactate, glycerol (from triglyceride lipolysis), and glucogenic amino acids under the influence of glucagon and cortisol when glycogen stores decline.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23456,
+    "question": "Which pathway in the cytoplasm generates NADPH (essential for fatty acid synthesis, steroid synthesis, and maintaining reduced glutathione via glutathione reductase) and ribose-5-phosphate (for nucleotide synthesis)?",
+    "options": [
+      "Pentose phosphate pathway (HMP shunt)",
+      "Beta-oxidation of fatty acids",
+      "Urea cycle",
+      "Ketogenesis Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 2 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The pentose phosphate pathway (rate-limited by glucose-6-phosphate dehydrogenase, G6PD) produces NADPH and ribose-5-phosphate without generating ATP. G6PD deficiency causes hemolytic anemia under oxidative stress.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23457,
+    "question": "A client with type 2 diabetes mellitus has an HbA1c of 8.6%. What does glycated hemoglobin (HbA1c) reflect?",
+    "options": [
+      "Average blood glucose concentration over the preceding 2 to 3 months (reflecting red blood cell lifespan)",
+      "Fasting blood glucose only at the moment of blood draw",
+      "Daily urinary ketone excretion",
+      "Dietary protein intake over 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-enzymatic glycation of the N-terminal valine of hemoglobin beta chains occurs proportionally to ambient blood glucose over the ~120-day lifespan of erythrocytes, providing a 2–3 month glycemic index.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23458,
+    "question": "Which hormone lowers blood glucose levels by promoting glucose uptake into skeletal muscle and adipose tissue (via GLUT4 translocation) and stimulating glycogenesis?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Epinephrine",
+      "Cortisol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Insulin is secreted by pancreatic beta cells in response to elevated blood glucose and promotes anabolic storage (glycogenesis, lipogenesis, protein synthesis) while lowering plasma glucose. Glucagon, epinephrine, and cortisol are counter-regulatory (hyperglycemic) hormones.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23459,
+    "question": "Which statement accurately describes the glycemic index (GI) and dietary fiber in nutrition?",
+    "options": [
+      "Soluble viscous fibers slow gastric emptying and glucose absorption, blunting postprandial blood glucose spikes and helping lower LDL cholesterol",
+      "Dietary fiber is completely absorbed as free glucose in the jejunum",
+      "Refined white bread generally has a lower glycemic index than non-starchy vegetables and legumes",
+      "Soluble fiber increases intestinal cholesterol reabsorption Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 3 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Soluble fibers (such as beta-glucan in oats, pectin in apples, and psyllium) form viscous gels in the gut that delay carbohydrate absorption, moderate blood glucose rise, and bind bile acids to lower serum LDL cholesterol.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23460,
+    "question": "A child with von Gierke disease (glycogen storage disease type I, glucose-6- phosphatase deficiency) presents with severe fasting hypoglycemia, hepatomegaly, lactic acidosis, and hyperuricemia. Why does hypoglycemia occur?",
+    "options": [
+      "Deficiency of glucose-6-phosphatase prevents release of free glucose from glucose-6-phosphate in both glycogenolysis and gluconeogenesis in the liver",
+      "Excessive insulin secretion by the pancreas",
+      "Inability to digest dietary sucrose",
+      "Complete absence of skeletal muscle fibers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucose-6-phosphatase in the endoplasmic reticulum of hepatocytes (and kidney) is required as the final step of both hepatic glycogenolysis and gluconeogenesis to release free glucose into blood; its absence causes profound fasting hypoglycemia.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23461,
+    "question": "Which dietary carbohydrate recommendation is aligned with general nutritional guidelines for healthy adults?",
+    "options": [
+      "Carbohydrates providing roughly 45%–65% of total daily energy, emphasizing whole grains, legumes, fruits, and vegetables while limiting free/added sugars",
+      "Eliminating all carbohydrates and consuming 90% of calories from saturated fat",
+      "Obtaining 50% of daily calories from refined sugar-sweetened beverages",
+      "Consuming zero dietary fiber"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Balanced nutrition recommends whole, minimally processed carbohydrate sources rich in fiber, vitamins, and minerals while keeping added sugars low (typically < 10% of total energy, or < 5% for added health benefit).",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23462,
+    "question": "Which enzyme converts glucose into glucose-6-phosphate upon entry into most cells (first step of glycolysis)?",
+    "options": [
+      "Hexokinase (or glucokinase in hepatocytes and pancreatic beta cells)",
+      "Amylase",
+      "Lactase",
+      "Pyruvate carboxylase Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 4 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phosphorylation of glucose to glucose-6-phosphate by hexokinase (low Km, high affinity) or hepatic glucokinase (high Km, induced by insulin) traps glucose inside the cell and initiates glycolysis.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23463,
+    "question": "Under anaerobic conditions in actively contracting skeletal muscle, pyruvate is converted into which product to regenerate NAD+ so glycolysis can continue?",
+    "options": [
+      "Lactate (via lactate dehydrogenase)",
+      "Acetyl-CoA",
+      "Oxaloacetate",
+      "Palmitate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When oxygen or mitochondria are limiting, lactate dehydrogenase reduces pyruvate to lactate while oxidizing NADH back to NAD+ , sustaining glycolytic ATP production. Lactate travels to the liver in the Cori cycle to be converted back to glucose.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23464,
+    "question": "A client with classic galactosemia (galactose-1-phosphate uridylyltransferase deficiency) is an infant who develops jaundice, hepatomegaly, vomiting, and cataracts after starting milk feeds. Which dietary modification is essential?",
+    "options": [
+      "Strict lifelong elimination of lactose and galactose from the diet (using soy-based or elemental lactose/galactose-free formula)",
+      "Increasing whole cow's milk intake",
+      "Administering high-dose lactose tablets with meals",
+      "Adding sucrose syrup to feeds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Defective galactose-1-phosphate uridylyltransferase causes accumulation of toxic galactose-1- phosphate and galactitol (which causes osmotic cataracts in the lens); strict exclusion of galactose/lactose prevents liver failure, intellectual disability, and cataracts.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23465,
+    "question": "Which level of protein structure refers to the unique linear sequence of amino acids linked by peptide bonds?",
+    "options": [
+      "Primary structure",
+      "Secondary structure",
+      "Tertiary structure",
+      "Quaternary structure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primary structure is the linear sequence of amino acid residues joined by covalent peptide bonds from N-terminus to C-terminus, which dictates higher-order folding. Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 5 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23466,
+    "question": "Which structural motifs stabilize the secondary structure of proteins?",
+    "options": [
+      "Alpha-helices and beta-pleated sheets stabilized primarily by hydrogen bonds between peptide backbone carbonyl and amide groups",
+      "Disulfide covalent bonds between distant R-groups only",
+      "Glycosidic bonds between glucose monomers",
+      "Ester bonds between glycerol and fatty acids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Regular local folding into alpha-helices and beta-sheets is stabilized by hydrogen bonds along the polypeptide backbone. Tertiary structure involves 3D folding (hydrophobic interactions, ionic bonds, hydrogen bonds, disulfide bridges), and quaternary structure involves multiple polypeptide subunits (e.g., hemoglobin).",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23467,
+    "question": "A client with sickle cell disease has a single point mutation in the beta-globin chain of hemoglobin. Which amino acid substitution causes sickle hemoglobin (HbS)?",
+    "options": [
+      "Substitution of hydrophilic glutamate (glutamic acid) by hydrophobic valine at position 6 of the beta chain",
+      "Substitution of glycine by alanine at position 1",
+      "Deletion of the entire alpha-globin gene",
+      "Substitution of phenylalanine by tyrosine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Replacing polar glutamate with non-polar valine at beta-6 creates a hydrophobic patch on deoxygenated HbS that polymerizes into rigid fibers, distorting red blood cells into a sickle shape and causing vaso-occlusion and hemolysis.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23468,
+    "question": "A child with severe protein deficiency without marked calorie deprivation presents with generalized pitting edema, hepatomegaly with fatty liver, thinning reddish/discolored hair, and apathy. Which condition is described?",
+    "options": [
+      "Kwashiorkor",
+      "Marasmus",
+      "Pernicious anemia",
+      "Gout"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Kwashiorkor results from severe dietary protein deficiency (often with adequate carbohydrate calories), leading to hypoalbuminemia (decreased plasma oncotic pressure causing edema) and impaired lipoprotein synthesis (causing hepatic steatosis). Marasmus involves severe overall calorie and protein depletion with marked muscle/fat wasting and no edema. Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 6 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23469,
+    "question": "Why does a client with severe hypoalbuminemia (such as in liver cirrhosis or nephrotic syndrome) develop peripheral edema and ascites?",
+    "options": [
+      "Decreased plasma oncotic (colloid osmotic) pressure allows fluid to shift out of intravascular capillaries into the interstitial space and peritoneal cavity",
+      "Increased plasma albumin pulls fluid back into the veins",
+      "Albumin inhibits antidiuretic hormone secretion",
+      "Low albumin increases arterial blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Albumin accounts for the majority of plasma colloid oncotic pressure, which opposes outward filtration pressure across capillaries. Low serum albumin reduces oncotic pressure, promoting interstitial edema and third-spacing.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23470,
+    "question": "Which dietary concept explains how combining grains/cereals (such as rice or wheat, which are relatively low in lysine) with legumes/pulses (such as lentils or beans, which are relatively low in methionine) improves protein quality?",
+    "options": [
+      "Protein complementation (mutual supplementation of limiting essential amino acids)",
+      "Denaturation of peptide bonds",
+      "Conversion of protein into glycogen",
+      "Elimination of nitrogen balance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cereal proteins are typically limiting in lysine while rich in methionine, whereas legume proteins are rich in lysine and limiting in sulfur amino acids (methionine/cysteine). Eating them together supplies a complete profile of essential amino acids.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23471,
+    "question": "What is meant by a \"complete\" (high biological value) protein in human nutrition?",
+    "options": [
+      "A protein source that provides sufficient amounts of all nine essential amino acids required by humans",
+      "A protein that contains only one amino acid",
+      "A protein that is 100% fat",
+      "A protein that is not digested in the gastrointestinal tract"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Complete proteins (such as eggs, milk, meat, fish, and soy) supply all indispensable amino acids that the human body cannot synthesize at rates sufficient to meet metabolic demand. Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 7 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23472,
+    "question": "A client with severe burns, major surgery, or sepsis is in a state of negative nitrogen balance. What does negative nitrogen balance indicate?",
+    "options": [
+      "Nitrogen excretion exceeds nitrogen intake, indicating net breakdown of body protein (catabolism)",
+      "Nitrogen intake exceeds nitrogen excretion, indicating tissue growth or recovery (anabolism)",
+      "Nitrogen intake equals nitrogen excretion",
+      "The body is no longer using amino acids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because protein is the primary dietary source of nitrogen (~16% by weight), negative nitrogen balance occurs during starvation, trauma, burns, fever, or illness when protein breakdown exceeds synthesis, requiring increased dietary protein intake during recovery.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23473,
+    "question": "Which proteolytic enzyme is secreted as an inactive zymogen (pepsinogen) by chief cells in the stomach and activated by hydrochloric acid (HCl)?",
+    "options": [
+      "Pepsin",
+      "Trypsin",
+      "Chymotrypsin",
+      "Carboxypeptidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gastric chief cells secrete pepsinogen, which is cleaved in the acidic gastric lumen (pH ~1.5– 3.5) to active pepsin, initiating hydrolysis of dietary proteins into smaller peptides. Trypsinogen, chymotrypsinogen, and procarboxypeptidases act in the small intestine.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23474,
+    "question": "In the small intestine, which brush-border enzyme activates pancreatic trypsinogen into active trypsin, which in turn activates other pancreatic zymogens?",
+    "options": [
+      "Enteropeptidase (enterokinase)",
+      "Salivary amylase",
+      "Lipoprotein lipase",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enteropeptidase on the duodenal brush border cleaves trypsinogen to trypsin; active trypsin then activates chymotrypsinogen, proelastase, and procarboxypeptidases to continue protein digestion. Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 8 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23475,
+    "question": "Which process alters a protein's secondary, tertiary, or quaternary structure (unfolding) without breaking its primary peptide bonds?",
+    "options": [
+      "Denaturation (e.g., by heat, extreme pH, heavy metals, or alcohol)",
+      "Hydrolysis of peptide bonds into individual amino acids",
+      "Ribosomal translation",
+      "Glycosylation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Denaturation disrupts weak non-covalent bonds (hydrogen, ionic, hydrophobic interactions) and alters 3D conformation and biological activity (such as cooking an egg white or sterilizing instruments), while leaving the primary amino acid sequence intact.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23476,
+    "question": "Which plasma protein is the primary carrier of thyroid hormones (T3 and T4) and retinol (Vitamin A) in the blood?",
+    "options": [
+      "Thyroxine-binding globulin (TBG) and transthyretin (prealbumin) / retinol-binding protein",
+      "Fibrinogen",
+      "Immunoglobulin E (IgE)",
+      "Haptoglobin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thyroid hormones circulate predominantly bound to carrier proteins such as thyroxine- binding globulin (TBG), transthyretin, and albumin, while retinol is transported bound to retinol-binding protein (RBP) and transthyretin.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23477,
+    "question": "Which plasma protein is converted into insoluble fibrin strands by thrombin during coagulation?",
+    "options": [
+      "Fibrinogen (Factor I)",
+      "Albumin",
+      "Ceruloplasmin",
+      "Transferrin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thrombin cleaves soluble plasma fibrinogen into fibrin monomers that polymerize into a meshwork stabilized by Factor XIIIa to form a blood clot.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23478,
+    "question": "Which protein binds free hemoglobin released during intravascular hemolysis to prevent renal tubular damage and iron loss? Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 9 of 16",
+    "options": [
+      "Haptoglobin",
+      "Ferritin",
+      "Ceruloplasmin",
+      "Troponin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Haptoglobin binds free hemoglobin in plasma and transports it to the reticuloendothelial system (liver/spleen), resulting in decreased serum haptoglobin levels during hemolytic anemia.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23479,
+    "question": "Which copper-containing plasma protein is synthesized in the liver and functions as a ferroxidase (oxidizing Fe2+ to Fe3+ for binding to transferrin)? Deficient in Wilson disease.",
+    "options": [
+      "Ceruloplasmin",
+      "Albumin",
+      "Hemoglobin",
+      "Insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ceruloplasmin carries most of the copper in plasma and exhibits ferroxidase activity; low serum ceruloplasmin with copper accumulation in liver, brain (basal ganglia), and cornea (Kayser- Fleischer rings) occurs in Wilson disease.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23480,
+    "question": "Which dietary carbohydrate is a disaccharide composed of alpha-D-glucose and beta-D-fructose linked by an alpha-1,beta-2-glycosidic bond?",
+    "options": [
+      "Sucrose (table sugar / cane or beet sugar)",
+      "Lactose",
+      "Maltose",
+      "Glycogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sucrose consists of glucose and fructose joined between their anomeric carbons and is hydrolyzed by intestinal sucrase into glucose and fructose.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23481,
+    "question": "Which glucose transporter (GLUT) isoform is insulin-dependent and located primarily in skeletal muscle, cardiac muscle, and adipose tissue?",
+    "options": [
+      "GLUT4",
+      "GLUT1",
+      "GLUT2",
+      "GLUT5 Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 10 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Insulin stimulates translocation of intracellular GLUT4 vesicles to the plasma membrane of skeletal muscle and adipocytes to increase glucose uptake. GLUT1 is insulin-independent (brain/erythrocytes), GLUT2 is high-capacity in liver/pancreatic beta cells, and GLUT5 transports fructose.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23482,
+    "question": "Why do mature human erythrocytes rely exclusively on glycolysis for ATP production?",
+    "options": [
+      "Mature red blood cells lack nuclei and mitochondria, so they cannot perform the citric acid cycle or oxidative phosphorylation",
+      "Red blood cells store large amounts of fatty acids for beta-oxidation",
+      "Red blood cells absorb glucose via active transport only",
+      "Red blood cells synthesize glycogen for energy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Without mitochondria, mature erythrocytes generate 2 net ATP molecules per glucose molecule via anaerobic glycolysis (yielding lactate) and use the pentose phosphate pathway to generate NADPH to protect against oxidative hemolysis.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23483,
+    "question": "A client in diabetic ketoacidosis (DKA) has hyperglycemia, metabolic acidosis, and fruity-smelling breath. Why do ketone bodies (acetoacetate, beta-hydroxybutyrate, acetone) accumulate in DKA?",
+    "options": [
+      "Absolute or relative insulin deficiency with elevated counter-regulatory hormones accelerates adipose lipolysis and hepatic ketogenesis from acetyl-CoA",
+      "Excessive dietary protein intake causes ketone production",
+      "Hypoglycemia triggers excessive glycogen synthesis",
+      "Kidneys stop excreting glucose completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lack of insulin action promotes lipolysis of adipose triglycerides into free fatty acids, which undergo beta-oxidation in the liver to excess acetyl-CoA; overwhelmed TCA cycle capacity shunts acetyl- CoA into ketone bodies, causing high-anion-gap metabolic acidosis.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23484,
+    "question": "Which monosaccharide is a ketohexose (6-carbon ketose sugar) found in honey, fruits, and high-fructose corn syrup?",
+    "options": [
+      "Fructose",
+      "Glucose",
+      "Galactose",
+      "Ribose Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 11 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fructose is a 6-carbon ketose (ketohexose), whereas glucose and galactose are 6-carbon aldoses (aldohexoses) and ribose is a 5-carbon aldose (aldopentose).",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23485,
+    "question": "Which protein has a quaternary structure consisting of four polypeptide subunits (typically two alpha and two beta chains in HbA) and four heme prosthetic groups?",
+    "options": [
+      "Hemoglobin",
+      "Myoglobin",
+      "Insulin",
+      "Collagen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hemoglobin is a tetrameric protein (quaternary structure, α2β2 in adult HbA) exhibiting cooperative oxygen binding; myoglobin is a monomeric oxygen-storage protein in muscle with tertiary structure only.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23486,
+    "question": "Which amino acid is present in high abundance in collagen (every third residue in the Gly-X-Y triple helix)?",
+    "options": [
+      "Glycine (along with proline and hydroxyproline/hydroxylysine)",
+      "Tryptophan",
+      "Methionine",
+      "Cysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Collagen's triple helix has a repeating Gly-X-Y sequence because glycine is the smallest amino acid and fits into the tight interior junction of the three chains, while proline and hydroxyproline provide rigidity.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23487,
+    "question": "A nurse is educating a client with celiac disease (gluten-sensitive enteropathy). Which dietary proteins must be avoided?",
+    "options": [
+      "Gluten proteins (gliadin and glutenin) found in wheat, barley, and rye",
+      "Casein and whey found in milk",
+      "Albumin found in eggs",
+      "Myosin found in fish"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In genetically susceptible individuals, gluten peptides from wheat, barley, and rye trigger an autoimmune T-cell-mediated enteropathy causing villous atrophy and malabsorption; a strict lifelong gluten-free diet is required. Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 12 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23488,
+    "question": "Which enzyme breaks down starch into maltose and dextrins in the mouth and small intestine?",
+    "options": [
+      "Alpha-amylase (salivary ptyalin and pancreatic amylase)",
+      "Pepsin",
+      "Lipase",
+      "Sucrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alpha-amylase hydrolyzes internal alpha-1,4 glycosidic linkages of starch and glycogen to yield maltose, maltotriose, and alpha-limit dextrins (which still contain alpha-1,6 branch points).",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23489,
+    "question": "Which statement accurately describes the Recommended Dietary Allowance (RDA) for protein in a healthy adult?",
+    "options": [
+      "Approximately 0.8 g of good-quality protein per kilogram of body weight per day (higher during pregnancy, lactation, growth, and recovery from illness/injury)",
+      "10 g/kg/day for sedentary adults",
+      "0.1 g/kg/day regardless of age or health status",
+      "Protein is not needed if carbohydrate intake is high"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The standard adult RDA for protein is 0.8 g/kg/day (providing ~10%–35% of energy in an AMDR), with increased requirements during pregnancy, lactation, infancy/childhood growth, and catabolic illness or wound healing.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23490,
+    "question": "Which bond joins adjacent amino acids in a polypeptide chain?",
+    "options": [
+      "Peptide bond (a substituted amide covalent bond formed between the carboxyl group of one amino acid and the amino group of the next)",
+      "Glycosidic bond",
+      "Phosphodiester bond",
+      "Ester bond"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Condensation (dehydration synthesis) between the α-carboxyl group of one amino acid and the α-amino group of another forms a planar peptide bond with partial double-bond character.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23491,
+    "question": "Which carbohydrate is a homopolysaccharide of glucose found in plant cell walls and provides insoluble dietary fiber that increases stool bulk and speeds intestinal transit? Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 13 of 16",
+    "options": [
+      "Cellulose",
+      "Glycogen",
+      "Sucrose",
+      "Lactose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cellulose is an unbranched beta-1,4-D-glucan structural polysaccharide in plants; insoluble fiber absorbs water, adds stool bulk, and helps prevent constipation.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23492,
+    "question": "What is the caloric (physiological fuel) value per gram of carbohydrates and proteins in human nutrition?",
+    "options": [
+      "Approximately 4 kcal/g for both carbohydrates and proteins (compared with ~9 kcal/g for fats)",
+      "9 kcal/g for carbohydrates and 4 kcal/g for proteins",
+      "2 kcal/g for carbohydrates and 7 kcal/g for proteins",
+      "12 kcal/g for both carbohydrates and proteins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Using Atwater factors, digestible carbohydrates yield ~4 kcal/g, proteins yield ~4 kcal/g, and dietary fats yield ~9 kcal/g.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23493,
+    "question": "Which hormone stimulates glycogenolysis and gluconeogenesis in the liver to raise blood glucose during fasting or hypoglycemia?",
+    "options": [
+      "Glucagon (secreted by pancreatic alpha cells)",
+      "Insulin (secreted by pancreatic beta cells)",
+      "Calcitonin",
+      "Aldosterone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucagon is released in response to low blood glucose and acts primarily on the liver to activate glycogen phosphorylase (glycogenolysis) and promote gluconeogenesis, restoring euglycemia.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23494,
+    "question": "A client with marasmus is admitted with severe malnutrition. Which clinical features are typical of marasmus?",
+    "options": [
+      "Severe generalized wasting of subcutaneous fat and skeletal muscle, appearance, growth retardation, and absence of pitting edema",
+      "Generalized pitting edema and fatty liver without muscle wasting",
+      "Hyperglycemia and ketoacidosis",
+      "Polycythemia and hypertension \"old man\" or wizened facial Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 14 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Marasmus reflects chronic severe deficiency of both energy (calories) and protein, producing marked emaciation of fat stores and muscle mass, whereas kwashiorkor features prominent edema and fatty liver.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23495,
+    "question": "Which test is commonly used to detect glucose in urine or blood, or assess reducing sugars?",
+    "options": [
+      "Glucose oxidase enzymatic assay (specific for D-glucose) and Benedict's test (for reducing sugars)",
+      "Biuret test (for proteins/peptide bonds) and ninhydrin test (for alpha-amino acids)",
+      "Sudan IV stain (for lipids)",
+      "Iodine test (specifically turns deep blue-black with starch)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucose oxidase is highly specific for D-glucose in clinical glucometers and dipsticks; Benedict's reagent detects reducing sugars (forming a brick-red cuprous oxide precipitate); the biuret test detects peptide bonds in proteins.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23496,
+    "question": "Why is \"protein sparing\" important in nutrition and clinical care?",
+    "options": [
+      "Adequate dietary carbohydrates and fats supply energy so amino acids are preserved for tissue synthesis, repair, and enzyme/protein production rather than being oxidized for fuel",
+      "Protein-sparing means eating zero protein for a month",
+      "Carbohydrates convert directly into essential amino acids",
+      "Protein sparing increases urea excretion in urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When energy intake from carbohydrates and fats is insufficient, the body catabolizes tissue protein and deaminates amino acids for gluconeogenesis and energy; sufficient non-protein calories spare protein for anabolic and structural roles.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23497,
+    "question": "Which disease is caused by an inherited defect in fibrillin-1 (an extracellular matrix glycoprotein essential for elastic fibers in aorta, lens zonules, and skeleton)?",
+    "options": [
+      "Marfan syndrome",
+      "Scurvy",
+      "Phenylketonuria",
+      "Tay-Sachs disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Marfan syndrome is an autosomal dominant connective tissue disorder caused by mutations in the FBN1 gene encoding fibrillin-1, leading to tall stature, arachnodactyly, lens dislocation, and ascending aortic root dilation/dissection. Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 15 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23498,
+    "question": "Which disaccharide is produced during the partial hydrolysis of starch by amylase?",
+    "options": [
+      "Maltose (two D-glucose units joined by an alpha-1,4-glycosidic bond)",
+      "Lactose",
+      "Sucrose",
+      "Galactose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alpha-amylase cleaves alpha-1,4 bonds in starch to produce maltose (disaccharide) and maltotriose (trisaccharide), which are then split into glucose monomers by brush-border maltase/alpha- glucosidase.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23499,
+    "question": "Which statement regarding dietary protein and renal disease is clinically accurate?",
+    "options": [
+      "Protein intake must be tailored to the stage and treatment modality of kidney disease—often restricted in non-dialysis CKD to reduce uremic toxin buildup, while increased in hemodialysis/peritoneal dialysis to offset dialysate amino acid losses",
+      "All clients with kidney disease must eat high-protein steak at every meal",
+      "The kidneys synthesize all dietary proteins",
+      "Protein restriction is required in acute burns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protein metabolism generates nitrogenous waste (urea, creatinine) cleared by kidneys; non- dialysis CKD often uses moderate protein restriction to slow uremia, whereas dialysis removes amino acids/peptides and requires higher protein intake.",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  },
+  {
+    "id": 23500,
+    "question": "Which monosaccharide is an epimer of D-glucose differing only in the configuration around carbon-4 (C-4)?",
+    "options": [
+      "D-Galactose",
+      "D-Fructose",
+      "D-Ribose",
+      "Sucrose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Epimers are stereoisomers (diastereomers) that differ in configuration at a single asymmetric carbon atom; D-glucose and D-galactose are C-4 epimers (interconverted via UDP-glucose 4-epimerase). Biochemistry & Nutrition — Carbohydrates and Proteins (50 MCQs) Page 16 of 16",
+    "tags": [
+      "subject_biochem_carbs_proteins"
+    ]
+  }
+]

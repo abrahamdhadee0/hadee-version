@@ -1,0 +1,902 @@
+[
+  {
+    "id": 11749,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What are the five core demographic processes studied in Demography?",
+    "options": [
+      "Fertility, Mortality, Marriage, Migration, and Social Mobility",
+      "Birth, Illness, Hospitalization, Surgery, Death",
+      "Nutrition, Sanitation, Housing, Education, Employment",
+      "Age, Sex, Caste, Religion, Income"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fertility, Mortality, Marriage, Migration, and Social Mobility\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11750,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In the Demographic Transition Cycle, which stage is characterized by a rapidly declining death rate while the birth rate remains high, resulting in a \"Population Explosion\"?",
+    "options": [
+      "Stage 1 (High Stationary)",
+      "Stage 2 (Early Expanding)",
+      "Stage 3 (Late Expanding — where India currently stands)",
+      "Stage 4 (Low Stationary)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Stage 2 (Early Expanding)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11751,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which year is historically known as the \"Year of Big Divide\" in Indian demographic history, after which India’s population began growing steadily without decade-level decline?",
+    "options": [
+      "1901",
+      "1921 (the only census decade 1911–1921 that recorded negative population growth due to the 1918 influenza pandemic and famines)",
+      "1951",
+      "1981"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"1921 (the only census decade 1911–1921 that recorded negative population growth due to the 1918 influenza pandemic and famines)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11752,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which fertility indicator represents the average number of children a woman would bear during her entire reproductive lifespan (15–49 years) if she experienced the current age-specific fertility rates?",
+    "options": [
+      "Crude Birth Rate (CBR)",
+      "General Fertility Rate (GFR)",
+      "Total Fertility Rate (TFR)",
+      "Marital Fertility Rate"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Total Fertility Rate (TFR)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11753,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the difference between Gross Reproduction Rate (GRR) and Net Reproduction Rate (NRR)?",
+    "options": [
+      "GRR counts only male births; NRR counts female births",
+      "GRR is the average number of daughters a woman would have assuming NO mortality before the end of reproductive age; NRR accounts for age-specific female mortality",
+      "Both are identical",
+      "NRR is always higher than GRR"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"GRR is the average number of daughters a woman would have assuming NO mortality before the end of reproductive age; NRR accounts for age-specific female mortality\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11754,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "To achieve a Net Reproduction Rate (NRR) of 1.0 (replacement level fertility) in a developing country, approximately what Couple Protection Rate (CPR) is required?",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "95%"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"60%\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11755,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In India, how is \"Sex Ratio\" officially defined in Census reports?",
+    "options": [
+      "Number of males per 1,000 females",
+      "Number of females per 1,000 males",
+      "Percentage of female births",
+      "Ratio of married to unmarried women"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Number of females per 1,000 males\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11756,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which age group is used to calculate the \"Child Sex Ratio\" in Indian demographic statistics?",
+    "options": [
+      "0 to 1 year",
+      "0 to 6 years (number of girls aged 0–6 per 1,000 boys aged 0–6)",
+      "0 to 14 years",
+      "5 to 18 years"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"0 to 6 years (number of girls aged 0–6 per 1,000 boys aged 0–6)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11757,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the formula for calculating the \"Total Dependency Ratio\" of a population?",
+    "options": [
+      "[(Population aged 0–14 years + Population aged ≥65 years) ÷ Population aged 15–64 years] × 100",
+      "(Population aged ≥60 ÷ Total population) × 100",
+      "(Unemployed adults ÷ Employed adults) × 100",
+      "(Children <5 ÷ Women 15–49) × 100"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"[(Population aged 0–14 years + Population aged ≥65 years) ÷ Population aged 15–64 years] × 100\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11758,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What does \"Demographic Dividend\" mean for a country like India?",
+    "options": [
+      "Accelerated economic growth potential resulting from a decline in fertility and mortality that creates a large bulge in the working-age population (15–64 years) relative to dependents",
+      "Rapid increase in infant mortality",
+      "Cash bonus paid by UN for census completion",
+      "Aging population exceeding 50%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Accelerated economic growth potential resulting from a decline in fertility and mortality that creates a large bulge in the working-age population (15–64 years) relative to dependents\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11759,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What shape does the Age-Sex Population Pyramid take in a rapidly growing developing country with high birth rates and young age structure?",
+    "options": [
+      "Broad base tapering sharply to a narrow apex (expansive triangular pyramid)",
+      "Cylindrical/bell-shaped pyramid with narrow base",
+      "Inverted pyramid widest at the top",
+      "Perfectly rectangular box"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Broad base tapering sharply to a narrow apex (expansive triangular pyramid)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11760,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the \"Annual Growth Rate\" of a population calculated from?",
+    "options": [
+      "Crude Birth Rate minus Crude Death Rate (CBR − CDR, expressed as a percentage, i.e., per 100 population rather than per 1,000)",
+      "CBR + CDR",
+      "IMR − MMR",
+      "TFR × 10"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Crude Birth Rate minus Crude Death Rate (CBR − CDR, expressed as a percentage, i.e., per 100 population rather than per 1,000)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11761,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to the \"Rule of 70\", if a country’s annual population growth rate is 2.0%, in how many years will its population double?",
+    "options": [
+      "14 years",
+      "35 years (Doubling time = 70 ÷ Annual growth rate % = 70 ÷ 2.0 = 35 years)",
+      "70 years",
+      "140 years"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"35 years (Doubling time = 70 ÷ Annual growth rate % = 70 ÷ 2.0 = 35 years)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11762,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How often is the official Population Census conducted in India, and who oversees it?",
+    "options": [
+      "Every 5 years by NITI Aayog",
+      "Every 10 years (decennial, around March 1 reference date) by the Registrar General and Census Commissioner of India (Ministry of Home Affairs)",
+      "Every year by WHO",
+      "Every 20 years by Election Commission"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Every 10 years (decennial, around March 1 reference date) by the Registrar General and Census Commissioner of India (Ministry of Home Affairs)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11763,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the Registration of Births and Deaths (RBD) Act, 1969 in India, within how many days must a live birth or death be mandatorily registered without late fee?",
+    "options": [
+      "Within 7 days",
+      "Within 21 days",
+      "Within 60 days",
+      "Within 1 year"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Within 21 days\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11764,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which dual-record system operated by the Registrar General of India provides reliable, continuous annual estimates of Birth Rate, Death Rate, and Infant Mortality Rate at national and state levels?",
+    "options": [
+      "Sample Registration System (SRS, initiated in 1964–65 / 1969–70)",
+      "National Family Health Survey (NFHS)",
+      "District Level Household Survey",
+      "Annual Health Survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sample Registration System (SRS, initiated in 1964–65 / 1969–70)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11765,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which large-scale multi-round household survey conducted by MoHFW (with IIPS Mumbai as nodal agency) provides key national/state indicators on fertility, family planning, immunization, anemia, and nutrition?",
+    "options": [
+      "National Family Health Survey (NFHS — NFHS-5 conducted 2019–21)",
+      "Economic Survey",
+      "Crime Records Bureau",
+      "Meteorological Survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"National Family Health Survey (NFHS — NFHS-5 conducted 2019–21)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11766,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which fertility indicator is defined as the number of live births per 1,000 women of reproductive age (15–49 years) in a given year?",
+    "options": [
+      "Crude Birth Rate (uses total mid-year population)",
+      "General Fertility Rate (GFR)",
+      "Total Fertility Rate",
+      "Gross Reproduction Rate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"General Fertility Rate (GFR)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11767,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which date is observed annually as \"World Population Day\" to raise awareness about global population issues, family planning, gender equality, and maternal health?",
+    "options": [
+      "July 11 (commemorating the \"Day of Five Billion\" on July 11, 1987)",
+      "April 7",
+      "October 2",
+      "March 8"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"July 11 (commemorating the \"Day of Five Billion\" on July 11, 1987)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11768,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How is \"Eligible Couple\" defined in Indian family welfare and demographic registers?",
+    "options": [
+      "Any married couple regardless of age",
+      "A currently married couple wherein the wife is in the reproductive age group of 15 to 49 years",
+      "Any couple with ≥2 children",
+      "Unmarried adults aged 18–30 years"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A currently married couple wherein the wife is in the reproductive age group of 15 to 49 years\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11769,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the definition of \"Target Couple\" in Indian Family Planning programs?",
+    "options": [
+      "Eligible couples who already have 2 or more living children (and young couples needing spacing methods)",
+      "Infertile couples",
+      "Postmenopausal couples",
+      "Couples above 60 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Eligible couples who already have 2 or more living children (and young couples needing spacing methods)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11770,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the \"Effective Literacy Rate\" in Indian Census methodology?",
+    "options": [
+      "Percentage of total population able to read and write",
+      "Percentage of population aged 7 years and above who can both read and write with understanding in any language",
+      "Percentage of adults with college degrees",
+      "Percentage of children enrolled in primary school"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Percentage of population aged 7 years and above who can both read and write with understanding in any language\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11771,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which type of migration refers to movement of people from rural villages to urban towns and cities, driving rapid urbanization and urban slum growth?",
+    "options": [
+      "Rural-to-urban internal migration",
+      "International emigration",
+      "Urban-to-rural return migration",
+      "Seasonal nomadic pastoralism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rural-to-urban internal migration\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11772,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the mid-year population date conventionally used as the denominator for calculating annual vital rates (CBR, CDR, ASDR)?",
+    "options": [
+      "January 1",
+      "July 1 of the reference calendar year",
+      "December 31",
+      "April 1"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"July 1 of the reference calendar year\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11773,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which demographic formula represents the \"Demographic Balancing Equation\" for population change over a time interval?",
+    "options": [
+      "P2 = P1 + (Births − Deaths) + (Immigration − Emigration)",
+      "P2 = P1 × Births ÷ Deaths",
+      "P2 = Births + Immigration",
+      "P2 = P1 − Deaths"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"P2 = P1 + (Births − Deaths) + (Immigration − Emigration)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11774,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the \"Completed Family Size\" of a cohort of women?",
+    "options": [
+      "Total number of children born to a woman by the time she reaches the end of her reproductive period (age 45–49 years)",
+      "Number of children in first 2 years of marriage",
+      "Number of family members living in one house",
+      "Ideal family size desired in surveys"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Total number of children born to a woman by the time she reaches the end of her reproductive period (age 45–49 years)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11775,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which factor is the SINGLE strongest socioeconomic determinant inversely associated with Total Fertility Rate (TFR) and Infant Mortality Rate across Indian states?",
+    "options": [
+      "Female literacy and secondary education",
+      "Ownership of television",
+      "Altitude above sea level",
+      "Average rainfall"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Female literacy and secondary education\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11776,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the Prohibition of Child Marriage Act, 2006 in India, what is the current legal minimum age at marriage for females and males?",
+    "options": [
+      "18 years for females and 21 years for males",
+      "16 years for females and 18 years for males",
+      "21 years for both",
+      "15 years for females and 18 years for males"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18 years for females and 21 years for males\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11777,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which mortality rate is directly affected by the age structure of a population, making it unsuitable for comparing health status between a young population (India) and an elderly population (Japan) without standardization?",
+    "options": [
+      "Crude Death Rate (CDR)",
+      "Age-Specific Death Rate",
+      "Standardized Mortality Ratio (SMR)",
+      "Infant Mortality Rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Crude Death Rate (CDR)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11778,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What does a Standardized Mortality Ratio (SMR) of 125 for a specific occupational group indicate?",
+    "options": [
+      "Observed deaths in that group are 25% HIGHER than expected based on standard population rates (SMR = [Observed deaths ÷ Expected deaths] × 100)",
+      "Observed deaths are 25% lower than expected",
+      "Mortality is zero",
+      "Life expectancy is 125 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Observed deaths in that group are 25% HIGHER than expected based on standard population rates (SMR = [Observed deaths ÷ Expected deaths] × 100)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11779,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In India, which state historically achieved replacement-level fertility (TFR < 2.1), lowest IMR, and highest sex ratio >1,000 earliest through high female literacy and primary healthcare access?",
+    "options": [
+      "Kerala",
+      "Bihar",
+      "Uttar Pradesh",
+      "Madhya Pradesh"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kerala\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11780,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is \"Population Momentum\" in demography?",
+    "options": [
+      "Continued population growth for several decades even AFTER fertility falls to replacement level (TFR = 2.1), due to a large proportion of young people entering reproductive age",
+      "Sudden mass immigration",
+      "Rapid decline in population size",
+      "Increase in life expectancy at age 80"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continued population growth for several decades even AFTER fertility falls to replacement level (TFR = 2.1), due to a large proportion of young people entering reproductive age\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11781,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which theory formulated by Thomas Robert Malthus (1798) warned that human population grows geometrically (exponentially) while food production increases only arithmetically, leading to \"positive checks\" (famine, war, epidemics) unless checked by moral restraint?",
+    "options": [
+      "Malthusian Theory of Population",
+      "Epidemiological Transition Theory",
+      "Germ Theory",
+      "Web of Causation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Malthusian Theory of Population\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11782,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which theory by Abdel Omran (1971) describes how long-term shifts in mortality and disease patterns accompany demographic transition—shifting from \"Age of Pestilence and Famine\" to \"Age of Degenerative and Man-Made Diseases\" (NCDs)?",
+    "options": [
+      "Epidemiological Transition Theory",
+      "Germ Theory",
+      "Miasma Theory",
+      "Health Belief Model"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Epidemiological Transition Theory\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11783,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How is \"Population Density\" defined in Census statistics?",
+    "options": [
+      "Number of persons living per square kilometer of land area (382 persons/sq. km in India in Census 2011)",
+      "Number of persons per household",
+      "Number of houses per village",
+      "Number of hospital beds per district"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Number of persons living per square kilometer of land area (382 persons/sq. km in India in Census 2011)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11784,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which Vital Statistics indicator is defined as the number of live births per 1,000 married women of reproductive age (15–49 years) in a given year?",
+    "options": [
+      "General Marital Fertility Rate (GMFR)",
+      "Crude Birth Rate",
+      "Net Reproduction Rate",
+      "Child-Woman Ratio"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"General Marital Fertility Rate (GMFR)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11785,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How is the \"Child-Woman Ratio\" (used when reliable birth registration data are unavailable) calculated from census age-sex counts?",
+    "options": [
+      "(Number of children aged 0–4 years ÷ Number of women aged 15–49 years) × 1,000",
+      "(Infant deaths ÷ Live births) × 1,000",
+      "(Girls 0–6 ÷ Boys 0–6) × 1,000",
+      "(Pregnant women ÷ Total women) × 100"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(Number of children aged 0–4 years ÷ Number of women aged 15–49 years) × 1,000\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11786,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which demographic milestone was adopted in the National Population Policy (NPP) 2000 for achieving a stable population in India?",
+    "options": [
+      "Achieving population stabilization by 2045 at a level consistent with sustainable economic growth, social development, and environmental protection",
+      "Stabilization by 2005",
+      "Mandatory one-child penalty law",
+      "Abolishing primary health centers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Achieving population stabilization by 2045 at a level consistent with sustainable economic growth, social development, and environmental protection\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11787,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the National Population Policy 2000, what was the medium-term objective for Total Fertility Rate (TFR) by 2010?",
+    "options": [
+      "Replacement-level TFR of 2.1 through vigorous implementation of inter-sectoral operational strategies",
+      "TFR of 4.5",
+      "TFR of 0.5",
+      "TFR of 3.5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Replacement-level TFR of 2.1 through vigorous implementation of inter-sectoral operational strategies\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11788,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is \"Unmet Need for Family Planning\" in demographic surveys (NFHS)?",
+    "options": [
+      "Percentage of fecund, currently married/sexually active women who want to stop childbearing (limiting) or delay their next birth by ≥2 years (spacing) but are NOT using any method of contraception",
+      "Women who want more children immediately",
+      "Postmenopausal women",
+      "Women currently using IUDs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Percentage of fecund, currently married/sexually active women who want to stop childbearing (limiting) or delay their next birth by ≥2 years (spacing) but are NOT using any method of contraception\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11789,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In demographic age classification, what proportion of elderly persons (aged ≥60 years) defines an \"Aged\" society according to United Nations demographic criteria?",
+    "options": [
+      "> 7% (Aging society) and > 14% (Aged society)",
+      "> 1%",
+      "> 50%",
+      "> 75%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"> 7% (Aging society) and > 14% (Aged society)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11790,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which international conference held in 1994 shifted global population policy from demographic targets and coercion to reproductive rights, gender equity, and informed individual choice?",
+    "options": [
+      "International Conference on Population and Development (ICPD), Cairo 1994",
+      "Alma-Ata Conference 1978",
+      "Kyoto Protocol 1997",
+      "Bretton Woods 1944"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"International Conference on Population and Development (ICPD), Cairo 1994\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11791,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which statistical chart is BEST suited to display the Age-Sex distribution of a population simultaneously?",
+    "options": [
+      "Population Pyramid (back-to-back horizontal bar histogram with males on left, females on right, and age cohorts on vertical axis)",
+      "Pie chart",
+      "Scatter plot",
+      "Spot map"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Population Pyramid (back-to-back horizontal bar histogram with males on left, females on right, and age cohorts on vertical axis)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11792,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the difference between \"De facto\" and \"De jure\" methods of Population Census enumeration?",
+    "options": [
+      "De facto counts every person at the exact physical location where they are found on the census night; De jure counts people at their usual/permanent place of residence",
+      "De facto counts only citizens; De jure counts tourists",
+      "Both are identical",
+      "De facto counts only rural areas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"De facto counts every person at the exact physical location where they are found on the census night; De jure counts people at their usual/permanent place of residence\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11793,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which law enacted in India in 1994 (and amended in 2003) strictly prohibits sex selection before or after conception and regulates prenatal diagnostic techniques (ultrasound/amniocentesis) to combat female feticide?",
+    "options": [
+      "Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, 1994",
+      "MTP Act, 1971",
+      "RBD Act, 1969",
+      "ESI Act, 1948"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, 1994\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11794,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which vital rate is unaffected by stillbirths because its denominator includes ONLY live births?",
+    "options": [
+      "Infant Mortality Rate (IMR) and Maternal Mortality Ratio (MMR)",
+      "Perinatal Mortality Rate (uses total births = live + stillbirths)",
+      "Stillbirth Rate (uses total births)",
+      "Crude Birth Rate (uses mid-year population)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infant Mortality Rate (IMR) and Maternal Mortality Ratio (MMR)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11795,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is \"Post-Neonatal Mortality Rate\" (PNMR), and what are its predominant causes in developing countries?",
+    "options": [
+      "Deaths of infants aged 28 days to <1 year per 1,000 live births; caused mainly by exogenous environmental/nutritional factors (diarrhea, pneumonia, malnutrition, vaccine-preventable infections)",
+      "Deaths in first 7 days; caused by congenital anomalies",
+      "Deaths between 1 and 5 years",
+      "Fetal deaths before birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deaths of infants aged 28 days to <1 year per 1,000 live births; caused mainly by exogenous environmental/nutritional factors (diarrhea, pneumonia, malnutrition, vaccine-preventable infections)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11796,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which indicator measures the average number of additional years a person of a given age (typically at birth) can expect to live if current age-specific mortality rates remain constant?",
+    "options": [
+      "Expectation of Life at Birth (Life Expectancy)",
+      "Swaroop’s Index",
+      "Crude Death Rate",
+      "Proportional Mortality Rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Expectation of Life at Birth (Life Expectancy)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11797,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which Mission Parivar Vikas strategy was launched by MoHFW in 146 high-fertility districts (with TFR ≥ 3.0 across 7 high-focus states) to accelerate access to high-quality family planning choices?",
+    "options": [
+      "Mission Parivar Vikas (providing Saarthi awareness vans, Saas-Bahu Sammelan, Nayi Pahel kits for newlyweds, and injectable Antara / Chhaya)",
+      "Mission Indradhanush",
+      "Mission Shakti",
+      "Jal Jeevan Mission"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mission Parivar Vikas (providing Saarthi awareness vans, Saas-Bahu Sammelan, Nayi Pahel kits for newlyweds, and injectable Antara / Chhaya)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11798,
+    "examTags": [
+      "CHN_DEMOGRAPHY_VITAL_STATS_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In a Life Table (Cohort/Current), what does the symbol qx represent?",
+    "options": [
+      "Probability of dying between exact age x and age x + 1",
+      "Number of survivors at age x",
+      "Life expectancy at age x",
+      "Total person-years lived"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Probability of dying between exact age x and age x + 1\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

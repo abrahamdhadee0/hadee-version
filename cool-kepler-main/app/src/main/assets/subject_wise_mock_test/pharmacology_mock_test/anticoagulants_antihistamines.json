@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12657,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Unfractionated heparin (UFH) produces immediate anticoagulation by binding to and activating which endogenous plasma protein?",
+    "options": [
+      "Antithrombin III (accelerating inactivation of Factor IIa/thrombin and Factor Xa by 1,000-fold)",
+      "Plasminogen",
+      "Protein C",
+      "Vitamin K epoxide reductase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antithrombin III (accelerating inactivation of Factor IIa/thrombin and Factor Xa by 1,000-fold)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12658,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which laboratory coagulation test is used to monitor and titrate continuous intravenous unfractionated heparin therapy?",
+    "options": [
+      "Activated Partial Thromboplastin Time (aPTT — therapeutic target 1.5 to 2.5 times normal control)",
+      "Prothrombin Time / INR",
+      "Bleeding time",
+      "D-dimer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Activated Partial Thromboplastin Time (aPTT — therapeutic target 1.5 to 2.5 times normal control)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12659,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific chemical antidote administered intravenously to reverse unfractionated heparin overdose?",
+    "options": [
+      "Protamine sulfate (1 mg neutralizes approximately 100 units of heparin; infuse slowly to avoid hypotension/anaphylactoid reactions)",
+      "Vitamin K1",
+      "Idarucizumab",
+      "Tranexamic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Protamine sulfate (1 mg neutralizes approximately 100 units of heparin; infuse slowly to avoid hypotension/anaphylactoid reactions)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12660,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient receiving unfractionated heparin for 6 days has a platelet count drop from 240,000/mm3 to 95,000/mm3 (>50% decrease). What is the priority nursing and medical intervention for Heparin-Induced Thrombocytopenia (HIT)?",
+    "options": [
+      "Stop ALL heparin immediately (including heparin flushes and LMWH) and initiate a non-heparin direct thrombin inhibitor (argatroban or bivalirudin)",
+      "Administer platelet transfusion immediately",
+      "Switch from unfractionated heparin to enoxaparin",
+      "Start warfarin monotherapy immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop ALL heparin immediately (including heparin flushes and LMWH) and initiate a non-heparin direct thrombin inhibitor (argatroban or bivalirudin)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12661,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering subcutaneous enoxaparin (Low-Molecular-Weight Heparin) into the anterolateral abdomen, what nursing technique is mandatory?",
+    "options": [
+      "Do NOT expel the small air bubble from the prefilled syringe, insert needle at 90° into a pinched skinfold, and do NOT rub/massage the site afterward",
+      "Expel the air bubble and massage vigorously",
+      "Aspirate before injecting",
+      "Inject into the deltoid muscle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do NOT expel the small air bubble from the prefilled syringe, insert needle at 90° into a pinched skinfold, and do NOT rub/massage the site afterward\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12662,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is unfractionated heparin preferred over enoxaparin in patients with severe renal failure (CrCl < 30 mL/min)?",
+    "options": [
+      "LMWHs (enoxaparin) are renally cleared and accumulate in renal failure causing major bleeding, whereas UFH is cleared by the reticuloendothelial system/liver",
+      "Enoxaparin is inactive in renal failure",
+      "UFH has a 7-day half-life",
+      "Enoxaparin causes hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"LMWHs (enoxaparin) are renally cleared and accumulate in renal failure causing major bleeding, whereas UFH is cleared by the reticuloendothelial system/liver\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12663,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Warfarin inhibits hepatic synthesis of which vitamin K-dependent clotting factors?",
+    "options": [
+      "Factors II, VII, IX, and X (plus endogenous anticoagulant Proteins C and S)",
+      "Factors I, V, VIII, and XIII",
+      "Factor XII and von Willebrand factor",
+      "Platelet glycoprotein IIb/IIIa"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Factors II, VII, IX, and X (plus endogenous anticoagulant Proteins C and S)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12664,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must heparin be overlapped with warfarin for at least 5 days (until INR is 2.0–3.0 for 24 hours) when treating acute DVT/PE?",
+    "options": [
+      "Warfarin initially depletes anticoagulant Protein C (half-life 8 hrs) before prothrombin/Factor II (half-life 60 hrs), causing a transient paradoxical hypercoagulable state",
+      "Heparin activates warfarin in the liver",
+      "Warfarin takes 30 days to be absorbed",
+      "Heparin prevents vitamin K absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Warfarin initially depletes anticoagulant Protein C (half-life 8 hrs) before prothrombin/Factor II (half-life 60 hrs), causing a transient paradoxical hypercoagulable state\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12665,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the target International Normalized Ratio (INR) for most patients taking warfarin (atrial fibrillation, DVT/PE), versus patients with mechanical mitral valves?",
+    "options": [
+      "Standard target: 2.0 to 3.0; Mechanical mitral valve: 2.5 to 3.5",
+      "0.8 to 1.2",
+      "4.5 to 6.0",
+      "10.0 to 15.0"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Standard target: 2.0 to 3.0; Mechanical mitral valve: 2.5 to 3.5\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12666,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary teaching is correct for a patient stabilized on warfarin therapy?",
+    "options": [
+      "Maintain a CONSISTENT daily intake of vitamin K-rich green leafy vegetables (spinach, kale, broccoli) rather than drastically fluctuating intake",
+      "Eat huge bowls of spinach once a week",
+      "Eliminate all vegetables permanently",
+      "Drink cranberry juice and green tea in large amounts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain a CONSISTENT daily intake of vitamin K-rich green leafy vegetables (spinach, kale, broccoli) rather than drastically fluctuating intake\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12667,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which anticoagulant is safe to use during pregnancy because it does NOT cross the placenta (unlike warfarin, which causes fetal warfarin syndrome/nasal hypoplasia)?",
+    "options": [
+      "Heparin (Unfractionated Heparin or Low-Molecular-Weight Heparin)",
+      "Warfarin",
+      "Rivaroxaban",
+      "Dabigatran"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Heparin (Unfractionated Heparin or Low-Molecular-Weight Heparin)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12668,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient on warfarin has an INR of 9.2 with NO active bleeding. What is the appropriate reversal intervention?",
+    "options": [
+      "Hold warfarin and administer low-dose oral Vitamin K1 (phytonadione 2.5–5 mg PO)",
+      "Administer protamine sulfate IV",
+      "Administer high-dose IV Vitamin K rapidly (risk of anaphylaxis and prolonged warfarin resistance)",
+      "Continue warfarin at the same dose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold warfarin and administer low-dose oral Vitamin K1 (phytonadione 2.5–5 mg PO)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12669,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "For life-threatening intracranial or GI hemorrhage in a patient taking warfarin, what provides the most rapid immediate reversal?",
+    "options": [
+      "4-Factor Prothrombin Complex Concentrate (4F-PCC) (or Fresh Frozen Plasma) PLUS intravenous Vitamin K1 (5–10 mg slow infusion)",
+      "Protamine sulfate alone",
+      "Oral aspirin",
+      "Subcutaneous enoxaparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"4-Factor Prothrombin Complex Concentrate (4F-PCC) (or Fresh Frozen Plasma) PLUS intravenous Vitamin K1 (5–10 mg slow infusion)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12670,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dabigatran is an oral Direct Anticoagulant (DOAC) that directly inhibits thrombin (Factor IIa). What is its specific monoclonal antibody reversal agent?",
+    "options": [
+      "Idarucizumab (Praxbind)",
+      "Andexanet alfa",
+      "Protamine sulfate",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Idarucizumab (Praxbind)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12671,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rivaroxaban, apixaban, and edoxaban are oral DOACs that act as direct inhibitors of:",
+    "options": [
+      "Factor Xa (reversed in life-threatening bleeding by Andexanet alfa or 4F-PCC)",
+      "Factor IIa (thrombin)",
+      "Antithrombin III",
+      "Plasminogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Factor Xa (reversed in life-threatening bleeding by Andexanet alfa or 4F-PCC)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12672,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which clinical advantage do DOACs (apixaban, rivaroxaban) have over warfarin?",
+    "options": [
+      "Rapid onset (no heparin bridging needed), fixed dosing without routine INR monitoring, and fewer food/drug interactions",
+      "Safe in mechanical heart valves",
+      "Safe in severe mitral stenosis",
+      "Safe during pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid onset (no heparin bridging needed), fixed dosing without routine INR monitoring, and fewer food/drug interactions\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12673,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Clopidogrel, prasugrel, and ticagrelor inhibit platelet aggregation by blocking which platelet receptor?",
+    "options": [
+      "P2Y12 ADP receptor",
+      "Glycoprotein IIb/IIIa receptor",
+      "Cyclooxygenase-1",
+      "Thrombin PAR-1 receptor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"P2Y12 ADP receptor\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12674,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Clopidogrel is a prodrug requiring bioactivation by which hepatic enzyme (inhibited by omeprazole/esomeprazole, which can reduce clopidogrel efficacy)?",
+    "options": [
+      "CYP2C19 (use pantoprazole if a PPI is needed with clopidogrel)",
+      "CYP1A2",
+      "MAO-A",
+      "Plasma esterase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CYP2C19 (use pantoprazole if a PPI is needed with clopidogrel)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12675,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Abciximab, eptifibatide, and tirofiban are potent intravenous antiplatelet agents used during percutaneous coronary intervention (PCI) that block:",
+    "options": [
+      "Glycoprotein IIb/IIIa receptors (preventing fibrinogen cross-linking between platelets)",
+      "ADP receptors",
+      "Phosphodiesterase",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glycoprotein IIb/IIIa receptors (preventing fibrinogen cross-linking between platelets)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12676,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cilostazol is a phosphodiesterase-3 inhibitor used for intermittent claudication in peripheral arterial disease that is strictly contraindicated in:",
+    "options": [
+      "Heart failure of any severity (PDE-3 inhibitors increase mortality in heart failure)",
+      "Hypertension",
+      "Type 2 diabetes",
+      "Dyslipidemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Heart failure of any severity (PDE-3 inhibitors increase mortality in heart failure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12677,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which absolute contraindication disqualifies a patient with acute STEMI or ischemic stroke from receiving thrombolytic therapy (alteplase, tenecteplase)?",
+    "options": [
+      "History of any prior intracranial hemorrhage, active internal bleeding, or ischemic stroke within the past 3 months",
+      "Age 68 years",
+      "Controlled hypertension (BP 130/80 mmHg)",
+      "History of appendectomy 10 years ago"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"History of any prior intracranial hemorrhage, active internal bleeding, or ischemic stroke within the past 3 months\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12678,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is alteplase (tPA) preferred over streptokinase for fibrinolysis?",
+    "options": [
+      "Alteplase is fibrin-specific and non-antigenic (streptokinase is derived from beta-hemolytic streptococci and causes allergic reactions and neutralizing antibodies)",
+      "Alteplase is given orally",
+      "Streptokinase has a 24-hour half-life",
+      "Alteplase causes zero bleeding risk"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alteplase is fibrin-specific and non-antigenic (streptokinase is derived from beta-hemolytic streptococci and causes allergic reactions and neutralizing antibodies)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12679,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fondaparinux is a synthetic pentasaccharide anticoagulant that selectively inhibits Factor Xa via antithrombin and carries:",
+    "options": [
+      "Virtually zero risk of causing Heparin-Induced Thrombocytopenia (HIT)",
+      "High risk of HIT",
+      "Direct thrombin inhibition",
+      "Rapid reversal by protamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Virtually zero risk of causing Heparin-Induced Thrombocytopenia (HIT)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12680,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "First-generation H1 antihistamines (diphenhydramine, chlorpheniramine, promethazine) differ from second-generation H1 antihistamines (loratadine, cetirizine, fexofenadine) because first-generation agents:",
+    "options": [
+      "Readily cross the blood-brain barrier (causing marked sedation) and strongly block muscarinic cholinergic receptors",
+      "Are completely non-sedating",
+      "Do not cross the placenta",
+      "Block H2 gastric receptors exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Readily cross the blood-brain barrier (causing marked sedation) and strongly block muscarinic cholinergic receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12681,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which second-generation H1 antihistamine is the LEAST sedating (virtually 0% BBB penetration) and is favored for airline pilots and drivers with allergic rhinitis?",
+    "options": [
+      "Fexofenadine (or Loratadine)",
+      "Diphenhydramine",
+      "Hydroxyzine",
+      "Promethazine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fexofenadine (or Loratadine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12682,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fruit juices (apple, orange, grapefruit) markedly reduce the oral bioavailability of fexofenadine by inhibiting intestinal:",
+    "options": [
+      "Organic Anion Transporting Polypeptides (OATP) uptake transporters (take fexofenadine with plain water)",
+      "Gastric acid",
+      "Pancreatic lipase",
+      "Pepsin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Organic Anion Transporting Polypeptides (OATP) uptake transporters (take fexofenadine with plain water)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12683,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "First-generation antihistamines like diphenhydramine are contraindicated in elderly patients with Benign Prostatic Hyperplasia (BPH) or narrow-angle glaucoma due to:",
+    "options": [
+      "Antimuscarinic (anticholinergic) blockade precipitating acute urinary retention and increased intraocular pressure",
+      "Cholinergic bladder spasm",
+      "Severe bradycardia",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antimuscarinic (anticholinergic) blockade precipitating acute urinary retention and increased intraocular pressure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12684,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cyproheptadine is a first-generation H1 antihistamine with potent serotonin 5-HT2 receptor antagonism, making it useful for:",
+    "options": [
+      "Serotonin syndrome, cold-induced urticaria, and appetite stimulation",
+      "Anaphylactic shock monotherapy",
+      "Peptic ulcer healing",
+      "Motion sickness exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serotonin syndrome, cold-induced urticaria, and appetite stimulation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12685,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Meclizine and dimenhydrinate prevent motion sickness and vertigo by blocking H1 and muscarinic receptors in which anatomical pathway?",
+    "options": [
+      "Vestibular nuclei and chemoreceptor trigger zone (CTZ)",
+      "Gastric parietal cells",
+      "Bronchial smooth muscle",
+      "Renal glomeruli"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vestibular nuclei and chemoreceptor trigger zone (CTZ)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12686,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Intravenous promethazine (Phenergan) carries an FDA warning for severe tissue necrosis and gangrene if extravasation or inadvertent intra-arterial injection occurs; how should it be given if IV is required?",
+    "options": [
+      "Deep IM injection is preferred; if given IV, dilute well and infuse slowly into a large, freely flowing proximal vein (avoid hand/wrist veins)",
+      "Undiluted rapid IV push into a dorsal hand vein",
+      "Subcutaneously",
+      "Intra-arterially"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deep IM injection is preferred; if given IV, dilute well and infuse slowly into a large, freely flowing proximal vein (avoid hand/wrist veins)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12687,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which H2 receptor antagonist inhibits hepatic CYP450 enzymes and causes anti-androgenic adverse effects (gynecomastia, galactorrhea, impotence) in men?",
+    "options": [
+      "Cimetidine (famotidine has minimal CYP450 or endocrine interactions)",
+      "Famotidine",
+      "Nizatidine",
+      "Ranitidine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cimetidine (famotidine has minimal CYP450 or endocrine interactions)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12688,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are H1 antihistamines (diphenhydramine) considered ADJUNCTIVE rather than first-line monotherapy in anaphylaxis?",
+    "options": [
+      "Antihistamines only relieve cutaneous urticaria/pruritus and do NOT reverse life-threatening bronchospasm, laryngeal edema, or distributive shock (epinephrine is mandatory first-line)",
+      "Antihistamines worsen bronchospasm",
+      "Antihistamines lower blood pressure further",
+      "Antihistamines take 24 hours to work"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antihistamines only relieve cutaneous urticaria/pruritus and do NOT reverse life-threatening bronchospasm, laryngeal edema, or distributive shock (epinephrine is mandatory first-line)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12689,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which bleeding precaution is essential for a patient discharged home on warfarin or apixaban?",
+    "options": [
+      "Use a soft-bristled toothbrush and electric razor, avoid contact sports/NSAIDs, and report hematuria, melena, epistaxis, or severe headache immediately",
+      "Take ibuprofen for routine headaches",
+      "Floss teeth vigorously with stiff waxed floss",
+      "Stop the medication if gums bleed slightly once"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Use a soft-bristled toothbrush and electric razor, avoid contact sports/NSAIDs, and report hematuria, melena, epistaxis, or severe headache immediately\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12690,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which herbal supplements significantly increase bleeding risk when combined with warfarin or antiplatelet agents (remembered as the \"G\" herbs)?",
+    "options": [
+      "Garlic, Ginkgo biloba, Ginseng, and Ginger",
+      "St. John's Wort (decreases warfarin levels via CYP induction)",
+      "Peppermint",
+      "Chamomile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Garlic, Ginkgo biloba, Ginseng, and Ginger\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12691,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which anticoagulant requires administration with a full meal (≥15 mg/20 mg doses) to achieve ~100% oral bioavailability?",
+    "options": [
+      "Rivaroxaban (15 mg and 20 mg tablets must be taken with food; apixaban and dabigatran are unaffected by food)",
+      "Apixaban",
+      "Warfarin",
+      "Dabigatran"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rivaroxaban (15 mg and 20 mg tablets must be taken with food; apixaban and dabigatran are unaffected by food)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12692,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dabigatran capsules must remain in their original manufacturer blister pack or bottle with desiccant until the exact moment of swallowing because:",
+    "options": [
+      "Exposure to atmospheric moisture rapidly hydrolyzes dabigatran, destroying potency (and capsules must never be opened/crushed as bioavailability jumps 75%)",
+      "They explode in humidity",
+      "They turn toxic in light",
+      "They stain teeth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exposure to atmospheric moisture rapidly hydrolyzes dabigatran, destroying potency (and capsules must never be opened/crushed as bioavailability jumps 75%)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12693,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which parenterally administered direct thrombin inhibitor is preferred for anticoagulation in patients with Heparin-Induced Thrombocytopenia (HIT) and severe renal failure?",
+    "options": [
+      "Argatroban (hepatically cleared; bivalirudin is partially renally cleared)",
+      "Enoxaparin",
+      "Fondaparinux",
+      "Dabigatran"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Argatroban (hepatically cleared; bivalirudin is partially renally cleared)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12694,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Azelastine and olopatadine are second-generation H1 antihistamines formulated for topical administration as:",
+    "options": [
+      "Nasal spray (allergic rhinitis) and ophthalmic drops (allergic conjunctivitis)",
+      "Intravenous infusion",
+      "Transdermal patch",
+      "Rectal suppository"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nasal spray (allergic rhinitis) and ophthalmic drops (allergic conjunctivitis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12695,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiplatelet agent inhibits phosphodiesterase and adenosine uptake, and is combined with low-dose aspirin (Aggrenox) for secondary prevention of ischemic stroke?",
+    "options": [
+      "Dipyridamole",
+      "Clopidogrel",
+      "Prasugrel",
+      "Abciximab"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dipyridamole\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12696,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prasugrel is contraindicated in patients with a prior history of:",
+    "options": [
+      "Transient Ischemic Attack (TIA) or ischemic stroke (high risk of fatal intracranial hemorrhage)",
+      "Coronary stent placement",
+      "Acute STEMI",
+      "Diabetes mellitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Transient Ischemic Attack (TIA) or ischemic stroke (high risk of fatal intracranial hemorrhage)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12697,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ticagrelor causes which unique, benign, self-limiting respiratory side effect in ~10%–15% of patients unrelated to heart failure or bronchospasm?",
+    "options": [
+      "Transient dyspnea (mediated by increased extracellular adenosine levels)",
+      "Pulmonary fibrosis",
+      "Hemoptysis",
+      "Pleural effusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Transient dyspnea (mediated by increased extracellular adenosine levels)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12698,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How do H1 antihistamines act pharmacologically at the H1 receptor?",
+    "options": [
+      "Inverse agonists (stabilize the inactive conformation of the Gq-coupled H1 receptor)",
+      "Partial agonists",
+      "Histamine synthesis inhibitors",
+      "Mast cell stabilizers exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inverse agonists (stabilize the inactive conformation of the Gq-coupled H1 receptor)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12699,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which second-generation antihistamine is the active carboxylic acid metabolite of hydroxyzine and causes mild dose-dependent drowsiness in ~10% of patients?",
+    "options": [
+      "Cetirizine (and its R-enantiomer Levocetirizine)",
+      "Fexofenadine",
+      "Desloratadine",
+      "Bilastine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cetirizine (and its R-enantiomer Levocetirizine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12700,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary mechanism by which vitamin K1 (phytonadione) reverses warfarin anticoagulation?",
+    "options": [
+      "Serves as an essential cofactor for hepatic gamma-glutamyl carboxylase to synthesize new functional clotting Factors II, VII, IX, and X (requires 6–24 hours for full effect)",
+      "Directly binds warfarin in blood",
+      "Activates antithrombin III",
+      "Inhibits fibrinolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serves as an essential cofactor for hepatic gamma-glutamyl carboxylase to synthesize new functional clotting Factors II, VII, IX, and X (requires 6–24 hours for full effect)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12701,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which anticoagulant is strictly contraindicated in patients with mechanical prosthetic heart valves (RE-ALIGN trial showed higher thrombosis and bleeding)?",
+    "options": [
+      "Direct Oral Anticoagulants (Dabigatran, Rivaroxaban, Apixaban — warfarin is mandatory for mechanical valves)",
+      "Warfarin",
+      "Unfractionated heparin",
+      "Enoxaparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Direct Oral Anticoagulants (Dabigatran, Rivaroxaban, Apixaban — warfarin is mandatory for mechanical valves)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12702,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When transitioning a hospitalized patient from continuous IV unfractionated heparin to an oral Factor Xa inhibitor (rivaroxaban or apixaban), when should the heparin infusion be stopped?",
+    "options": [
+      "Stop IV heparin at the exact time the first oral dose of rivaroxaban or apixaban is administered (no overlap needed due to rapid 2-hour DOAC onset)",
+      "Overlap both for 5 full days",
+      "Stop heparin 48 hours before giving apixaban",
+      "Wait 1 week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop IV heparin at the exact time the first oral dose of rivaroxaban or apixaban is administered (no overlap needed due to rapid 2-hour DOAC onset)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12703,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which laboratory parameter must be monitored at baseline and periodically during unfractionated heparin or LMWH therapy to detect HIT early?",
+    "options": [
+      "Platelet count (every 2–3 days from Day 4 to Day 14 of heparin exposure)",
+      "Serum amylase",
+      "Serum uric acid",
+      "Reticulocyte count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Platelet count (every 2–3 days from Day 4 to Day 14 of heparin exposure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12704,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Eltrombopag and romiplostim are thrombopoietin (TPO) receptor agonists used to increase platelet counts in:",
+    "options": [
+      "Chronic Immune Thrombocytopenia (ITP)",
+      "Heparin-induced thrombocytopenia",
+      "Hemophilia A",
+      "Deep vein thrombosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic Immune Thrombocytopenia (ITP)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12705,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Desmopressin (DDAVP) is administered prior to minor dental or surgical procedures in mild Hemophilia A and Type 1 von Willebrand disease because it:",
+    "options": [
+      "Stimulates endothelial V2 receptors to release stored Factor VIII and von Willebrand factor (vWF) from Weibel-Palade bodies",
+      "Inhibits plasminogen",
+      "Replaces Factor IX",
+      "Activates platelets via ADP"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stimulates endothelial V2 receptors to release stored Factor VIII and von Willebrand factor (vWF) from Weibel-Palade bodies\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12706,
+    "examTags": [
+      "PHARM_ANTICOAGULANTS_ANTIHISTAMINES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which clinical sign in a patient receiving thrombolytic therapy (alteplase) for acute ischemic stroke requires IMMEDIATE cessation of the infusion and an emergent non-contrast head CT?",
+    "options": [
+      "Sudden severe headache, acute hypertension, nausea/vomiting, or abrupt neurological deterioration (signs of symptomatic intracranial hemorrhage)",
+      "Mild oozing at the IV venipuncture site",
+      "Heart rate of 88 bpm",
+      "Mild facial flushing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sudden severe headache, acute hypertension, nausea/vomiting, or abrupt neurological deterioration (signs of symptomatic intracranial hemorrhage)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 29142,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A nurse researcher studies whether structured preoperative teaching (compared with routine care) reduces postoperative anxiety scores in elective cholecystectomy patients. What is the independent variable?",
+    "options": [
+      "Structured preoperative teaching versus routine care",
+      "Postoperative anxiety score",
+      "Length of hospital stay",
+      "Type of surgical instrument used"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The independent variable is manipulated or categorized by the researcher to observe its effect on the dependent variable (postoperative anxiety score).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29143,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "In the same study on preoperative teaching and postoperative anxiety, prior history of psychiatric anxiety disorder or unexpected surgical complications that can also affect anxiety represent which type of variable?",
+    "options": [
+      "Extraneous / confounding variables",
+      "Independent variable",
+      "Demographic constant",
+      "Operational definition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Extraneous variables are uncontrolled factors that may influence the dependent variable and obscure the true relationship between independent and dependent variables.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29144,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Which ethical principle in research ensures participants are fully informed about purpose, procedures, risks, benefits, alternatives, and right to withdraw without penalty?",
+    "options": [
+      "Respect for autonomy (via informed consent)",
+      "Beneficence",
+      "Justice",
+      "Veracity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Autonomy emphasizes self-determination, voluntary participation, and freedom from coercion.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29145,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A researcher enrolls only indigent ward patients in a high-risk experimental drug trial because they are easily accessible, while sparing affluent private patients. Which ethical principle is violated? NORCET & PGI Topic Bank — Nursing Research Basics Page 1 of 11",
+    "options": [
+      "Justice (fair and equitable selection and distribution of burdens and benefits)",
+      "Anonymity",
+      "Confidentiality",
+      "Fidelity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Justice requires fair selection of subjects without exploiting vulnerable or disadvantaged groups for convenience.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29146,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "What is the difference between “Anonymity” and “Confidentiality” in nursing research?",
+    "options": [
+      "Anonymity means even the researcher cannot link a participant's identity to specific responses; confidentiality means the researcher knows identities but protects data from unauthorized disclosure",
+      "Confidentiality means publishing names on every table",
+      "Anonymity means skipping ethics committee approval",
+      "They are identical terms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "True anonymity is impossible in face-to-face interviews or clinical interventions, where confidentiality and de-identification protect participant privacy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29147,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Which research type is primarily conducted to generate new knowledge or test/refine theory without immediate clinical application required?",
+    "options": [
+      "Basic (pure) research",
+      "Applied research",
+      "Action research",
+      "Pilot study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Basic research builds fundamental knowledge/theory, whereas applied research focuses on practical clinical problems and decision-making.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29148,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A ward nurse notices high catheter-associated urinary tract infection (CAUTI) rates and implements a daily catheter-care checklist, evaluating compliance and infection rates cycle-by-cycle with staff. What type of research is this?",
+    "options": [
+      "Action research / quality improvement inquiry",
+      "Historical research",
+      "Grounded theory",
+      "Correlational survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Action research addresses an immediate local practice problem through iterative planning, action, observation, and reflection.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29149,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is an “Operational Definition” in a research study?",
+    "options": [
+      "Specification of how a variable or concept will be measured, manipulated, or observed in the concrete context of the study",
+      "A dictionary definition from a textbook",
+      "The statistical p-value cutoff",
+      "The ethics committee approval letter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Operational definitions make abstract concepts (e.g., measurable and reproducible. “pain, ” “self-care, ” “fatigue”) NORCET & PGI Topic Bank — Nursing Research Basics Page 2 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29150,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which component is NOT typically part of a complete nursing research problem statement?",
+    "options": [
+      "Final statistical conclusions and post-study recommendations",
+      "Identification of the problem and context/setting",
+      "Key variables or population of interest",
+      "Significance or justification for studying the problem"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conclusions belong to the results/discussion at the end of a study, not the problem statement formulated at the beginning.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29151,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: In the EBP “PICO” framework, what do P, I, C, and O stand for?",
+    "options": [
+      "Patient/Population, Intervention, Comparison, Outcome",
+      "Protocol, Instrument, Cohort, Observation",
+      "Population, Incidence, Causality, Odds",
+      "Patient, Indicator, Consent, Objective"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PICO structures focused clinical questions to guide literature searching and evidence appraisal.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29152,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which level of evidence generally sits near the top of traditional EBP evidence hierarchies for clinical interventions?",
+    "options": [
+      "Systematic reviews and meta-analyses of randomized controlled trials (RCTs)",
+      "Expert opinion or editorial commentary",
+      "Single case report",
+      "Anecdotal bedside tradition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systematic reviews/meta-analyses synthesize findings across multiple studies using rigorous methodology.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29153,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A nurse researcher conducts a small-scale trial run (e.g., 15–30 subjects) before the main study to test feasibility, tool clarity, time required, and recruitment procedures. What is this called?",
+    "options": [
+      "Pilot study",
+      "Meta-analysis",
+      "Deliberate sampling",
+      "Retrospective cohort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies identify logistical or measurement flaws early without being counted as the main hypothesis-testing dataset.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29154,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Beneficence” in research ethics?",
+    "options": [
+      "Duty to maximize potential benefits and minimize potential harms (“do good” and “above all, do no harm” / non-maleficence)",
+      "Right to remain silent",
+      "Random assignment to groups",
+      "Publishing raw patient names"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Beneficence requires weighing risks against benefits and stopping or modifying procedures if undue harm arises. NORCET & PGI Topic Bank — Nursing Research Basics Page 3 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29155,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which ethical safeguard is most critical when enrolling vulnerable populations such as prisoners, cognitively impaired patients, critically ill patients, or children?",
+    "options": [
+      "Enhanced protections including voluntary consent/assent, legally authorized representative consent where applicable, risk minimization, and independent ethics committee review",
+      "Waiving all ethical review to speed enrollment",
+      "Offering coercive cash incentives only to vulnerable subjects",
+      "Excluding them without justification when fair inclusion applies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vulnerable groups have diminished autonomy or heightened susceptibility to coercion/harm and require heightened ethical safeguards.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29156,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Plagiarism” in scientific and nursing research writing?",
+    "options": [
+      "Presenting another person's ideas, data, words, or work as one's own without proper attribution/citation",
+      "Citing primary sources accurately",
+      "Obtaining ethics approval",
+      "Calculating standard deviation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Plagiarism—alongside data fabrication and falsification—is a serious breach of research integrity.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29157,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which variable is typically “categorical (nominal)” rather than continuous?",
+    "options": [
+      "Blood group (A, B, AB, O) or marital status",
+      "Serum hemoglobin in g/dL",
+      "Systolic blood pressure in mmHg",
+      "Body weight in kg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nominal variables classify observations into distinct named categories with no inherent numerical order or interval.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29158,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Which measurement scale has a true, meaningful absolute zero point where zero indicates complete absence of the attribute?",
+    "options": [
+      "Ratio scale (e.g., weight, height, pulse rate, age in years)",
+      "Nominal scale",
+      "Ordinal scale",
+      "Interval scale (e.g., Celsius temperature where 0°C is arbitrary)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ratio scales support meaningful multiplication/division ratios (e.g., 80 kg is twice as heavy as 40 kg).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29159,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A nurse grades pain severity as “None (0), Mild (1), Moderate (2), Severe (3). ” What level of measurement is this scale?",
+    "options": [
+      "Ordinal scale",
+      "Nominal scale",
+      "Ratio scale",
+      "Dichotomous ratio scale"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ordinal data have a rank order, though intervals between adjacent ranks are not necessarily equal. NORCET & PGI Topic Bank — Nursing Research Basics Page 4 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29160,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What does an Institutional Ethics Committee (IEC) / Institutional Review Board (IRB) primarily do before a study begins?",
+    "options": [
+      "Reviews the study protocol to protect human participants' rights, safety, welfare, and ethical compliance",
+      "Collects all nursing shifts",
+      "Writes the final discussion section",
+      "Dispenses medications directly to patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Independent ethics review is required prior to initiating research involving human subjects or their identifiable data.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29161,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "In clinical trials, what does “blinding (masking)” help prevent?",
+    "options": [
+      "Performance bias and detection/ascertainment bias when participants, clinicians, or outcome assessors know group assignment",
+      "Informed consent",
+      "Sample size calculation",
+      "Peer review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blinding keeps treatment allocation concealed to reduce expectations or subjective scoring bias.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29162,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Research Feasibility”?",
+    "options": [
+      "Practicality of conducting the study within available time, budget, equipment, ethical approval, and accessible target population",
+      "Statistical significance of a p-value",
+      "Number of references in the bibliography",
+      "Font size of the thesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Even an important research question is unfeasible if adequate sample size, resources, or ethical access cannot be achieved.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29163,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which statement best defines “Evidence-Based Practice (EBP)” in nursing?",
+    "options": [
+      "Integrating the best current scientific research evidence with clinical expertise and patient values/preferences within the care context",
+      "Following ward routine solely because it has always been done that way",
+      "Using unproven remedies without evidence",
+      "Ignoring patient preferences completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EBP combines research evidence, clinical judgment, and patient values/circumstances.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29164,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is a “Demographic Variable” in a study?",
+    "options": [
+      "Subject characteristic such as age, sex, education, occupation, or socioeconomic status used to describe the sample",
+      "The primary therapeutic drug",
+      "The p-value",
+      "A lab machine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Demographic variables describe baseline sample characteristics and help evaluate generalizability or confounding. NORCET & PGI Topic Bank — Nursing Research Basics Page 5 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29165,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A study measures “pain intensity using the 0–10 Numeric Rating Scale at 24 hours post-op. ” What is the dependent variable?",
+    "options": [
+      "Pain intensity score at 24 hours post-op",
+      "Surgical ward lighting",
+      "Nurse's years of experience",
+      "Hospital bed count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The dependent variable is the outcome measured to see if it changes in response to the independent variable or exposure.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29166,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Which step of the research process immediately follows selecting and stating the research problem?",
+    "options": [
+      "Formulating study objectives/questions/hypotheses and reviewing relevant literature",
+      "Publishing the final article",
+      "Destroying raw data",
+      "Discharging subjects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Defining objectives and reviewing literature sharpen the focus and design of the study.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29167,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "What is “Falsification” in research misconduct?",
+    "options": [
+      "Manipulating research materials, equipment, or processes, or changing/omitting data or results so the research is not accurately represented in the record",
+      "Making up entire data points out of thin air (fabrication)",
+      "Correcting a typographical error transparently",
+      "Citing a textbook"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fabrication invents data/results; falsification alters or omits data/results; plagiarism appropriates others' work without credit.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29168,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Fabrication” in research misconduct?",
+    "options": [
+      "Making up (inventing) data or results and recording or reporting them as real",
+      "Conducting a literature search",
+      "Obtaining written consent",
+      "Calculating mean age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fabricated data compromises scientific truth and patient safety.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29169,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "When a participant in a nursing study decides midway through data collection that they no longer wish to continue, what is the ethical requirement?",
+    "options": [
+      "Allow voluntary withdrawal immediately without prejudice, coercion, or negative impact on their clinical care",
+      "Force them to finish to protect sample size",
+      "Withhold standard medical treatment",
+      "Threaten them legally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Autonomy includes the right to refuse or withdraw at any time without affecting clinical care. NORCET & PGI Topic Bank — Nursing Research Basics Page 6 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29170,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What does “De-identification” of research data involve?",
+    "options": [
+      "Removing or coding direct personal identifiers (such as name, hospital ID, phone number, address) so records cannot be easily linked back to individuals",
+      "Printing patient names on public posters",
+      "Sharing passwords with everyone",
+      "Deleting all numbers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "De-identification/coding supports confidentiality during data storage and analysis.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29171,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which characteristic is essential for a well-written “Research Objective”?",
+    "options": [
+      "Clear, specific, measurable, and aligned directly with the research problem and variables",
+      "Vague, ambiguous, and unrelated to the problem statement",
+      "Written in slang",
+      "Containing statistical conclusions before data collection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Action verbs such as “identify, ” ” “compare, “determine, ” or “assess” clarify what the study will accomplish.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29172,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Clinical Equipoise” in an interventional trial comparing two treatments?",
+    "options": [
+      "Genuine uncertainty within the clinical expert community regarding which treatment arm is superior, making random assignment ethical",
+      "Knowing for certain that one group receives a harmful poison",
+      "Equal sample sizes in every hospital",
+      "Identical age of all nurses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Equipoise justifies randomizing patients between interventions when true superiority is not yet established.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29173,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Why must a participant have decision-making capacity (competence) and adequate understanding to give valid informed consent?",
+    "options": [
+      "Consent requires capacity to comprehend information, appreciate consequences, reason, and communicate a voluntary choice without coercion",
+      "Signatures alone make any coercion valid",
+      "Children always sign legally binding consent alone without parent/guardian involvement",
+      "Understanding is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Valid informed consent rests on disclosure, comprehension, capacity, and voluntariness.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29174,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is the difference between “Quantitative” and “Qualitative” research paradigms?",
+    "options": [
+      "Quantitative focuses on numerical measurement, statistical analysis, and objective testing/generalization; qualitative explores subjective lived experiences, meanings, and social processes in natural settings",
+      "Qualitative uses only spreadsheets and p-values",
+      "Quantitative never uses numbers",
+      "They cannot be combined in mixed-methods studies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quantitative and qualitative approaches answer complementary clinical questions. NORCET & PGI Topic Bank — Nursing Research Basics Page 7 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29175,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which variable is an example of a “Continuous” variable?",
+    "options": [
+      "Serum potassium level (e.g., 4.1 mmol/L) or infant birth weight (e.g., 3.15 kg)",
+      "Number of children (0, 1, 2, 3)",
+      "Gender category",
+      "Smoking status (Yes/No)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Continuous variables can theoretically take any value within a range (including fractional/decimal values), unlike discrete counts.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29176,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is a “Discrete” variable?",
+    "options": [
+      "A numerical variable that takes distinct, separate integer values (counts), such as number of antenatal visits or number of falls",
+      "Body temperature in decimals",
+      "Blood pressure in mmHg",
+      "Weight in grams"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Counts of whole events/items are discrete variables.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29177,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A nurse studies “lived experiences of parents caring for a child with leukemia. ” Which research approach fits best?",
+    "options": [
+      "Qualitative phenomenological approach",
+      "Double-blind randomized controlled trial",
+      "Case-control odds ratio study",
+      "Cross-sectional prevalence survey"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phenomenology investigates the subjective lived meaning of a human experience.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29178,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Generalizability (External Validity)”?",
+    "options": [
+      "Extent to which study findings from a sample can be validly applied to the broader target population or similar clinical settings",
+      "Internal consistency of a questionnaire",
+      "Number of pages in the report",
+      "Ethics committee fee"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Representative sampling and sound design support generalizing findings beyond the specific study sample.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29179,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which statement about “Internal Validity” is most accurate?",
+    "options": [
+      "Extent to which observed changes in the dependent variable can be attributed to the independent variable rather than bias or confounding",
+      "Ability to sell the study to a publisher",
+      "Use of a large font",
+      "Number of authors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Strong internal validity means causal or associative inferences within the study are trustworthy and free of systematic distortion. NORCET & PGI Topic Bank — Nursing Research Basics Page 8 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29180,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What does a “Systematic Review” do?",
+    "options": [
+      "Systematically searches, screens, appraises, and synthesizes all relevant primary studies addressing a focused question using explicit, reproducible methods",
+      "Summarizes one personal opinion without search criteria",
+      "Collects blood samples from one ward",
+      "Replaces clinical judgment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systematic reviews reduce selection bias by following a pre-specified search and appraisal protocol.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29181,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "What is a “Meta-Analysis”?",
+    "options": [
+      "Statistical pooling/combination of quantitative results from multiple comparable independent studies to compute an overall summary effect estimate",
+      "A qualitative interview guide",
+      "An anatomical dissection",
+      "A consent form"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Meta-analysis increases statistical precision across combined studies when studies are sufficiently comparable.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29182,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Why is “Significance of the Study” included in a research proposal?",
+    "options": [
+      "To explain why the research matters for nursing practice, patient outcomes, education, administration, or theory",
+      "To list laboratory equipment prices",
+      "To record final p-values before data collection",
+      "To replace the consent form"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Demonstrating clinical and scholarly value justifies committing time and resources to the study.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29183,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "A study examines whether a new hand-hygiene reminder reduces healthcare- associated infections in ICU patients. What is the “Outcome (O)” in PICO?",
+    "options": [
+      "Healthcare-associated infection rate in ICU patients",
+      "Hand-hygiene reminder intervention",
+      "Routine care without reminder",
+      "ICU patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The outcome is the clinical or patient-centered endpoint measured to evaluate intervention effectiveness.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29184,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Which ethical principle requires researchers to keep promises and maintain honesty/transparency with participants and the scientific community?",
+    "options": [
+      "Veracity and fidelity (honesty, trustworthiness, and keeping commitments)",
+      "Paternalism",
+      "Deception without review",
+      "Coercion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Honesty and fidelity sustain public trust in nursing research and clinical care. NORCET & PGI Topic Bank — Nursing Research Basics Page 9 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29185,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "When may incomplete disclosure or debriefing be considered in rare behavioral studies?",
+    "options": [
+      "Only when strictly justified scientifically, posing minimal risk, approved by an ethics committee, and followed by appropriate debriefing when feasible",
+      "Whenever a researcher wants to skip consent",
+      "In high-risk invasive drug trials without warning",
+      "Without ethics committee review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Any modification to full disclosure requires formal ethics oversight and risk assessment.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29186,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is a “Conceptual Framework”?",
+    "options": [
+      "A logical structure of concepts/variables and expected relationships guiding how a study is designed and interpreted",
+      "A physical hospital bed frame",
+      "A list of nursing shifts",
+      "A statistical table"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conceptual/theoretical frameworks link study variables to broader concepts or nursing/health models.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29187,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which question is best framed as a “Background / Foreground” clinical inquiry in nursing?",
+    "options": [
+      "In adult surgical patients (P), does early mobilization within 24 hours (I) compared with bed rest for 48 hours (C) reduce postoperative deep vein thrombosis (O)?",
+      "What color are the hospital walls?",
+      "How many nurses work on Tuesday?",
+      "What is the capital of India?"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Foreground EBP questions specify population, intervention, comparison, and outcome clearly.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29188,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: What is “Bias” in nursing research?",
+    "options": [
+      "Any systematic error in study design, conduct, or analysis that distorts the true estimate of an effect or association",
+      "Random sampling variation alone",
+      "A statistical p-value",
+      "An ethics approval stamp"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unlike random error (which shrinks with larger sample size), systematic bias is not eliminated merely by increasing sample size.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29189,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which statement about “Conflict of Interest” in research is true?",
+    "options": [
+      "Financial, personal, or professional interests that could unduly influence—or appear to influence— research judgment must be transparently disclosed and managed",
+      "Conflicts of interest never exist in clinical research",
+      "Disclosure is required only after 20 years",
+      "Concealing funding sources is encouraged"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent disclosure protects objectivity and public trust in published evidence. NORCET & PGI Topic Bank — Nursing Research Basics Page 10 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29190,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "One-liner: Which document states ethical principles for medical research involving human subjects, emphasizing participant welfare above science/society?",
+    "options": [
+      "Declaration of Helsinki (and ICMR National Ethical Guidelines for Biomedical and Health Research)",
+      "Apgar scoring chart",
+      "Bishop scoring table",
+      "Naegele's rule"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Foundational ethical codes guide human subjects protection across clinical and nursing research. Basics?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29191,
+    "examTags": [
+      "Subject-NR-Basics",
+      "subject_nr_basics"
+    ],
+    "subject": "Nursing Research Basics",
+    "text": "Which summary rule best guides NORCET/PGI questions on Nursing Research",
+    "options": [
+      "Identify IV vs. DV vs. extraneous variables accurately, apply autonomy/beneficence/justice/confidentiality rules, match measurement scales (nominal/ordinal/interval/ratio), and prioritize systematic reviews/RCTs in EBP",
+      "Confuse independent and dependent variables",
+      "Ignore justice and informed consent",
+      "Treat anecdotal opinion above systematic evidence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mastering these core concepts provides a reliable foundation across research methodology and EBP questions. NORCET & PGI Topic Bank — Nursing Research Basics Page 11 of 11",
+    "difficulty": "MODERATE"
+  }
+]

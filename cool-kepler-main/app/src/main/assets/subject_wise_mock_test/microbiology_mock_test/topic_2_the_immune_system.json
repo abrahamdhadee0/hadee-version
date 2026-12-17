@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23651,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which of the following is a key characteristic of innate (non-specific) immunity compared to adaptive immunity?",
+    "options": [
+      "It requires prior exposure to the specific pathogen",
+      "It generates long-lasting immunological memory",
+      "It acts immediately upon first encounter via germline-encoded pattern recognition receptors",
+      "It relies exclusively on clonal expansion of B and T lymphocytes"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Innate immunity provides immediate first-line defense using fixed germline-encoded receptors (such as Toll-like receptors) that recognize conserved PAMPs without memory formation."
+  },
+  {
+    "id": 23652,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Toll-like receptor 4 (TLR4) on macrophages and dendritic cells specifically recognizes which bacterial component?",
+    "options": [
+      "Flagellin",
+      "Lipopolysaccharide (LPS / endotoxin) of Gram-negative bacteria",
+      "Double-stranded viral RNA",
+      "Unmethylated CpG DNA"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "TLR4 (with CD14 and MD-2) binds Gram-negative LPS; TLR5 binds flagellin, TLR3 binds dsRNA, and TLR9 binds unmethylated CpG motifs."
+  },
+  {
+    "id": 23653,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which enzyme present in tears, saliva, and mucus hydrolyzes the β-1,4 glycosidic bond in bacterial peptidoglycan?",
+    "options": [
+      "Lactoferrin",
+      "Lysozyme (muramidase)",
+      "Myeloperoxidase",
+      "Defensin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Lysozyme cleaves the β-1,4 linkage between N-acetylmuramic acid (NAM) and N- acetylglucosamine (NAG), causing osmotic lysis especially in Gram-positive bacteria."
+  },
+  {
+    "id": 23654,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which granulocyte is the most abundant circulating leukocyte and serves as the primary acute phagocyte during bacterial infection?",
+    "options": [
+      "Eosinophil",
+      "Basophil",
+      "Neutrophil",
+      "Monocyte"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Neutrophils comprise 55%–70% of circulating WBCs and rapidly migrate to infection sites to engulf and destroy bacteria via oxidative burst and NETs."
+  },
+  {
+    "id": 23655,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Natural Killer (NK) cells destroy virus-infected and tumor cells primarily when target cells exhibit:",
+    "options": [
+      "High expression of MHC Class II molecules",
+      "Downregulation or absence of surface MHC Class I molecules",
+      "Surface IgM receptors",
+      "Bound C3a anaphylatoxin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Under the \"missing-self\" hypothesis, healthy cells express MHC Class I to engage inhibitory NK receptors; loss of MHC-I removes inhibition and triggers perforin/granzyme apoptosis."
+  },
+  {
+    "id": 23656,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which of the following are classified as primary (central) lymphoid organs where lymphocytes mature and acquire antigen receptors?",
+    "options": [
+      "Spleen and lymph nodes",
+      "Bone marrow and thymus",
+      "Peyer's patches and tonsils",
+      "Appendix and MALT"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "B cells mature in the bone marrow and T cells mature in the thymus; secondary lymphoid organs (lymph nodes, spleen, MALT) are sites of antigen encounter."
+  },
+  {
+    "id": 23657,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which specialized antigen-presenting cell (APC) is most potent at activating naive T lymphocytes?",
+    "options": [
+      "Neutrophil",
+      "Dendritic cell",
+      "Erythrocyte",
+      "Basophil"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mature dendritic cells express high levels of MHC Class I/II and co-stimulatory B7 (CD80/86) molecules, making them the premier activators of naive T cells."
+  },
+  {
+    "id": 23658,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "A low-molecular-weight substance (such as penicillin) that can bind to an antibody or TCR but cannot elicit an immune response unless coupled to a larger carrier protein is called a(n):",
+    "options": [
+      "Adjuvant",
+      "Hapten",
+      "Epitope",
+      "Superantigen"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Haptens possess antigenicity (reactivity) but lack immunogenicity until conjugated to an immunogenic carrier molecule."
+  },
+  {
+    "id": 23659,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "How do bacterial superantigens (such as TSST-1 of Staphylococcus aureus) trigger massive cytokine storm and toxic shock?",
+    "options": [
+      "They bind exclusively inside the peptide-binding groove of MHC-I",
+      "They cross-link the outer variable β (Vβ) region of TCR directly to MHC Class II outside the antigen groove",
+      "They selectively deplete all B lymphocytes",
+      "They block IL-2 receptor signaling"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Superantigens bypass normal antigen processing and non-specifically activate 5%–20% of all T cells, releasing toxic surges of IL-1, IL-2, TNF-α, and IFN- γ."
+  },
+  {
+    "id": 23660,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "What is the primary role of an adjuvant (such as alum) added to inactivated or subunit vaccines?",
+    "options": [
+      "To kill live attenuated microbes in the vial",
+      "To enhance immunogenicity by creating an antigen depot and stimulating innate APCs",
+      "To neutralize patient antibodies",
+      "To prevent microbial contamination during storage"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Adjuvants prolong antigen persistence and activate local innate inflammatory signals, boosting co-stimulation and antibody titers."
+  },
+  {
+    "id": 23661,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which immunoglobulin class is the most abundant in human serum (75%–80%) and is the ONLY antibody capable of crossing the human placenta?",
+    "options": [
+      "IgA",
+      "IgM",
+      "IgG",
+      "IgE"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "IgG (specifically subclasses IgG1, IgG3, IgG4, and to a lesser extent IgG2) crosses the syncytiotrophoblast via FcRn receptors to provide passive neonatal immunity."
+  },
+  {
+    "id": 23662,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which immunoglobulin exists as a pentamer in serum, is the first antibody produced in a primary immune response, and is the most efficient activator of the classical complement pathway?",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgD"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Pentameric IgM has 10 antigen-binding sites and a J chain; a single bound IgM molecule efficiently binds C1q to initiate classical complement activation."
+  },
+  {
+    "id": 23663,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Detection of specific IgM antibodies in cord blood or neonatal serum indicates:",
+    "options": [
+      "Passive transfer of maternal antibodies across the placenta",
+      "Active congenital (intrauterine) infection in the fetus",
+      "Maternal IgA deficiency",
+      "False-positive blood transfusion reaction"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Because maternal IgM cannot cross the placenta, fetal IgM confirms endogenous fetal synthesis in response to congenital infection (e.g., TORCH pathogens)."
+  },
+  {
+    "id": 23664,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Secretory IgA (sIgA) predominates in mucosal secretions (colostrum, saliva, tears, gut mucus) as a dimer stabilized by a J chain and a:",
+    "options": [
+      "Secretory component derived from epithelial poly-Ig receptors",
+      "Complement C3b fragment",
+      "Beta-2 microglobulin",
+      "Hinge disulfide bridge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The secretory component wraps around dimeric IgA during transcytosis across mucosal epithelium, protecting it from proteolytic cleavage by digestive enzymes."
+  },
+  {
+    "id": 23665,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which immunoglobulin has the lowest serum concentration, binds high-affinity FcεRI receptors on mast cells and basophils, and mediates immunity against helminths?",
+    "options": [
+      "IgD",
+      "IgG4",
+      "IgE",
+      "IgA2"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "IgE mediates Type I immediate hypersensitivity (allergy/anaphylaxis) and triggers eosinophil-mediated killing of parasitic helminths."
+  },
+  {
+    "id": 23666,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Digestion of an IgG monomer with the enzyme papain yields:",
+    "options": [
+      "One F(ab')2 fragment and degraded Fc peptides",
+      "Two identical monovalent Fab fragments and one crystallizable Fc fragment",
+      "Two heavy chains and two light chains",
+      "Five monomeric subunits"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Papain cleaves above the hinge disulfide bonds, producing two separate antigen-binding Fab fragments and one intact Fc fragment; pepsin cleaves below the hinge to yield F(ab')2."
+  },
+  {
+    "id": 23667,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Antibody class (isotype) switching from IgM to IgG, IgA, or IgE in B cells requires interaction between B-cell CD40 and T-helper cell:",
+    "options": [
+      "CD28",
+      "CD40L (CD154)",
+      "CTLA-4",
+      "Fas (CD95)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "CD40–CD40L interaction plus specific T-cell cytokines (e.g., IL-4 for IgE, TGF- β for IgA) drives activation-induced cytidine deaminase (AID) class switching; deficiency causes Hyper-IgM syndrome."
+  },
+  {
+    "id": 23668,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Compared to a primary antibody response, a secondary (anamnestic) humoral immune response is characterized by:",
+    "options": [
+      "Longer lag phase and predominantly low-affinity IgM",
+      "Shorter lag phase, higher peak titer, predominantly high-affinity IgG, and longer persistence",
+      "Absence of memory B cells",
+      "Equal IgM and IgG levels"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Pre-existing memory B cells undergo rapid clonal expansion and affinity maturation, yielding a swift, robust, high-affinity IgG response."
+  },
+  {
+    "id": 23669,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which immunoglobulin functions primarily as a membrane-bound antigen receptor on mature naive B lymphocytes alongside monomeric IgM?",
+    "options": [
+      "IgA",
+      "IgE",
+      "IgD",
+      "IgG3"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Co-expression of surface IgM and IgD marks mature naive follicular B cells ready to respond to antigen."
+  },
+  {
+    "id": 23670,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "The coating of bacteria with IgG or C3b to dramatically enhance recognition and engulfment by phagocytes is called:",
+    "options": [
+      "Agglutination",
+      "Opsonization",
+      "Neutralization",
+      "Precipitation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Opsonins (IgG and C3b) bridge microbial antigens to FcγR and complement receptors (CR1) on neutrophils and macrophages."
+  },
+  {
+    "id": 23671,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "MHC Class I molecules are expressed on almost all nucleated cells and present endogenous (cytosolic) peptides to:",
+    "options": [
+      "CD4+ helper T cells",
+      "CD8+ cytotoxic T lymphocytes (CTLs)",
+      "B lymphocytes",
+      "Mast cells"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "CD8 co-receptors bind the conserved α3 domain of MHC Class I, restricting CD8+ CTLs to recognize intracellular viral or tumor antigens."
+  },
+  {
+    "id": 23672,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which non-covalently associated polypeptide stabilizes the structure of MHC Class I molecules on the cell surface?",
+    "options": [
+      "Invariant chain (Ii)",
+      "Beta-2 microglobulin",
+      "J chain",
+      "CD3 zeta chain"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "MHC Class I consists of a polymorphic α heavy chain paired with monomorphic β2- microglobulin."
+  },
+  {
+    "id": 23673,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "MHC Class II molecules (HLA-DP, HLA-DQ, HLA-DR) are expressed constitutively on professional APCs and present exogenous peptides to:",
+    "options": [
+      "CD8+ T cells",
+      "CD4+ T helper cells",
+      "NK cells",
+      "Neutrophils"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Phagocytosed extracellular antigens are loaded onto MHC Class II in acidified endolysosomes and recognized by CD4+ T cells."
+  },
+  {
+    "id": 23674,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Full activation of a naive T cell requires \"Signal 2\" (co-stimulation), which occurs when T-cell CD28 binds to APC:",
+    "options": [
+      "ICAM-1",
+      "B7-1 (CD80) or B7-2 (CD86)",
+      "MHC Class I",
+      "Fas ligand"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "TCR engagement without CD28–B7 co-stimulation leads to T-cell anergy (functional unresponsiveness) or apoptosis."
+  },
+  {
+    "id": 23675,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which T helper subset produces Interferon-gamma (IFN- γ) to activate macrophages against intracellular bacteria such as Mycobacterium tuberculosis?",
+    "options": [
+      "Th1 cells",
+      "Th2 cells",
+      "Th17 cells",
+      "Treg cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IL-12 drives differentiation of Th1 cells, which secrete IFN- γ to stimulate macrophage nitric oxide and reactive oxygen species production."
+  },
+  {
+    "id": 23676,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Th2 cells secrete IL-4, IL-5, and IL-13 primarily to coordinate immune defense against:",
+    "options": [
+      "Intracellular viruses",
+      "Extracellular helminth parasites and allergic responses",
+      "Mycobacteria",
+      "Prions"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "IL-4 induces IgE class switching, IL-5 activates eosinophils, and IL-13 promotes mucus secretion and peristalsis to expel helminths."
+  },
+  {
+    "id": 23677,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which cytokine is the principal autocrine and paracrine growth factor driving proliferation of activated T lymphocytes?",
+    "options": [
+      "IL-1",
+      "IL-2",
+      "IL-6",
+      "IL-10"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Activated T cells express high-affinity IL-2 receptors (CD25) and secrete IL-2 to drive clonal expansion."
+  },
+  {
+    "id": 23678,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "All three complement activation pathways (Classical, Lectin, and Alternative) converge at the cleavage of which central complement component?",
+    "options": [
+      "C1q",
+      "C3",
+      "C5",
+      "C9"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "C3 convertases generated by all three pathways cleave C3 into C3a (anaphylatoxin) and C3b (major opsonin and component of C5 convertase)."
+  },
+  {
+    "id": 23679,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which complement components form the Membrane Attack Complex (MAC) that creates lytic pores in bacterial membranes?",
+    "options": [
+      "C1qrs",
+      "C3bBb",
+      "C5b–C9 (C5b, C6, C7, C8, and poly-C9)",
+      "C4b2a"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "C5b recruits C6, C7, C8, and multiple C9 molecules to assemble a transmembrane channel; deficiency predisposes to recurrent Neisseria infections."
+  },
+  {
+    "id": 23680,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which complement split products act as potent anaphylatoxins causing mast cell degranulation, vasodilation, and neutrophil chemotaxis?",
+    "options": [
+      "C1q and C2b",
+      "C3a and C5a",
+      "C6 and C7",
+      "Factor B and Factor D"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "C5a and C3a trigger mast cell histamine release; C5a is also a powerful chemoattractant for neutrophils."
+  },
+  {
+    "id": 23681,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Systemic anaphylaxis, allergic rhinitis, and extrinsic bronchial asthma are examples of which Gell and Coombs hypersensitivity type?",
+    "options": [
+      "Type I (Immediate, IgE-mediated)",
+      "Type II (Antibody-mediated cytotoxic)",
+      "Type III (Immune complex-mediated)",
+      "Type IV (Delayed-type cell-mediated)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Type I hypersensitivity occurs within minutes when antigen cross-links pre-bound IgE on mast cells/basophils, releasing histamine and leukotrienes."
+  },
+  {
+    "id": 23682,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "ABO hemolytic transfusion reactions and Hemolytic Disease of the Newborn (Rh incompatibility) are classic examples of:",
+    "options": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In Type II hypersensitivity, IgG or IgM binds directly to fixed cell-surface antigens (red blood cells), triggering complement lysis or phagocytosis."
+  },
+  {
+    "id": 23683,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Serum sickness, Arthus reaction, and post-streptococcal glomerulonephritis result from tissue deposition of circulating antigen-antibody aggregates, classifying them as:",
+    "options": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV hypersensitivity"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Type III reactions involve soluble immune complexes depositing in vascular walls or glomeruli, activating complement and recruiting neutrophils."
+  },
+  {
+    "id": 23684,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "The tuberculin skin test (Mantoux test) and allergic contact dermatitis to poison ivy or nickel are mediated by T lymphocytes and macrophages, representing:",
+    "options": [
+      "Type I hypersensitivity",
+      "Type II hypersensitivity",
+      "Type III hypersensitivity",
+      "Type IV (Delayed-type) hypersensitivity"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Type IV hypersensitivity is the only antibody-independent type; sensitized Th1/CD8+ T cells release cytokines peaking 48–72 hours after antigen challenge."
+  },
+  {
+    "id": 23685,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "DiGeorge syndrome results from defective development of the third and fourth pharyngeal pouches, leading to thymic aplasia and profound deficiency of:",
+    "options": [
+      "Mature B cells only",
+      "Mature T lymphocytes",
+      "Neutrophils",
+      "Complement C1 inhibitor"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Absence of the thymus prevents T-cell maturation, causing recurrent viral, fungal, and opportunistic infections alongside hypocalcemic tetany."
+  },
+  {
+    "id": 23686,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "X-linked (Bruton) agammaglobulinemia is caused by a mutation in Bruton tyrosine kinase (BTK), resulting in:",
+    "options": [
+      "Absence of mature B cells and all serum immunoglobulin classes after 6 months of age",
+      "Selective absence of thymus",
+      "Elevated serum IgE and eosinophilia",
+      "Defective NADPH oxidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-B cells fail to mature into B cells; infants become susceptible to recurrent pyogenic encapsulated bacteria once maternal IgG wanes at ~6 months."
+  },
+  {
+    "id": 23687,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Chronic Granulomatous Disease (CGD) is characterized by recurrent catalase- positive bacterial and fungal infections due to a genetic defect in phagocyte:",
+    "options": [
+      "Lysozyme",
+      "NADPH oxidase complex",
+      "MHC Class II",
+      "Perforin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Defective NADPH oxidase impairs respiratory burst generation of superoxide; catalase- positive organisms (e.g., S. aureus, Aspergillus) neutralize their own H2O2, preventing myeloperoxidase killing."
+  },
+  {
+    "id": 23688,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Human Immunodeficiency Virus (HIV) selectively infects and depletes cells expressing the surface receptor:",
+    "options": [
+      "CD8 and CD19",
+      "CD4 along with co-receptors CCR5 or CXCR4",
+      "CD20 and CD21",
+      "CD56"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "HIV envelope gp120 binds CD4 and chemokine co-receptors (CCR5 on macrophages/T cells or CXCR4 on T cells), progressively destroying CD4+ helper T cells."
+  },
+  {
+    "id": 23689,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Administration of pooled human Tetanus Immunoglobulin (TIG) or rabies immunoglobulin following acute exposure provides:",
+    "options": [
+      "Active natural immunity",
+      "Active artificial immunity",
+      "Passive artificial immunity",
+      "Passive natural immunity"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Pre-formed exogenous antibodies confer immediate, short-lived protection without stimulating host memory."
+  },
+  {
+    "id": 23690,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which of the following vaccines is a live attenuated vaccine?",
+    "options": [
+      "Salk inactivated polio vaccine (IPV)",
+      "Tetanus toxoid",
+      "BCG and Measles-Mumps-Rubella (MMR)",
+      "Recombinant Hepatitis B surface antigen vaccine"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "BCG, MMR, oral polio (Sabin), yellow fever, and varicella are live attenuated vaccines that induce robust cellular and humoral immunity but are generally contraindicated in severe immunodeficiency and pregnancy."
+  },
+  {
+    "id": 23691,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Why are polysaccharide capsule vaccines (such as Haemophilus influenzae type b or pneumococcal vaccines) conjugated to a carrier protein (e.g., diphtheria toxoid) for infants?",
+    "options": [
+      "Pure polysaccharides are T-independent antigens that elicit weak IgM responses without memory in children under 2 years",
+      "Carrier proteins dissolve the bacterial capsule",
+      "Polysaccharides cause anaphylaxis",
+      "Carrier proteins act as preservatives"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protein conjugation converts a T-independent polysaccharide into a T-dependent antigen, recruiting CD4+ T-cell help for class switching and memory in infants."
+  },
+  {
+    "id": 23692,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "A toxoid vaccine (such as diphtheria or tetanus toxoid) is prepared by treating a bacterial exotoxin with:",
+    "options": [
+      "Concentrated sulfuric acid",
+      "Formaldehyde (formalin) to abolish toxicity while preserving antigenicity",
+      "Freezing at −80 °C",
+      "Antibiotics"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Formalin treatment detoxifies the exotoxin while maintaining conformational epitopes capable of eliciting neutralizing antitoxin antibodies."
+  },
+  {
+    "id": 23693,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "In serological testing, a false-negative agglutination reaction occurring at very low serum dilutions due to excessive antibody concentration is known as the:",
+    "options": [
+      "Postzone phenomenon",
+      "Prozone phenomenon",
+      "Zone of equivalence",
+      "Hook-free plateau"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Excess antibody saturates all antigen epitopes individually, preventing cross-linking lattice formation until the serum is serially diluted."
+  },
+  {
+    "id": 23694,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which serological assay uses enzyme-linked antibodies and a chromogenic substrate to detect minute quantities of antigen or antibody?",
+    "options": [
+      "Widal tube test",
+      "ELISA (Enzyme-Linked Immunosorbent Assay)",
+      "VDRL flocculation test",
+      "Paul-Bunnell test"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "ELISA utilizes enzyme conjugates (e.g., horseradish peroxidase or alkaline phosphatase) that convert colorless substrate into a measurable colored product."
+  },
+  {
+    "id": 23695,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Western blotting is widely used as a confirmatory diagnostic test because it separates microbial proteins by molecular weight using:",
+    "options": [
+      "Density gradient ultracentrifugation",
+      "SDS-PAGE electrophoresis followed by membrane transfer and specific antibody probing",
+      "Agar gel double diffusion",
+      "Complement fixation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Western blot resolves individual antigens by size and confirms specific antibody binding to distinct diagnostic bands."
+  },
+  {
+    "id": 23696,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Hyperacute organ transplant rejection occurring within minutes of vascular anastomosis is caused by:",
+    "options": [
+      "Pre-existing recipient antibodies against donor ABO or HLA antigens activating complement",
+      "Delayed Th1 infiltration after 6 months",
+      "Graft-versus-host T cells",
+      "Chronic fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-formed anti-donor antibodies bind graft endothelium immediately, triggering complement-mediated thrombosis and ischemic necrosis."
+  },
+  {
+    "id": 23697,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Graft-versus-Host Disease (GVHD) occurs most commonly following allogeneic hematopoietic stem cell transplantation when:",
+    "options": [
+      "Host antibodies destroy the transplanted marrow",
+      "Immunocompetent donor T cells recognize and attack tissues of an immunocompromised recipient",
+      "Donor red blood cells lyse",
+      "Host NK cells destroy donor platelets"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Donor T lymphocytes attack recipient skin, liver, and gastrointestinal mucosa because the immunocompromised host cannot reject the graft."
+  },
+  {
+    "id": 23698,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Regulatory T cells (Tregs) maintain peripheral self-tolerance and suppress excessive immune responses primarily through the transcription factor FOXP3 and secretion of:",
+    "options": [
+      "IFN- γ and TNF-α",
+      "IL-10 and TGF- β",
+      "IL-17 and IL-22",
+      "IL-4 and IL-5"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "CD4+CD25+FOXP3+ Tregs release immunosuppressive cytokines IL-10 and TGF- β to prevent autoimmunity."
+  },
+  {
+    "id": 23699,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "Which autoimmune disease is characterized by autoantibodies directed against double-stranded DNA (anti-dsDNA) and Smith (anti-Sm) nuclear antigens?",
+    "options": [
+      "Graves' disease",
+      "Systemic Lupus Erythematosus (SLE)",
+      "Myasthenia gravis",
+      "Hashimoto thyroiditis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Anti-dsDNA and anti-Sm antibodies are highly specific diagnostic markers for SLE."
+  },
+  {
+    "id": 23700,
+    "examTags": [
+      "subject_micro_immune_system",
+      "topic_2_the_immune_system"
+    ],
+    "subject": "Microbiology",
+    "text": "What is the mechanism of herd immunity in protecting vulnerable unvaccinated individuals within a population?",
+    "options": [
+      "Vaccinated individuals transfer antibodies directly through skin contact",
+      "High population immunity interrupts chains of transmission so pathogens cannot find susceptible hosts",
+      "Vaccines alter the genetic code of circulating viruses",
+      "Herd immunity eliminates the need for sterile technique in hospitals"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "When immune coverage exceeds the critical herd immunity threshold, transmission dynamics collapse, indirectly shielding infants and immunocompromised persons."
+  }
+]

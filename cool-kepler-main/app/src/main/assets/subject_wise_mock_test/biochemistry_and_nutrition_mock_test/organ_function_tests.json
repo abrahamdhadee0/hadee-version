@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23351,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A 60-year-old man has serum creatinine rising from 1.0 mg/dL to 2.6 mg/dL over 48 hours after volume depletion and NSAID use. Why is estimated glomerular filtration rate (eGFR) or creatinine clearance used alongside serum creatinine to assess renal filtration?",
+    "options": [
+      "Serum creatinine is also influenced by muscle mass, age, sex, diet, and a small amount of tubular secretion, and rises only after substantial GFR loss",
+      "Serum creatinine is unaffected by muscle mass or renal function",
+      "Creatinine is completely reabsorbed in the proximal tubule",
+      "Creatinine measures liver glycogen stores"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Creatinine is generated from muscle creatine/phosphocreatine and filtered at the glomerulus (with minor tubular secretion), so muscle mass, age, sex, and tubular handling affect serum levels alongside GFR."
+  },
+  {
+    "id": 23352,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A dehydrated patient with prerenal azotemia typically shows which laboratory pattern compared with acute tubular necrosis (ATN)?",
+    "options": [
+      "BUN/creatinine ratio often elevated (> 20:1), low urine sodium (< 20 mEq/L), and concentrated urine (high urine osmolality)",
+      "Urine sodium > 40 mEq/L and dilute urine with muddy brown granular casts",
+      "Serum creatinine < 0.2 mg/dL with severe polyuria",
+      "Complete absence of urea in blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In prerenal hypoperfusion with intact tubular function, enhanced proximal reabsorption of water and urea (and aldosterone-driven sodium retention) concentrates urine, lowers urine sodium, and can raise BUN disproportionately to creatinine. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 1 of 14"
+  },
+  {
+    "id": 23353,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which endogenous filtration marker is less dependent on skeletal muscle mass and dietary protein than serum creatinine for estimating GFR?",
+    "options": [
+      "Serum cystatin C",
+      "Urine urobilinogen",
+      "Serum uric acid alone",
+      "Serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cystatin C is a low-molecular-weight protein produced at a relatively constant rate by nucleated cells and freely filtered by glomeruli without tubular secretion, making it useful when muscle mass is atypical or creatinine is borderline."
+  },
+  {
+    "id": 23354,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which test is used to detect early albuminuria/microalbuminuria (such as early diabetic kidney disease) before overt macroalbuminuria or marked GFR decline occurs?",
+    "options": [
+      "Urine albumin-to-creatinine ratio (uACR)",
+      "Serum lipase",
+      "Fasting blood glucose alone",
+      "Thyroid-stimulating hormone (TSH)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spot urine albumin-to-creatinine ratio (uACR) corrects for urine concentration variability and detects early glomerular albumin leakage."
+  },
+  {
+    "id": 23355,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about liver function tests (LFTs) is accurate? (PGIMER format) 1. Conjugated (direct) bilirubin is water-soluble and can appear in urine when elevated. 2. Unconjugated (indirect) bilirubin is bound to albumin in plasma and is not filtered into urine. 3. Serum albumin and prothrombin time (PT/INR) reflect hepatic synthetic function. 4. Elevated ALP with normal GGT always proves obstructive jaundice.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conjugated bilirubin is water-soluble and excreted in urine in cholestatic/hepatocellular jaundice, whereas albumin-bound unconjugated bilirubin is not; synthetic function is assessed via albumin and clotting factors (PT/INR)."
+  },
+  {
+    "id": 23356,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient has scleral icterus with total bilirubin 4.2 mg/dL, direct (conjugated) bilirubin 0.5 mg/dL, indirect (unconjugated) bilirubin 3.7 mg/dL, normal ALT/AST/ALP, and elevated reticulocytes/LDH. Which mechanism predominates?",
+    "options": [
+      "Unconjugated hyperbilirubinemia (e.g., hemolysis or Gilbert syndrome)",
+      "Extrahepatic common bile duct stone obstruction",
+      "Acute cholangitis",
+      "Dubin–Johnson / Rotor conjugated hyperbilirubinemia Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 2 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Predominantly unconjugated hyperbilirubinemia with normal liver enzymes and hemolytic markers (high reticulocytes/LDH, low haptoglobin) points to increased bilirubin production or impaired conjugation rather than biliary obstruction."
+  },
+  {
+    "id": 23357,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a patient with prolonged prothrombin time (PT/INR) and cholestasis, giving parenteral vitamin K helps distinguish:",
+    "options": [
+      "Vitamin K malabsorption/deficiency (PT corrects) from severe hepatocellular synthetic failure (PT fails to correct substantially)",
+      "Type 1 diabetes from Type 2 diabetes",
+      "Hyperthyroidism from hypothyroidism",
+      "Iron deficiency from B12 deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholestasis reduces intestinal bile salt delivery needed for fat-soluble vitamin K absorption; correction of PT after vitamin K indicates adequate hepatocyte synthetic capacity, whereas persistent prolongation suggests impaired hepatic factor synthesis."
+  },
+  {
+    "id": 23358,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A 32-year-old woman presents with anxiety, weight loss, heat intolerance, and tremor. Thyroid function tests show markedly suppressed TSH and elevated free T4 and free T3. This biochemical pattern indicates:",
+    "options": [
+      "Primary hyperthyroidism",
+      "Primary hypothyroidism",
+      "Secondary (pituitary) hypothyroidism",
+      "Euthyroid sick syndrome with high TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High free T4/T3 exerts negative feedback on the pituitary, suppressing TSH (< lower limit of normal) in primary hyperthyroidism."
+  },
+  {
+    "id": 23359,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient has fatigue, cold intolerance, constipation, and dry skin with elevated TSH and low free T4. Which diagnosis fits best?",
+    "options": [
+      "Primary hypothyroidism",
+      "Primary hyperthyroidism",
+      "Cushing syndrome",
+      "Primary hyperaldosteronism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low circulating thyroid hormone (free T4) reduces negative feedback on the anterior pituitary, elevating TSH in primary hypothyroidism (such as Hashimoto thyroiditis)."
+  },
+  {
+    "id": 23360,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is serum TSH generally the single most sensitive initial screening test for evaluating suspected primary thyroid dysfunction in a stable ambulatory patient?",
+    "options": [
+      "Small changes in free T4 produce large log-linear reciprocal shifts in pituitary TSH secretion",
+      "TSH is produced in the thyroid gland",
+      "TSH is unaffected by thyroid hormone feedback",
+      "TSH measures kidney filtration directly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The hypothalamic–pituitary–thyroid axis has a log-linear relationship where subtle alterations in free T4 provoke marked changes in TSH, making TSH highly sensitive for primary thyroid dysfunction. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 3 of 14"
+  },
+  {
+    "id": 23361,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which autoantibody is most characteristic of autoimmune chronic thyroiditis (Hashimoto thyroiditis)?",
+    "options": [
+      "Anti-thyroid peroxidase (anti-TPO) antibodies",
+      "Anti-dsDNA antibodies",
+      "Anti-mitochondrial antibodies",
+      "Anti-intrinsic factor antibodies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anti-TPO antibodies are strongly associated with Hashimoto thyroiditis (and also present in many patients with Graves disease), while TSH-receptor–stimulating antibodies (TRAb/TSI) drive Graves hyperthyroidism."
+  },
+  {
+    "id": 23362,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient has suspected primary adrenal insufficiency (Addison disease). Which hormonal and electrolyte pattern is classic?",
+    "options": [
+      "Low cortisol, elevated ACTH, hyponatremia, and hyperkalemia (with or without metabolic acidosis)",
+      "High cortisol, suppressed ACTH, hypokalemia, and metabolic alkalosis",
+      "High aldosterone with low renin",
+      "Elevated T4 with suppressed TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primary adrenal failure reduces cortisol and aldosterone while loss of negative feedback elevates ACTH; aldosterone deficiency impairs renal Na+ retention and K+/H+ excretion, causing hyponatremia and hyperkalemia."
+  },
+  {
+    "id": 23363,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which test is commonly used to assess adrenocortical reserve when adrenal insufficiency is suspected?",
+    "options": [
+      "ACTH stimulation test (cosyntropin test) measuring serum cortisol response",
+      "Oral glucose tolerance test",
+      "Creatinine clearance test",
+      "Stool elastase alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Exogenous ACTH (cosyntropin) normally stimulates a brisk rise in serum cortisol; blunted cortisol response indicates adrenocortical insufficiency."
+  },
+  {
+    "id": 23364,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about renal tubular function tests is true? (PGIMER format) 1. Urine specific gravity and urine osmolality evaluate renal concentrating and diluting ability. 2. In diabetes insipidus (arginine vasopressin deficiency or resistance), urine remains inappropriately dilute despite high serum osmolality/hypernatremia. 3. Glycosuria with normal blood glucose can indicate impaired proximal tubular glucose reabsorption. 4. Normal urine always contains large amounts of protein and glucose.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Healthy kidneys reabsorb nearly all filtered glucose and keep protein excretion minimal; impaired concentrating ability produces dilute urine despite serum hyperosmolality. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 4 of 14"
+  },
+  {
+    "id": 23365,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with cirrhosis has hypoalbuminemia, ascites, and hepatic encephalopathy. Why does serum albumin fall in chronic advanced liver disease?",
+    "options": [
+      "Decreased hepatic parenchymal synthesis of albumin",
+      "Increased albumin synthesis in skeletal muscle",
+      "Excessive conversion of albumin into uric acid",
+      "Loss of albumin through sweat glands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Albumin is synthesized exclusively by the liver; reduced functional hepatocyte mass lowers serum albumin and contributes to decreased plasma oncotic pressure and ascites."
+  },
+  {
+    "id": 23366,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In evaluating suspected exocrine pancreatic insufficiency (e.g., chronic pancreatitis or cystic fibrosis), which non-invasive stool test is widely used to assess pancreatic enzyme output?",
+    "options": [
+      "Fecal elastase-1",
+      "Serum TSH",
+      "Urine albumin-to-creatinine ratio",
+      "Serum troponin T"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Human fecal elastase-1 is pancreas-specific, resists intestinal degradation during transit, and correlates with exocrine pancreatic secretion."
+  },
+  {
+    "id": 23367,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient presents with acute chest pain and dyspnea. Which cardiac biomarker rises in response to ventricular myocyte stretch and wall tension and helps evaluate heart failure?",
+    "options": [
+      "B-type natriuretic peptide (BNP) or N-terminal pro-BNP (NT-proBNP)",
+      "Serum amylase",
+      "Alkaline phosphatase",
+      "Serum uric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ventricular stretch/pressure or volume overload stimulates release of proBNP, cleaved into active BNP and NT-proBNP, aiding heart failure diagnosis and risk stratification."
+  },
+  {
+    "id": 23368,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which kidney function parameter is calculated using urine volume, urine creatinine concentration, and plasma creatinine concentration over a timed collection period?",
+    "options": [
+      "Creatinine clearance (CrCl = [UCr × V] / PCr)",
+      "Anion gap",
+      "Body mass index",
+      "Transferrin saturation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Creatinine clearance estimates glomerular filtration rate from urinary excretion rate of creatinine (UCr × urine flow rate) divided by plasma creatinine concentration (PCr). Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 5 of 14"
+  },
+  {
+    "id": 23369,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why can an inaccurately timed or incomplete 24-hour urine collection distort creatinine clearance results?",
+    "options": [
+      "Under-collection lowers measured urinary creatinine and falsely lowers calculated clearance",
+      "Over-collection lowers urine volume to zero",
+      "Urine volume has no effect on clearance formula",
+      "Creatinine is unstable at room temperature for 5 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because clearance multiplies urinary concentration by urine volume per unit time, missing urine aliquots or misrecording collection duration directly biases calculated clearance."
+  },
+  {
+    "id": 23370,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient has suspected Cushing syndrome (hypercortisolism). Which screening tests are commonly used in clinical endocrinology?",
+    "options": [
+      "Late-night salivary cortisol, 24-hour free urine cortisol, or overnight low-dose dexamethasone suppression test",
+      "Fasting lipid panel alone",
+      "Serum uric acid and amylase",
+      "Direct Coombs test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Loss of normal diurnal cortisol nadir (late-night salivary cortisol), elevated 24-hour urinary free cortisol, or failure of cortisol suppression after low-dose dexamethasone supports hypercortisolism evaluation."
+  },
+  {
+    "id": 23371,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about bilirubin metabolism and testing is accurate? (PGIMER format) 1. Heme catabolism via heme oxygenase and biliverdin reductase produces unconjugated bilirubin. 2. UDP-glucuronosyltransferase (UGT1A1) conjugates bilirubin with glucuronic acid in hepatocytes. 3. Conjugated bilirubin is excreted in bile into the intestine and converted to urobilinogen/stercobilin. 4. Unconjugated bilirubin is directly water-soluble without protein binding in blood.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unconjugated bilirubin is non-polar/lipophilic and travels bound to albumin until hepatic glucuronidation via UGT1A1 makes it water-soluble for biliary excretion."
+  },
+  {
+    "id": 23372,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with chronic kidney disease develops hypocalcemia and elevated parathyroid hormone (PTH). Why does renal failure lower active vitamin D (calcitriol) synthesis?",
+    "options": [
+      "Loss of functional renal mass reduces renal 1α-hydroxylase activity, and hyperphosphatemia also inhibits 1α-hydroxylase",
+      "The liver stops secreting PTH",
+      "Kidneys convert calcium into bilirubin",
+      "Renal failure increases sunlight exposure Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 6 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Kidney parenchyma is the main site of 25-hydroxyvitamin D 1α-hydroxylation to calcitriol; declining renal function and phosphate retention reduce calcitriol, impairing intestinal calcium absorption and stimulating PTH."
+  },
+  {
+    "id": 23373,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a patient with suspected primary hyperparathyroidism, which biochemical triad is classically seen?",
+    "options": [
+      "Hypercalcemia, hypophosphatemia (due to phosphaturic PTH action), and elevated or inappropriately normal PTH",
+      "Hypocalcemia, hyperphosphatemia, and undetectable PTH",
+      "Hypocalcemia with metabolic alkalosis alone",
+      "Hyperkalemia with suppressed TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excess PTH increases bone resorption and renal calcium reabsorption while decreasing proximal renal phosphate reabsorption, producing hypercalcemia and low/low-normal serum phosphate with elevated or non-suppressed PTH."
+  },
+  {
+    "id": 23374,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which thyroid test helps distinguish Graves disease (autoimmune hyperthyroidism) from toxic nodular goiter or destructive thyroiditis?",
+    "options": [
+      "TSH receptor antibodies (TRAb / thyroid-stimulating immunoglobulin) and/or radioactive iodine uptake/scan as clinically indicated",
+      "Serum creatinine",
+      "Fasting glucose",
+      "Serum troponin I"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stimulating TSH-receptor antibodies are specific to Graves disease and stimulate hormone synthesis/release, whereas destructive thyroiditis releases preformed hormone with low radioactive iodine uptake."
+  },
+  {
+    "id": 23375,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "\"Euthyroid sick syndrome\" (non-thyroidal illness syndrome) in a hospitalized critically ill patient commonly shows:",
+    "options": [
+      "Low serum T3 (and sometimes low T4/TSH) due to acute illness/cytokines altering peripheral deiodination and TSH pulsatility, without primary thyroid disease",
+      "Diagnostic Graves ophthalmopathy in every case",
+      "Permanent need for lifelong levothyroxine in all patients",
+      "Elevated serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe systemic illness can decrease peripheral T4-to-T3 conversion and alter TSH/T4 levels transiently without true primary hypothyroidism; routine thyroid hormone replacement is generally not indicated unless primary disease is present."
+  },
+  {
+    "id": 23376,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which urine dipstick/microscopy finding is most typical of glomerular injury (such as glomerulonephritis) rather than lower urinary tract infection alone?",
+    "options": [
+      "Red blood cell casts and dysmorphic red blood cells (often with proteinuria)",
+      "Pure glucosuria with normal blood glucose only",
+      "Uric acid crystals in a healthy person",
+      "Absence of all cells and casts Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 7 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Red blood cell casts form when red cells entering the glomerular filtrate become trapped in a Tamm–Horsfall protein matrix within renal tubules, indicating glomerular bleeding."
+  },
+  {
+    "id": 23377,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with nephrotic syndrome has heavy proteinuria (> 3.5 g/day in adults), hypoalbuminemia, edema, and hyperlipidemia. Why does lipid- lowering/dyslipidemia occur in nephrotic syndrome?",
+    "options": [
+      "Increased hepatic lipoprotein synthesis (stimulated by low oncotic pressure/hypoalbuminemia) and impaired lipid clearance",
+      "Complete absence of dietary fat intake",
+      "Excessive insulin secretion",
+      "Hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reduced plasma oncotic pressure/albumin triggers compensatory hepatic synthesis of lipoproteins (VLDL, LDL) alongside altered clearance, raising total and LDL cholesterol (and often triglycerides)."
+  },
+  {
+    "id": 23378,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about hepatic encephalopathy assessment is true? (PGIMER format) 1. Hepatic encephalopathy is a clinical neuropsychiatric diagnosis in liver dysfunction/portosystemic shunting, supported rather than replaced by blood ammonia levels. 2. Blood ammonia is not always strictly proportional to encephalopathy grade. 3. Arterial/venous ammonia handling requires proper sample transport to avoid false elevation. 4. Lactulose is used to reduce gut ammonia production/absorption.",
+    "options": [
+      "1, 2, 3, and 4",
+      "1 and 2 only",
+      "3 and 4 only",
+      "1 and 4 only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Encephalopathy is graded clinically; ammonia levels have variable correlation with clinical stage and require proper specimen handling, while lactulose acidifies colonic contents and promotes ammonia trapping/excretion."
+  },
+  {
+    "id": 23379,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which renal function test evaluates effective renal plasma flow (ERPF) in classical renal physiology?",
+    "options": [
+      "Para-aminohippuric acid (PAH) clearance at low plasma concentrations",
+      "Serum TSH",
+      "Fasting triglycerides",
+      "Hemoglobin A1c"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "At low plasma levels, PAH is almost completely cleared in a single pass through the kidneys via glomerular filtration plus active proximal tubular secretion, estimating effective renal plasma flow. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 8 of 14"
+  },
+  {
+    "id": 23380,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Inulin clearance is considered a gold-standard physiological reference for measuring GFR because inulin is:",
+    "options": [
+      "Freely filtered at the glomerulus and neither reabsorbed nor secreted by renal tubules",
+      "Synthesized exclusively in renal tubules",
+      "Bound 99% to plasma albumin",
+      "Reabsorbed 100% in the loop of Henle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An ideal GFR marker is freely filtered across the glomerular capillary wall and neither secreted nor reabsorbed along the nephron; exogenous inulin clearance fulfills this classically, though it is impractical for routine clinical care."
+  },
+  {
+    "id": 23381,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with suspected primary hyperaldosteronism (Conn syndrome) typically shows:",
+    "options": [
+      "Hypertension, hypokalemia, metabolic alkalosis, high aldosterone, and suppressed (low) plasma renin",
+      "Hypotension, hyperkalemia, and low aldosterone",
+      "Low aldosterone with high renin",
+      "Elevated T3 with low TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Autonomous aldosterone secretion increases Na+/water retention (hypertension) and K+/H+ excretion (hypokalemia, alkalosis) while suppressing renin via negative feedback."
+  },
+  {
+    "id": 23382,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is a morning (e.g., ~8:00 AM) cortisol sample often preferred over a late- evening sample when screening for adrenal insufficiency?",
+    "options": [
+      "Normal cortisol follows a circadian rhythm peaking in the early morning and reaching a nadir around midnight",
+      "Cortisol is absent in the morning",
+      "Cortisol peaks at midnight in healthy people",
+      "Morning cortisol measures thyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Healthy cortisol secretion peaks in the early morning after awakening and declines to a nadir late at night; a low morning cortisol raises suspicion for adrenal insufficiency, though dynamic testing is often needed."
+  },
+  {
+    "id": 23383,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which test assesses long-term glycemic control over approximately the preceding 8–12 weeks?",
+    "options": [
+      "Glycated hemoglobin (HbA1c)",
+      "Urine ketone dipstick",
+      "Serum lipase",
+      "Arterial pCO2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "HbA1c reflects non-enzymatic glycation of hemoglobin proportional to average blood glucose over the ~120-day red blood cell lifespan. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 9 of 14"
+  },
+  {
+    "id": 23384,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about oral glucose tolerance testing (OGTT) is accurate? (PGIMER format) 1. A standard glucose load (typically 75 g anhydrous glucose in adults) is given after an overnight fast, with blood glucose sampled at defined intervals. 2. It evaluates dynamic glucose disposal after a carbohydrate load. 3. Fasting status and proper specimen handling (preventing ex vivo glycolysis) are essential. 4. It is used to measure serum creatinine clearance.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standardized fasting, exact glucose load, timed sampling, and preventing ex vivo red cell glycolysis (e.g., prompt plasma separation or fluoride/oxalate tube as specified by lab protocol) ensure accurate OGTT results."
+  },
+  {
+    "id": 23385,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient has an elevated serum creatinine of 3.2 mg/dL, BUN 68 mg/dL, hyperkalemia, and metabolic acidosis. Which organ function is impaired?",
+    "options": [
+      "Renal excretory, electrolyte, and acid–base regulatory function",
+      "Salivary gland amylase secretion alone",
+      "Gastric parietal cell acid secretion alone",
+      "Thyroid hormone synthesis alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired renal filtration and tubular secretion/excretion lead to retention of nitrogenous wastes (urea, creatinine), potassium, and fixed acids."
+  },
+  {
+    "id": 23386,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In acute tubular necrosis (ATN), renal tubular cells lose concentrating ability and sodium reabsorption efficiency, typically leading to:",
+    "options": [
+      "Higher fractional excretion of sodium (FENa > 2% in many ATN cases) and urine sodium typically > 40 mEq/L",
+      "Urine sodium < 5 mEq/L in all patients",
+      "Complete absence of creatinine in blood",
+      "Normal GFR with zero proteinuria in all glomerular diseases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tubular injury impairs sodium reabsorption, raising urine sodium (often > 40 mEq/L) and fractional excretion of sodium compared with prerenal hypoperfusion."
+  },
+  {
+    "id": 23387,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which hormone is secreted by the posterior pituitary and promotes water reabsorption in the renal collecting ducts via V2 receptors and aquaporin-2 insertion?",
+    "options": [
+      "Antidiuretic hormone (ADH / arginine vasopressin)",
+      "Insulin",
+      "Glucagon",
+      "Parathyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vasopressin (ADH) binds V2 receptors on collecting duct principal cells, promoting insertion of aquaporin-2 water channels into the apical membrane to concentrate urine. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 10 of 14"
+  },
+  {
+    "id": 23388,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with severe hypothyroidism (myxedema) may also exhibit which secondary metabolic/laboratory finding?",
+    "options": [
+      "Hypercholesterolemia (due to reduced LDL receptor expression and impaired lipid clearance) and hyponatremia",
+      "Severe diabetic ketoacidosis",
+      "Markedly elevated calcitonin in all cases",
+      "Acute pancreatitis with normal lipase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thyroid hormone stimulates hepatic LDL receptor expression and metabolic rate; hypothyroidism can elevate LDL/total cholesterol and impair free-water clearance, predisposing to hyponatremia."
+  },
+  {
+    "id": 23389,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is plasma/serum glucose lower if a blood specimen sits uncentrifuged at room temperature for hours before analysis?",
+    "options": [
+      "Blood cells continue glycolysis in vitro, consuming glucose",
+      "Glucose evaporates through the tube stopper",
+      "Albumin converts glucose into fat",
+      "Oxygen converts glucose into uric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leukocytes and erythrocytes continue metabolizing glucose ex vivo until separated or stabilized with a glycolytic inhibitor, causing artifactual hypoglycemia."
+  },
+  {
+    "id": 23390,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which test is used to assess whether a thyroid nodule is \"hot\" (hyperfunctioning) or \"cold\" (hypofunctioning) using a radionuclide tracer?",
+    "options": [
+      "Thyroid scintigraphy / radioiodine or technetium-99m pertechnetate uptake scan",
+      "Fasting lipid profile",
+      "Serum uric acid",
+      "Urine urobilinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thyroid uptake/scintigraphy maps functional trapping/organification of radiotracer across thyroid tissue to evaluate autonomy versus hypoactivity."
+  },
+  {
+    "id": 23391,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about endocrine function tests is true? (PGIMER format) 1. Dynamic stimulation or suppression tests evaluate feedback integrity when basal hormone levels are equivocal. 2. Timing of sample collection (e.g., diurnal rhythm) matters for cortisol. 3. Free hormone assays (such as free T4) avoid confounding by binding-protein changes to some extent. 4. TSH is always elevated in secondary (pituitary) hypothyroidism.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In secondary (central/pituitary) hypothyroidism, TSH is low or inappropriately normal despite low free T4, whereas primary hypothyroidism has high TSH with low free T4. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 11 of 14"
+  },
+  {
+    "id": 23392,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with suspected pheochromocytoma (catecholamine-secreting tumor) presenting with paroxysmal hypertension, headache, sweating, and palpitations is evaluated using:",
+    "options": [
+      "Plasma free metanephrines or 24-hour urine fractionated metanephrines and catecholamines",
+      "Serum amylase and lipase",
+      "HbA1c and C-peptide alone",
+      "Urine urobilinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Catecholamines are metabolized to metanephrines (metanephrine and normetanephrine), which are released continuously or in higher proportion and serve as sensitive biochemical tests for pheochromocytoma/paraganglioma."
+  },
+  {
+    "id": 23393,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which organ is the primary site of synthesis for urea from ammonia?",
+    "options": [
+      "Liver",
+      "Spleen",
+      "Thyroid gland",
+      "Exocrine pancreas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Urea synthesis via the urea cycle occurs predominantly in periportal hepatocytes, and the kidneys excrete urea into urine."
+  },
+  {
+    "id": 23394,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why can blood urea nitrogen (BUN) rise even when glomerular filtration rate is only mildly reduced?",
+    "options": [
+      "High protein intake, gastrointestinal bleeding (digested blood protein load), catabolism, or volume depletion/enhanced tubular urea reabsorption",
+      "Low protein intake and overhydration",
+      "Increased hepatic glycogen storage",
+      "Hypothyroidism alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Urea production rises with higher protein load or GI bleeding, and enhanced proximal water/urea reabsorption in hypovolemia increases BUN relative to creatinine."
+  },
+  {
+    "id": 23395,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Conversely, why might BUN be low or disproportionately low in a patient with severe liver failure or malnutrition?",
+    "options": [
+      "Reduced hepatic urea synthesis capacity and/or low dietary protein intake/muscle mass",
+      "Excess renal tubular reabsorption of all urea",
+      "Acute hyperthyroidism",
+      "High-protein enteral feeding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired hepatic urea cycle function or low protein intake can keep BUN low even when liver disease is advanced. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 12 of 14"
+  },
+  {
+    "id": 23396,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which lung function test measures the volume of air forcibly exhaled in the first second after a full inspiration?",
+    "options": [
+      "FEV1 (forced expiratory volume in 1 second) on spirometry",
+      "Serum creatinine",
+      "Fasting C-peptide",
+      "Serum alkaline phosphatase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spirometry measures FEV1 and forced vital capacity (FVC); a reduced FEV1/FVC ratio characterizes obstructive ventilatory defects such as asthma and COPD."
+  },
+  {
+    "id": 23397,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In pulmonary gas exchange evaluation, arterial blood gas (ABG) analysis directly measures:",
+    "options": [
+      "Arterial pH, pCO2, and pO2 (alongside calculated/measured HCO3 − and oxygen saturation)",
+      "Serum cholesterol and triglycerides",
+      "Glomerular filtration rate",
+      "Thyroid-stimulating hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ABG evaluates oxygenation (pO2/SaO2), ventilation (pCO2), and acid–base balance (pH and HCO3 −)."
+  },
+  {
+    "id": 23398,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about organ function tests in clinical nursing is accurate? (PGIMER format) 1. Abnormal lab results should always be interpreted alongside patient symptoms, vital signs, and medication history. 2. Drugs (e.g., nephrotoxins, hepatotoxins, diuretics, glucocorticoids) can directly alter organ function markers. 3. Reference ranges can vary slightly by age, sex, pregnancy, and laboratory method. 4. A single lab value never requires clinical correlation.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Safe clinical interpretation integrates lab values with clinical status, medications, physiological states (such as pregnancy or growth), and assay reference intervals."
+  },
+  {
+    "id": 23399,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with suspected diabetic ketoacidosis has blood glucose 460 mg/dL, arterial pH 7.18, serum bicarbonate 9 mEq/L, and positive serum/urine ketones. Which mechanism drives ketone accumulation?",
+    "options": [
+      "Absolute or relative insulin deficiency with counter-regulatory hormone excess accelerating lipolysis and hepatic ketogenesis",
+      "Excess insulin driving glucose into cells",
+      "Renal tubular reabsorption of ketones",
+      "Dietary fat elimination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Insulin deficiency unrestrained lipolysis and hepatic fatty acid oxidation, generating acetoacetate and β-hydroxybutyrate that cause high-anion-gap metabolic acidosis. Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 13 of 14"
+  },
+  {
+    "id": 23400,
+    "examTags": [
+      "subject_biochem_organ_function_tests",
+      "organ_function_tests"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "When assessing a patient's overall nutritional and metabolic status in chronic organ disease, why is combining anthropometric, dietary, and biochemical organ- function data superior to relying on one test alone?",
+    "options": [
+      "Organ dysfunction, inflammation, and fluid shifts affect individual markers differently, so integrated assessment gives a fuller clinical picture",
+      "Single laboratory tests are always 100% immune to fluid shifts",
+      "Anthropometry replaces all clinical judgment",
+      "Organ function tests never change in chronic disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fluid overload, inflammation, muscle wasting, and organ impairment each distort isolated measurements; combining clinical, anthropometric, dietary, and biochemical findings supports accurate care planning. Quick Answer Key Q# Ans Q# Ans Q# Ans Q# Ans Q# Ans 1 A 11 A 21 A 31 A 41 A 2 A 12 A 22 A 32 A 42 A 3 A 13 A 23 A 33 A 43 A 4 A 14 A 24 A 34 A 44 A 5 A 15 A 25 A 35 A 45 A 6 A 16 A 26 A 36 A 46 A 7 A 17 A 27 A 37 A 47 A 8 A 18 A 28 A 38 A 48 A 9 A 19 A 29 A 39 A 49 A 10 A 20 A 30 A 40 A 50 A Biochemistry & Nutrition — Organ Function Tests (50 MCQs) Page 14 of 14"
+  }
+]

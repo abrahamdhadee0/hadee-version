@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15237,
+    "text": "Which pathogen is the most common cause of acute bronchiolitis in infants?",
+    "options": [
+      "Respiratory syncytial virus (RSV)",
+      "Streptococcus pyogenes",
+      "Mycobacterium tuberculosis",
+      "Candida albicans"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Respiratory syncytial virus (RSV)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15238,
+    "text": "Acute bronchiolitis primarily affects which part of the pediatric respiratory tract?",
+    "options": [
+      "Bronchioles (small airways)",
+      "Epiglottis and supraglottic folds",
+      "Vocal cords and subglottic ring",
+      "Mainstem bronchi exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Bronchioles (small airways)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15239,
+    "text": "Which age group experiences the highest incidence and severity of hospitalization from bronchiolitis?",
+    "options": [
+      "Infants aged 1 to 6 months (especially <3 months)",
+      "Adolescents aged 14 to 17 years",
+      "School-age children aged 8 to 10 years",
+      "Healthy newborns in the first hour of life"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Infants aged 1 to 6 months (especially <3 months)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15240,
+    "text": "Partial obstruction of small bronchioles during bronchiolitis commonly produces a \"ball-valve\" mechanism that leads to:",
+    "options": [
+      "Air trapping and hyperinflation distal to the obstruction",
+      "Immediate complete loss of all lung volume",
+      "Subcutaneous emphysema of the scalp",
+      "Primary cardiac valve stenosis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Air trapping and hyperinflation distal to the obstruction\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15241,
+    "text": "What is the typical initial clinical course of acute viral bronchiolitis?",
+    "options": [
+      "1–3 days of upper respiratory symptoms (rhinorrhea, mild cough, low-grade fever) followed by increased respiratory effort, wheezing, and crackles",
+      "Sudden barking cough and inspiratory stridor without upper viral prodrome",
+      "High fever >40°C with drooling and tripod posture within 2 hours",
+      "Chronic night sweats and weight loss over 6 months"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"1–3 days of upper respiratory symptoms (rhinorrhea, mild cough, low-grade fever) followed by increased respiratory effort, wheezing, and crackles\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15242,
+    "text": "Which auscultatory findings are classic in an infant with moderate bronchiolitis?",
+    "options": [
+      "Fine crackles (rales) and/or expiratory wheezes",
+      "Complete silence with absent chest wall movement",
+      "Loud friction rub over the precordium only",
+      "Hyperactive bowel sounds in the right chest"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Fine crackles (rales) and/or expiratory wheezes\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15243,
+    "text": "In a young infant (<2 months) or former premature infant with RSV bronchiolitis, what may be the presenting sign even before prominent wheezing?",
+    "options": [
+      "Apnea episodes",
+      "Joint swelling and rash",
+      "Visual hallucinations",
+      "Bradycardia with hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Apnea episodes\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15244,
+    "text": "Which infant is considered high-risk for severe bronchiolitis?",
+    "options": [
+      "An infant born prematurely or with hemodynamically significant congenital heart disease or chronic lung disease of prematurity",
+      "A term infant with normal birth weight and no comorbidities",
+      "A healthy 4-year-old with mild viral rhinitis",
+      "A child with an uncomplicated sprained ankle"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"An infant born prematurely or with hemodynamically significant congenital heart disease or chronic lung disease of prematurity\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15245,
+    "text": "Which physical sign indicates increased work of breathing in an infant with bronchiolitis?",
+    "options": [
+      "Nasal flaring, intercostal/subcostal retractions, and tachypnea",
+      "Warm, dry skin with slow capillary refill of 1 second",
+      "Deep, slow breathing at 12 breaths/min",
+      "Normal feeding without pause"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Nasal flaring, intercostal/subcostal retractions, and tachypnea\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15246,
+    "text": "Why does tachypnea and increased work of breathing put an infant with bronchiolitis at risk for dehydration?",
+    "options": [
+      "Increased insensible water loss from rapid breathing plus poor oral intake due to fatigue and nasal congestion",
+      "Excessive polyuria caused by RSV",
+      "Inability of kidneys to concentrate urine permanently",
+      "Profuse sweating without fever"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Increased insensible water loss from rapid breathing plus poor oral intake due to fatigue and nasal congestion\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15247,
+    "text": "How is acute bronchiolitis primarily diagnosed in routine clinical practice?",
+    "options": [
+      "Based on clinical history and physical examination findings",
+      "Mandatory routine chest CT scan on every mild case",
+      "Routine bone marrow biopsy",
+      "Routine blood culture in all mild outpatient cases"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Based on clinical history and physical examination findings\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15248,
+    "text": "When is a chest radiograph most helpful in a child with suspected bronchiolitis?",
+    "options": [
+      "When severe respiratory distress, atypical features, or suspected complication such as pneumothorax or lobar consolidation is present",
+      "To confirm every routine mild outpatient visit",
+      "To measure hemoglobin A1c",
+      "To evaluate femur alignment"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"When severe respiratory distress, atypical features, or suspected complication such as pneumothorax or lobar consolidation is present\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15249,
+    "text": "What is a common chest radiograph finding in moderate-to-severe bronchiolitis?",
+    "options": [
+      "Hyperinflation with depressed diaphragms and patchy atelectasis or peribronchial thickening",
+      "Complete absence of both lungs",
+      "Calcified gallstones",
+      "Widened cranial sutures"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Hyperinflation with depressed diaphragms and patchy atelectasis or peribronchial thickening\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15250,
+    "text": "Which viral agent besides RSV can cause bronchiolitis in infants and young children?",
+    "options": [
+      "Human metapneumovirus, rhinovirus, or parainfluenza virus",
+      "Treponema pallidum",
+      "Plasmodium falciparum",
+      "Taenia solium"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Human metapneumovirus, rhinovirus, or parainfluenza virus\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15251,
+    "text": "Which finding suggests impending respiratory fatigue or exhaustion in an infant with bronchiolitis?",
+    "options": [
+      "Decreasing respiratory effort/bradypnea despite persistent hypoxemia, lethargy, or poor responsiveness",
+      "Alert eye contact and steady feeding",
+      "Pink mucous membranes and SpO2 98%",
+      "Quiet sleep with normal breathing"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Decreasing respiratory effort/bradypnea despite persistent hypoxemia, lethargy, or poor responsiveness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15252,
+    "text": "Why is pulse oximetry interpreted alongside clinical assessment rather than in isolation in bronchiolitis?",
+    "options": [
+      "Transient minor dips in SpO2 can occur during sleep or brief coughing without sustained hypoxemia, while work of breathing and perfusion remain vital",
+      "Pulse oximeters measure arterial blood pH directly",
+      "Clinical appearance never changes with hypoxemia",
+      "Skin color replaces oxygen measurement"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Transient minor dips in SpO2 can occur during sleep or brief coughing without sustained hypoxemia, while work of breathing and perfusion remain vital\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15253,
+    "text": "Which seasonal pattern is characteristic of RSV bronchiolitis in temperate climates?",
+    "options": [
+      "Late autumn through winter and early spring",
+      "Strictly occurring only once every ten years",
+      "Exclusively in midsummer without exception",
+      "Unrelated to respiratory transmission"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Late autumn through winter and early spring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15254,
+    "text": "How is RSV primarily transmitted in households and healthcare settings?",
+    "options": [
+      "Direct or close contact with respiratory droplets/secretions and contaminated surfaces/hands",
+      "Mosquito bites",
+      "Undercooked pork consumption",
+      "Direct sunlight exposure"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Direct or close contact with respiratory droplets/secretions and contaminated surfaces/hands\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15255,
+    "text": "What is the cornerstone of management for most infants with acute viral bronchiolitis?",
+    "options": [
+      "Supportive care: maintaining oxygenation, hydration, nasal patency, and monitoring",
+      "Routine broad-spectrum oral antibiotics for all cases",
+      "Routine systemic corticosteroids for every mild wheezing infant",
+      "Immediate surgical lobectomy"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Supportive care: maintaining oxygenation, hydration, nasal patency, and monitoring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15256,
+    "text": "Why are routine antibiotics not recommended for uncomplicated viral bronchiolitis?",
+    "options": [
+      "Antibiotics do not treat viral infections and increase adverse effects and resistance unless secondary bacterial infection is suspected",
+      "Antibiotics cause immediate bronchodilation",
+      "Viral bronchiolitis is always caused by gram-positive cocci",
+      "Antibiotics replace oxygen therapy"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Antibiotics do not treat viral infections and increase adverse effects and resistance unless secondary bacterial infection is suspected\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15257,
+    "text": "Why are routine systemic corticosteroids generally not recommended in standard bronchiolitis?",
+    "options": [
+      "Clinical trials show they do not consistently reduce hospitalization or length of stay in typical bronchiolitis",
+      "They cure RSV within 15 minutes",
+      "They prevent all nasal congestion",
+      "They replace fluid replacement"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Clinical trials show they do not consistently reduce hospitalization or length of stay in typical bronchiolitis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15258,
+    "text": "Which intervention is most helpful before feeding an infant with nasal congestion from bronchiolitis?",
+    "options": [
+      "Gentle nasal saline drops and gentle suctioning to clear nasal passages",
+      "Giving a large bolus of fluid while lying flat",
+      "Administering an oral sedative",
+      "Applying hot compresses over the eyes"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Gentle nasal saline drops and gentle suctioning to clear nasal passages\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15259,
+    "text": "An infant with bronchiolitis has tachypnea of 68 breaths/min and tires easily during bottle feeding. What is an appropriate nursing action?",
+    "options": [
+      "Offer smaller, more frequent feeds, observe for fatigue/aspiration, and notify the clinician if oral intake is inadequate or IV/enteral hydration is needed",
+      "Force the infant to finish a full bottle in one sitting",
+      "Give honey to a 3-month-old infant",
+      "Position the infant completely flat right after feeding"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Offer smaller, more frequent feeds, observe for fatigue/aspiration, and notify the clinician if oral intake is inadequate or IV/enteral hydration is needed\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15260,
+    "text": "When should supplemental oxygen be initiated in a hospitalized infant with bronchiolitis?",
+    "options": [
+      "When oxygen saturation falls persistently below the ordered target threshold (such as <90%– 92% per protocol) or significant hypoxemia is present",
+      "Only when the infant is discharged home",
+      "Never during hospitalization",
+      "Only if the infant has a rash"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"When oxygen saturation falls persistently below the ordered target threshold (such as <90%– 92% per protocol) or significant hypoxemia is present\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15261,
+    "text": "Which nursing measure helps prevent skin breakdown and nasal irritation from oxygen cannula tubing in an infant?",
+    "options": [
+      "Check prong fit and skin behind the ears/cheeks regularly, use appropriate sized cannula, and pad pressure points safely",
+      "Tape the cannula tightly across the bridge of the nose with adhesive tape",
+      "Ignore redness until ulceration forms",
+      "Turn oxygen flow to maximum without a flowmeter"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Check prong fit and skin behind the ears/cheeks regularly, use appropriate sized cannula, and pad pressure points safely\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15262,
+    "text": "Why is routine chest physiotherapy (percussion and vibration) generally avoided in infants with bronchiolitis?",
+    "options": [
+      "Evidence shows lack of clinical benefit and potential discomfort, agitation, or increased oxygen demand",
+      "It rapidly eliminates RSV from the body",
+      "It permanently widens bronchiolar cartilage",
+      "It replaces pulse oximetry"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Evidence shows lack of clinical benefit and potential discomfort, agitation, or increased oxygen demand\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15263,
+    "text": "What is the most important infection control measure to prevent spread of RSV in a pediatric ward?",
+    "options": [
+      "Thorough hand hygiene and contact precautions (gown and gloves per policy)",
+      "Allowing multiple children to share one pacifier",
+      "Leaving used tissues on shared tables",
+      "Skipping handwashing when wearing gloves"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Thorough hand hygiene and contact precautions (gown and gloves per policy)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15264,
+    "text": "Why should parents be advised never to give honey to an infant under 12 months of age for cough or cold symptoms?",
+    "options": [
+      "Risk of infant botulism from Clostridium botulinum spores",
+      "Risk of immediate hypoglycemia",
+      "Risk of severe hyperkalemia",
+      "Risk of permanent hearing loss"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Risk of infant botulism from Clostridium botulinum spores\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15265,
+    "text": "Why are over-the-counter cold and cough medicines not recommended for infants and young children?",
+    "options": [
+      "Lack of proven efficacy in young children and potential for serious toxicity or accidental overdose",
+      "They shorten viral shedding by 90%",
+      "They prevent all ear infections",
+      "They increase breast milk supply"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Lack of proven efficacy in young children and potential for serious toxicity or accidental overdose\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15266,
+    "text": "Which position is helpful for a hospitalized infant with bronchiolitis to support breathing and comfort?",
+    "options": [
+      "Slightly elevated head/chest position (with safe airway alignment) rather than lying flat",
+      "Head-down Trendelenburg position",
+      "Prone unmonitored position with face pressed into mattress",
+      "Tightly wrapped arms restricting chest expansion"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Slightly elevated head/chest position (with safe airway alignment) rather than lying flat\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15267,
+    "text": "In a high-risk infant (such as one with prematurity or congenital heart disease), what preventive measure is used during RSV season?",
+    "options": [
+      "RSV immunoprophylaxis (such as monoclonal antibody prophylaxis per eligibility guidelines)",
+      "Annual tetanus booster only",
+      "Oral iron supplementation alone",
+      "Weekly antihistamine prophylaxis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"RSV immunoprophylaxis (such as monoclonal antibody prophylaxis per eligibility guidelines)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15268,
+    "text": "Which parent education point helps prevent bronchiolitis in the home?",
+    "options": [
+      "Frequent handwashing, avoiding exposure to tobacco smoke and sick contacts, and supporting breastfeeding",
+      "Bringing infants into crowded indoor spaces during peak illness outbreaks",
+      "Allowing smoking near open windows by the crib",
+      "Sharing drinking cups among siblings"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Frequent handwashing, avoiding exposure to tobacco smoke and sick contacts, and supporting breastfeeding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15269,
+    "text": "A 2-month-old with bronchiolitis is on continuous cardiorespiratory and pulse oximetry monitoring. Which alarm requires immediate bedside assessment?",
+    "options": [
+      "Apnea alarm, bradycardia, or a true drop in SpO2 accompanied by cyanosis or distress",
+      "Routine shift change time",
+      "Infant smiling while held by mother",
+      "Mild hiccups lasting 30 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Apnea alarm, bradycardia, or a true drop in SpO2 accompanied by cyanosis or distress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15270,
+    "text": "When a child is receiving high-flow nasal cannula (HFNC) therapy for bronchiolitis, which nursing check is important?",
+    "options": [
+      "Verify heated humidification, appropriate flow/FiO2 settings, prong size not occluding nares completely, and frequent respiratory reassessment",
+      "Turn off humidification to save water",
+      "Use prongs larger than the nostrils to create a tight seal",
+      "Leave the child unmonitored"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Verify heated humidification, appropriate flow/FiO2 settings, prong size not occluding nares completely, and frequent respiratory reassessment\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15271,
+    "text": "Which finding indicates that an infant hospitalized with bronchiolitis is improving?",
+    "options": [
+      "Decreased work of breathing, lower respiratory rate, sustained oxygen saturation on decreasing support, and improved feeding/hydration",
+      "Increasing retractions and refusing all feeds",
+      "New episodes of apnea",
+      "Persistent lethargy and poor perfusion"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Decreased work of breathing, lower respiratory rate, sustained oxygen saturation on decreasing support, and improved feeding/hydration\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15272,
+    "text": "Which discharge warning sign should be taught to parents of an infant sent home with mild bronchiolitis?",
+    "options": [
+      "Faster or harder breathing, chest retractions, nasal flaring, poor feeding (<half usual intake), or lethargy/apnea",
+      "Occasional mild cough that is slowly improving",
+      "Normal wet diapers and alert play",
+      "Mild clear nasal drip without distress"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Faster or harder breathing, chest retractions, nasal flaring, poor feeding (<half usual intake), or lethargy/apnea\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15273,
+    "text": "Why is re-evaluation around day 3 to 5 of illness often emphasized in bronchiolitis?",
+    "options": [
+      "Symptoms frequently peak around days 3–5 before gradually resolving over 1–2 weeks (with cough sometimes lingering longer)",
+      "The illness always ends completely within 12 hours",
+      "Fever always rises to 42°C on day 4",
+      "Infants never need follow-up"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Symptoms frequently peak around days 3–5 before gradually resolving over 1–2 weeks (with cough sometimes lingering longer)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15274,
+    "text": "Which finding in an infant with bronchiolitis suggests dehydration?",
+    "options": [
+      "Fewer wet diapers than usual, dry mucous membranes, sunken fontanelle, or crying without tears",
+      "Six to eight wet diapers per day with moist lips",
+      "Alertness and strong suck",
+      "Normal skin turgor and warm extremities"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Fewer wet diapers than usual, dry mucous membranes, sunken fontanelle, or crying without tears\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15275,
+    "text": "In caring for two infants on the same room/cohort or unit, which pair represents safer infection control practice?",
+    "options": [
+      "Cohorting infants confirmed with the same viral pathogen (such as RSV) when single rooms are unavailable, with strict hand hygiene and contact precautions",
+      "Placing an immunocompromised infant without RSV in the same bed as an active RSV infant",
+      "Sharing suction bulbs between infants",
+      "Skipping gown changes after soiled diapers"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Cohorting infants confirmed with the same viral pathogen (such as RSV) when single rooms are unavailable, with strict hand hygiene and contact precautions\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15276,
+    "text": "A 5-month-old with bronchiolitis has nasal congestion, respiratory rate 56/min, mild subcostal retractions, SpO2 93% on room air, and drinks 70% of usual feeds. What is the priority nursing focus?",
+    "options": [
+      "Clear nasal passages gently, support small frequent feeds, monitor respiratory status and hydration, and keep within ordered oxygen parameters",
+      "Perform emergency endotracheal intubation immediately",
+      "Administer broad-spectrum IV antibiotics without order",
+      "Restrict all fluids completely"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Clear nasal passages gently, support small frequent feeds, monitor respiratory status and hydration, and keep within ordered oxygen parameters\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15277,
+    "text": "Which clinical sign warrants immediate escalation to emergency airway/respiratory support?",
+    "options": [
+      "Recurrent apnea, severe exhaustion/lethargy, persistent hypoxemia despite supplemental oxygen, or marked respiratory distress",
+      "Mild sneezing with SpO2 98%",
+      "Falling asleep comfortably after a small feed",
+      "Mild low-grade temperature of 37.5°C"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Recurrent apnea, severe exhaustion/lethargy, persistent hypoxemia despite supplemental oxygen, or marked respiratory distress\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15278,
+    "text": "Which statement is true regarding wheezing in an infant with bronchiolitis versus older children with asthma?",
+    "options": [
+      "Bronchiolitis is driven primarily by small-airway edema, mucus, and debris in infants, and bronchodilator response is often minimal or inconsistent",
+      "Every infant with bronchiolitis has classic atopic asthma cured by oral steroids",
+      "Bronchiolitis never causes wheezing",
+      "Bronchiolitis only occurs after age 10"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Bronchiolitis is driven primarily by small-airway edema, mucus, and debris in infants, and bronchodilator response is often minimal or inconsistent\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15279,
+    "text": "Why is clustering care beneficial for a hospitalized infant with bronchiolitis?",
+    "options": [
+      "It preserves rest, reduces crying-induced oxygen demand, and minimizes stressful handling",
+      "It replaces respiratory rate checks",
+      "It eliminates the need for hydration monitoring",
+      "It speeds up discharge by bypassing teaching"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"It preserves rest, reduces crying-induced oxygen demand, and minimizes stressful handling\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15280,
+    "text": "Which parental action should be discouraged when an infant has a stuffy nose during bronchiolitis?",
+    "options": [
+      "Deep, aggressive suctioning that causes mucosal trauma and swelling",
+      "Using gentle saline drops before feeds",
+      "Practicing frequent hand hygiene",
+      "Monitoring wet diapers"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Deep, aggressive suctioning that causes mucosal trauma and swelling\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15281,
+    "text": "What is an important nursing priority for anxious parents of an infant admitted with bronchiolitis?",
+    "options": [
+      "Provide clear, calm explanations of care, reassure them about supportive measures, and involve them safely in comforting and feeding as appropriate",
+      "Dismiss parental questions as unimportant",
+      "Exclude parents from the room at all times",
+      "Give inaccurate guarantees about rapid cure"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Provide clear, calm explanations of care, reassure them about supportive measures, and involve them safely in comforting and feeding as appropriate\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15282,
+    "text": "Which finding best differentiates bronchiolitis from classic acute epiglottitis?",
+    "options": [
+      "Bronchiolitis presents with viral URI prodrome, wheezing/crackles, and tachypnea in infants, whereas epiglottitis presents with rapid onset high fever, drooling, dysphagia, and muffled/hot- potato voice",
+      "Bronchiolitis always causes drooling and tripod posture",
+      "Epiglottitis never causes airway obstruction",
+      "Both conditions have identical treatment with chest physiotherapy"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Bronchiolitis presents with viral URI prodrome, wheezing/crackles, and tachypnea in infants, whereas epiglottitis presents with rapid onset high fever, drooling, dysphagia, and muffled/hot- potato voice\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15283,
+    "text": "A nurse notes that an infant's pulse oximeter reading fluctuates between 85% and 95% when the infant kicks and moves the foot sensor. What should the nurse do?",
+    "options": [
+      "Assess the infant's color, work of breathing, and heart rate; reposition/secure the sensor properly (or try another site such as a digit/toe) and re-evaluate",
+      "Ignore the reading completely without looking at the infant",
+      "Administer a sedative",
+      "Remove all monitors permanently"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Assess the infant's color, work of breathing, and heart rate; reposition/secure the sensor properly (or try another site such as a digit/toe) and re-evaluate\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15284,
+    "text": "Which infant requires closer inpatient observation than a mild outpatient case?",
+    "options": [
+      "A 6-week-old infant with poor feeding, apnea history, or moderate-to-severe respiratory distress",
+      "A healthy 18-month-old with mild nasal congestion, normal breathing, and good hydration",
+      "A child with normal activity and SpO2 98%",
+      "A child with a mild resolved cold"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A 6-week-old infant with poor feeding, apnea history, or moderate-to-severe respiratory distress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15285,
+    "text": "How long can a cough sometimes persist after an episode of acute viral bronchiolitis even after the child is otherwise well?",
+    "options": [
+      "Up to 2 to 3 weeks (or occasionally slightly longer) as airway epithelium recovers",
+      "Never more than 10 minutes",
+      "Only for 2 hours",
+      "It always indicates permanent lung collapse"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Up to 2 to 3 weeks (or occasionally slightly longer) as airway epithelium recovers\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15286,
+    "text": "Which statement summarizes safe nursing care for a child with acute bronchiolitis?",
+    "options": [
+      "Prioritize airway patency, oxygenation, hydration, rest, and infection control while avoiding unnecessary antibiotics, bronchodilators, or OTC cold medicines",
+      "Give routine antibiotics and cough suppressants to every infant",
+      "Keep the infant flat and unmonitored after feeds",
+      "Delay oxygen therapy until central cyanosis appears"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_pediatric_bronchiolitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Prioritize airway patency, oxygenation, hydration, rest, and infection control while avoiding unnecessary antibiotics, bronchodilators, or OTC cold medicines\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

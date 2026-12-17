@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NursingExamMCQ" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF08080A</item>
+        <item name="android:statusBarColor">#FF08080A</item>
+        <item name="android:navigationBarColor">#FF08080A</item>
+        <item name="android:windowSplashScreenBackground">#FF08080A</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#FF1565C0</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

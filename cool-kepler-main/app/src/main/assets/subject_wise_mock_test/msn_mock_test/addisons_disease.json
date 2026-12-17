@@ -1,0 +1,974 @@
+[
+  {
+    "id": 7597,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the defining pathophysiological feature of Addison's Disease?",
+    "options": [
+      "Primary adrenocortical insufficiency—destruction or dysfunction of the adrenal cortex leading to deficient production of glucocorticoids (cortisol), mineralocorticoids (aldosterone), and adrenal androgens",
+      "Excess cortisol secretion from an adrenal adenoma",
+      "Excess aldosterone secretion from the zona glomerulosa",
+      "Primary hypersecretion of epinephrine by the adrenal medulla"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Primary adrenocortical insufficiency—destruction or dysfunction of the adrenal cortex leading to deficient production of glucocorticoids (cortisol), mineralocorticoids (aldosterone), and adrenal androgens\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7598,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In most parts of the world today (including high-income and many developing settings), what is the leading cause of Addison's disease, while which infectious cause remains clinically important in endemic areas?",
+    "options": [
+      "Autoimmune adrenalitis (idiopathic autoimmune destruction of the adrenal cortex) is the leading overall cause; Mycobacterium tuberculosis (adrenal tuberculosis) remains a notable cause in endemic regions",
+      "Acute viral conjunctivitis",
+      "Iron-deficiency anemia",
+      "Benign prostatic hyperplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Autoimmune adrenalitis (idiopathic autoimmune destruction of the adrenal cortex) is the leading overall cause; Mycobacterium tuberculosis (adrenal tuberculosis) remains a notable cause in endemic regions\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7599,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 32-year-old female presents with progressive fatigue, weakness, unintentional weight loss, dizziness on standing, salt craving, and dark \"bronzed\" hyperpigmentation over sun-exposed skin, palmar creases, knuckles, surgical scars, and buccal mucosa. Why does hyperpigmentation occur specifically in PRIMARY adrenal insufficiency (Addison's disease) and NOT in secondary adrenal insufficiency from pituitary failure?",
+    "options": [
+      "Low cortisol removes negative feedback on the anterior pituitary, increasing Pro-Opiomelanocortin (POMC) synthesis and cleavage into both ACTH and Melanocyte-Stimulating Hormone (MSH), which stimulates melanin production",
+      "Aldosterone directly turns skin brown",
+      "Hypoglycemia causes melanin deposits in gums",
+      "Low potassium oxidizes hemoglobin in skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low cortisol removes negative feedback on the anterior pituitary, increasing Pro-Opiomelanocortin (POMC) synthesis and cleavage into both ACTH and Melanocyte-Stimulating Hormone (MSH), which stimulates melanin production\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7600,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which zone of the adrenal cortex primarily secretes mineralocorticoids (aldosterone), and which zone primarily secretes glucocorticoids (cortisol)?",
+    "options": [
+      "Zona glomerulosa secretes aldosterone; zona fasciculata secretes cortisol (and zona reticularis secretes adrenal androgens such as DHEA)",
+      "Zona fasciculata secretes aldosterone; adrenal medulla secretes cortisol",
+      "Adrenal medulla secretes aldosterone; zona glomerulosa secretes epinephrine",
+      "All three cortical zones secrete only insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Zona glomerulosa secretes aldosterone; zona fasciculata secretes cortisol (and zona reticularis secretes adrenal androgens such as DHEA)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7601,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does aldosterone deficiency in Addison's disease affect sodium, potassium, hydrogen ions, and extracellular fluid volume?",
+    "options": [
+      "Decreased renal sodium reabsorption and water retention (causing natriuresis, hypovolemia, and hypotension) alongside impaired potassium and hydrogen ion excretion (causing hyperkalemia and mild non-anion-gap metabolic acidosis)",
+      "Severe sodium retention, hypertension, and hypokalemia",
+      "Excess potassium excretion causing serum K+ of 1.8 mEq/L",
+      "No effect on blood pressure or electrolytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreased renal sodium reabsorption and water retention (causing natriuresis, hypovolemia, and hypotension) alongside impaired potassium and hydrogen ion excretion (causing hyperkalemia and mild non-anion-gap metabolic acidosis)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7602,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does cortisol deficiency in Addison's disease affect blood glucose regulation and stress response?",
+    "options": [
+      "Cortisol is a counter-regulatory stress hormone that promotes gluconeogenesis and maintains vascular tone/catecholamine responsiveness; its deficiency predisposes patients to hypoglycemia (especially during fasting, illness, or vomiting) and impaired stress adaptation",
+      "Cortisol lowers blood glucose to zero in healthy people",
+      "Cortisol deficiency causes severe diabetic ketoacidosis with glucose 800 mg/dL",
+      "Cortisol has no role in stress or glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cortisol is a counter-regulatory stress hormone that promotes gluconeogenesis and maintains vascular tone/catecholamine responsiveness; its deficiency predisposes patients to hypoglycemia (especially during fasting, illness, or vomiting) and impaired stress adaptation\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 7603,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with newly diagnosed Addison's disease tells the nurse she has been craving potato chips, pickles, and salted nuts for months and feels lightheaded when standing up from bed. What physiological mechanism explains her intense salt craving?",
+    "options": [
+      "Chronic renal sodium loss and extracellular volume depletion stimulate central sodium appetite and volume-regulatory pathways",
+      "Excess aldosterone in the bloodstream",
+      "High blood pressure stimulating baroreceptors",
+      "Hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic renal sodium loss and extracellular volume depletion stimulate central sodium appetite and volume-regulatory pathways\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7604,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which bacterial infection is classically associated with bilateral hemorrhagic infarction/destruction of the adrenal glands (Waterhouse-Friderichsen syndrome), causing fulminant acute adrenal insufficiency?",
+    "options": [
+      "Neisseria meningitidis (meningococcemia / fulminant sepsis)",
+      "Helicobacter pylori",
+      "Tinea pedis",
+      "Enterobius vermicularis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neisseria meningitidis (meningococcemia / fulminant sepsis)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7605,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does \"Secondary Adrenal Insufficiency\" differ from \"Primary Adrenal Insufficiency (Addison's disease)\" regarding ACTH, hyperpigmentation, and aldosterone?",
+    "options": [
+      "In secondary adrenal insufficiency (pituitary/hypothalamic ACTH deficiency, e.g., after abrupt withdrawal of long-term exogenous steroids), ACTH is low/inappropriately normal, hyperpigmentation is ABSENT, and aldosterone is typically preserved (regulated mainly by RAAS rather than ACTH)",
+      "Secondary adrenal insufficiency causes marked hyperpigmentation and severe hyperkalemia",
+      "ACTH is always > 2,000 pg/mL in secondary adrenal insufficiency",
+      "Aldosterone is absent in secondary adrenal insufficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"In secondary adrenal insufficiency (pituitary/hypothalamic ACTH deficiency, e.g., after abrupt withdrawal of long-term exogenous steroids), ACTH is low/inappropriately normal, hyperpigmentation is ABSENT, and aldosterone is typically preserved (regulated mainly by RAAS rather than ACTH)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7606,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In females with Addison's disease, what may loss of adrenal androgen production (such as DHEA) contribute to?",
+    "options": [
+      "Loss of axillary and pubic hair, dry skin, decreased energy/well-being, and reduced libido",
+      "Severe hirsutism and deep male voice",
+      "Rapid height growth of 15 cm/month",
+      "Excess breast milk production"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loss of axillary and pubic hair, dry skin, decreased energy/well-being, and reduced libido\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7607,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which classic diagnostic test is used to confirm adrenal insufficiency by measuring serum cortisol before and after administering synthetic ACTH (cosyntropin)?",
+    "options": [
+      "Short ACTH Stimulation Test (Cosyntropin Stimulation Test—measuring baseline and 30- and/or 60-minute serum cortisol after IV/IM cosyntropin)",
+      "Oral glucose tolerance test alone",
+      "D-dimer assay",
+      "Sputum Gram stain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Short ACTH Stimulation Test (Cosyntropin Stimulation Test—measuring baseline and 30- and/or 60-minute serum cortisol after IV/IM cosyntropin)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7608,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which autoantibody is commonly detected in autoimmune Addison's disease?",
+    "options": [
+      "21-Hydroxylase autoantibodies (anti-21-OH / adrenocortical antibodies)",
+      "Anti-mitochondrial M2 antibody only",
+      "Rheumatoid factor alone",
+      "Anti-dsDNA antibody only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"21-Hydroxylase autoantibodies (anti-21-OH / adrenocortical antibodies)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7609,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which classic serum electrolyte pattern is characteristic of untreated Addison's disease?",
+    "options": [
+      "Hyponatremia (low Na+), Hyperkalemia (high K+), and often hypoglycemia with mild metabolic acidosis",
+      "Hypernatremia (high Na+) and severe hypokalemia (low K+)",
+      "Hyperglycemia of 450 mg/dL with hypokalemia",
+      "Normal Na+, normal K+, and severe hypercalcemia of 16 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyponatremia (low Na+), Hyperkalemia (high K+), and often hypoglycemia with mild metabolic acidosis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7610,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 29-year-old male with suspected Addison's disease has morning lab results showing serum Na+ 128 mEq/L, serum K+ 5.6 mEq/L, fasting blood glucose 58 mg/dL, low morning cortisol, and markedly elevated plasma ACTH. Which gastrointestinal symptoms are also common in chronic adrenal insufficiency?",
+    "options": [
+      "Anorexia, nausea, vomiting, abdominal pain, and weight loss",
+      "Hyperphagia with 20 kg weight gain in 1 month",
+      "Severe watery diarrhea caused by cholera toxin",
+      "Painless jaundice with clay-colored stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anorexia, nausea, vomiting, abdominal pain, and weight loss\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 7611,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When is baseline serum cortisol and plasma ACTH typically drawn in the morning to evaluate suspected adrenal insufficiency?",
+    "options": [
+      "Early morning (around 6:00 AM – 8:00 AM), reflecting normal diurnal peak cortisol secretion",
+      "At 3:00 AM after eating a heavy meal",
+      "Only at midnight after vigorous exercise",
+      "Time of day has no physiological variation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Early morning (around 6:00 AM – 8:00 AM), reflecting normal diurnal peak cortisol secretion\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7612,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"orthostatic hypotension\" (postural drop in blood pressure when moving from supine to standing) a common clinical finding in Addison's disease?",
+    "options": [
+      "Mineralocorticoid (aldosterone) deficiency causes renal sodium and water loss/hypovolemia, while glucocorticoid (cortisol) deficiency reduces vascular tone and pressor responsiveness to catecholamines",
+      "Excess circulating epinephrine causes vasoconstriction only when standing",
+      "Aldosterone increases blood volume to 10 liters",
+      "Orthostatic hypotension only happens in hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mineralocorticoid (aldosterone) deficiency causes renal sodium and water loss/hypovolemia, while glucocorticoid (cortisol) deficiency reduces vascular tone and pressor responsiveness to catecholamines\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7613,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which hematological findings may appear on a complete blood count in patients with Addison's disease?",
+    "options": [
+      "Mild normocytic normochromic anemia, lymphocytosis, and eosinophilia",
+      "Severe thrombocytosis of 2,000,000/μL with zero lymphocytes",
+      "Polycythemia vera with hematocrit 75%",
+      "Absence of all red blood cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mild normocytic normochromic anemia, lymphocytosis, and eosinophilia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7614,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is preparing a patient for an ACTH (cosyntropin) stimulation test. The patient is currently taking oral prednisone or hydrocortisone. Why should the nurse clarify with the endocrinologist whether to hold exogenous steroids before or during testing?",
+    "options": [
+      "Exogenous glucocorticoids can suppress the HPA axis or cross-react with cortisol assays (especially hydrocortisone), potentially confounding test interpretation unless timed/selected appropriately",
+      "Prednisone turns urine bright blue",
+      "Steroids cure autoimmune adrenalitis during the 1-hour test",
+      "ACTH cannot be given if the patient has ever eaten breakfast"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exogenous glucocorticoids can suppress the HPA axis or cross-react with cortisol assays (especially hydrocortisone), potentially confounding test interpretation unless timed/selected appropriately\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7615,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which abdominal imaging finding may be seen on CT scan in patients whose Addison's disease is caused by adrenal tuberculosis or prior adrenal hemorrhage?",
+    "options": [
+      "Enlarged or atrophic adrenal glands with bilateral adrenal calcifications (classic in chronic adrenal tuberculosis/histoplasmosis)",
+      "Gallstones inside the gallbladder",
+      "Normal brain ventricles only",
+      "Enlarged thyroid isthmus alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enlarged or atrophic adrenal glands with bilateral adrenal calcifications (classic in chronic adrenal tuberculosis/histoplasmosis)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7616,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"hyperkalemia\" in Addison's disease an important reason to monitor the patient's ECG and serum potassium?",
+    "options": [
+      "Elevated serum potassium (e.g., > 5.0–5.5 mEq/L) increases risk of cardiac conduction disturbances and arrhythmias (such as peaked T waves, widened QRS, or arrest)",
+      "Hyperkalemia causes severe bleeding from the nose",
+      "High potassium causes blindness in 10 minutes",
+      "Potassium has no effect on heart rhythm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevated serum potassium (e.g., > 5.0–5.5 mEq/L) increases risk of cardiac conduction disturbances and arrhythmias (such as peaked T waves, widened QRS, or arrest)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7617,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 36-year-old female with known Addison's disease develops influenza with high fever and vomiting for 24 hours, stops taking her oral hydrocortisone, and is brought to the emergency department lethargic, confused, and hypotensive (BP 76/44 mmHg, HR 128 bpm), with serum Na+ 124 mEq/L, K+ 6.2 mEq/L, and blood glucose 48 mg/dL. What medical emergency is occurring?",
+    "options": [
+      "Acute Adrenal Crisis (Addisonian Crisis)",
+      "Thyroid storm",
+      "Hypertensive urgency",
+      "Acute asthma exacerbation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute Adrenal Crisis (Addisonian Crisis)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7618,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the FIRST-LINE emergency treatments for Acute Adrenal Crisis?",
+    "options": [
+      "Immediate IV Hydrocortisone (e.g., 100 mg IV bolus followed by scheduled/continuous IV hydrocortisone, typically 200 mg/24 hr) AND rapid isotonic IV fluid resuscitation (0.9% Normal Saline, plus dextrose if hypoglycemic)",
+      "Oral acetaminophen and warm tea",
+      "High-dose insulin IV infusion without dextrose",
+      "Furosemide 80 mg IV push"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediate IV Hydrocortisone (e.g., 100 mg IV bolus followed by scheduled/continuous IV hydrocortisone, typically 200 mg/24 hr) AND rapid isotonic IV fluid resuscitation (0.9% Normal Saline, plus dextrose if hypoglycemic)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7619,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"0.9% Sodium Chloride (Normal Saline)\" (often with dextrose when hypoglycemia is present) favored initially for volume resuscitation in acute adrenal crisis?",
+    "options": [
+      "It expands intravascular volume and replaces depleted sodium without adding extra potassium (since patients in adrenal crisis frequently have hyperkalemia and volume depletion)",
+      "It lowers blood pressure to 60/30 mmHg",
+      "It contains 40 mEq/L of potassium",
+      "It is a hypotonic sugar-free water solution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It expands intravascular volume and replaces depleted sodium without adding extra potassium (since patients in adrenal crisis frequently have hyperkalemia and volume depletion)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7620,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in acute adrenal crisis has a point-of-care blood glucose of 44 mg/dL and is drowsy/confused. Which immediate nursing action is priority alongside IV hydrocortisone and normal saline?",
+    "options": [
+      "Administer IV dextrose (e.g., dextrose bolus/infusion per protocol) to correct hypoglycemia and recheck blood glucose closely",
+      "Give regular insulin IV",
+      "Restrict all fluids and food for 12 hours",
+      "Place the patient in high Fowler's position and walk them around the room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer IV dextrose (e.g., dextrose bolus/infusion per protocol) to correct hypoglycemia and recheck blood glucose closely\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7621,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the most common precipitating triggers of an Acute Adrenal Crisis in a patient with underlying adrenal insufficiency?",
+    "options": [
+      "Infections/acute illness (especially GI illness with vomiting/diarrhea or respiratory infections), physical trauma, surgery/anesthesia, severe psychological stress, or abrupt omission/stopping of corticosteroid therapy",
+      "Eating a balanced breakfast",
+      "Sleeping 8 hours",
+      "Drinking plain water at room temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infections/acute illness (especially GI illness with vomiting/diarrhea or respiratory infections), physical trauma, surgery/anesthesia, severe psychological stress, or abrupt omission/stopping of corticosteroid therapy\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7622,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is hypotension in acute adrenal crisis often poorly responsive to IV fluids or vasopressors alone until glucocorticoid (hydrocortisone) replacement is given?",
+    "options": [
+      "Cortisol is required for vascular smooth muscle tone and catecholamine receptor sensitivity; without cortisol, vessels remain relatively refractory to vasoconstrictors",
+      "IV fluids cannot enter veins during adrenal crisis",
+      "Cortisol acts as a diuretic that drains all blood out of arteries",
+      "Vasopressors destroy cortisol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cortisol is required for vascular smooth muscle tone and catecholamine receptor sensitivity; without cortisol, vessels remain relatively refractory to vasoconstrictors\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7623,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During the first 24 hours of managing Acute Adrenal Crisis, which parameters should the nursing officer monitor most closely?",
+    "options": [
+      "Continuous ECG/heart rate, frequent blood pressure/orthostatic checks, respiratory status, neurological/mental status, hourly urine output, blood glucose, and serial serum electrolytes (Na+, K+)",
+      "Hair length and nail color only",
+      "Vital signs once every 24 hours",
+      "Weight only once a month"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continuous ECG/heart rate, frequent blood pressure/orthostatic checks, respiratory status, neurological/mental status, hourly urine output, blood glucose, and serial serum electrolytes (Na+, K+)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7624,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"vomiting\" pose a special danger to a patient with Addison's disease taking oral maintenance hydrocortisone?",
+    "options": [
+      "Vomiting prevents absorption of oral hydrocortisone while simultaneously causing fluid and electrolyte loss, rapidly precipitating acute adrenal crisis if parenteral (IM/IV) hydrocortisone is not given",
+      "Vomiting increases endogenous cortisol production to 5 times normal",
+      "Vomiting cures hyperkalemia",
+      "Oral pills absorb faster in vomitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vomiting prevents absorption of oral hydrocortisone while simultaneously causing fluid and electrolyte loss, rapidly precipitating acute adrenal crisis if parenteral (IM/IV) hydrocortisone is not given\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7625,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which abdominal symptoms can mimic an \"acute abdomen\" during an impending or active adrenal crisis?",
+    "options": [
+      "Severe diffuse abdominal pain, nausea, vomiting, and abdominal tenderness/guarding",
+      "Classic McBurney's point stone alone in every case",
+      "Painless inguinal hernia",
+      "Constipation for 3 weeks without pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe diffuse abdominal pain, nausea, vomiting, and abdominal tenderness/guarding\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7626,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Once a patient is stabilized after acute adrenal crisis and transitioned back to maintenance oral therapy, how is the high-dose stress hydrocortisone typically tapered?",
+    "options": [
+      "Gradually tapered over several days as ordered to the patient's usual physiological maintenance dose while monitoring for return of hypotension, fatigue, nausea, or electrolyte shifts",
+      "Stopped abruptly with zero taper",
+      "Kept at 400 mg/day of hydrocortisone for 2 years",
+      "Replaced with oral potassium chloride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gradually tapered over several days as ordered to the patient's usual physiological maintenance dose while monitoring for return of hypotension, fatigue, nausea, or electrolyte shifts\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7627,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Addison's disease is prescribed oral Hydrocortisone (typically divided into 2–3 daily doses, e.g., morning and afternoon/early evening) and Fludrocortisone (once daily). Why is the largest dose of hydrocortisone typically scheduled in the MORNING?",
+    "options": [
+      "To mimic the body's normal circadian diurnal cortisol rhythm (highest in early morning and lowest at night) and reduce insomnia/sleep disturbance",
+      "Because hydrocortisone only works while sleeping",
+      "To lower blood pressure at 7:00 AM",
+      "Because morning urine contains no sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To mimic the body's normal circadian diurnal cortisol rhythm (highest in early morning and lowest at night) and reduce insomnia/sleep disturbance\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7628,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the specific therapeutic role of \"Fludrocortisone\" in Addison's disease?",
+    "options": [
+      "Synthetic mineralocorticoid replacement (acting like aldosterone) to promote renal sodium/water retention, maintain blood pressure/volume, and enhance potassium and hydrogen ion excretion",
+      "Antibiotic for bacterial adrenalitis",
+      "Insulin secretagogue for diabetes",
+      "Anticoagulant for deep vein thrombosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Synthetic mineralocorticoid replacement (acting like aldosterone) to promote renal sodium/water retention, maintain blood pressure/volume, and enhance potassium and hydrogen ion excretion\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7629,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical signs suggest \"over-replacement\" of mineralocorticoid (fludrocortisone) or glucocorticoid therapy in a patient with Addison's disease?",
+    "options": [
+      "Hypertension, peripheral edema/weight gain, hypokalemia, and—with excess glucocorticoids—moon face, central weight gain, hyperglycemia, mood changes, or osteoporosis/bruising over time",
+      "Severe hypotension, hyperpigmentation, and hyperkalemia",
+      "Intense salt craving and fainting on standing",
+      "Blood glucose of 40 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertension, peripheral edema/weight gain, hypokalemia, and—with excess glucocorticoids—moon face, central weight gain, hyperglycemia, mood changes, or osteoporosis/bruising over time\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7630,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 40-year-old male with Addison's disease on chronic oral hydrocortisone develops a moderate febrile illness (temperature 38.5 °C) with sore throat and body aches, but is alert and able to keep oral fluids and medications down. What \"sick-day rule\" applies?",
+    "options": [
+      "Follow the prescribed sick-day stress-dosing plan (typically doubling or tripling the oral glucocorticoid dose during febrile illness/stress as directed by the physician), drink fluids/electrolytes, rest, and seek prompt medical care if fever worsens, vomiting occurs, or symptoms do not improve",
+      "Stop all hydrocortisone until the fever is completely gone",
+      "Take 10 tablets of hydrocortisone every hour for 3 days",
+      "Switch from hydrocortisone to ibuprofen alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow the prescribed sick-day stress-dosing plan (typically doubling or tripling the oral glucocorticoid dose during febrile illness/stress as directed by the physician), drink fluids/electrolytes, rest, and seek prompt medical care if fever worsens, vomiting occurs, or symptoms do not improve\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7631,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is lifelong daily hormone replacement therapy essential in Addison's disease?",
+    "options": [
+      "Because destruction of the adrenal cortex in Addison's disease is typically permanent/irreversible, requiring daily physiological replacement of glucocorticoids (and usually mineralocorticoids) plus stress dosing during illness or procedures",
+      "Because the adrenal gland regenerates completely after 2 weeks of rest",
+      "Steroids are only needed on Mondays and Fridays",
+      "Diet alone cures Addison's disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because destruction of the adrenal cortex in Addison's disease is typically permanent/irreversible, requiring daily physiological replacement of glucocorticoids (and usually mineralocorticoids) plus stress dosing during illness or procedures\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7632,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must patients taking long-term systemic corticosteroids NEVER stop the medication abruptly without medical guidance?",
+    "options": [
+      "Abrupt cessation can precipitate acute adrenal insufficiency/crisis (due to HPA-axis suppression in exogenous steroid users or lack of endogenous cortisol in Addison's disease) and steroid withdrawal symptoms (myalgias, arthralgias, fatigue, fever, hypotension)",
+      "Stopping steroids abruptly causes instant cure of all infections",
+      "Abrupt withdrawal has no physiological effect",
+      "It lowers cholesterol to zero in 1 hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abrupt cessation can precipitate acute adrenal insufficiency/crisis (due to HPA-axis suppression in exogenous steroid users or lack of endogenous cortisol in Addison's disease) and steroid withdrawal symptoms (myalgias, arthralgias, fatigue, fever, hypotension)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7633,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is taking oral hydrocortisone with food or milk recommended during routine administration?",
+    "options": [
+      "To reduce gastrointestinal irritation/gastric upset (and ulcer risk with glucocorticoids)",
+      "To block all drug absorption in the stomach",
+      "To make tablets dissolve in the mouth",
+      "To increase serum potassium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To reduce gastrointestinal irritation/gastric upset (and ulcer risk with glucocorticoids)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7634,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Addison's disease is scheduled for an elective surgical procedure under general anesthesia. Which perioperative nursing and medical precaution is essential?",
+    "options": [
+      "Ensure the surgical/anesthesia team knows of the diagnosis and arrange prescribed perioperative stress-dose IV hydrocortisone coverage, monitor BP/glucose/electrolytes closely, and avoid omitting steroid doses",
+      "Withhold all steroids for 24 hours before and after surgery",
+      "Give high-dose potassium chloride IV preoperatively",
+      "Discharge the patient 5 minutes after anesthesia induction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ensure the surgical/anesthesia team knows of the diagnosis and arrange prescribed perioperative stress-dose IV hydrocortisone coverage, monitor BP/glucose/electrolytes closely, and avoid omitting steroid doses\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7635,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are patients with Addison's disease and their caregivers often trained to carry an emergency hydrocortisone kit (e.g., IM hydrocortisone sodium succinate) and wear medical alert identification?",
+    "options": [
+      "So emergency parenteral steroid treatment can be given promptly if vomiting, injury, or unresponsiveness prevents oral intake, and emergency responders can immediately recognize adrenal insufficiency",
+      "To replace routine doctor visits",
+      "To measure body temperature",
+      "To check blood type"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"So emergency parenteral steroid treatment can be given promptly if vomiting, injury, or unresponsiveness prevents oral intake, and emergency responders can immediately recognize adrenal insufficiency\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7636,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which long-term complication of chronic glucocorticoid therapy (even physiological/higher replacement over years) warrants bone health and metabolic monitoring?",
+    "options": [
+      "Decreased bone mineral density / osteoporosis (glucocorticoids inhibit osteoblastic bone formation and calcium absorption), plus glucose and blood pressure monitoring",
+      "Increased bone density making bones unbreakable",
+      "Complete immunity to dental cavities",
+      "Permanent loss of hearing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreased bone mineral density / osteoporosis (glucocorticoids inhibit osteoblastic bone formation and calcium absorption), plus glucose and blood pressure monitoring\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7637,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should a nurse screen or ask about symptoms of other autoimmune disorders in a patient newly diagnosed with autoimmune Addison's disease?",
+    "options": [
+      "Autoimmune Addison's disease frequently clusters with other endocrine/autoimmune conditions—such as autoimmune thyroid disease (Hashimoto's/Graves'), Type 1 diabetes mellitus, pernicious anemia (vitamin B12 deficiency), or primary ovarian insufficiency (Autoimmune Polyendocrine Syndromes)",
+      "Autoimmune disease never occurs in more than one organ",
+      "Addison's disease prevents Type 1 diabetes",
+      "Thyroid hormones never interact with cortisol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Autoimmune Addison's disease frequently clusters with other endocrine/autoimmune conditions—such as autoimmune thyroid disease (Hashimoto's/Graves'), Type 1 diabetes mellitus, pernicious anemia (vitamin B12 deficiency), or primary ovarian insufficiency (Autoimmune Polyendocrine Syndromes)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7638,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has BOTH autoimmune Addison's disease and hypothyroidism and is prescribed Levothyroxine. Why is it critical to ensure adequate glucocorticoid (hydrocortisone) replacement BEFORE or ALONGSIDE initiating/increasing levothyroxine?",
+    "options": [
+      "Thyroid hormone increases basal metabolic rate and hepatic clearance of cortisol; starting thyroid replacement in untreated adrenal insufficiency can unmask or precipitate an acute adrenal crisis",
+      "Levothyroxine turns cortisol into insulin",
+      "Thyroid hormone cures Addison's disease without steroids",
+      "Levothyroxine causes severe hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thyroid hormone increases basal metabolic rate and hepatic clearance of cortisol; starting thyroid replacement in untreated adrenal insufficiency can unmask or precipitate an acute adrenal crisis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7639,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What dietary guidance regarding sodium and fluids is appropriate for a patient with Addison's disease?",
+    "options": [
+      "Maintain adequate fluid intake and normal/unrestricted sodium intake (or extra salt/fluids during hot weather, heavy sweating, or exercise as advised by the provider), rather than a low-sodium diet (unless a specific comorbidity like heart failure dictates otherwise)",
+      "Strict zero-salt diet and severe water restriction",
+      "Eat 10 bananas every hour to increase potassium",
+      "Avoid all protein and carbohydrates"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain adequate fluid intake and normal/unrestricted sodium intake (or extra salt/fluids during hot weather, heavy sweating, or exercise as advised by the provider), rather than a low-sodium diet (unless a specific comorbidity like heart failure dictates otherwise)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7640,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is eating regular, balanced meals (containing complex carbohydrates, protein, and healthy fats) beneficial for a patient with Addison's disease?",
+    "options": [
+      "It helps maintain steady blood glucose levels and prevents fasting hypoglycemia and poor caloric intake/weight loss",
+      "It replaces the need for hydrocortisone",
+      "It eliminates the need to take fludrocortisone",
+      "It stops all sweating permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It helps maintain steady blood glucose levels and prevents fasting hypoglycemia and poor caloric intake/weight loss\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7641,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should a patient with Addison's disease avoid taking live attenuated vaccines without specialist guidance if on high-dose/immunosuppressive steroid regimens, and how do routine vaccines fit into care?",
+    "options": [
+      "Standard physiological replacement doses of hydrocortisone do not cause major immunosuppression, whereas pharmacological/high doses require individual medical review before live vaccines; inactivated vaccines (such as annual influenza and pneumococcal vaccines) are generally recommended to prevent infections that could trigger adrenal crisis",
+      "Patients with Addison's disease can never receive any vaccine",
+      "Vaccines cure adrenal cortex destruction",
+      "Live vaccines lower blood pressure to cure hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Standard physiological replacement doses of hydrocortisone do not cause major immunosuppression, whereas pharmacological/high doses require individual medical review before live vaccines; inactivated vaccines (such as annual influenza and pneumococcal vaccines) are generally recommended to prevent infections that could trigger adrenal crisis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7642,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which psychosocial and self-management support strategy helps patients living with chronic Addison's disease?",
+    "options": [
+      "Educating both the patient and family/caregivers on daily dosing, sick-day stress dosing, emergency IM/IV hydrocortisone use, red-flag crisis symptoms, medical ID, and regular endocrine follow-up",
+      "Keeping the diagnosis secret from family members so nobody can help in an emergency",
+      "Relying on memory alone without a written sick-day action plan",
+      "Skipping follow-up visits when feeling well"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Educating both the patient and family/caregivers on daily dosing, sick-day stress dosing, emergency IM/IV hydrocortisone use, red-flag crisis symptoms, medical ID, and regular endocrine follow-up\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 7643,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Addison's disease is at home and develops persistent vomiting (unable to keep oral hydrocortisone down for two doses) and feels increasingly dizzy and weak. What is the safest immediate action for the patient/caregiver?",
+    "options": [
+      "Administer the prescribed emergency hydrocortisone injection (if trained/available) AND seek urgent emergency medical evaluation immediately for IV fluids, IV hydrocortisone, and evaluation of the underlying illness",
+      "Wait 48 hours at home to see if vomiting stops on its own",
+      "Take an extra dose of fludrocortisone instead of hydrocortisone",
+      "Drink large quantities of alcohol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer the prescribed emergency hydrocortisone injection (if trained/available) AND seek urgent emergency medical evaluation immediately for IV fluids, IV hydrocortisone, and evaluation of the underlying illness\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7644,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical feature helps differentiate \"Addison's disease\" from \"Cushing's syndrome\" at a glance?",
+    "options": [
+      "Addison's disease reflects glucocorticoid/mineralocorticoid DEFICIENCY (hypotension, weight loss, hyponatremia, hyperkalemia, fatigue, hyperpigmentation in primary disease), whereas Cushing's syndrome reflects glucocorticoid EXCESS (hypertension, central/truncal obesity, moon face, buffalo hump, hyperglycemia, hypokalemia, thin skin/striae)",
+      "Both conditions have identical symptoms and lab values",
+      "Cushing's syndrome is caused by low cortisol",
+      "Addison's disease causes moon face and buffalo hump"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Addison's disease reflects glucocorticoid/mineralocorticoid DEFICIENCY (hypotension, weight loss, hyponatremia, hyperkalemia, fatigue, hyperpigmentation in primary disease), whereas Cushing's syndrome reflects glucocorticoid EXCESS (hypertension, central/truncal obesity, moon face, buffalo hump, hyperglycemia, hypokalemia, thin skin/striae)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7645,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should a nurse check orthostatic vital signs (lying, sitting, and standing blood pressure and heart rate, as tolerated) in a patient evaluated for Addison's disease?",
+    "options": [
+      "To detect hypovolemia and autonomic/vascular tone impairment (typically defined as a drop in systolic BP ≥ 20 mmHg or diastolic BP ≥ 10 mmHg within ~3 minutes of standing, often accompanied by compensatory tachycardia and dizziness)",
+      "To measure lung capacity",
+      "To test visual acuity",
+      "To check tendon reflexes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To detect hypovolemia and autonomic/vascular tone impairment (typically defined as a drop in systolic BP ≥ 20 mmHg or diastolic BP ≥ 10 mmHg within ~3 minutes of standing, often accompanied by compensatory tachycardia and dizziness)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7646,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In a patient with Addison's disease experiencing hyperkalemia, why does restoring volume and administering glucocorticoids/mineralocorticoids improve potassium balance over time?",
+    "options": [
+      "Mineralocorticoid replacement (and improved renal perfusion/sodium delivery to distal nephrons) enhances renal potassium excretion, while cortisol supports cellular/metabolic homeostasis",
+      "Steroids convert potassium into calcium in the lungs",
+      "Potassium is excreted exclusively through tears",
+      "Glucocorticoids block sodium absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mineralocorticoid replacement (and improved renal perfusion/sodium delivery to distal nephrons) enhances renal potassium excretion, while cortisol supports cellular/metabolic homeostasis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7647,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom of Addison's disease may be mistaken for depression or chronic fatigue syndrome before endocrine testing is performed?",
+    "options": [
+      "Insidious fatigue, weakness, apathy/low mood, poor appetite, and unintentional weight loss",
+      "Sudden unilateral facial paralysis",
+      "Acute right-lower-quadrant rebound pain",
+      "Visual halos around lights"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insidious fatigue, weakness, apathy/low mood, poor appetite, and unintentional weight loss\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 7648,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"hyponatremia\" in Addison's disease driven by more than just urinary sodium loss alone?",
+    "options": [
+      "Both renal sodium loss (from aldosterone deficiency) AND impaired free-water excretion/elevated ADH secretion (from cortisol deficiency and hypovolemia) contribute to low serum sodium",
+      "Drinking zero water causes hyponatremia",
+      "High serum albumin dilutes sodium to 100 mEq/L",
+      "Hyponatremia only occurs after eating sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Both renal sodium loss (from aldosterone deficiency) AND impaired free-water excretion/elevated ADH secretion (from cortisol deficiency and hypovolemia) contribute to low serum sodium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7649,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When reviewing a patient's daily medication list for Addison's disease, why is it important to note drugs that induce hepatic CYP3A4 enzymes (such as rifampin, phenytoin, or carbamazepine)?",
+    "options": [
+      "Hepatic enzyme induction can accelerate metabolism/clearance of oral hydrocortisone, potentially lowering effective cortisol levels and requiring dose adjustment under medical guidance",
+      "These drugs convert hydrocortisone into adrenaline",
+      "Enzyme inducers stop kidney filtration completely",
+      "They make skin turn bright green"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hepatic enzyme induction can accelerate metabolism/clearance of oral hydrocortisone, potentially lowering effective cortisol levels and requiring dose adjustment under medical guidance\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7650,
+    "examTags": [
+      "MSN_ADDISON_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nursing officer is teaching a newly diagnosed patient with Addison's disease about preventing adrenal crisis. Which statement by the patient indicates effective understanding of the teaching?",
+    "options": [
+      "\"I will take my hydrocortisone and fludrocortisone every day as prescribed, never stop steroids abruptly, follow my sick-day stress-dosing plan during illness or fever, carry my emergency kit and medical alert ID, and seek urgent care with IV/IM hydrocortisone if I cannot keep pills down due to vomiting.\"",
+      "\"I can skip my morning hydrocortisone whenever I feel energetic and only take it once a month.\"",
+      "\"If I catch a stomach bug and vomit every hour, I will just wait 3 days at home without calling my doctor.\"",
+      "\"I should throw away my medical alert card once I start taking pills.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"I will take my hydrocortisone and fludrocortisone every day as prescribed, never stop steroids abruptly, follow my sick-day stress-dosing plan during illness or fever, carry my emergency kit and medical alert ID, and seek urgent care with IV/IM hydrocortisone if I cannot keep pills down due to vomiting.\"\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

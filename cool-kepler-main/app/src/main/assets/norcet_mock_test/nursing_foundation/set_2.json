@@ -1,0 +1,902 @@
+[
+  {
+    "id": 22306,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "At the conclusion of visiting hours, the parent of a 14-year-old adolescent scheduled for orthopedic surgery the next day hands the nurse a bottle of capsules and says, \"These are for my child's allergy. Will you be sure my child takes one about 9 tonight?\" What is the nurse's best response?",
+    "options": [
+      "\"I will give one capsule tonight before bedtime. \"",
+      "\"I will get a prescription so that the medicine can be taken. \"",
+      "\"Does your health care provider know about your child's allergy?\"",
+      "\"Did you ask your health care provider if your child should have this tonight?\""
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Legally, a nurse cannot administer any medication without a current prescription from a legally licensed provider."
+  },
+  {
+    "id": 22307,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "Filgrastim (Neupogen) 5 mcg/kg/day by injection is prescribed for a client who weighs 132 lb. The vial label reads filgrastim 300 mcg/mL. How many milliliters should the nurse administer? (Record using a whole number.)",
+    "options": [
+      "1 mL",
+      "2 mL",
+      "3 mL",
+      "4 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 mL. 132 lb ÷ 2.2 = 60 kg. Ordered dose = 5 mcg × 60 kg = 300 mcg. Since the vial contains 300 mcg/mL, administer 1 mL."
+  },
+  {
+    "id": 22308,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A child is to receive 60 mg of phenytoin (Dilantin). The medication is available as an oral suspension that contains 125 mg/5 mL. How many milliliters should the nurse administer? (Record using one decimal place.)",
+    "options": [
+      "2.4 mL",
+      "2.9 mL",
+      "1.9 mL",
+      "3.4 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "2.4 mL. Using Desire over Have: (60 mg ÷ 125 mg) × 5 mL = 300 ÷ 125 = 2.4 mL."
+  },
+  {
+    "id": 22309,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A health care provider prescribes an IV infusion of ampicillin 375 mg every 6 hours. The drug is supplied as 500 mg of powder in a vial; mixing with 1.8 mL of diluent yields 250 mg/mL. How much prepared solution should the nurse administer? (Record using one decimal place.)",
+    "options": [
+      "1.5 mL",
+      "2.0 mL",
+      "1.0 mL",
+      "2.5 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1.5 mL. 375 mg ÷ 250 mg/mL = 1.5 mL."
+  },
+  {
+    "id": 22310,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "Based on the client's reported pain level, the nurse administers 8 mg of prescribed morphine from a 10 mg syringe. Wasting of the remaining 2 mg of morphine should be done by the nurse and a witness. Who should be the witness?",
+    "options": [
+      "Nursing supervisor",
+      "Licensed practical nurse",
+      "Client's health care provider",
+      "Designated nursing assistant"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Federal regulations require wasting of controlled substances to be witnessed by another licensed nurse (RN or LPN)."
+  },
+  {
+    "id": 22311,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is instructing a group of volunteer nurses on the technique of administering the smallpox vaccine. What injection method should the nurse teach?",
+    "options": [
+      "Z-track",
+      "Intravenous",
+      "Subcutaneous",
+      "Intradermal scratch"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 The smallpox vaccine is administered via intradermal scratch using a bifurcated needle."
+  },
+  {
+    "id": 22312,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A primary care provider prescribes cefazolin (Kefzol) 125 mg IM for a client. The vial contains 0.5 gm of Kefzol powder; adding 2 mL of sterile water provides 225 mg/mL. What volume to the nearest tenth should the nurse draw up in a 3-mL syringe?",
+    "options": [
+      "0.6 mL",
+      "1.1 mL",
+      "0.1 mL",
+      "1.6 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "0.6 mL. 125 mg ÷ 225 mg/mL = 0.55 mL, which rounds to 0.6 mL."
+  },
+  {
+    "id": 22313,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is scheduled to receive phenytoin (Dilantin) 100 mg orally at 6 PM but is having difficulty swallowing capsules. What method should the nurse use to help the client take the medication?",
+    "options": [
+      "Sprinkle the powder from the capsule into a cup of water.",
+      "Insert a rectal suppository containing 100 mg of phenytoin.",
+      "Administer 4 mL of phenytoin suspension containing 125 mg/5 mL.",
+      "Obtain a change in the administration route to allow an IM injection."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 When an oral suspension is available, it is the safest alternative for clients unable to swallow capsules: (100 mg ÷ 125 mg) × 5 mL = 4 mL."
+  },
+  {
+    "id": 22314,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What are the desired outcomes that the nurse expects when administering a nonsteroidal antiinflammatory drug (NSAID)? (Select all that apply.) 1. Diuresis 2. Pain relief  3. Antipyresis  4. Bronchodilation 5. Anticoagulation 6. Reduced inflammation",
+    "options": [
+      "2, 3, 6",
+      "1, 4, 5",
+      "1, 2, 3",
+      "1, 3, 6"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "2, 3, 6. NSAIDs inhibit COX-1 and COX-2, blocking prostaglandin synthesis to produce analgesia, antipyresis, and reduced inflammation."
+  },
+  {
+    "id": 22315,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A pregnant client is now in the third trimester. The client tells the nurse, be knocked out for the birth. \" How should the nurse respond? \"I want to",
+    "options": [
+      "\"You are worried about too much pain. \"",
+      "\"You don't want to be awake during the birth. \"",
+      "\"I can understand that because labor is uncomfortable. \"",
+      "\"I will tell your health care provider about this request. \""
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Paraphrasing encourages the client to express the underlying rationale for the request without making assumptions."
+  },
+  {
+    "id": 22316,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What should a nurse consider when trying to promote affective learning in a client with a newly diagnosed disease?",
+    "options": [
+      "Client's past experiences",
+      "Client's personal resources",
+      "Stress of the total situation",
+      "Type of onset of the disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Past experiences have the most meaningful influence on present attitudes and affective learning."
+  },
+  {
+    "id": 22317,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is evaluating the appropriateness of a family member's initial response to grief. What is the most important factor for the nurse to consider?",
+    "options": [
+      "Personality traits",
+      "Educational level",
+      "Cultural background",
+      "Past experiences with death"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 In the initial stage of grief, the expression and degree of anguish are most strongly influenced by cultural background."
+  },
+  {
+    "id": 22318,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse considers that communication links people with their surroundings. What should the nurse identify as the most important communication link?",
+    "options": [
+      "Social",
+      "Physical",
+      "Materialistic",
+      "Environmental"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Without some form of communication, there can be no socialization; people interact with other social beings."
+  },
+  {
+    "id": 22319,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "How can a nurse best evaluate the effectiveness of communication with a client?",
+    "options": [
+      "Client feedback",
+      "Medical assessments",
+      "Health care team conferences",
+      "Client's physiologic responses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Feedback permits the client to ask questions and express feelings, allowing the nurse to verify client understanding."
+  },
+  {
+    "id": 22320,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse on the medical-surgical unit tells other staff members, wait for the lorazepam (Ativan); I get so annoyed when people drink too much. \"That client can just \" What does this nurse's comment reflect?",
+    "options": [
+      "Demonstration of a personal bias",
+      "Problem solving based on assessment",
+      "Development of client acuity to set priorities",
+      "Consideration of the complexity of client care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Making judgmental remarks and delaying care because of personal bias violates standards of care."
+  },
+  {
+    "id": 22321,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client becomes hostile when learning that amputation of a gangrenous toe is being considered. After the client's outburst, what is the best indication that the nurse- client interaction has been therapeutic?",
+    "options": [
+      "Increased physical activity",
+      "Absence of further outbursts",
+      "Relaxation of tensed muscles",
+      "Denial of the need for further discussion"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Nonverbal behavior such as relaxation of tensed muscles is an authentic indicator of reduced tension because it is less consciously controlled."
+  },
+  {
+    "id": 22322,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nursing supervisor sends a recently oriented nursing assistant to help relieve the burden of care on a short-staffed medical-surgical unit. Which tasks can be delegated to the nursing assistant? (Select all that apply.) 1. Taking routine vital signs  2. Applying a sterile dressing 3. Answering clients' call lights  4. Administering saline infusions 5. Changing linens on an occupied bed  6. Documenting client responses to ambulation",
+    "options": [
+      "1, 3, 5",
+      "2, 4, 6",
+      "1, 2, 3",
+      "2, 3, 5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1, 3, 5. Routine vital signs, answering call lights, and making an occupied bed are within the scope of a nursing assistant; sterile dressings, IVs, and evaluating/documenting responses require a licensed nurse."
+  },
+  {
+    "id": 22323,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A teenager begins to cry while talking with the nurse about the problem of not being able to make friends. What is the most therapeutic nursing intervention?",
+    "options": [
+      "Sitting quietly with the client",
+      "Telling the client that crying is not helpful",
+      "Suggesting that the client play a board game",
+      "Recommending how the client can change this situation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Sitting quietly conveys caring and acceptance of the client's feelings, helping establish trust."
+  },
+  {
+    "id": 22324,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client has been told to stop smoking by the health care provider. The nurse discovers a pack of cigarettes in the client's bathrobe. What is the nurse's initial action?",
+    "options": [
+      "Notify the health care provider.",
+      "Report this to the nurse manager.",
+      "Tell the client that the cigarettes were found.",
+      "Discard the cigarettes without commenting to the client."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 An honest, direct nurse-client relationship must be maintained to foster trust."
+  },
+  {
+    "id": 22325,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client with internal bleeding is in the ICU for observation. At the change of shift an alarm sounds, indicating a decrease in blood pressure. What is the initial nursing action?",
+    "options": [
+      "Perform an assessment of the client before resuming the change-of-shift report.",
+      "Continue the change-of-shift report and include the decrease in blood pressure.",
+      "Lower the diastolic pressure limits on the monitor during the change-of-shift report.",
+      "Turn off the alarm temporarily and alert the oncoming nurse to the decrease in blood pressure."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 The cause of the alarm must be investigated immediately; client safety takes priority over change-of- shift report."
+  },
+  {
+    "id": 22326,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "While awaiting the biopsy report before removal of a tumor, the client reports being afraid of a diagnosis of cancer. How should the nurse respond? 1. 2. 3. 4. \"Worrying is not going to help the situation. \" \"Let's wait until we hear what the biopsy report says. \" \"It is very upsetting to have to wait for a biopsy report. \"  \"Operations are not performed unless there are no other options. \"",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "3. This empathetic response validates the client's feelings of anxiety and encourages open communication."
+  },
+  {
+    "id": 22327,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is admitted for surgery. Although not physically distressed, the client appears apprehensive and withdrawn. What is the nurse's best action?",
+    "options": [
+      "Orient the client to the unit environment.",
+      "Have a copy of hospital regulations available.",
+      "Explain that there is no reason to be concerned.",
+      "Reassure the client that the staff is available to answer questions."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Orienting the client to the hospital unit provides knowledge that reduces the strangeness and anxiety of the environment."
+  },
+  {
+    "id": 22328,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "In today's health care delivery system, a nurse as a teacher is confronted with multiple stressors. What is the major stressor that detracts from the effectiveness of the teaching effort?",
+    "options": [
+      "Extent of informed consumerism",
+      "Limited time to engage in teaching",
+      "Variety of cultural beliefs that exist",
+      "Deficient motivation of adult learners"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Because multiple demands compete for the nurse's time, limited time for teaching is the major stressor."
+  },
+  {
+    "id": 22329,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse in a long-term health care setting is assigned to introduce a client who has a Ph.D. to the other clients. The client tells the nurse, \"I wish to be called Doctor. \" How should the nurse respond? 1. 2. 3. 4. \"Your wish will be respected. \"  \"Why do you want to be called Doctor?\" \"Residents here call one another by their first names. \" \"Wouldn't it be better if the others do not know you are a doctor?\"",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1. The client has the right to choose how to be addressed, and staff should respect that preference."
+  },
+  {
+    "id": 22330,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "\"But you don't understand\" is a common statement associated with adolescents. What is the nurse's best response when hearing this?",
+    "options": [
+      "\"I don't understand what you mean. \"",
+      "\"I do understand; I was a teenager once too. \"",
+      "\"It would be helpful to understand; let's talk. \"",
+      "\"It's you who should try to understand others. \""
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 This nondefensive response invites dialogue and opens the communication process."
+  },
+  {
+    "id": 22331,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "The nurse manager is planning to assign a nursing assistant (NA) to care for clients. What care can be delegated on a medical-surgical unit to an NA? (Select all that apply.) 1. Performing a bed bath for a client on bed rest  2. Evaluating the effectiveness of acetaminophen and codeine (Tylenol #3) 3. Obtaining an apical pulse rate before oral digoxin (Lanoxin) is administered 4. Assisting a client who has patient-controlled analgesia (PCA) to the bathroom  5. Assessing the wound integrity of a client recovering from an abdominal laparotomy",
+    "options": [
+      "1, 4",
+      "2, 3",
+      "1, 2",
+      "2, 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1, 4. Bed baths and assisting with ambulation/toileting do not require professional nursing judgment; medication evaluation, pre-digoxin apical pulse assessment, and wound assessment require a licensed nurse."
+  },
+  {
+    "id": 22332,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is hospitalized with a tentative diagnosis of pancreatic cancer. On admission the client asks the nurse, \"Do you think I have anything serious, like cancer?\" What is the nurse's best reply?",
+    "options": [
+      "\"What makes you think you have cancer?\"",
+      "\"I don't know if you do; let's talk about it. \"",
+      "\"Why don't you discuss this with your health care provider?\"",
+      "\"You needn't worry now; we won't know the answer for a few days. \""
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 This honest response recognizes the client's concern and demonstrates a willingness to listen."
+  },
+  {
+    "id": 22333,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What type of interview is most appropriate when a nurse admits a client to a clinic?",
+    "options": [
+      "Directive",
+      "Exploratory",
+      "Problem solving",
+      "Information giving"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 During an initial admission interview, a directive approach eﬃciently collects specific essential data (allergies, medications, history)."
+  },
+  {
+    "id": 22334,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A pediatric nurse receives a subpoena in a court case involving a child. Before appearing in court, what should the nurse review in addition to the State Nurse Practice Act and the ANA Code for Nurses?",
+    "options": [
+      "Nursing's Social Policy Statement",
+      "State law regarding protection of minors",
+      "ANA Standards of Clinical Nursing Practice",
+      "References regarding a child's right to consent"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 The ANA Standards of Clinical Nursing Practice define the legal standards of safe nursing care by which nurses are evaluated."
+  },
+  {
+    "id": 22335,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "An older adult is treated in the ED for soft-tissue injuries suspected to be physical abuse. An adult child says the parent is confused and falls frequently, but a mini- mental exam shows the client is oriented; the client does not comment when asked how the injuries occurred. What is the next nursing action?",
+    "options": [
+      "Interview the client without the presence of family members.",
+      "Report the abuse to the appropriate state agency for investigation.",
+      "Accept the adult child's explanation until more data can be collected.",
+      "Refer the client's clinical record to the hospital ethics committee for review."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Privacy provides a safe environment for the client to share information and allows further assessment before taking legal action."
+  },
+  {
+    "id": 22336,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What nursing actions best promote communication when obtaining a nursing history? (Select all that apply.) 1. Establishing eye contact  2. Paraphrasing the client's message  3. Asking \"why\" and \"how\" questions 4. Using broad, open-ended statements  5. Reassuring the client that there is no cause for alarm 6. Asking questions that can be answered with a \"yes\" or \"no\"",
+    "options": [
+      "1, 2, 4",
+      "3, 5, 6",
+      "1, 2, 3",
+      "2, 3, 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1, 2, 4. Eye contact, paraphrasing, and broad open-ended statements encourage elaboration and demonstrate active listening."
+  },
+  {
+    "id": 22337,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client admitted for an elective surgical procedure tells a nurse about the emotional stress of recently disclosing being homosexual to family and friends. What is the nurse's first consideration when planning care?",
+    "options": [
+      "Exploring the client's emotional conflict",
+      "Identifying personal feelings toward this client",
+      "Planning to discuss this with the client's family",
+      "Developing a rapport with the client's health care provider"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Nurses must first recognize their own feelings and biases so they can provide objective, nonjudgmental care."
+  },
+  {
+    "id": 22338,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is brought to the emergency department after a bee sting. The client has a history of allergies to bees and is having difficulty breathing. What client reaction should cause a nurse the most concern?",
+    "options": [
+      "Ischemia",
+      "Asphyxia",
+      "Lactic acidosis",
+      "Increased blood pressure"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Anaphylaxis can cause severe airway edema leading to respiratory obstruction, respiratory arrest, and asphyxia."
+  },
+  {
+    "id": 22339,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "Which nursing interventions require a nurse to use standard precautions (PPE)? (Select all that apply.) 1. Giving a back rub 2. Administering the first bath to a newborn  3. Emptying a portable wound drainage system  4. Interviewing a client in the emergency department 5. Obtaining the blood pressure of a client who is HIV positive",
+    "options": [
+      "2, 3",
+      "1, 4",
+      "1, 2",
+      "1, 3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "2, 3. PPE is required whenever contact with blood or body fluids (amniotic fluid/maternal blood on a newborn, wound drainage) is anticipated."
+  },
+  {
+    "id": 22340,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is assigned to change a central line dressing. Agency policy is Betadine then alcohol, a conference taught alcohol then Betadine, and a journal recommends a new product that the nurse has a sample of. How should the nurse proceed?",
+    "options": [
+      "Use the new product sample when changing the dressing.",
+      "Cleanse the site with alcohol first and then with Betadine.",
+      "Cleanse the site with the new product first and then follow the agency's protocol.",
+      "Follow the agency's policy unless it is contradicted by a health care provider's order."
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Agency policy governs clinical procedures; deviating without a health care provider's order exposes the nurse to liability."
+  },
+  {
+    "id": 22341,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "After a storm a rescue nurse discovers a victim lying next to a broken natural gas line, not breathing and bleeding heavily from a leg wound. Place care in order of priority: (1) Take vital signs. (2) Start rescue breathing. (3) Apply surface pressure to wound. (4) Remove victim from immediate vicinity. (5) Transport to hospital.",
+    "options": [
+      "4 → 2 → 3 → 1 → 5",
+      "2 → 4 → 3 → 1 → 5",
+      "4 → 2 → 3 → 5 → 1",
+      "5 → 1 → 3 → 2 → 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "4, 2, 3, 1, 5. First remove from immediate danger (gas line) , then establish breathing (ABC) , control hemorrhage, assess vital signs, and transport once stabilized."
+  },
+  {
+    "id": 22342,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is responding to the needs of victims at a collapsed building. What principle guides the nurse's priorities during this disaster?",
+    "options": [
+      "Hemorrhage necessitates immediate care to save the most lives.",
+      "Those requiring minimal care are treated first so they can help others.",
+      "Victims with head injuries are treated first because the care is most complex.",
+      "Children receive the highest priority because they have the greatest life expectancy."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 In a mass disaster when needs exceed resources, the goal is the greatest good for the greatest number; treating those needing minimal care allows them to assist others."
+  },
+  {
+    "id": 22343,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "client? A recent immigrant from mainland China is critically ill and dying. What question should the nurse ask when collecting information to meet the emotional needs of this",
+    "options": [
+      "\"Do you like living in this country?\"",
+      "\"When did you come to this country?\"",
+      "\"Is there a family member who can translate for you?\"",
+      "\"Which family member do you prefer to receive information?\""
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 In traditional Chinese culture, family members often receive medical information and decide what is appropriate to share with a dying client."
+  },
+  {
+    "id": 22344,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client with a terminal illness reaches the stage of acceptance. How can the nurse best help the client during this stage?",
+    "options": [
+      "Accept the client's crying.",
+      "Encourage unrestricted family visits.",
+      "Explain details of the care being given.",
+      "Stay nearby without initiating conversation."
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Quiet presence communicates concern while respecting the client's need for reflection and privacy during acceptance."
+  },
+  {
+    "id": 22345,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is assessing a client who just learned that a tumor is malignant, has metastasized, and is terminal. What behavior does the nurse expect during the initial stage of grieving?",
+    "options": [
+      "Crying uncontrollably",
+      "Criticizing medical care",
+      "Refusing to receive visitors",
+      "Asking for a second opinion"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Seeking a second opinion to disprove a poor prognosis is a classic manifestation of denial, the initial stage of grieving."
+  },
+  {
+    "id": 22346,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client with cancer of the lung says to the nurse, a few days, I might be able to eat more and regain strength. does the nurse conclude the client is in? \"If I could just be free of pain for \" Which stage of grieving",
+    "options": [
+      "Bargaining",
+      "Frustration",
+      "Depression",
+      "Rationalization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Bargaining involves making conditional promises (\"If I could just...\") in an attempt to postpone the inevitability of death."
+  },
+  {
+    "id": 22347,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client who has reached the stage of acceptance in the grieving process appears peaceful, but demonstrates a lack of involvement with the environment. How should the nurse address this behavior?",
+    "options": [
+      "Ignore the client's behavior when possible.",
+      "Accept the behavior the client is exhibiting.",
+      "Explore the reality of the situation with the client.",
+      "Encourage participation within the client's environment."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Detachment is a normal, protective coping mechanism during acceptance and should be accepted by the nurse."
+  },
+  {
+    "id": 22348,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client has a right above-the-knee amputation after trauma in a work-related accident. Upon awakening from surgery, the client states, \"What happened to me? I don't remember a thing. \" What is the nurse's initial response?",
+    "options": [
+      "\"Tell me what you think happened. \"",
+      "\"You will remember more as you get better. \"",
+      "\"You were in a work-related accident this morning. \"",
+      "\"It was necessary to amputate your leg after the accident. \""
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Providing basic, truthful information is an appropriate starting point without overwhelming the client immediately upon awakening."
+  },
+  {
+    "id": 22349,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "to stay with me. After being medicated for anxiety, a client says to a nurse, \" How should the nurse respond? \"I guess you are too busy",
+    "options": [
+      "\"I'm so sorry, but I have to see other clients. \"",
+      "\"I have to go now, but I will come back in ten minutes. \"",
+      "\"You'll be able to rest after the medicine starts working. \"",
+      "\"You'll feel better after I've made you more comfortable. \""
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Setting a specific return time demonstrates caring and reliability, which helps allay anxiety."
+  },
+  {
+    "id": 22350,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A physically ill client is being verbally aggressive to the nursing staff. What is the most appropriate initial nursing response?",
+    "options": [
+      "Accept the client's behavior.",
+      "Explore the situation with the client.",
+      "Withdraw from contact with the client.",
+      "Tell the client the reason for the staff's actions."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Nonjudgmental acceptance is an effective initial response to a client using verbal aggression as a defense mechanism."
+  },
+  {
+    "id": 22351,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client asks the nurse, \"Should I tell my partner that I just found out I'm HIV positive?\" What is the nurse's most appropriate response?",
+    "options": [
+      "\"This is a decision you alone can make. \"",
+      "\"Do not tell your partner unless asked. \"",
+      "\"You are having difficulty deciding what to say. \"",
+      "\"Tell your partner that you don't know how you became sick. \""
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Reflecting the client's dilemma encourages further communication and exploration without giving personal advice."
+  },
+  {
+    "id": 22352,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client becomes anxious after being scheduled for a colostomy. What is the most effective way for the nurse to help the client?",
+    "options": [
+      "Administer the prescribed prn sedative.",
+      "Encourage the client to express feelings.",
+      "Explain the postprocedure course of treatment.",
+      "Reassure the client that there are others with this problem."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Encouraging verbalization of feelings helps relieve anxiety and reduce stress before teaching is attempted."
+  },
+  {
+    "id": 22353,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client with hemiplegia is staring blankly at the wall and reports feeling like half a person. What is the initial nursing action?",
+    "options": [
+      "Use techniques to distract the client.",
+      "Include the client in decision making.",
+      "Offer to spend more time with the client.",
+      "Help the client to problem-solve personal issues."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Offering presence fosters a nonjudgmental environment where the client can explore altered body image feelings."
+  },
+  {
+    "id": 22354,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "While receiving a preoperative enema, a client starts to cry and says, you have to do this messy thing for me. \" What is the nurse's best response? \"I'm sorry",
+    "options": [
+      "\"I don't mind it. \"",
+      "\"You seem upset. \"",
+      "\"This is part of my job. \"",
+      "\"Nurses get used to this. \""
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Acknowledging the client's emotional clue encourages verbalization of feelings rather than dismissing them."
+  },
+  {
+    "id": 22355,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_2",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "comment? A nurse is teaching a client about a restricted diet. What is the nurse's best initial",
+    "options": [
+      "\"What type of foods do you usually eat?\"",
+      "\"You should follow this diet exactly as written. \"",
+      "\"You must limit the intake of foods on this special list. \"",
+      "\"What do you know about this diet that was ordered for you?\""
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Assessing the client's baseline understanding first establishes readiness for learning and guides further teaching."
+  }
+]

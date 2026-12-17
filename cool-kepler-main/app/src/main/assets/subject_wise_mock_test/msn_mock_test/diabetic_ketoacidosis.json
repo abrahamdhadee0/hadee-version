@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8365,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which triad of laboratory abnormalities defines Diabetic Ketoacidosis (DKA)?",
+    "options": [
+      "Hyperglycemia, high-anion-gap metabolic acidosis (low pH and low HCO3−), and ketonemia/ketonuria",
+      "Hypoglycemia, respiratory alkalosis, and hypernatremia of 165 mEq/L",
+      "Low blood glucose, high serum bicarbonate of 42 mEq/L, and absent ketones",
+      "Normal blood glucose, high TSH, and low free T4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperglycemia, high-anion-gap metabolic acidosis (low pH and low HCO3−), and ketonemia/ketonuria\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8366,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which breathing pattern occurs in DKA as respiratory compensation for metabolic acidosis?",
+    "options": [
+      "Kussmaul respirations (deep, rapid, labored breathing to blow off CO2)",
+      "Slow shallow breathing at 5 breaths/min",
+      "Apneustic holding for 2 minutes",
+      "Cheyne-Stokes periodic breathing only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kussmaul respirations (deep, rapid, labored breathing to blow off CO2)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8367,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 17-year-old with Type 1 diabetes is admitted with blood glucose 440 mg/dL, arterial pH 7.21, HCO3− 10 mEq/L, positive serum ketones, fruity breath, and deep rapid respirations. What is the priority nursing assessment focus?",
+    "options": [
+      "Airway/breathing/respiratory pattern, hemodynamic/hydration status and hourly urine output, neurological status/GCS, blood glucose, and serum electrolytes (especially potassium)",
+      "Visual acuity chart only",
+      "Hair and nail inspection only",
+      "Stool guaiac only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airway/breathing/respiratory pattern, hemodynamic/hydration status and hourly urine output, neurological status/GCS, blood glucose, and serum electrolytes (especially potassium)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8368,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does serum potassium often drop dangerously during DKA treatment with IV regular insulin?",
+    "options": [
+      "Insulin stimulates potassium uptake into cells, while rehydration and correction of acidemia further shift/clear potassium—unmasking total-body potassium depletion",
+      "Insulin converts potassium into glucose",
+      "Insulin blocks kidneys from ever filtering potassium",
+      "Potassium rises to 10 mEq/L during insulin infusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin stimulates potassium uptake into cells, while rehydration and correction of acidemia further shift/clear potassium—unmasking total-body potassium depletion\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8369,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During DKA management, a patient has a serum potassium of 2.9 mEq/L and an IV regular insulin infusion is running or about to start. What should the nurse do?",
+    "options": [
+      "Notify the physician/critical care team promptly (as hypokalemia < 3.3 mEq/L often requires potassium replacement and holding/delaying insulin initiation until potassium is safely repleted per protocol) and monitor ECG/rhythm",
+      "Give a large IV bolus of insulin while ignoring potassium of 2.9 mEq/L",
+      "Stop checking potassium for 24 hours",
+      "Give 50% dextrose without orders"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the physician/critical care team promptly (as hypokalemia < 3.3 mEq/L often requires potassium replacement and holding/delaying insulin initiation until potassium is safely repleted per protocol) and monitor ECG/rhythm\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8370,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which insulin preparation is used for continuous intravenous infusion in DKA?",
+    "options": [
+      "Short-acting regular insulin",
+      "Insulin glargine (long-acting)",
+      "NPH insulin",
+      "Oral glimepiride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Short-acting regular insulin\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8371,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient being treated for DKA has blood glucose fall from 490 mg/dL to 215 mg/dL, while arterial pH is 7.26 and anion gap remains elevated. What IV fluid adjustment is typically ordered?",
+    "options": [
+      "Adding dextrose (such as 5% dextrose in saline per protocol) so insulin infusion can continue clearing ketoacidosis without causing hypoglycemia",
+      "Stopping the IV insulin infusion immediately while pH is still 7.26",
+      "Giving pure water IV push",
+      "Discharging the patient home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adding dextrose (such as 5% dextrose in saline per protocol) so insulin infusion can continue clearing ketoacidosis without causing hypoglycemia\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8372,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What causes the characteristic fruity odor on the breath in DKA?",
+    "options": [
+      "Exhalation of volatile ketone bodies, particularly acetone",
+      "Bacterial growth in the stomach",
+      "High serum sodium",
+      "Low hemoglobin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exhalation of volatile ketone bodies, particularly acetone\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8373,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA complains of diffuse abdominal pain, nausea, and vomiting. How should the nurse interpret abdominal pain in DKA?",
+    "options": [
+      "Abdominal pain is common in DKA due to ketoacidosis/electrolyte shifts, though severe or persistent pain—especially if it does not improve as acidosis resolves—should also be evaluated to rule out acute abdomen/pancreatitis",
+      "Abdominal pain never occurs in DKA",
+      "It always requires immediate appendectomy without assessment",
+      "It means blood glucose is 20 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abdominal pain is common in DKA due to ketoacidosis/electrolyte shifts, though severe or persistent pain—especially if it does not improve as acidosis resolves—should also be evaluated to rule out acute abdomen/pancreatitis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8374,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is isotonic fluid resuscitation (such as 0.9% sodium chloride per protocol) started early in DKA?",
+    "options": [
+      "To expand intravascular volume, restore renal/tissue perfusion, reduce counter-regulatory hormones, and lower blood glucose",
+      "To cause intentional hypervolemia",
+      "Because DKA patients are overhydrated",
+      "Fluids have no role in DKA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To expand intravascular volume, restore renal/tissue perfusion, reduce counter-regulatory hormones, and lower blood glucose\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8375,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 14-year-old being treated for DKA suddenly develops a severe headache, repeated vomiting, irritability, and a drop in GCS from 15 to 10. What serious complication must be suspected immediately?",
+    "options": [
+      "Cerebral edema (a critical neurological complication during DKA treatment, especially in children/adolescents)",
+      "Ingrown toenail",
+      "Normal restful sleep",
+      "Mild seasonal hay fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cerebral edema (a critical neurological complication during DKA treatment, especially in children/adolescents)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8376,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which common precipitating event frequently triggers DKA in a patient with Type 1 diabetes?",
+    "options": [
+      "Missed or inadequate insulin doses, acute infection/illness, trauma/surgery, or new-onset undiagnosed Type 1 diabetes",
+      "Sleeping 8 hours",
+      "Drinking plain water",
+      "Eating a balanced meal with prescribed insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Missed or inadequate insulin doses, acute infection/illness, trauma/surgery, or new-onset undiagnosed Type 1 diabetes\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8377,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes is sick with fever and nausea and checks blood glucose (270 mg/dL) and urine ketones (large). What sick-day guidance applies?",
+    "options": [
+      "Contact the healthcare provider promptly, monitor blood glucose and ketones closely (e.g., every 2–4 hours or per sick-day plan), maintain hydration/electrolytes as tolerated, and follow prescribed insulin sick-day instructions without stopping all insulin unless directed",
+      "Stop all insulin completely and go to sleep",
+      "Eat large amounts of candy to \"balance\" ketones",
+      "Wait 5 days to see if ketones disappear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Contact the healthcare provider promptly, monitor blood glucose and ketones closely (e.g., every 2–4 hours or per sick-day plan), maintain hydration/electrolytes as tolerated, and follow prescribed insulin sick-day instructions without stopping all insulin unless directed\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8378,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"euglycemic DKA\" refer to?",
+    "options": [
+      "Ketoacidosis (high anion gap metabolic acidosis and ketonemia/ketonuria) occurring with blood glucose levels < 250 mg/dL (seen with SGLT2 inhibitors, pregnancy, poor oral intake/fasting, or alcohol)",
+      "Normal blood sugar without any ketones or acidosis",
+      "Hypoglycemia without acidosis",
+      "Hypernatremia without diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ketoacidosis (high anion gap metabolic acidosis and ketonemia/ketonuria) occurring with blood glucose levels < 250 mg/dL (seen with SGLT2 inhibitors, pregnancy, poor oral intake/fasting, or alcohol)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8379,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient is transitioning from an IV regular insulin infusion to subcutaneous insulin after DKA resolution. Why is overlapping/timing the first subcutaneous basal insulin dose appropriately important?",
+    "options": [
+      "To maintain continuous insulin coverage as the short-acting IV infusion is discontinued so rebound hyperglycemia and ketosis do not recur",
+      "Because IV insulin lasts for 48 hours after turning off the pump",
+      "Subcutaneous insulin works in 1 millisecond",
+      "Transitioning never needs timing coordination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To maintain continuous insulin coverage as the short-acting IV infusion is discontinued so rebound hyperglycemia and ketosis do not recur\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8380,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which metabolic process produces ketone bodies (acetoacetate, beta-hydroxybutyrate, acetone) when insulin is severely deficient?",
+    "options": [
+      "Accelerated lipolysis (breakdown of adipose triglycerides into free fatty acids) and hepatic beta-oxidation / ketogenesis",
+      "Excessive protein synthesis in hair follicles",
+      "Renal bicarbonate retention",
+      "Thyroid hormone overproduction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Accelerated lipolysis (breakdown of adipose triglycerides into free fatty acids) and hepatic beta-oxidation / ketogenesis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8381,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is monitoring a patient with DKA on continuous IV insulin. How frequently should point-of-care blood glucose typically be checked during active IV insulin titration?",
+    "options": [
+      "Frequently per institutional DKA protocol (commonly every 1 hour during active IV infusion, or more often if changing rates/glucose drops rapidly)",
+      "Once every 24 hours",
+      "Only at discharge",
+      "Once every 7 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Frequently per institutional DKA protocol (commonly every 1 hour during active IV infusion, or more often if changing rates/glucose drops rapidly)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8382,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which criteria generally indicate resolution of DKA?",
+    "options": [
+      "Resolution of ketoacidosis (normalization/improvement of pH > 7.30, serum HCO3− ≥ 15–18 mEq/L, closure of anion gap, and clearing ketosis) with ability to tolerate oral intake",
+      "Blood glucose of 600 mg/dL with pH 7.10",
+      "Kussmaul breathing with acetone breath",
+      "Serum potassium of 2.0 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Resolution of ketoacidosis (normalization/improvement of pH > 7.30, serum HCO3− ≥ 15–18 mEq/L, closure of anion gap, and clearing ketosis) with ability to tolerate oral intake\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8383,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has an arterial pH of 7.24, HCO3− of 12 mEq/L, and blood glucose of 390 mg/dL. Why is arterial/venous blood gas and electrolyte monitoring tracked serially?",
+    "options": [
+      "To track acid-base recovery, anion gap closure, and potassium/electrolyte shifts throughout treatment",
+      "To measure serum amylase",
+      "To check platelet aggregation time",
+      "To test visual acuity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To track acid-base recovery, anion gap closure, and potassium/electrolyte shifts throughout treatment\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8384,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is NOT typical of Diabetic Ketoacidosis?",
+    "options": [
+      "Hypothermia with bradycardia and absent ketones in all cases",
+      "Kussmaul respirations",
+      "Fruity breath odor",
+      "Nausea, vomiting, and abdominal pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypothermia with bradycardia and absent ketones in all cases\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8385,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has a urine output of 15 mL/hr during the first hour despite IV fluid resuscitation. What should the nurse do?",
+    "options": [
+      "Assess vital signs/perfusion/bladder catheter patency, notify the physician promptly, and verify potassium/fluid orders before adding potassium to IV fluids",
+      "Ignore low urine output for 8 hours",
+      "Give a large dose of insulin",
+      "Discontinue all monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess vital signs/perfusion/bladder catheter patency, notify the physician promptly, and verify potassium/fluid orders before adding potassium to IV fluids\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8386,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is osmotic diuresis prominent in DKA?",
+    "options": [
+      "Excess filtered glucose exceeds renal reabsorption capacity and draws water (and electrolytes) into the urine",
+      "Excess ADH stops urine formation",
+      "The kidneys retain all water and salt",
+      "Insulin blocks renal filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excess filtered glucose exceeds renal reabsorption capacity and draws water (and electrolytes) into the urine\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8387,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient is admitted with DKA and has a central or peripheral IV line. Why is accurate infusion pump management and labeling essential when administering IV regular insulin?",
+    "options": [
+      "IV insulin is a high-alert medication where rate or concentration errors can rapidly cause severe hypoglycemia or hypokalemia",
+      "Insulin is safe at any rate without a pump",
+      "Rate errors never affect blood sugar",
+      "Double-checking is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"IV insulin is a high-alert medication where rate or concentration errors can rapidly cause severe hypoglycemia or hypokalemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8388,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which acid-base disturbance is present in DKA?",
+    "options": [
+      "High-anion-gap metabolic acidosis",
+      "Uncompensated respiratory alkalosis",
+      "Metabolic alkalosis from antacids",
+      "Normal acid-base balance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-anion-gap metabolic acidosis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8389,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes asks why skipping insulin during a stomach flu caused DKA even though they couldn't keep food down. What is the best nursing response?",
+    "options": [
+      "\"Even without eating, illness stress hormones raise blood sugar and trigger fat breakdown into acidic ketones; without insulin, those ketones build up into DKA.\"",
+      "\"You cannot get DKA when you aren't eating food.\"",
+      "\"Stomach flu makes the pancreas produce extra insulin.\"",
+      "\"Ketones only form when eating extra sugar.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Even without eating, illness stress hormones raise blood sugar and trigger fat breakdown into acidic ketones; without insulin, those ketones build up into DKA.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8390,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physical sign reflects volume depletion/dehydration in a patient with DKA?",
+    "options": [
+      "Dry mucous membranes, poor skin turgor, sunken eyes, tachycardia, orthostasis/hypotension, and oliguria (after initial polyuria)",
+      "Bounding slow pulse of 42/min with cool clammy skin and hypothermia",
+      "Exophthalmos with lid lag",
+      "Painless clubbing of nails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dry mucous membranes, poor skin turgor, sunken eyes, tachycardia, orthostasis/hypotension, and oliguria (after initial polyuria)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8391,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has a blood glucose of 360 mg/dL, pH 7.25, and serum potassium of 4.6 mEq/L. Two hours later on IV fluids and insulin, potassium is 3.4 mEq/L. Why is ongoing potassium tracking critical?",
+    "options": [
+      "Potassium continues shifting intracellularly with insulin and fluid correction, so levels can fall further and require timely replacement per protocol",
+      "Potassium never drops below 4.5 mEq/L in DKA",
+      "Low potassium only happens in the feet",
+      "Potassium checks are only needed once a week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Potassium continues shifting intracellularly with insulin and fluid correction, so levels can fall further and require timely replacement per protocol\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8392,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When should routine oral intake be resumed in a patient recovering from DKA?",
+    "options": [
+      "Once nausea/vomiting has resolved, mental status is alert with intact airway/swallowing safety, and ketoacidosis is resolving/resolved per medical orders",
+      "While actively vomiting and obtunded with pH 7.12",
+      "Before checking alertness or gag reflex",
+      "Only after 10 days of fasting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Once nausea/vomiting has resolved, mental status is alert with intact airway/swallowing safety, and ketoacidosis is resolving/resolved per medical orders\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8393,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has a blood glucose dropping at 110 mg/dL per hour during the first hour of treatment. Why is monitoring the rate of glucose decline important?",
+    "options": [
+      "Rapid drops in blood glucose/osmolality—especially in younger patients—warrant close neurological monitoring and timely addition of dextrose-containing fluids per protocol to avoid hypoglycemia and rapid osmolality shifts",
+      "Blood glucose should drop to 20 mg/dL in 10 minutes",
+      "Rate of drop has no clinical relevance",
+      "Dextrose is never used in DKA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid drops in blood glucose/osmolality—especially in younger patients—warrant close neurological monitoring and timely addition of dextrose-containing fluids per protocol to avoid hypoglycemia and rapid osmolality shifts\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8394,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which urine or blood test detects ketone bodies?",
+    "options": [
+      "Urine ketone dipstick/test or blood beta-hydroxybutyrate assay",
+      "Serum amylase",
+      "Bleeding time",
+      "TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urine ketone dipstick/test or blood beta-hydroxybutyrate assay\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8395,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes is discharged after DKA. Which statement shows understanding of ketone testing?",
+    "options": [
+      "\"I will check blood or urine ketones when I'm sick, have vomiting/abdominal pain, or have elevated blood sugar as instructed, and contact my provider early if ketones are elevated.\"",
+      "\"I only check ketones once every 5 years.\"",
+      "\"Ketones don't matter when I have fever and vomiting.\"",
+      "\"I should stop insulin if ketones appear.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"I will check blood or urine ketones when I'm sick, have vomiting/abdominal pain, or have elevated blood sugar as instructed, and contact my provider early if ketones are elevated.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8396,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What happens to serum bicarbonate (HCO3−) in DKA?",
+    "options": [
+      "It decreases (low serum bicarbonate) as it buffers accumulating ketoacids",
+      "It rises to 50 mEq/L",
+      "It causes respiratory alkalosis",
+      "It is unaffected by ketoacids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It decreases (low serum bicarbonate) as it buffers accumulating ketoacids\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8397,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA is on an insulin pump and presents with hyperglycemia and ketosis. Why should the nurse/patient check the pump infusion set and insulin reservoir?",
+    "options": [
+      "Tubing occlusion, kink, dislodgement, or empty/expired insulin in a pump can interrupt rapid-acting insulin delivery and rapidly cause DKA",
+      "Insulin pumps never fail or dislodge",
+      "Pump tubing does not affect insulin delivery",
+      "Ketosis never occurs with an insulin pump"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tubing occlusion, kink, dislodgement, or empty/expired insulin in a pump can interrupt rapid-acting insulin delivery and rapidly cause DKA\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8398,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which respiratory sign shows the body's attempt to compensate for metabolic acidosis in DKA?",
+    "options": [
+      "Deep, rapid Kussmaul respirations lowering PaCO2",
+      "Slow shallow hypoventilation raising PaCO2 to 80 mmHg",
+      "Normal quiet breathing at 12/min",
+      "Stridor from laryngeal edema"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deep, rapid Kussmaul respirations lowering PaCO2\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8399,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse cares for a patient with DKA who is receiving potassium chloride in IV fluids. Why must potassium be infused safely (diluted and controlled per protocol) rather than given as an undiluted rapid IV push?",
+    "options": [
+      "Rapid/undiluted IV potassium can cause severe vein irritation/pain and dangerous cardiac arrhythmias or cardiac arrest",
+      "Undiluted IV potassium lowers blood sugar immediately",
+      "Potassium has no effect on cardiac rhythm",
+      "Rapid push improves comfort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid/undiluted IV potassium can cause severe vein irritation/pain and dangerous cardiac arrhythmias or cardiac arrest\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8400,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is checking baseline and serial neurological status (GCS and pupils) essential during DKA care?",
+    "options": [
+      "To detect encephalopathy from acidosis/dehydration early and identify signs of cerebral edema during treatment",
+      "To measure blood pressure",
+      "To check lung sounds",
+      "To measure urine specific gravity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To detect encephalopathy from acidosis/dehydration early and identify signs of cerebral edema during treatment\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8401,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has a blood glucose of 240 mg/dL, and the nurse notices the IV dextrose bag ordered at 250 mg/dL has not yet been hung while the regular insulin drip continues. What is the risk?",
+    "options": [
+      "Potential development of hypoglycemia as blood glucose continues falling under the insulin infusion",
+      "Immediate cure of all diabetes",
+      "Hyperkalemia of 9.0 mEq/L",
+      "No risk at all"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Potential development of hypoglycemia as blood glucose continues falling under the insulin infusion\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8402,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which hormone deficiency or relative lack is central to DKA pathophysiology?",
+    "options": [
+      "Insulin deficiency (combined with elevated counter-regulatory hormones such as glucagon, epinephrine, cortisol, and growth hormone)",
+      "Thyroxine deficiency",
+      "ADH excess",
+      "Aldosterone excess"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin deficiency (combined with elevated counter-regulatory hormones such as glucagon, epinephrine, cortisol, and growth hormone)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8403,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has an initial serum potassium of 5.1 mEq/L (slightly elevated due to acidosis/hemoconcentration) and normal urine output. Why should the nurse still prepare for potassium to drop later during treatment?",
+    "options": [
+      "As insulin and acidosis correction drive potassium into cells and renal excretion continues, serum potassium can fall rapidly",
+      "Potassium stays above 5.0 mEq/L forever in DKA",
+      "Insulin pushes potassium out of cells",
+      "Acidosis lowers serum potassium to 1.0 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"As insulin and acidosis correction drive potassium into cells and renal excretion continues, serum potassium can fall rapidly\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8404,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical sign helps distinguish DKA from simple uncomplicated hyperglycemia without ketoacidosis?",
+    "options": [
+      "Presence of ketoacidosis (low pH/low HCO3−, high anion gap, and ketonemia/ketonuria, often with Kussmaul breathing or fruity breath)",
+      "Normal pH of 7.40 and negative ketones",
+      "Blood glucose of 85 mg/dL",
+      "Normal bicarbonate of 24 mEq/L with zero ketones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Presence of ketoacidosis (low pH/low HCO3−, high anion gap, and ketonemia/ketonuria, often with Kussmaul breathing or fruity breath)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8405,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA is drowsy and has nausea. Why is keeping suction at the bedside important?",
+    "options": [
+      "Vomiting combined with reduced alertness increases aspiration risk, making immediate airway clearance/suction readiness essential",
+      "Suction lowers blood sugar directly",
+      "Vomiting never happens in DKA",
+      "Airway protection is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vomiting combined with reduced alertness increases aspiration risk, making immediate airway clearance/suction readiness essential\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8406,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which arterial/venous pH range is typically seen in DKA?",
+    "options": [
+      "Acidemic pH (commonly < 7.30, often ~7.00–7.30 depending on severity)",
+      "Alkalemic pH of 7.55–7.65",
+      "Exact pH of 8.00",
+      "Normal pH in all severe cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acidemic pH (commonly < 7.30, often ~7.00–7.30 depending on severity)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8407,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA has been on IV insulin for 6 hours. Blood glucose is 185 mg/dL, pH is 7.34, HCO3− is 17 mEq/L, and the patient is alert and tolerating sips/food. What does this trend suggest?",
+    "options": [
+      "Clinical and biochemical improvement toward DKA resolution; verify transition/maintenance orders with the provider",
+      "Worsening severe ketoacidosis",
+      "Acute stroke",
+      "Thyroid storm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clinical and biochemical improvement toward DKA resolution; verify transition/maintenance orders with the provider\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8408,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should patient education after DKA include reviewing insulin storage and expiration?",
+    "options": [
+      "Expired, frozen, or heat-damaged insulin can lose potency and contribute to inadequate glycemic control or DKA recurrence",
+      "Insulin lasts forever even if frozen",
+      "Storage does not affect insulin strength",
+      "Insulin is stored in boiling water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Expired, frozen, or heat-damaged insulin can lose potency and contribute to inadequate glycemic control or DKA recurrence\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8409,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DKA is receiving IV fluids and insulin. Which fluid balance parameter should be charted hourly?",
+    "options": [
+      "All IV and oral fluid intake, urine output (and any emesis/gastric output), and cumulative fluid balance alongside vital signs",
+      "Only once-daily total intake",
+      "Only skin temperature",
+      "Only nail color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"All IV and oral fluid intake, urine output (and any emesis/gastric output), and cumulative fluid balance alongside vital signs\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8410,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom often accompanies DKA and mimics an acute surgical abdomen?",
+    "options": [
+      "Diffuse abdominal pain (often with nausea and vomiting)",
+      "Painless joint swelling in the elbow only",
+      "Double vision only",
+      "Hearing loss only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diffuse abdominal pain (often with nausea and vomiting)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8411,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type 1 diabetes is taking an SGLT2 inhibitor off-label/per specialty care and feels unwell with nausea and vomiting despite a blood glucose of 165 mg/dL. What should the nurse consider?",
+    "options": [
+      "Check ketones and acid-base/electrolyte status promptly because SGLT2 inhibitors increase risk of euglycemic DKA even when blood glucose is only mildly elevated",
+      "Assume a glucose of 165 mg/dL rules out DKA completely",
+      "Give extra sugar to raise glucose to 400 mg/dL",
+      "Ignore nausea and vomiting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check ketones and acid-base/electrolyte status promptly because SGLT2 inhibitors increase risk of euglycemic DKA even when blood glucose is only mildly elevated\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8412,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing action helps prevent hypoglycemia during DKA treatment?",
+    "options": [
+      "Checking blood glucose frequently per protocol, verifying insulin infusion rate/pump accuracy, and adding dextrose-containing fluids when glucose reaches ~200–250 mg/dL per protocol",
+      "Checking glucose once every 12 hours",
+      "Giving extra insulin boluses without orders",
+      "Ignoring low glucose readings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Checking blood glucose frequently per protocol, verifying insulin infusion rate/pump accuracy, and adding dextrose-containing fluids when glucose reaches ~200–250 mg/dL per protocol\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8413,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient recovering from DKA asks how to prevent future episodes. Which comprehensive prevention plan is best?",
+    "options": [
+      "Maintain prescribed insulin therapy, follow a written sick-day action plan (glucose/ketone checks, hydration, timely provider contact), address infections/stress promptly, and attend regular diabetes follow-up",
+      "Stop insulin whenever blood glucose is under 200 mg/dL",
+      "Avoid checking blood sugar during illness",
+      "Skip all follow-up visits"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain prescribed insulin therapy, follow a written sick-day action plan (glucose/ketone checks, hydration, timely provider contact), address infections/stress promptly, and attend regular diabetes follow-up\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8414,
+    "examTags": [
+      "MSN_DKA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical statement accurately summarizes DKA?",
+    "options": [
+      "An acute hyperglycemic emergency marked by insulin deficiency, ketosis, and high-anion-gap metabolic acidosis requiring fluid resuscitation, electrolyte monitoring/replacement, and insulin therapy",
+      "A chronic condition caused by low ADH with dilute urine and hypernatremia",
+      "A low blood sugar emergency treated with orange juice",
+      "A thyroid hormone excess emergency with exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An acute hyperglycemic emergency marked by insulin deficiency, ketosis, and high-anion-gap metabolic acidosis requiring fluid resuscitation, electrolyte monitoring/replacement, and insulin therapy\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 29632,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "A study comparing a new wound-care protocol against routine care reports a mean difference in healing time of −2.4 days with a 95% confidence interval (CI) of −4.1 to −0.7 days (p = 0.006). How should this be interpreted?",
+    "options": [
+      "The new protocol was associated with a statistically significant average reduction of ~2.4 days in healing time (since the 95% CI does not cross 0 and p < 0.05), and the plausible population reduction ranges roughly from 0.7 to 4.1 days",
+      "The new protocol lengthens healing time by 4.1 days with certainty",
+      "There is no difference because −4.1 is negative",
+      "p = 0.006 proves the study had 10,000 patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "For a difference measure, a 95% CI excluding 0 indicates statistical significance at α = 0.05 and shows the precision/range of plausible effect sizes.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29633,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: For a ratio measure such as Odds Ratio (OR) or Relative Risk (RR), what does a 95% confidence interval that INCLUDES 1.0 (e.g., OR = 1.18, 95% CI: 0.85 to 1.64) generally indicate?",
+    "options": [
+      "No statistically significant difference/association at the 0.05 level (because 1.0 represents no difference in odds or risk)",
+      "A guaranteed 100% cure",
+      "A p-value below 0.0001",
+      "An invalid sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ratio measures use 1.0 as the null reference of no effect, whereas difference measures use",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29634,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "A researcher finds a strong positive correlation (r = +0.82, p < 0.001) between daily ice-cream sales and coastal drowning rates during summer. Which interpretation is scientifically sound?",
+    "options": [
+      "The two variables move together positively, but correlation alone does not prove causation—warm summer weather/swimming exposure acts as a confounding factor",
+      "Eating ice cream causes drowning directly",
+      "Banning ice cream prevents all drownings",
+      "A correlation of +0.82 is negative"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correlation quantifies association, not causal proof; third variables/confounders often explain parallel trends. NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 1 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29635,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does a “Correlation Coefficient (r)” range between, and what does r = 0 indicate?",
+    "options": [
+      "r ranges from −1.00 (perfect negative linear relationship) to +1.00 (perfect positive linear relationship), with r = 0 indicating no linear relationship",
+      "r ranges from 0 to 100",
+      "r = 0 proves a strong inverse relationship",
+      "r is always positive"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The sign (+ or −) shows direction of linear association; magnitude (closer to 1) shows strength of linear fit.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29636,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Length of hospital stay (LOS) in a surgical ward is positively (right) skewed because most patients stay 2–4 days while a few complicated cases stay 25–40 days. Which summary measure best represents typical LOS?",
+    "options": [
+      "Median (with interquartile range [IQR]), because the median is resistant to extreme high values whereas the mean is pulled upward by the right skew",
+      "Arithmetic mean alone without spread",
+      "Mode only",
+      "Sample size N"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Skewed distributions are typically summarized with median and IQR rather than mean and SD.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29637,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: In a positively (right-) skewed distribution, what is the typical order from smallest to largest among mode, median, and mean?",
+    "options": [
+      "Mode < Median < Mean (mean is pulled toward the longer right tail)",
+      "Mean < Median < Mode",
+      "Mean = Median = Mode",
+      "Median < Mean < Mode"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In a symmetric normal distribution, mean ≈ median ≈ mode; in right skew, mean > median; in left skew, mean < median.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29638,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "A study reports: “Anxiety score decreased from 42.0 to 41.2 on a 20–80 scale (p = 0.03). ” How should a nurse interpret this statistically vs. clinically?",
+    "options": [
+      "Although p = 0.03 meets statistical significance at α = 0.05, a 0.8-point shift on a 60-point range is tiny and may lack meaningful clinical significance in practice",
+      "Any p < 0.05 automatically means a massive clinical breakthrough",
+      "A 0.8-point change is clinically huge",
+      "p = 0.03 means 3% of patients recovered"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Always distinguish statistical significance (p-value) from clinical significance (magnitude/practical importance of the effect). NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 2 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29639,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does a “95% Confidence Interval (CI)” convey about an estimate?",
+    "options": [
+      "A range of plausible values for the population parameter consistent with the data (constructed via a method that captures the true parameter in 95% of repeated samples), also showing precision via width",
+      "That 95% of individual patients will achieve the exact point estimate",
+      "That the p-value is 0.95",
+      "That 5% of data were deleted"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Narrower CIs indicate greater estimation precision (often aided by larger sample size or lower variability).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29640,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why is a “p-value of 0.049” NOT dramatically stronger evidence than a “p-value of 0.051” in scientific interpretation?",
+    "options": [
+      "p-values measure continuous compatibility with the null hypothesis rather than a magical cliff at 0.05; treating 0.049 and 0.051 as completely opposite worlds over-relies on an arbitrary threshold",
+      "0.049 proves 100% truth while 0.051 proves 0% truth",
+      "p-values cannot exceed 0.05",
+      "0.051 is an error"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Interpreting effect sizes, confidence intervals, and study quality provides richer meaning than rigid binary p-value worship.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29641,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Effect Size” measure in data interpretation?",
+    "options": [
+      "The magnitude/strength of a difference or relationship in the data (independent of sample size alone), helping judge practical/clinical importance",
+      "The number of pages in a report",
+      "The font size of tables",
+      "The consent form word count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Effect size shows how large or meaningful an effect is, whereas p-value depends heavily on sample size as well.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29642,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "In a study of newborn birth weights, the mean is 3.10 kg with standard deviation (SD) 0.45 kg. What does a small SD relative to the mean indicate?",
+    "options": [
+      "Individual birth weights are tightly clustered close to the mean with relatively low dispersion",
+      "Birth weights vary wildly from 0.5 kg to 12 kg",
+      "The mean is wrong",
+      "Sample size is zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "SD measures spread/dispersion around the mean; small SD = low spread, large SD = wide spread.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29643,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What is the difference between “Standard Deviation (SD)” and “Standard Error of the Mean (SEM)”? NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 3 of 12",
+    "options": [
+      "SD describes spread/variability of individual observations around the sample mean; SEM describes precision/variability of the sample mean itself across repeated samples (`SEM = SD / √n`)",
+      "They are identical",
+      "SEM is always larger than SD when n > 1",
+      "SD measures only percentages"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because `SEM = SD / √n` , SEM shrinks as sample size n grows, whereas individual data spread (SD) does not shrink merely by taking a larger sample.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29644,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "A cohort study reports a Relative Risk (RR) of 2.5 for pressure injury in immobile vs. mobile patients (95% CI: 1.6 to 3.9). How is this interpreted?",
+    "options": [
+      "Immobile patients had 2.5 times the risk (150% higher relative risk) of developing pressure injury compared with mobile patients, and the association is statistically significant since the CI excludes 1.0",
+      "Immobile patients had 2.5% risk",
+      "Immobile patients had lower risk",
+      "The result is non-significant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "RR > 1 indicates higher risk in the exposed group; RR < 1 indicates lower risk (protective/reduced association); RR = 1 indicates no difference.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29645,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: When interpreting qualitative research findings, what should the researcher avoid doing?",
+    "options": [
+      "Claiming statistical population generalization from a small purposive sample or stripping quotes out of context to force a preconceived theme",
+      "Supporting themes with accurate participant quotes",
+      "Describing study context and limitations",
+      "Checking consistency across data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Qualitative findings are interpreted through rich context and transferability rather than statistical sample inference.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29646,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why is interpreting results alongside “Study Limitations” and potential “Confounding” essential in the Discussion section?",
+    "options": [
+      "It prevents overclaiming causality or overgeneralizing beyond the study's actual design, sample, and setting",
+      "Limitations hide all flaws",
+      "Discussion should repeat only raw numbers without context",
+      "Limitations prove 100% perfection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Balanced interpretation weighs strengths, limitations, confounding, and alignment with existing evidence.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29647,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Interquartile Range (IQR)” represent? NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 4 of 12",
+    "options": [
+      "The spread between the 75th percentile (Q3) and 25th percentile (Q1), capturing the middle 50% of ordered observations (`IQR = Q3 − Q1 `)",
+      "Total range from minimum to maximum",
+      "The arithmetic mean",
+      "The p-value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IQR pairs naturally with the median for skewed or ordinal data.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29648,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "A nurse observes that patients in the intervention group had lower mean HbA1c than controls, but baseline HbA1c was already lower in the intervention group before treatment began. What interpretation error would occur if baseline difference is ignored?",
+    "options": [
+      "Mistaking pre-existing baseline imbalance/confounding for an effect caused solely by the intervention",
+      "Correctly adjusting for baseline",
+      "Using a paired comparison",
+      "Finding zero difference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Baseline comparability and change/adjusted analyses help avoid misattributing pre- existing differences to treatment.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29649,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does a negative correlation (e.g., r = −0.65) between nursing workload hours and patient-satisfaction score indicate?",
+    "options": [
+      "As nursing workload hours tend to increase, patient-satisfaction scores tend to decrease (inverse linear association)",
+      "Both variables increase together strongly",
+      "There is zero relationship",
+      "Workload causes satisfaction to rise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Negative r indicates opposite movement of two variables along a linear trend.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29650,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "When a study reports “no statistically significant difference” (e.g., p = 0.42, 95% CI for mean difference: −3.5 to +1.5), why should researchers also inspect the confidence interval width?",
+    "options": [
+      "A wide CI crossing zero may still include clinically meaningful effects that the study lacked power to rule out (“absence of evidence” vs. “evidence of absence”)",
+      "p = 0.42 proves zero difference exists anywhere in the universe",
+      "Wide CIs mean zero variability",
+      "Confidence intervals never help interpret null results"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Distinguishing “no statistically significant difference found” from “proven identical” is a key interpretation skill.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29651,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What is the difference between “Results” and “Interpretation / Discussion” in a research report? NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 5 of 12",
+    "options": [
+      "Results present the objective data, tables, and statistical/qualitative findings of the study; Discussion/Interpretation explains what those findings mean, compares them with prior literature, notes limitations, and states implications",
+      "They are identical sections",
+      "Results contain clinical recommendations only",
+      "Discussion lists only raw consent forms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Keeping objective results distinct from broader interpretation/discussion supports clear scientific writing.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29652,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "In a left-skewed (negatively skewed) distribution of exam scores where most students score high (80–95%) and a few score very low (25–35%), where does the mean sit relative to the median?",
+    "options": [
+      "The mean is pulled below (less than) the median toward the negative/left tail",
+      "The mean is greater than the median",
+      "The mean equals 100",
+      "There is no median"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low outlier scores pull the arithmetic mean downward into the left tail.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29653,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Odds Ratio (OR) = 1.0” mean?",
+    "options": [
+      "Equal odds of the outcome/exposure between compared groups (null / no association)",
+      "100% chance of death",
+      "A p-value of 0.001",
+      "A sample size of 1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "OR > 1 indicates higher odds, OR < 1 indicates lower odds, and OR = 1 indicates no difference in odds.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29654,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why should a researcher be cautious about over-interpreting subgroup analyses performed after looking at the data?",
+    "options": [
+      "Post-hoc subgroup splits shrink sample sizes and multiply statistical tests, inflating false-positive (Type I) error and chance findings",
+      "Subgroup tests never have false positives",
+      "Smaller subgroups have higher power",
+      "Post-hoc tests prove causation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-specified primary outcomes and cautious reading of exploratory subgroup results protect against over-interpretation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29655,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “r2 (coefficient of determination)” represent in simple linear regression/correlation?",
+    "options": [
+      "Proportion (or percentage when multiplied by 100) of variance in one variable accounted for by its linear relationship with the other variable",
+      "The p-value",
+      "The number of subjects",
+      "The median age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "For example, r = 0.50 gives r2 = 0.25, meaning 25% of shared linear variance. NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 6 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29656,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "When a clinical study shows a statistically significant reduction in pain score (p = 0.01) using a structured relaxation intervention in a single tertiary hospital, what is a well-reasoned nursing interpretation?",
+    "options": [
+      "The findings support potential benefit of relaxation for pain relief in similar patients, while warranting attention to clinical effect magnitude, fidelity, and confirmation in broader settings",
+      "Relaxation cures all diseases in every hospital worldwide without any caveats",
+      "p = 0.01 means the intervention caused harm",
+      "The result should be ignored"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Measured, evidence-grounded interpretation links findings to practice thoughtfully without overstatement.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29657,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Range” measure in descriptive statistics?",
+    "options": [
+      "The difference between the highest (maximum) and lowest (minimum) values in a dataset (`Range = Maximum − Minimum `)",
+      "The average value",
+      "The middle value",
+      "The confidence interval"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Range is simple to compute but sensitive to extreme outliers because it depends only on the two most extreme values.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29658,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why is “Confounding” a central issue when interpreting observational data?",
+    "options": [
+      "A confounding variable is associated with both the exposure/independent variable and the outcome (without being an intermediate step on the causal path), potentially distorting or explaining an apparent association",
+      "Confounders never affect outcomes",
+      "Confounders only exist in math books",
+      "Confounders prove causation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Identifying and adjusting for confounders prevents misinterpreting spurious or biased associations.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29659,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does a “p-value of 0.0001” mean?",
+    "options": [
+      "Under the null hypothesis, observing a test statistic at least as extreme as the one calculated would occur with probability 0.0001 (0.01%)",
+      "The probability that the null hypothesis is true is 0.0001",
+      "The treatment works 0.01% of the time",
+      "100% of patients were cured"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A p-value is a probability calculated assuming H0 is true—not the probability that H0 is true.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29660,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "If two studies on the same nursing intervention report opposite or mixed results, how should a researcher interpret this in the discussion? NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 7 of 12",
+    "options": [
+      "Compare differences in study design, sample size/power, participant severity, intervention dose/delivery, outcome definitions, and bias risk to explain the discrepancy",
+      "Pretend the contradictory study does not exist",
+      "Insult the other authors",
+      "Stop analyzing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Contextualizing differences across studies deepens scholarly interpretation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29661,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Precision” of an estimate refer to?",
+    "options": [
+      "How narrow/tight the uncertainty (e.g., width of a confidence interval or size of standard error) is around an estimate",
+      "Accuracy/freedom from systematic bias",
+      "Font size",
+      "Number of authors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Precision relates to random variation/CI width, whereas accuracy/validity relates to freedom from systematic bias.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29662,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Which statement best illustrates “Clinical Significance” in nursing care?",
+    "options": [
+      "An intervention produces a meaningful improvement in patient symptoms, recovery, safety, quality of life, or clinical outcomes that matters to patients and clinicians",
+      "A p-value equals 0.0499 on 10,000 subjects with a 0.1 mmHg change",
+      "A table has many rows",
+      "A study uses a long title"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clinical relevance centers on real-world patient impact and feasibility.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29663,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Variance (s2 or σ2)” measure?",
+    "options": [
+      "The average of squared deviations of observations from their mean (and is the square of the standard deviation)",
+      "The median score",
+      "The mode category",
+      "The p-value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Variance is in squared units, while SD is in the original measurement units.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29664,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why should a researcher avoid stating that an observational association “proves” cause and effect on its own?",
+    "options": [
+      "Without randomization or strong causal design controls, unmeasured confounding, reverse causality, or selection bias may explain part or all of the association",
+      "Observational studies always prove causation 100%",
+      "Correlation always equals causation",
+      "Causation never exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Careful causal language matches the inferential strength of the study design. NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 8 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29665,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does a “95% CI for Relative Risk of 0.40 to 0.75” indicate?",
+    "options": [
+      "A statistically significant association with lower risk (protective/reduced association) in the compared group because the entire interval is below 1.0",
+      "Higher risk above 1.0",
+      "No association because 0.40 is less than 1",
+      "An error"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the entire 95% CI lies below 1.0, it excludes the null value of 1.0 and indicates reduced risk.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29666,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "When a distribution is skewed, why is reporting “Median (IQR)” more informative than “Mean (SD)” alone?",
+    "options": [
+      "Extreme values distort the mean and SD, whereas median and IQR reflect the central location and middle spread without being pulled by outliers",
+      "Median cannot be calculated for numbers",
+      "Skewed data has no spread",
+      "Mean is always better for skewed data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Matching descriptive summary measures to distribution shape is foundational in data interpretation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29667,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “External Generalizability” mean when interpreting study results?",
+    "options": [
+      "How reasonably findings from the study sample and setting apply to broader populations or other clinical settings",
+      "Internal consistency of a 5-item scale",
+      "Number of pages in the appendix",
+      "p-value magnitude"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Differences in patient mix, care resources, and culture shape how results generalize.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29668,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "If a study reports a mean score of 72.5 with SD = 1.2 in a group of 40 nurses, what is the approximate Standard Error of the Mean (SEM)?",
+    "options": [
+      "SEM = SD / √n = 1.2 / √40 ≈ 1.2 / 6.32 ≈ 0.19",
+      "SEM = 1.2 × 40 = 48",
+      "SEM = 72.5",
+      "SEM = 1.2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dividing SD by √n gives the standard error of the sample mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29669,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What is “Reverse Causality” in data interpretation?",
+    "options": [
+      "When the outcome/condition actually precedes or influences the presumed exposure/predictor rather than the presumed exposure causing the outcome",
+      "Reading a table backward",
+      "Calculating median first",
+      "Using a two-tailed test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cross-sectional associations in particular require caution regarding temporal order/reverse causality. NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 9 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29670,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why should recommendations in a nursing research paper stay grounded in what the study actually examined and found?",
+    "options": [
+      "Responsible recommendations translate findings into realistic practice, education, administration, or future research steps without leaping beyond evidence",
+      "Recommendations should invent unrelated policies",
+      "Recommendations ignore findings",
+      "Recommendations are optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Grounded implications make research genuinely useful to nursing practice and future inquiry.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29671,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does a correlation of r = 0.05 with p = 0.72 indicate?",
+    "options": [
+      "Virtually no linear relationship in the sample and no statistically significant evidence of linear association at α = 0.05",
+      "A very strong positive relationship",
+      "A very strong negative relationship",
+      "100% causation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both the tiny magnitude (0.05) and high p-value (0.72) point to no meaningful linear association.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29672,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "When interpreting a 95% CI for a mean difference of −1.5 to +6.8, why is this result not statistically significant at α = 0.05?",
+    "options": [
+      "Because the interval spans across zero (from negative to positive), meaning zero difference remains plausible",
+      "Because +6.8 is positive",
+      "Because −1.5 is negative",
+      "Confidence intervals never show significance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "For difference measures, crossing zero indicates no statistically significant difference at the 5% level. values alone?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29673,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What is the key role of “Confidence Intervals” alongside or instead of p-",
+    "options": [
+      "Confidence intervals show both the direction/statistical significance (via null exclusion) and the magnitude + precision/uncertainty of the estimate",
+      "Confidence intervals replace all raw numbers",
+      "Confidence intervals guarantee zero bias",
+      "Confidence intervals measure only age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "CIs give richer clinical context than a standalone p-value.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29674,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "If a qualitative study on grief in parents of NICU infants reports themes across 14 parents, how should those findings be interpreted?",
+    "options": [
+      "As rich, contextual insights into parents' lived grief experiences and support needs that may transfer to similar NICU contexts, rather than exact population prevalence rates",
+      "As proof that 100% of all parents globally feel identical grief",
+      "As invalid because n < 1,000",
+      "As a randomized drug trial NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 10 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Qualitative interpretations value depth, meaning, and contextual transferability rather than numerical prevalence.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29675,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Effect Modification (Interaction)” mean in data analysis/interpretation?",
+    "options": [
+      "When the magnitude or direction of an exposure/intervention's effect on an outcome differs across levels of a third variable (e.g., age group or baseline severity)",
+      "Changing the p-value by hand",
+      "Deleting a column",
+      "Using a calculator"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Effect modification means the effect varies across subgroups rather than being uniform everywhere.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29676,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why should a researcher check whether assumptions behind a statistical analysis were reasonably met when interpreting results?",
+    "options": [
+      "Violating key test assumptions (such as extreme skew/outliers or non-independence) can distort p-values and estimates",
+      "Assumptions never matter",
+      "Violating assumptions makes results stronger",
+      "Tests have no assumptions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sound interpretation checks that the statistical model fits the data structure appropriately.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29677,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Clinical Significance” ask after a statistically significant result is found?",
+    "options": [
+      "Is the size of the effect large enough, durable enough, and feasible enough to make a real difference to patient care?",
+      "Is p < 0.05?",
+      "How many words are in the abstract?",
+      "What color is the chart?"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clinical judgment weighs effect size, harms/burden, costs, and patient values alongside statistical results. verify?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29678,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "When interpreting a chart or table in a nursing article, what is the first thing to",
+    "options": [
+      "Title, units/scales/axes, sample size (N/n), and what each row, column, or bar represents (watching out for truncated axes or small denominators)",
+      "Only the last word of the paper",
+      "Font family",
+      "Page number"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Careful reading of axes, units, and denominators prevents misreading visual displays. NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 11 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29679,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "One-liner: What does “Skewness” describe in a distribution?",
+    "options": [
+      "Asymmetry of a distribution where one tail stretches out longer than the other (positive/right skew vs. negative/left skew)",
+      "The mean value",
+      "The sample size",
+      "The confidence level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Recognizing skewness guides choosing median/IQR over mean/SD and non-parametric tests when needed.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29680,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Why is honest reporting of null or unexpected findings valuable to nursing science?",
+    "options": [
+      "It prevents publication bias, avoids repeating ineffective interventions, and refines future hypotheses and clinical protocols",
+      "Null findings are useless",
+      "Unexpected results should be hidden",
+      "Science only works when every hypothesis succeeds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent reporting of null/unexpected findings strengthens the entire evidence base.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29681,
+    "examTags": [
+      "Subject-NR-Interpretations",
+      "subject_nr_analysis_interpretations"
+    ],
+    "subject": "Data Analysis & Interpretations",
+    "text": "Which summary rule best guides NORCET/PGI questions on Data Analysis and Interpretations?",
+    "options": [
+      "Separate statistical vs. clinical significance; read 95% CIs (excluding 0 for differences, excluding 1.0 for ratios); use median/IQR for skewed data and mean/SD for symmetric data; remember correlation ≠ causation and account for confounding/limitations",
+      "Treat correlation as proof of causation",
+      "Ignore confidence intervals",
+      "Use mean on heavily skewed data without caution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear interpretation of p-values, CIs, effect sizes, skewness, and confounding answers core interpretation items accurately. NORCET & PGI Topic Bank — Data Analysis and Interpretations Page 12 of 12",
+    "difficulty": "MODERATE"
+  }
+]

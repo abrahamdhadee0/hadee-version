@@ -1,0 +1,902 @@
+[
+  {
+    "id": 29027,
+    "question": "A 25-year-old G1P0 at 9 weeks of gestation presents with mild vaginal spotting and mild suprapubic cramping. Speculum and bimanual exams reveal a closed internal cervical os, uterine size appropriate for 9 weeks, and transvaginal ultrasound confirms a viable intrauterine pregnancy with cardiac activity. What type of abortion is this, and what is the primary management?",
+    "options": [
+      "Inevitable abortion; immediate suction curettage",
+      "Threatened abortion; pelvic rest, reassurance, and follow-up monitoring",
+      "Incomplete abortion; high-dose IV oxytocin",
+      "Missed abortion; intramuscular methotrexate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vaginal bleeding before 20 weeks with a closed cervical os and live intrauterine fetus defines threatened abortion; ~50% continue to term, and management is expectant with pelvic rest.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29028,
+    "question": "A 28-year-old woman at 11 weeks presents with heavy vaginal bleeding, severe cramping, and passage of tissue clots. Examination shows a dilated internal cervical os with retained placental tissue inside the cervical canal and a uterus smaller than expected for dates. What is the diagnosis?",
+    "options": [
+      "Threatened abortion",
+      "Incomplete abortion",
+      "Missed abortion",
+      "Complete abortion"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Partial expulsion of products of conception with an open cervical os and retained intrauterine/endocervical tissue defines incomplete abortion, treated with uterine evacuation (misoprostol or suction curettage).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29029,
+    "question": "A 30-year-old woman at 13 weeks has regression of pregnancy symptoms and brownish vaginal discharge. Ultrasound demonstrates an intrauterine gestational sac with a fetal pole corresponding to 9 weeks and absent cardiac activity, with a closed cervical os. What complication can develop if a missed abortion is retained for several weeks?",
+    "options": [
+      "Disseminated intravascular coagulation (DIC) due to thromboplastin release from necrotic decidua/placenta",
+      "Gestational hypertension",
+      "Placenta previa",
+      "Hyperemesis gravidarum NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 1 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prolonged retention of dead fetal and placental tissue releases tissue thromboplastin into maternal circulation, triggering consumptive coagulopathy (DIC).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29030,
+    "question": "A 22-year-old woman presents with fever (39.2°C), chills, foul-smelling purulent vaginal discharge, tender boggy uterus, and hypotension following an unsafe uterine instrumentation 3 days ago. What is the immediate priority in managing septic abortion?",
+    "options": [
+      "Aggressive IV fluid resuscitation, blood/endocervical cultures, broad-spectrum IV antibiotics, followed promptly by gentle surgical evacuation of infected retained tissue",
+      "Oral analgesics and discharge home",
+      "Immediate hysterectomy in all cases before starting antibiotics",
+      "Observation for 7 days without antibiotics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Septic shock from infected products requires hemodynamic stabilization, broad-spectrum parenteral antibiotics, and source control via gentle uterine evacuation once antibiotics are initiated.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29031,
+    "question": "A 31-year-old woman with three consecutive spontaneous first-trimester pregnancy losses undergoes hysterosalpingography, which shows normal uterine anatomy, and anticardiolipin/lupus anticoagulant antibodies return strongly positive on two occasions 12 weeks apart. Which therapy improves live birth rates in antiphospholipid syndrome (APS)?",
+    "options": [
+      "Low-dose aspirin (81 mg) plus prophylactic low-molecular-weight heparin (LMWH) throughout pregnancy",
+      "Oral warfarin throughout the first trimester",
+      "High-dose methotrexate",
+      "Estrogen-progestin pills"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Obstetric antiphospholipid syndrome causes placental thrombosis and recurrent miscarriage; low-dose aspirin plus heparin/LMWH prevents placental infarction while avoiding teratogenic warfarin.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29032,
+    "question": "A 29-year-old woman at 18 weeks presents with painless cervical dilatation (4 cm) and bulging amniotic membranes into the vagina without uterine contractions, following two prior mid-trimester painless pregnancy losses. What is the underlying condition?",
+    "options": [
+      "Cervical insufficiency (incompetent cervix)",
+      "Abruptio placentae",
+      "Ectopic pregnancy",
+      "Vasa previa"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Painless second-trimester cervical effacement and dilatation resulting in membrane prolapse/preterm delivery characterizes cervical insufficiency, managed preventively with McDonald or Shirodkar cervical cerclage at 12–14 weeks. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 2 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29033,
+    "question": "A 26-year-old woman presents at 12 weeks with severe hyperemesis, uterine size larger than dates (20-week size), painless dark brown “prune-juice” vaginal bleeding with passage of grape-like vesicles, and serum β-hCG of 280,000 mIU/mL. Ultrasound shows a diffuse “snowstorm” vesicular pattern with no fetus. What is the diagnosis and immediate treatment?",
+    "options": [
+      "Complete hydatidiform mole; suction evacuation and curettage followed by serial β-hCG surveillance",
+      "Threatened miscarriage; progesterone supplementation",
+      "Twin pregnancy; expectant management",
+      "Abruptio placentae; emergency cesarean"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Complete molar pregnancy (46,XX paternal androgenetic origin) presents with markedly elevated β-hCG, uterine enlargement, “snowstorm” ultrasound, and grape-like hydropic villi; suction evacuation and strict β-hCG monitoring for gestational trophoblastic neoplasia are mandatory.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29034,
+    "question": "Following suction evacuation of a complete hydatidiform mole, why must the patient use reliable contraception (such as combined oral contraceptives) for 6–12 months during serial β-hCG follow-up?",
+    "options": [
+      "A new pregnancy would elevate β-hCG and mask early detection of malignant gestational trophoblastic neoplasia (choriocarcinoma)",
+      "Oral contraceptives dissolve residual molar tissue",
+      "Hormones prevent Rh sensitization",
+      "Contraception prevents uterine prolapse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rising or plateauing β-hCG is the hallmark biomarker of persistent gestational trophoblastic neoplasia; avoiding pregnancy ensures β-hCG elevation is not confused with normal gestation (IUDs are avoided until β-hCG normalizes due to perforation risk).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29035,
+    "question": "A 24-year-old woman presents with 7 weeks of amenorrhea, sudden severe right lower quadrant abdominal pain, right shoulder tip pain, dizziness, BP 84/50 mmHg, and pulse 126/min. Transvaginal ultrasound reveals free echogenic fluid in the pouch of Douglas and no intrauterine sac. What is the mechanism of her shoulder pain?",
+    "options": [
+      "Hemoperitoneum from ruptured ectopic pregnancy irritating the undersurface of the diaphragm (phrenic nerve C3–C5 referred pain)",
+      "Acute myocardial infarction",
+      "Cervical spondylosis",
+      "Pulmonary embolism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Free intraperitoneal blood irritates the diaphragmatic peritoneum innervated by the phrenic nerve (C3–C5), producing referred shoulder-tip pain (Kehr's sign) and signaling ruptured ectopic pregnancy requiring urgent surgical intervention.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29036,
+    "question": "Which clinical triad classically differentiates Abruptio Placentae from Placenta Previa in a third-trimester patient presenting with vaginal bleeding? NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 3 of 16",
+    "options": [
+      "Painful dark red bleeding, rigid “board-like” tender uterus with hypertonic contractions, and fetal distress/demise",
+      "Painless bright red bleeding, soft non-tender uterus, and reassuring fetal heart rate",
+      "Painless watery discharge with fever",
+      "Bleeding only after placental delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Premature separation of a normally implanted placenta (abruptio placentae) causes retroplacental hemorrhage, myometrial extravasation (Couvelaire uterus), rigid uterine tenderness, dark bleeding, and fetal hypoxia.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29037,
+    "question": "Which maternal condition is the strongest major risk factor for Abruptio Placentae?",
+    "options": [
+      "Maternal hypertension (chronic hypertension or preeclampsia) and cocaine/tobacco use",
+      "Nulliparity under age 20",
+      "Mild iron-deficiency anemia",
+      "Hypothyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypertensive disorders of pregnancy (present in ~40–50% of severe abruptions), cocaine vasoconstriction, smoking, abdominal trauma, and prior abruption strongly predispose to decidual spiral artery rupture.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29038,
+    "question": "A 33-year-old G3P2 at 35 weeks with complete placenta previa (placenta completely covering the internal cervical os) has a moderate episode of bright red vaginal bleeding that stops spontaneously, with stable maternal vitals and reactive fetal NST. What is the appropriate management plan?",
+    "options": [
+      "Inpatient expectant management (Macafee-Johnson regimen) with crossmatched blood ready, antenatal corticosteroids, and planned cesarean delivery at 36–37+6 weeks",
+      "Immediate oxytocin induction for vaginal delivery",
+      "Outpatient management with vigorous pelvic exams weekly",
+      "Immediate amniotomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stable preterm placenta previa is managed expectantly with bed rest, blood availability, corticosteroids (if <34–36+6 weeks), and scheduled cesarean birth at 36–37+6 weeks before spontaneous labor triggers catastrophic hemorrhage.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29039,
+    "question": "Which severe hematological emergency is most strongly associated with concealed Abruptio Placentae and intrauterine fetal demise?",
+    "options": [
+      "Disseminated Intravascular Coagulation (DIC)",
+      "Polycythemia vera",
+      "Thrombocytosis",
+      "Hereditary spherocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abruptio placentae is the leading obstetric cause of DIC due to massive entry of decidual/placental tissue factor into maternal circulation, consuming fibrinogen, platelets, and clotting factors. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 4 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29040,
+    "question": "During labor, a woman undergoes artificial rupture of membranes (amniotomy), which is immediately followed by fresh painless vaginal bleeding and sudden severe fetal bradycardia (60 bpm). What rare, life-threatening fetal vascular emergency must be suspected?",
+    "options": [
+      "Vasa previa (rupture of unprotected velamentous fetal vessels crossing the internal os)",
+      "Placenta succenturiata without vessel involvement",
+      "Caput succedaneum",
+      "Physiological bloody show"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In vasa previa, unsupported fetal vessels traverse the membranes over the cervical os; membrane rupture tears fetal vessels, causing rapid fetal exsanguination and requiring immediate emergency cesarean delivery.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29041,
+    "question": "What is a “Couvelaire uterus” (uteroplacental apoplexy) observed during cesarean delivery for severe Abruptio Placentae?",
+    "options": [
+      "Widespread extravasation of blood into the uterine musculature and beneath the serosa, giving the uterus a bluish-purple mottled appearance",
+      "Congenital bicornuate uterus",
+      "Uterine prolapse into the vagina",
+      "Submucosal fibroid degeneration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Retroplacental blood dissects between myometrial muscle bundles up to the serosa (Couvelaire uterus), impairing myometrial contractility and predisposing to severe postpartum hemorrhage.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29042,
+    "question": "Which clinical feature indicates concealed hemorrhage in Abruptio Placentae even when external vaginal bleeding is minimal?",
+    "options": [
+      "Rapidly rising uterine fundal height, stony-hard uterus, maternal tachycardia/hypotension out of proportion to visible blood loss, and fetal distress",
+      "Soft relaxed uterus with bradycardia of 55 bpm in the mother",
+      "Clear watery amniotic fluid",
+      "Decreasing abdominal girth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When blood accumulates behind the placenta without escaping through the cervix, serial fundal height measurements rise and maternal shock develops despite scant visible vaginal bleeding.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29043,
+    "question": "Which diagnostic modality is the safest and most accurate initial test to localize the placenta in a woman presenting with third-trimester vaginal bleeding?",
+    "options": [
+      "Transabdominal followed by careful transvaginal ultrasonography",
+      "Digital cervical examination",
+      "Computed tomography (CT) pelvis",
+      "Hysterosalpingography"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ultrasonography accurately defines the relationship between the placental edge and the internal cervical os without risking mechanical disruption of placental vessels. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 5 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29044,
+    "question": "Which fetal malpresentation is frequently associated with Placenta Previa because the low-lying placenta occupies the lower uterine segment?",
+    "options": [
+      "Transverse lie, oblique lie, or breech presentation with an unengaged presenting part",
+      "Deeply engaged left occiput anterior vertex",
+      "Face presentation with mentum anterior",
+      "Compound presentation at +3 station"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Placental bulk in the lower uterine segment prevents the fetal head from engaging in the pelvic inlet, resulting in high floating head or abnormal lie/presentation.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29045,
+    "question": "Which medication is strictly contraindicated in a woman with active vaginal bleeding from suspected Abruptio Placentae?",
+    "options": [
+      "Tocolytic agents (such as terbutaline or nifedipine)",
+      "Packed red blood cells",
+      "Ringer's lactate crystalloid",
+      "Fresh frozen plasma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tocolytics relax the myometrium, worsening placental site hemorrhage, masking maternal tachycardia, and delaying definitive delivery.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29046,
+    "question": "A 27-year-old woman treated for a partial hydatidiform mole asks how a partial mole differs genetically and pathologically from a complete hydatidiform mole.",
+    "options": [
+      "Partial mole usually has a triploid karyotype (69,XXY or 69,XXX) with identifiable fetal tissue/amniotic sac and focal villous edema, whereas complete mole is diploid (46,XX) with no fetal tissue",
+      "Partial mole has no chorionic villi",
+      "Complete mole always contains a normal live term fetus",
+      "Partial mole produces zero β-hCG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Partial moles arise from dispermic fertilization of a haploid ovum (triploid 69 chromosomes), exhibiting focal trophoblastic hyperplasia alongside fetal tissue and a lower risk (~1– 5%) of persistent trophoblastic neoplasia than complete moles (~15–20%).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29047,
+    "question": "Which benign physiological cause of scant pinkish-brown mucoid discharge in early pregnancy occurs due to increased cervical vascularity and hypertrophy of endocervical glands?",
+    "options": [
+      "Cervical ectropion (eversion) contact bleeding",
+      "Uterine rupture",
+      "Vasa previa",
+      "Abruptio placentae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Estrogen-induced eversion of friable columnar endocervical epithelium onto the ectocervix (cervical ectropion) frequently causes harmless postcoital spotting after serious causes are excluded. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 6 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29048,
+    "question": "What is the “discriminatory zone” of quantitative serum β-hCG above which an intrauterine gestational sac should reliably be visible on high-resolution transvaginal ultrasound?",
+    "options": [
+      "100 to 200 mIU/mL",
+      "1,500 to 3,500 mIU/mL",
+      "25,000 mIU/mL",
+      "100,000 mIU/mL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Absence of an intrauterine gestational sac when serum β-hCG exceeds 1,500–3,500 mIU/mL strongly raises suspicion for an ectopic pregnancy or completed/abnormal pregnancy loss.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29049,
+    "question": "In a woman with moderate-to-severe Abruptio Placentae at 36 weeks with a live fetus and reassuring tracing, why is prompt delivery indicated rather than prolonged expectant management?",
+    "options": [
+      "Placental separation can extend unpredictably at any moment, causing sudden fetal hypoxia/demise and maternal DIC",
+      "Placental abruption spontaneously reattaches within 48 hours",
+      "Fetal lungs mature only after 42 weeks",
+      "Oxytocin prevents placental separation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Once significant abruption occurs near term, ongoing uteroplacental insufficiency and maternal coagulopathy require timely delivery (vaginal if rapid and stable; cesarean if fetal distress or maternal instability develops).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29050,
+    "question": "Which type of placenta previa is diagnosed on transvaginal ultrasound when the lower placental edge lies within 20 mm (2 cm) of the internal cervical os without covering it?",
+    "options": [
+      "Low-lying placenta",
+      "Complete placenta previa",
+      "Placenta percreta",
+      "Battledore placenta"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Modern nomenclature classifies placenta covering the os as “placenta previa” and placental edge <20 mm from the internal os as “low-lying placenta. ”",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29051,
+    "question": "Why do many second-trimester low-lying placentas appear to “migrate” upward away from the internal cervical os by 32–34 weeks of gestation?",
+    "options": [
+      "Differential growth and elongation of the lower uterine segment alongside trophotropism (atrophy of poorly vascularized lower villi and growth toward the well-vascularized fundus)",
+      "Physical detachment and reimplantation of the placenta",
+      "Contraction of the round ligaments",
+      "Fetal kicking pushing the placenta upward"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rapid elongation of the lower uterine segment in the third trimester carries the placental margin away from the internal os in up to 80–90% of early low-lying placentas. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 7 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29052,
+    "question": "What is the Kleihauer-Betke test used for in a pregnant trauma patient presenting with abdominal impact and vaginal bleeding?",
+    "options": [
+      "Quantifying the volume of fetal red blood cells in maternal circulation (fetomaternal hemorrhage) to guide RhIG dosing and assess occult placental abruption",
+      "Measuring amniotic fluid lecithin",
+      "Diagnosing gestational diabetes",
+      "Measuring serum magnesium levels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acid elution stains fetal hemoglobin (HbF) bright pink while adult HbA ghosts out, quantifying fetomaternal hemorrhage from trauma or abruption.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29053,
+    "question": "Which bedside clotting observation indicates severe hypofibrinogenemia (<100– 150 mg/dL) in a woman with Abruptio Placentae?",
+    "options": [
+      "Failure of venous blood in a plain red-top glass tube to clot within 7–10 minutes or rapid dissolution of a fragile clot (Weiner clot observation test)",
+      "Clotting within 30 seconds",
+      "Elevated platelet count of 450,000/mm3",
+      "Normal prothrombin time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Failure of whole blood to form a firm clot within 7–10 minutes provides rapid bedside evidence of critical fibrinogen depletion before formal lab results return.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29054,
+    "question": "A 34-year-old woman with recurrent pregnancy loss undergoes ultrasound revealing a midline longitudinal septum dividing the uterine cavity. Which congenital Müllerian fusion/resorption anomaly is most strongly linked to first- and second- trimester miscarriage?",
+    "options": [
+      "Septate uterus",
+      "Unicornuate uterus",
+      "Arcuate uterus",
+      "Imperforate hymen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A septate uterus has a poorly vascularized fibromuscular septum; implantation on the septum leads to impaired placentation and high miscarriage rates, correctable by hysteroscopic metroplasty.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29055,
+    "question": "Which ovarian pathology commonly accompanies complete hydatidiform mole due to extreme β-hCG hyperstimulation of ovarian follicles?",
+    "options": [
+      "Bilateral theca lutein cysts",
+      "Dermoid cysts",
+      "Krukenberg tumors",
+      "Endometriomas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High β-hCG cross-reacts with LH/FSH receptors, producing large bilateral multilocular theca lutein cysts that regress spontaneously over weeks to months after molar evacuation. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 8 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29056,
+    "question": "In any Rh-negative unsensitized woman experiencing first-trimester abortion, ectopic pregnancy, or molar evacuation, what dose of anti-D immunoglobulin is required before 12 weeks of gestation?",
+    "options": [
+      "50 mcg (micro-dose) or standard 300 mcg IM within 72 hours",
+      "No anti-D immunoglobulin is needed before 28 weeks",
+      "1,500 mcg IV",
+      "Oral anti-D tablets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fetal RhD antigens are expressed on red cells as early as 6 weeks; 50 mcg (or full 300 mcg dose) is administered within 72 hours of first-trimester bleeding/loss events. Part B: Hypertension in Pregnancy, Preeclampsia & Eclampsia (Q31–Q60)",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29057,
+    "question": "A 24-year-old primigravida at 33 weeks presents with blood pressure readings of 148/96 mmHg and 152/98 mmHg taken 4 hours apart, along with 24-hour urine protein of 420 mg. Her blood pressure before 20 weeks was 110/70 mmHg. How should this condition be classified?",
+    "options": [
+      "Chronic hypertension",
+      "Gestational hypertension",
+      "Preeclampsia",
+      "Eclampsia"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "New-onset hypertension (≥140/90 mmHg on two occasions ≥4 hours apart) after 20 weeks accompanied by significant proteinuria (≥300 mg/24 hr or protein/creatinine ratio ≥0.3) defines preeclampsia.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29058,
+    "question": "Which central pathophysiological defect in early placentation underlies the development of preeclampsia?",
+    "options": [
+      "Failure of cytotrophoblast invasion and incomplete remodeling of maternal spiral arteries, resulting in narrow high-resistance uteroplacental vessels, placental ischemia, and generalized maternal endothelial dysfunction",
+      "Excessive dilation of spiral arteries causing hyperperfusion",
+      "Autoimmune destruction of pancreatic beta cells",
+      "Hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Shallow trophoblast invasion leaves spiral arteries muscular and narrow, causing placental hypoxia and release of anti-angiogenic factors (sFlt-1, soluble endoglin) that damage maternal vascular endothelium.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29059,
+    "question": "A woman at 35 weeks with gestational hypertension (BP 154/98 mmHg) has NO proteinuria on dipstick or 24-hour collection, but laboratory tests reveal platelets of 82,000/mm3 and serum creatinine of 1.3 mg/dL. Under current ACOG diagnostic criteria, what is her diagnosis? NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 9 of 16",
+    "options": [
+      "Uncomplicated gestational hypertension",
+      "Preeclampsia with severe features (proteinuria is NOT mandatory when severe end-organ dysfunction is present)",
+      "White-coat hypertension",
+      "Normal pregnancy adaptation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Preeclampsia can be diagnosed in the absence of proteinuria if new-onset hypertension after 20 weeks is accompanied by thrombocytopenia (<100,000/mm3), renal insufficiency (Cr >1.1 mg/dL), impaired liver transaminases (≥2× normal), pulmonary edema, or persistent cerebral/visual symptoms.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29060,
+    "question": "Which blood pressure threshold alone classifies a patient as having severe-range pregnancy hypertension requiring urgent antihypertensive therapy within 30–60 minutes to prevent maternal hemorrhagic stroke?",
+    "options": [
+      "Systolic BP ≥140 mmHg or Diastolic BP ≥90 mmHg",
+      "Systolic BP ≥160 mmHg or Diastolic BP ≥110 mmHg (confirmed minutes apart)",
+      "Systolic BP ≥130 mmHg or Diastolic BP ≥85 mmHg",
+      "Systolic BP ≥125 mmHg or Diastolic BP ≥80 mmHg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Acute-onset severe hypertension (≥160/110 mmHg) carries high risk of maternal intracerebral hemorrhage and requires prompt antihypertensive treatment (IV labetalol, IV hydralazine, or oral immediate-release nifedipine).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29061,
+    "question": "Which three antihypertensive medications are recommended as first-line acute therapy for severe hypertension (≥160/110 mmHg) in pregnancy?",
+    "options": [
+      "Intravenous labetalol, intravenous hydralazine, and oral immediate-release nifedipine",
+      "Enalapril, losartan, and spironolactone",
+      "Atenolol, hydrochlorothiazide, and nitroprusside",
+      "Furosemide, captopril, and valsartan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IV labetalol, IV hydralazine, and oral nifedipine rapidly lower severe BP without compromising uteroplacental perfusion; ACE inhibitors and ARBs are strictly teratogenic (causing fetal renal dysgenesis/oligohydramnios).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29062,
+    "question": "What is the drug of choice for preventing and controlling eclamptic seizures in a woman with preeclampsia with severe features or eclampsia?",
+    "options": [
+      "Diazepam",
+      "Phenytoin",
+      "Magnesium sulfate (MgSO4)",
+      "Lorazepam"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Magnesium sulfate is superior to phenytoin and diazepam for preventing recurrent eclamptic convulsions and reducing maternal mortality. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 10 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29063,
+    "question": "According to the standard Pritchard regimen for eclampsia, what is the loading dose and route of administration of magnesium sulfate?",
+    "options": [
+      "4 g IV slowly over 15–20 minutes plus 10 g deep IM (5 g in each buttock), followed by 5 g IM every 4 hours in alternate buttocks",
+      "20 g IV push over 1 minute",
+      "1 g orally every 8 hours",
+      "0.5 g subcutaneously once daily"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Pritchard regimen uses a 14 g loading dose (4 g IV + 10 g IM) and 5 g IM every 4 hours; the Zuspan regimen uses a 4–6 g IV loading dose followed by 1–2 g/hour continuous IV infusion.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29064,
+    "question": "What is the therapeutic serum magnesium concentration range maintained during magnesium sulfate therapy for preeclampsia/eclampsia?",
+    "options": [
+      "1.5 to 2.5 mEq/L",
+      "4.0 to 7.0 mEq/L (4.8 to 8.4 mg/dL)",
+      "10.0 to 12.0 mEq/L",
+      "15.0 to 20.0 mEq/L"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Therapeutic levels are 4–7 mEq/L; patellar reflexes disappear at 8–10 mEq/L, respiratory depression occurs at 12–15 mEq/L, and cardiac arrest occurs >25–30 mEq/L.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29065,
+    "question": "Before administering each maintenance dose of magnesium sulfate, which three clinical parameters must the nurse verify are intact/adequate?",
+    "options": [
+      "Present deep tendon (patellar) reflexes, respiratory rate ≥12–16 breaths/min, and urine output ≥30 mL/hour (≥100 mL over 4 hours)",
+      "Pupillary constriction, bowel sounds, and pedal pulses",
+      "Fasting glucose, temperature, and weight",
+      "White blood cell count, hemoglobin, and platelet count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Magnesium is excreted exclusively by the kidneys; oliguria (<30 mL/hr) causes rapid toxic accumulation, heralded by loss of patellar reflexes and respiratory depression.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29066,
+    "question": "A patient receiving IV magnesium sulfate develops a respiratory rate of 9 breaths/min and absent patellar reflexes. Which specific antidote must the nurse prepare and administer immediately after stopping the magnesium infusion?",
+    "options": [
+      "10% Calcium gluconate (1 g / 10 mL IV slowly over 3 minutes)",
+      "Protamine sulfate",
+      "Naloxone",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Calcium ions directly antagonize magnesium at the neuromuscular junction and cardiac membrane; 10% calcium gluconate (1 g IV) is kept at the bedside of every patient receiving MgSO4.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29067,
+    "question": "A 29-year-old woman at 34 weeks with preeclampsia complains of severe right upper quadrant/epigastric pain and nausea. Laboratory studies show Hemoglobin 8.9 g/dL with schistocytes on peripheral smear, AST 240 U/L, ALT 210 U/L, LDH 950 U/L, and Platelets 54,000/mm3 . What syndrome has developed? NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 11 of 16",
+    "options": [
+      "HELLP syndrome (Hemolysis, Elevated Liver enzymes, Low Platelets)",
+      "Acute fatty liver of pregnancy only",
+      "Hyperemesis gravidarum",
+      "Cholestasis of pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "HELLP syndrome is a severe variant of preeclampsia characterized by microangiopathic hemolytic anemia (schistocytes, elevated LDH/indirect bilirubin), hepatic transaminitis, and thrombocytopenia (<100,000/mm3).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29068,
+    "question": "Why is epigastric or right upper quadrant pain a critical warning symptom in a patient with preeclampsia or HELLP syndrome?",
+    "options": [
+      "It reflects hepatic ischemia, periportal hemorrhage, and stretching of Glisson's liver capsule, carrying a risk of subcapsular hepatic hematoma rupture",
+      "It is merely benign pregnancy heartburn",
+      "It indicates fetal hiccups",
+      "It signifies normal cervical effacement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatic sinusoidal obstruction and subcapsular hemorrhage distend Glisson's capsule; rough abdominal palpation must be avoided to prevent catastrophic hepatic capsule rupture.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29069,
+    "question": "A pregnant woman with eclampsia experiences a generalized tonic-clonic seizure in the labor room. What is the nurse's immediate priority action during the convulsion?",
+    "options": [
+      "Turn the patient onto her left side, protect her head/airway from injury, suction secretions as needed, apply oxygen, and do NOT force a tongue blade into her mouth",
+      "Insert a hard plastic tongue depressor forcefully between clenched teeth",
+      "Restrain all four extremities tightly",
+      "Perform an immediate vaginal delivery during the tonic phase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Airway protection, left lateral positioning to prevent aspiration and aortocaval compression, padded side rails, and oxygen administration come first; definitive delivery is planned once the mother is stabilized.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29070,
+    "question": "What is the only definitive cure for preeclampsia and eclampsia?",
+    "options": [
+      "Delivery of the fetus and placenta",
+      "Long-term oral antihypertensive therapy",
+      "Salt-free diet and diuretics",
+      "Bed rest until 42 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the placenta drives endothelial dysfunction, delivery of the placenta is the sole definitive cure, timed according to gestational age and maternal-fetal stability.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29071,
+    "question": "A 33-year-old woman with a history of severe preeclampsia in her previous pregnancy is now 12 weeks pregnant. Which daily preventive medication started between 12 and 16 weeks significantly reduces her risk of recurrent preterm preeclampsia?",
+    "options": [
+      "Low-dose aspirin (81 mg to 150 mg daily) until 36 weeks",
+      "High-dose vitamin E",
+      "Oral furosemide",
+      "Daily magnesium oxide NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 12 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low-dose aspirin (initiated at 12–16 weeks) selectively inhibits platelet thromboxane A2 while preserving endothelial prostacyclin, reducing preterm preeclampsia in high-risk women.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29072,
+    "question": "For how long postpartum must magnesium sulfate seizure prophylaxis typically be continued after delivery in a woman with eclampsia or preeclampsia with severe features?",
+    "options": [
+      "Stopped immediately as soon as the placenta delivers",
+      "Continued for at least 24 hours postpartum (or 24 hours after the last seizure)",
+      "Continued for 6 weeks postpartum",
+      "Continued for 1 hour only"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Up to 25–30% of eclamptic seizures occur postpartum (most within the first 24–48 hours); MgSO4 is maintained for at least 24 hours after delivery.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29073,
+    "question": "Which medication is commonly used as first-line oral maintenance therapy for chronic hypertension during pregnancy?",
+    "options": [
+      "Oral labetalol, extended-release nifedipine, or methyldopa",
+      "Lisinopril",
+      "Losartan",
+      "Spironolactone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Labetalol (combined alpha/beta blocker), nifedipine ER (calcium channel blocker), and methyldopa (central alpha-2 agonist) are safe, effective oral maintenance agents in pregnancy.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29074,
+    "question": "How is Chronic Hypertension distinguished from Gestational Hypertension in a pregnant woman?",
+    "options": [
+      "Chronic hypertension is present BEFORE pregnancy or diagnosed BEFORE 20 weeks of gestation (or persists >12 weeks postpartum), whereas gestational hypertension develops AFTER 20 weeks without proteinuria or severe features",
+      "Chronic hypertension always includes severe proteinuria",
+      "Gestational hypertension begins at 6 weeks of gestation",
+      "Chronic hypertension resolves immediately upon placental delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The 20-week gestational threshold differentiates pre-existing/chronic hypertension (<20 weeks) from pregnancy-induced gestational hypertension/preeclampsia (≥20 weeks).",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29075,
+    "question": "Why is aggressive intravenous fluid bolusing (>80 mL/hour total intake) avoided in women with severe preeclampsia unless significant blood loss occurs?",
+    "options": [
+      "Increased capillary endothelial permeability and low plasma oncotic pressure predispose to acute pulmonary edema",
+      "Fluids cause hyperglycemia",
+      "Fluids accelerate cervical dilatation",
+      "Fluids neutralize magnesium sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leaky vascular endothelium and hypoalbuminemia create a high risk of iatrogenic pulmonary edema; total IV fluid intake is typically restricted to ~80 mL/hour. NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 13 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29076,
+    "question": "Which neurological examination finding in a preeclamptic woman indicates marked central nervous system irritability and impending eclamptic seizure?",
+    "options": [
+      "Hyperreflexia (4+ patellar reflexes) with sustained ankle clonus",
+      "Absent deep tendon reflexes",
+      "Positive Babinski sign only",
+      "Hypoactive bowel sounds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Brisk hyperreflexia (3+ to 4+) and sustained ankle clonus (>3 beats) reflect cerebral edema and cortical hyperexcitability preceding eclampsia.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29077,
+    "question": "A woman with preeclampsia with severe features at 31 weeks is receiving betamethasone to accelerate fetal lung maturity prior to planned delivery. Why is simultaneous magnesium sulfate infusion also beneficial for the 31-week fetus?",
+    "options": [
+      "Antenatal magnesium sulfate before 32 weeks provides fetal neuroprotection, reducing the risk of cerebral palsy",
+      "Magnesium sulfate closes the fetal ductus arteriosus",
+      "Magnesium sulfate increases fetal birth weight by 1 kg",
+      "Magnesium sulfate prevents Rh sensitization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In addition to maternal seizure prophylaxis, MgSO4 administered prior to preterm birth (<32 weeks) stabilizes cerebral blood flow and reduces neonatal cerebral palsy.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29078,
+    "question": "Which medication is contraindicated for treating postpartum hemorrhage in a patient with preeclampsia?",
+    "options": [
+      "Methylergometrine (ergometrine)",
+      "Oxytocin",
+      "Misoprostol",
+      "Tranexamic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ergometrine induces severe arterial vasospasm and acute hypertensive crisis/eclampsia and must be avoided in hypertensive pregnant or postpartum women.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29079,
+    "question": "Which nursing environmental modification is essential when caring for a hospitalized patient with severe preeclampsia?",
+    "options": [
+      "Quiet, dimly lit private room with minimal auditory/visual stimuli, padded side rails up, and emergency airway/suction/calcium gluconate at the bedside",
+      "Bright fluorescent lights and frequent loud stimulation",
+      "Ambulation in the hallway every hour",
+      "Supine flat positioning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Minimizing external sensory stimuli reduces the risk of triggering eclamptic convulsions in a hyperexcitable central nervous system.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29080,
+    "question": "A woman with chronic hypertension develops a sudden spike in blood pressure from 135/85 mmHg to 164/106 mmHg at 32 weeks, accompanied by new-onset proteinuria (1.2 g/24 hr) and thrombocytopenia (90,000/mm3). What is the diagnosis? NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 14 of 16",
+    "options": [
+      "Chronic hypertension with superimposed preeclampsia",
+      "Uncomplicated chronic hypertension",
+      "Gestational transient hypertension",
+      "White-coat syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Worsening blood pressure control alongside new-onset proteinuria or severe end-organ features after 20 weeks in a woman with baseline chronic hypertension defines superimposed preeclampsia.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29081,
+    "question": "What target blood pressure range should be achieved when administering acute IV labetalol or hydralazine for severe pregnancy hypertension, avoiding overly precipitous drops?",
+    "options": [
+      "130–150 mmHg systolic and 80–100 mmHg diastolic",
+      "90/50 mmHg",
+      "180/120 mmHg",
+      "70/40 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lowering BP too rapidly below 130/80 mmHg compromises pressure-dependent uteroplacental blood flow and triggers acute fetal bradycardia/late decelerations.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29082,
+    "question": "Which laboratory finding confirms microangiopathic hemolysis in a patient being evaluated for HELLP syndrome?",
+    "options": [
+      "Peripheral blood smear showing schistocytes/burr cells, elevated serum LDH (>600 U/L), and elevated indirect bilirubin with low haptoglobin",
+      "Elevated serum albumin",
+      "Low serum potassium",
+      "Elevated reticulocyte count with normal LDH and normal bilirubin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mechanical shearing of red blood cells passing through fibrin-deposited small vessels produces fragmented erythrocytes (schistocytes), elevated LDH, and unconjugated hyperbilirubinemia.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29083,
+    "question": "Why are thiazide or loop diuretics avoided in the routine management of preeclampsia?",
+    "options": [
+      "Women with preeclampsia already have intravascular volume depletion (hemoconcentration) despite interstitial edema; diuretics further reduce placental perfusion",
+      "Diuretics cause severe hypertension",
+      "Diuretics induce eclamptic seizures directly",
+      "Diuretics cause fetal macrosomia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preeclampsia involves endothelial leak and intravascular contraction; diuretics are reserved strictly for acute pulmonary edema.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29084,
+    "question": "A patient on magnesium sulfate develops sudden shortness of breath, bilateral basal crackles on lung auscultation, and oxygen saturation dropping to 88%. What complication has occurred?",
+    "options": [
+      "Acute pulmonary edema",
+      "Pneumothorax",
+      "Asthma attack",
+      "Pulmonary embolism only NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 15 of 16"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pulmonary edema is a severe feature of preeclampsia requiring upright positioning, supplemental oxygen, fluid restriction, and IV furosemide.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29085,
+    "question": "Which long-term cardiovascular counseling should be provided at the 6-week postpartum visit to a woman who experienced preeclampsia?",
+    "options": [
+      "Women with a history of preeclampsia have a 2-to-4-fold increased lifetime risk of chronic hypertension, ischemic heart disease, and stroke, requiring annual BP and metabolic screening",
+      "Preeclampsia confers permanent immunity against heart disease",
+      "No future blood pressure checks are ever needed",
+      "Future pregnancies carry zero recurrence risk"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preeclampsia acts as an early cardiovascular stress test; lifelong lifestyle modification and annual blood pressure, lipid, and glucose monitoring are recommended.",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29086,
+    "question": "Which diagnostic criterion defines Eclampsia?",
+    "options": [
+      "New-onset generalized tonic-clonic seizures or unexplained coma in a woman with preeclampsia in the absence of other neurological causes (such as epilepsy or cerebral hemorrhage)",
+      "Blood pressure of 145/92 mmHg with trace proteinuria",
+      "Mild ankle edema at 38 weeks",
+      "Headache relieved by acetaminophen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Eclampsia is the convulsive manifestation of hypertensive disorders of pregnancy, occurring antepartum (~50%), intrapartum (~25%), or postpartum (~25%). NORCET OBG Scenario Bank — Set 6: Bleeding & Hypertension in Pregnancy Page 16 of 16",
+    "subject": "Bleeding & Hypertension in Pregnancy",
+    "examTag": "Subject-OBG-Bleeding-HTN",
+    "difficulty": "MODERATE"
+  }
+]

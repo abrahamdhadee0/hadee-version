@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15037,
+    "text": "Which virus is the most common cause of acute laryngotracheobronchitis (viral croup) in children?",
+    "options": [
+      "Parainfluenza virus (especially type 1)",
+      "Clostridium tetani",
+      "Toxoplasma gondii",
+      "Aspergillus fumigatus"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Parainfluenza virus (especially type 1)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15038,
+    "text": "Which classic triad characterizes viral croup?",
+    "options": [
+      "Barking (\"seal-like\") cough, hoarseness, and inspiratory stridor",
+      "Drooling, tripod posture, and dysphagia without barking cough",
+      "Productive rust-colored sputum, pleuritic chest pain, and dullness",
+      "Steatorrhea, clubbing, and salty sweat"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Barking (\"seal-like\") cough, hoarseness, and inspiratory stridor\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15039,
+    "text": "Which age group is most commonly affected by viral croup?",
+    "options": [
+      "Toddlers and young children aged 6 months to 3 years",
+      "Newborns in the first 24 hours of life",
+      "Adults over 65 years old",
+      "Infants exclusively under 1 month"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Toddlers and young children aged 6 months to 3 years\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15040,
+    "text": "Why does viral croup frequently worsen at night?",
+    "options": [
+      "Circadian cortisol decline, cooler/drier air, lying recumbent, and crying/agitation increasing airway turbulence",
+      "Increased daytime sunlight exposure",
+      "High blood glucose levels at midnight",
+      "Rapid ossification of the larynx"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Circadian cortisol decline, cooler/drier air, lying recumbent, and crying/agitation increasing airway turbulence\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15041,
+    "text": "What is inspiratory stridor?",
+    "options": [
+      "A high-pitched crowing or squeaking sound heard during inspiration due to upper airway narrowing",
+      "A low-pitched bubbling sound heard only over the stomach",
+      "A regular heart murmur at the apex",
+      "Normal quiet breathing in a toddler"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A high-pitched crowing or squeaking sound heard during inspiration due to upper airway narrowing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15042,
+    "text": "When is stridor in a child with croup considered more concerning?",
+    "options": [
+      "When stridor is present at rest (when the child is calm) rather than only during crying or agitation",
+      "When the child is smiling and playing",
+      "When respiratory rate is normal and retractions are absent",
+      "Only after complete recovery"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"When stridor is present at rest (when the child is calm) rather than only during crying or agitation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15043,
+    "text": "Which radiographic finding on an anteroposterior neck X-ray is classically associated with croup?",
+    "options": [
+      "\"Steeple sign\" caused by subglottic narrowing",
+      "\"Thumb sign\" caused by an enlarged epiglottis",
+      "\"Boot-shaped\" heart",
+      "\"Double bubble\" sign"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"\"Steeple sign\" caused by subglottic narrowing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15044,
+    "text": "What is the recommended first-line pharmacologic treatment for croup regardless of severity?",
+    "options": [
+      "A single dose of systemic corticosteroid (such as oral dexamethasone)",
+      "Routine IV vancomycin for every mild case",
+      "Routine sedative narcotics",
+      "Routine chest tube insertion"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A single dose of systemic corticosteroid (such as oral dexamethasone)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15045,
+    "text": "When is nebulized epinephrine used in a child with croup?",
+    "options": [
+      "For moderate-to-severe croup with stridor at rest or significant respiratory distress",
+      "For every mild barking cough without stridor at rest",
+      "As a substitute for observing the child after treatment",
+      "Only after discharge home"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"For moderate-to-severe croup with stridor at rest or significant respiratory distress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15046,
+    "text": "Why must a child who receives nebulized epinephrine for moderate-to-severe croup be observed for at least a couple of hours before discharge?",
+    "options": [
+      "Because the clinical effect of nebulized epinephrine can wear off (\"rebound\" return of stridor/distress)",
+      "Because it causes permanent deafness",
+      "Because it requires immediate surgical tracheostomy",
+      "Because it turns urine bright blue"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Because the clinical effect of nebulized epinephrine can wear off (\"rebound\" return of stridor/distress)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15047,
+    "text": "Why should agitation and crying be minimized in a child with croup or upper airway obstruction?",
+    "options": [
+      "Crying increases oxygen consumption, respiratory effort, and dynamic airway narrowing",
+      "Crying permanently dilates the subglottic ring",
+      "Crying lowers heart rate to normal",
+      "Crying prevents dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Crying increases oxygen consumption, respiratory effort, and dynamic airway narrowing\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15048,
+    "text": "Which parent instruction is appropriate for mild viral croup managed at home?",
+    "options": [
+      "Keep the child calm, give prescribed dexamethasone, offer fluids, and return promptly for stridor at rest, chest retractions, drooling, or lethargy",
+      "Give over-the-counter sedating cough syrups",
+      "Force the child to lie flat and restrain them if they cry",
+      "Ignore breathing effort until morning"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Keep the child calm, give prescribed dexamethasone, offer fluids, and return promptly for stridor at rest, chest retractions, drooling, or lethargy\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15049,
+    "text": "What is spasmodic croup?",
+    "options": [
+      "Sudden nocturnal onset of barking cough and stridor often without high fever or preceding prolonged URI, tending to recur",
+      "Chronic bacterial lung abscess",
+      "Congenital absence of the trachea",
+      "Acute appendicitis in infants"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Sudden nocturnal onset of barking cough and stridor often without high fever or preceding prolonged URI, tending to recur\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15050,
+    "text": "Which vital sign finding is expected during a nebulized epinephrine treatment?",
+    "options": [
+      "Transient mild tachycardia",
+      "Severe hypotension with cold extremities as a desired effect",
+      "Apnea lasting 5 minutes",
+      "Complete disappearance of pulse"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Transient mild tachycardia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15051,
+    "text": "Which child with croup needs immediate hospital/emergency evaluation?",
+    "options": [
+      "A child with stridor at rest, marked retractions, agitation/lethargy, cyanosis, or drooling",
+      "A child with an occasional mild barking cough and normal breathing at rest",
+      "A child drinking fluids well with SpO2 98% and no retractions",
+      "A child smiling with no stridor"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A child with stridor at rest, marked retractions, agitation/lethargy, cyanosis, or drooling\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15052,
+    "text": "Why is routine antibiotic therapy not needed in typical viral croup?",
+    "options": [
+      "Viral croup is caused by viruses (such as parainfluenza), not bacteria",
+      "Antibiotics dissolve subglottic cartilage",
+      "Viral croup is a fungal infection",
+      "Antibiotics treat hypoxemia"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Viral croup is caused by viruses (such as parainfluenza), not bacteria\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15053,
+    "text": "Which complication is a rare but serious bacterial superinfection that can follow viral croup with high fever and toxicity?",
+    "options": [
+      "Bacterial tracheitis",
+      "Simple inguinal hernia",
+      "Benign neonatal acne",
+      "Osgood-Schlatter disease"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Bacterial tracheitis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15054,
+    "text": "In a child with croup, which nursing action best supports oxygenation without increasing distress?",
+    "options": [
+      "Allow the child to stay in a comfortable position (often in parent's arms) and deliver blow-by or cannula oxygen gently if ordered for hypoxemia",
+      "Force a panicked child onto a cold exam table and hold them down",
+      "Perform painful throat swabs in an unmonitored room",
+      "Give cold ice packs to the chest"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Allow the child to stay in a comfortable position (often in parent's arms) and deliver blow-by or cannula oxygen gently if ordered for hypoxemia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15055,
+    "text": "Acute epiglottitis (supraglottitis) is characterized by rapid inflammation and swelling of which structure?",
+    "options": [
+      "The epiglottis and supraglottic structures",
+      "The terminal alveoli only",
+      "The appendix",
+      "The renal pelvis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"The epiglottis and supraglottic structures\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15056,
+    "text": "Which clinical presentation is classic for acute epiglottitis?",
+    "options": [
+      "Rapidly progressive high fever, drooling, dysphagia, muffled (\"hot-potato\") voice, anxiety, and tripod/sniffing posture",
+      "Slow 5-day onset of clear rhinorrhea and mild wheezing without fever",
+      "Barking seal-like cough for 2 weeks without drooling",
+      "Painless chronic cough with weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Rapidly progressive high fever, drooling, dysphagia, muffled (\"hot-potato\") voice, anxiety, and tripod/sniffing posture\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15057,
+    "text": "Why does a child with acute epiglottitis often sit upright leaning forward with chin thrust out (tripod position)?",
+    "options": [
+      "To maximize upper airway diameter and help keep the swollen epiglottis forward away from the airway",
+      "Because of an injured hip joint",
+      "To lower blood pressure",
+      "To sleep deeply"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"To maximize upper airway diameter and help keep the swollen epiglottis forward away from the airway\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15058,
+    "text": "What is a critical nursing \"DO NOT\" when a child is suspected of having acute epiglottitis?",
+    "options": [
+      "DO NOT attempt to visualize the throat with a tongue depressor or force the child supine unless immediate airway equipment/team is ready",
+      "DO NOT keep emergency airway equipment accessible",
+      "DO NOT notify the provider/anesthesia/ENT team urgently",
+      "DO NOT avoid upsetting the child"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"DO NOT attempt to visualize the throat with a tongue depressor or force the child supine unless immediate airway equipment/team is ready\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15059,
+    "text": "Which organism historically caused most severe pediatric epiglottitis before widespread immunization, and has declined markedly with vaccination?",
+    "options": [
+      "Haemophilus influenzae type b (Hib)",
+      "Enterobius vermicularis",
+      "Giardia lamblia",
+      "Trichophyton rubrum"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Haemophilus influenzae type b (Hib)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15060,
+    "text": "Which radiographic finding on a lateral neck radiograph supports a diagnosis of acute epiglottitis?",
+    "options": [
+      "\"Thumb sign\" representing a swollen, rounded epiglottis",
+      "\"Steeple sign\" in the subglottic trachea",
+      "\"String sign\" of the pylorus",
+      "\"Kerley B lines\""
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"\"Thumb sign\" representing a swollen, rounded epiglottis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15061,
+    "text": "What is the definitive priority in managing confirmed or strongly suspected acute epiglottitis?",
+    "options": [
+      "Securing a patent airway (endotracheal intubation/tracheostomy readiness by experienced clinicians) along with IV antibiotics",
+      "Sending the child home with oral antihistamines",
+      "Performing chest percussion in the supine position",
+      "Giving oral fluids forcibly while lying down"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Securing a patent airway (endotracheal intubation/tracheostomy readiness by experienced clinicians) along with IV antibiotics\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15062,
+    "text": "A 4-year-old arrives with high fever, drooling, muffled voice, and sitting upright leaning forward. What should the nurse do while awaiting the airway team?",
+    "options": [
+      "Keep the child in their preferred upright position, minimize agitation/crying, prepare emergency airway and suction equipment, and stay with the child",
+      "Lay the child flat on their back and insert a tongue blade to inspect the epiglottis",
+      "Leave the child alone in the triage room",
+      "Give large sips of juice by mouth"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Keep the child in their preferred upright position, minimize agitation/crying, prepare emergency airway and suction equipment, and stay with the child\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15063,
+    "text": "Which feature helps distinguish acute epiglottitis from viral croup at the bedside?",
+    "options": [
+      "Epiglottitis typically has rapid onset, high fever, drooling, dysphagia, and muffled voice without a prominent barking seal cough, whereas croup typically features a barking cough and hoarseness",
+      "Croup always causes drooling and inability to swallow saliva",
+      "Epiglottitis only happens in infants under 1 week old",
+      "Viral croup never causes stridor"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Epiglottitis typically has rapid onset, high fever, drooling, dysphagia, and muffled voice without a prominent barking seal cough, whereas croup typically features a barking cough and hoarseness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15064,
+    "text": "Which antibiotic class is typically included in empiric IV therapy for acute epiglottitis?",
+    "options": [
+      "A third-generation cephalosporin (such as ceftriaxone or cefotaxime)",
+      "Topical clotrimazole cream",
+      "Oral metronidazole for mild viral croup",
+      "Subcutaneous insulin"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A third-generation cephalosporin (such as ceftriaxone or cefotaxime)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15065,
+    "text": "After a child with epiglottitis is intubated in the operating room or ICU, what nursing care is essential?",
+    "options": [
+      "Continuous cardiorespiratory and SpO2 monitoring, tube security, suctioning/airway care, sedation/comfort per protocol, and preventing accidental extubation",
+      "Removing the endotracheal tube after 2 minutes without assessment",
+      "Leaving alarm limits turned off",
+      "Allowing the child to pull on tubing unmonitored"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Continuous cardiorespiratory and SpO2 monitoring, tube security, suctioning/airway care, sedation/comfort per protocol, and preventing accidental extubation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15066,
+    "text": "Which immunization has most significantly reduced severe acute epiglottitis in children?",
+    "options": [
+      "Haemophilus influenzae type b (Hib) vaccine",
+      "Measles-rubella vaccine alone",
+      "Hepatitis A vaccine alone",
+      "Varicella vaccine alone"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Haemophilus influenzae type b (Hib) vaccine\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15067,
+    "text": "In a child with upper airway obstruction, which sign indicates worsening hypoxia or impending arrest?",
+    "options": [
+      "Increasing restlessness or sudden lethargy/somnolence, cyanosis, bradycardia, or diminishing stridor/breath sounds due to minimal airflow",
+      "Calm alertness with rosy skin and SpO2 99%",
+      "Normal capillary refill and cheerful play",
+      "Resolution of retractions along with normal breathing"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Increasing restlessness or sudden lethargy/somnolence, cyanosis, bradycardia, or diminishing stridor/breath sounds due to minimal airflow\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15068,
+    "text": "Why is forcing a child with severe upper airway distress to lie supine dangerous?",
+    "options": [
+      "Lying flat can allow soft tissues/epiglottis to fall backward and compromise the airway further",
+      "Supine posture increases lung compliance by 500%",
+      "It stops fever instantly",
+      "It cures viral infections"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Lying flat can allow soft tissues/epiglottis to fall backward and compromise the airway further\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15069,
+    "text": "Which droplet precaution measure is appropriate when caring for a child with suspected acute epiglottitis or respiratory viral croup?",
+    "options": [
+      "Wearing a mask (and eye protection/gown as indicated by policy) during close care plus strict hand hygiene",
+      "Never washing hands between patients",
+      "Sharing masks among staff",
+      "Leaving contaminated linens on the floor"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Wearing a mask (and eye protection/gown as indicated by policy) during close care plus strict hand hygiene\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15070,
+    "text": "When preparing emergency bedside equipment for a child with suspected epiglottitis, what should be immediately accessible?",
+    "options": [
+      "Bag-valve-mask with oxygen, suction, pulse oximetry/cardiac monitor, and intubation/emergency airway supplies",
+      "Urinary catheter tray only",
+      "Otoscope and tuning fork only",
+      "Suture removal kit only"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Bag-valve-mask with oxygen, suction, pulse oximetry/cardiac monitor, and intubation/emergency airway supplies\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15071,
+    "text": "How should a nurse speak to a child with mild croup who is frightened in the emergency department?",
+    "options": [
+      "Use a calm, reassuring voice, keep the child with a caregiver, and explain simple steps gently",
+      "Shout commands to stop crying immediately",
+      "Threaten the child with injections",
+      "Separate the child from parents unnecessarily"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Use a calm, reassuring voice, keep the child with a caregiver, and explain simple steps gently\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15072,
+    "text": "A 2-year-old suddenly chokes while eating peanuts and develops acute coughing, gagging, and stridor/wheezing without prior fever or URI. Which condition must be considered alongside croup?",
+    "options": [
+      "Foreign body aspiration",
+      "Neonatal jaundice",
+      "Type 1 diabetes mellitus",
+      "Scoliosis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Foreign body aspiration\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15073,
+    "text": "Two children present at triage: Child A is a 2-year-old with high fever, drooling, muffled voice, and sitting upright; Child B is a 2-year-old with a mild barking cough, no stridor at rest, and normal SpO2. Which child requires immediate resuscitation/airway team alert?",
+    "options": [
+      "Child A",
+      "Child B",
+      "Both equally after 2 hours in the waiting room",
+      "Neither requires attention"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Child A\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15074,
+    "text": "Which finding in a child with croup indicates that they are safe for discharge after receiving oral dexamethasone and observation?",
+    "options": [
+      "No stridor at rest, minimal or no retractions, normal oxygen saturation, ability to drink fluids, and reliable caregivers who understand return precautions",
+      "Loud stridor at rest and marked sternal retractions",
+      "Inability to swallow saliva or fluids",
+      "Lethargy and cyanosis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"No stridor at rest, minimal or no retractions, normal oxygen saturation, ability to drink fluids, and reliable caregivers who understand return precautions\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15075,
+    "text": "Why is oral dexamethasone often preferred over intramuscular injection in children with croup when they can tolerate oral intake?",
+    "options": [
+      "It is effective, inexpensive, long-acting, and avoids painful injections that can cause crying and distress",
+      "It acts in 1 second",
+      "It replaces oxygen in severe hypoxia",
+      "It prevents all viral illnesses for life"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"It is effective, inexpensive, long-acting, and avoids painful injections that can cause crying and distress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15076,
+    "text": "Which statement about cool mist or steam therapy in croup is accurate?",
+    "options": [
+      "Mist/steam has limited proven clinical benefit and should never delay proven treatments like corticosteroids or epinephrine, nor cause burns or chilling",
+      "Hot boiling steam near a child's face is recommended for all children",
+      "Mist replaces dexamethasone in severe croup",
+      "Steam cures bacterial epiglottitis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Mist/steam has limited proven clinical benefit and should never delay proven treatments like corticosteroids or epinephrine, nor cause burns or chilling\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15077,
+    "text": "When assessing a child with stridor, which observation reflects respiratory muscle effort?",
+    "options": [
+      "Suprasternal, intercostal, or subcostal retractions and nasal flaring",
+      "Warm, dry skin with normal respiratory rate",
+      "Calm sleep with quiet breathing",
+      "Normal feeding without pauses"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Suprasternal, intercostal, or subcostal retractions and nasal flaring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15078,
+    "text": "Which sign suggests a child with croup is becoming fatigued from prolonged increased work of breathing?",
+    "options": [
+      "Decreasing chest wall movement, drowsiness/lethargy, or pale/cyanotic skin",
+      "Alertness and playful behavior",
+      "Steady appetite and normal activity",
+      "Pink lips and SpO2 98%"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Decreasing chest wall movement, drowsiness/lethargy, or pale/cyanotic skin\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15079,
+    "text": "A child with croup has stridor at rest, moderate retractions, and SpO2 91% on room air. What orders/interventions are typically expected?",
+    "options": [
+      "Supplemental oxygen, systemic corticosteroid, nebulized epinephrine per order, continuous monitoring, and calm positioning",
+      "Immediate discharge home with no follow-up",
+      "Routine chest physiotherapy",
+      "Oral sedatives"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Supplemental oxygen, systemic corticosteroid, nebulized epinephrine per order, continuous monitoring, and calm positioning\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15080,
+    "text": "Why is it important to avoid inserting anything into the mouth or pharynx of a child with suspected epiglottitis?",
+    "options": [
+      "Direct stimulation can provoke laryngospasm or acute swelling/obstruction of an already compromised airway",
+      "It improves voice clarity",
+      "It lowers body temperature",
+      "It cures the infection"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Direct stimulation can provoke laryngospasm or acute swelling/obstruction of an already compromised airway\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15081,
+    "text": "Which parent behavior helps reduce home triggers for recurrent croup or airway irritation?",
+    "options": [
+      "Keeping the home smoke-free and practicing regular handwashing",
+      "Smoking indoors near the child",
+      "Ignoring vaccination schedules",
+      "Giving unprescribed leftover antibiotics"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Keeping the home smoke-free and practicing regular handwashing\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15082,
+    "text": "What does a muffled (\"hot-potato\") voice in a febrile child with drooling suggest?",
+    "options": [
+      "Supraglottic swelling/pharyngeal or epiglottic involvement affecting resonance and swallowing",
+      "Normal vocal cord vibration",
+      "Mild seasonal allergy",
+      "Healthy hydration"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Supraglottic swelling/pharyngeal or epiglottic involvement affecting resonance and swallowing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15083,
+    "text": "Which statement is true about expiratory wheezes versus inspiratory stridor?",
+    "options": [
+      "Inspiratory stridor typically points to extrathoracic upper airway narrowing, whereas expiratory wheezes often reflect lower/intrathoracic airway narrowing",
+      "Both sounds mean the exact same anatomical site in every patient",
+      "Inspiratory stridor only occurs in the lower alveoli",
+      "Expiratory wheezes indicate epiglottitis"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Inspiratory stridor typically points to extrathoracic upper airway narrowing, whereas expiratory wheezes often reflect lower/intrathoracic airway narrowing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15084,
+    "text": "After receiving nebulized epinephrine for moderate croup, a child's stridor at rest resolves and retractions improve. What should the nurse do next?",
+    "options": [
+      "Continue close observation and monitoring over the prescribed observation window for possible rebound symptoms before discharge decisions",
+      "Immediately turn off all monitors and send the child home without observation",
+      "Give a second dose immediately even though symptoms improved",
+      "Place the child supine and leave the room"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Continue close observation and monitoring over the prescribed observation window for possible rebound symptoms before discharge decisions\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15085,
+    "text": "Which clinical feature is more typical of viral croup than acute epiglottitis?",
+    "options": [
+      "Barking cough and hoarseness, often preceded by mild upper respiratory symptoms",
+      "Profuse drooling with inability to swallow saliva and tripod posture",
+      "Rapid fulminant airway closure within hours without barking cough",
+      "Absence of any cough"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Barking cough and hoarseness, often preceded by mild upper respiratory symptoms\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15086,
+    "text": "Which action is the highest priority for any child with acute upper airway obstruction and suspected epiglottitis?",
+    "options": [
+      "Maintain a patent airway, keep the child calm in a comfortable upright position, avoid distressing throat exams, and expedite definitive airway/medical care",
+      "Delay care for 24 hours to see if symptoms pass",
+      "Force oral intake while lying down",
+      "Administer routine chest percussion"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_croup_acute_epiglottitis",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Maintain a patent airway, keep the child calm in a comfortable upright position, avoid distressing throat exams, and expedite definitive airway/medical care\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

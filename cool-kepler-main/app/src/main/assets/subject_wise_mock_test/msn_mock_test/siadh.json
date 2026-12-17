@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8217,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the core pathophysiological abnormality in SIADH?",
+    "options": [
+      "Excessive/inappropriate secretion or action of antidiuretic hormone (ADH) leading to water retention, concentrated urine, and dilutional hyponatremia",
+      "Complete absence of ADH causing dilute polyuria",
+      "Excessive insulin secretion causing low blood sugar",
+      "Excessive aldosterone causing hypernatremia only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive/inappropriate secretion or action of antidiuretic hormone (ADH) leading to water retention, concentrated urine, and dilutional hyponatremia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8218,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte and urine concentration pattern is classic in SIADH?",
+    "options": [
+      "Hyponatremia (low serum sodium) and low serum osmolality with inappropriately concentrated urine (high urine osmolality/specific gravity relative to low plasma osmolality)",
+      "Hypernatremia with dilute urine (specific gravity 1.001)",
+      "High blood glucose of 600 mg/dL with ketonuria",
+      "High urine output of 8 L/day with low serum osmolality"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyponatremia (low serum sodium) and low serum osmolality with inappropriately concentrated urine (high urine osmolality/specific gravity relative to low plasma osmolality)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8219,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with small-cell lung cancer (or recent CNS/pulmonary disorder) has headache, nausea, confusion, low urine output with high urine osmolality, and a serum sodium of 122 mEq/L. What condition is strongly suggested?",
+    "options": [
+      "SIADH (Syndrome of Inappropriate Antidiuretic Hormone secretion)",
+      "Diabetes Insipidus",
+      "Diabetic Ketoacidosis",
+      "Hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SIADH (Syndrome of Inappropriate Antidiuretic Hormone secretion)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8220,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a primary first-line nursing/medical measure in managing mild-to-moderate SIADH?",
+    "options": [
+      "Fluid restriction (as ordered) and treating the underlying cause, while monitoring serum sodium, I&O, weight, and neurological status",
+      "Forcing 4 liters of plain water daily",
+      "Giving large doses of desmopressin",
+      "Administering insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluid restriction (as ordered) and treating the underlying cause, while monitoring serum sodium, I&O, weight, and neurological status\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8221,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a serum sodium of 116 mEq/L and is having seizures and severe confusion. Which acute therapy may be ordered by the physician in a monitored setting?",
+    "options": [
+      "Carefully controlled hypertonic saline (such as 3% sodium chloride per protocol) with close sodium and neurological/cardiopulmonary monitoring",
+      "Plain hypotonic 5% dextrose in water IV",
+      "Oral water loading",
+      "Stopping all vital sign checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Carefully controlled hypertonic saline (such as 3% sodium chloride per protocol) with close sodium and neurological/cardiopulmonary monitoring\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8222,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is raising chronic hyponatremia too rapidly dangerous?",
+    "options": [
+      "Overly rapid correction of chronic hyponatremia can cause osmotic demyelination syndrome (central pontine myelinolysis) and severe neurological injury",
+      "Rapid correction causes immediate hyperkalemia",
+      "Rapid correction lowers blood sugar to zero",
+      "It has no neurological risk"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Overly rapid correction of chronic hyponatremia can cause osmotic demyelination syndrome (central pontine myelinolysis) and severe neurological injury\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8223,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on fluid restriction for SIADH complains of dry mouth and thirst. How can the nurse support comfort without breaking the fluid limit?",
+    "options": [
+      "Provide frequent moistened oral care/swabs, ice chips counted toward the fluid allowance if permitted, lip balm, and explain the reason for the fluid limit",
+      "Give extra unmeasured glasses of water secretly",
+      "Give salty snacks to increase thirst without explanation",
+      "Ignore the patient’s discomfort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provide frequent moistened oral care/swabs, ice chips counted toward the fluid allowance if permitted, lip balm, and explain the reason for the fluid limit\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8224,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neurological signs can occur as hyponatremia in SIADH worsens and causes cerebral edema?",
+    "options": [
+      "Headache, nausea/vomiting, lethargy, confusion, agitation, muscle weakness/cramps, seizures, or coma",
+      "Cold intolerance and dry skin only",
+      "Fruity breath odor",
+      "Bulging eyes with lid lag only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Headache, nausea/vomiting, lethargy, confusion, agitation, muscle weakness/cramps, seizures, or coma\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8225,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient with SIADH on fluid restriction. Which observation would indicate improving status?",
+    "options": [
+      "Serum sodium rising gradually toward normal, clearing mental status/headache resolution, and balanced/appropriate fluid status",
+      "Serum sodium dropping further from 124 to 115 mEq/L",
+      "New onset of seizures",
+      "Sudden weight gain of 3 kg in 1 day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum sodium rising gradually toward normal, clearing mental status/headache resolution, and balanced/appropriate fluid status\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8226,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which categories of conditions commonly trigger SIADH?",
+    "options": [
+      "CNS disorders (stroke, trauma, infection, tumor), pulmonary diseases (pneumonia, TB, positive-pressure ventilation), malignancies (especially small-cell lung cancer), and certain medications (e.g., SSRIs, carbamazepine, certain chemotherapy/opioids)",
+      "Seasonal hay fever alone",
+      "Mild iron deficiency alone",
+      "Ingrown toenail alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CNS disorders (stroke, trauma, infection, tumor), pulmonary diseases (pneumonia, TB, positive-pressure ventilation), malignancies (especially small-cell lung cancer), and certain medications (e.g., SSRIs, carbamazepine, certain chemotherapy/opioids)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8227,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a nursing diagnosis of \"Excess Fluid Volume\" / \"Risk for Decreased Intracranial Adaptive Capacity.\" Which safety precaution is essential if the patient becomes confused or unsteady?",
+    "options": [
+      "Implement fall and seizure precautions, perform frequent neurological checks, and maintain close supervision",
+      "Leave the patient alone in a high bed with rails down",
+      "Give oral fluids while seizing",
+      "Skip neurological checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Implement fall and seizure precautions, perform frequent neurological checks, and maintain close supervision\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8228,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is urine osmolality/concentration in SIADH described as \"inappropriately high/concentrated\"?",
+    "options": [
+      "Because serum osmolality is low (which normally suppresses ADH and produces dilute urine), yet ADH continues concentrating the urine",
+      "Because blood sugar is 500 mg/dL",
+      "Because the patient has zero kidneys",
+      "Because urine contains only pure water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because serum osmolality is low (which normally suppresses ADH and produces dilute urine), yet ADH continues concentrating the urine\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8229,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH is receiving IV fluids before the diagnosis was recognized. Why are hypotonic IV fluids (such as 0.45% saline or D5W) generally avoided/harmful in SIADH?",
+    "options": [
+      "Hypotonic/free-water fluids add excess water that worsens dilutional hyponatremia and cerebral edema",
+      "Hypotonic fluids raise serum sodium to 170 mEq/L instantly",
+      "They cure SIADH in 1 minute",
+      "They have no effect on sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypotonic/free-water fluids add excess water that worsens dilutional hyponatremia and cerebral edema\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8230,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which medication class (vasopressin receptor antagonists, such as tolvaptan/conivaptan in specific clinical settings) acts at ADH receptors to promote free-water excretion?",
+    "options": [
+      "Vasopressin receptor antagonists (vaptans, used under specialist/protocol guidance)",
+      "Insulin",
+      "Warfarin",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vasopressin receptor antagonists (vaptans, used under specialist/protocol guidance)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 8231,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a fluid restriction of 1,000 mL/24 hr. The nurse notes a 500 mL IV antibiotic piggyback bag was infused. What must the nurse do?",
+    "options": [
+      "Include the 500 mL IV fluid (and any IV flushes/oral liquids/ice) in the patient’s total 24-hour fluid intake and adjust remaining oral allowance per orders",
+      "Exclude IV fluids from intake totals",
+      "Give another 1,500 mL of water anyway",
+      "Stop charting intake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Include the 500 mL IV fluid (and any IV flushes/oral liquids/ice) in the patient’s total 24-hour fluid intake and adjust remaining oral allowance per orders\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8232,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does SIADH differ from Diabetes Insipidus regarding serum sodium and urine concentration?",
+    "options": [
+      "SIADH causes hyponatremia with concentrated urine; DI causes hypernatremia (when uncompensated) with dilute urine",
+      "SIADH causes hypernatremia with dilute urine; DI causes hyponatremia with concentrated urine",
+      "Both cause high blood sugar",
+      "Both cause low blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SIADH causes hyponatremia with concentrated urine; DI causes hypernatremia (when uncompensated) with dilute urine\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8233,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe pneumonia develops a serum sodium of 126 mEq/L, low serum osmolality, and concentrated urine. Why can pneumonia be associated with SIADH?",
+    "options": [
+      "Pulmonary infections/inflammation and intrathoracic pressure/hypoxic pathways can stimulate inappropriate ADH release",
+      "Pneumonia destroys the pancreas",
+      "Pneumonia causes high blood sugar only",
+      "Pneumonia increases ADH excretion in stool"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pulmonary infections/inflammation and intrathoracic pressure/hypoxic pathways can stimulate inappropriate ADH release\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8234,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which daily trend helps monitor fluid balance in a patient with SIADH?",
+    "options": [
+      "Daily morning weight, strict intake and output, and serial serum sodium/osmolality",
+      "Checking hair length",
+      "Measuring pupil diameter only",
+      "Checking bleeding time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Daily morning weight, strict intake and output, and serial serum sodium/osmolality\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8235,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH is receiving hypertonic saline (3% NaCl) in an acute care unit for severe hyponatremia. Which nursing assessments are vital?",
+    "options": [
+      "Frequent neurological checks, vital signs/cardiopulmonary assessment (for fluid overload/pulmonary edema), strict I&O, IV site patency, and scheduled serum sodium checks",
+      "Checking blood glucose only once a week",
+      "Leaving the patient unmonitored",
+      "Giving extra water by mouth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Frequent neurological checks, vital signs/cardiopulmonary assessment (for fluid overload/pulmonary edema), strict I&O, IV site patency, and scheduled serum sodium checks\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8236,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is an early sign of hyponatremia from SIADH?",
+    "options": [
+      "Headache, nausea, anorexia, or mild confusion/lethargy",
+      "Fruity breath with deep rapid breathing",
+      "Severe thirst with 6 L/day dilute urine",
+      "Exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Headache, nausea, anorexia, or mild confusion/lethargy\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8237,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH asks why they are on a fluid restriction when their urine output seems low. What is the best explanation?",
+    "options": [
+      "\"Your body is holding onto extra water because of excess ADH, which dilutes your blood sodium; limiting fluids helps your sodium level return safely toward normal.\"",
+      "\"Your kidneys are making too much salt.\"",
+      "\"Fluid restriction is meant to raise your blood sugar.\"",
+      "\"You can drink as much water as you want anytime.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Your body is holding onto extra water because of excess ADH, which dilutes your blood sodium; limiting fluids helps your sodium level return safely toward normal.\"\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8238,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Typically, a patient with pure SIADH does NOT exhibit gross peripheral or pulmonary edema despite water retention because:",
+    "options": [
+      "Total body water expansion is moderate and distributed across total body water rather than causing overt clinical edema in most uncomplicated cases",
+      "Water evaporates through the nails",
+      "ADH removes all albumin from blood",
+      "The heart stops pumping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Total body water expansion is moderate and distributed across total body water rather than causing overt clinical edema in most uncomplicated cases\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8239,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with subarachnoid hemorrhage or head injury develops serum sodium of 124 mEq/L, low serum osmolality, and concentrated urine. Why must neurological status be watched closely?",
+    "options": [
+      "Hyponatremia can worsen cerebral edema and alter mental status or trigger seizures on top of existing brain injury",
+      "Low sodium improves brain swelling",
+      "Head injury prevents hyponatremia symptoms",
+      "Neuro checks are only needed once a day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyponatremia can worsen cerebral edema and alter mental status or trigger seizures on top of existing brain injury\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8240,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lab value reflects the concentration of solutes in the blood plasma?",
+    "options": [
+      "Serum osmolality (typically low in SIADH due to water excess)",
+      "Bleeding time",
+      "Serum lipase",
+      "Tidal volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum osmolality (typically low in SIADH due to water excess)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8241,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a serum sodium of 128 mEq/L and is ordered a 1,200 mL/day fluid restriction. At 2:00 PM, 950 mL has already been taken. What should the nurse do?",
+    "options": [
+      "Pace the remaining 250 mL carefully for the rest of the day/evening, coordinate with the team/dietary/medications, and monitor intake closely",
+      "Give another 1,000 mL before dinner",
+      "Ignore the remaining limit",
+      "Stop all assessments"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pace the remaining 250 mL carefully for the rest of the day/evening, coordinate with the team/dietary/medications, and monitor intake closely\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8242,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What happens to urine output volume in SIADH compared with Diabetes Insipidus?",
+    "options": [
+      "SIADH typically has reduced/low urine output with concentrated urine, whereas DI has markedly increased/high urine output with dilute urine",
+      "Both have 10 L/day of dilute urine",
+      "SIADH has 10 L/day of urine and DI has 0 mL/day",
+      "Neither affects urine output"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SIADH typically has reduced/low urine output with concentrated urine, whereas DI has markedly increased/high urine output with dilute urine\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8243,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking a medication known to trigger SIADH develops nausea, headache, and serum sodium of 125 mEq/L. What is an important medical step?",
+    "options": [
+      "Notify the prescriber to evaluate and potentially discontinue/substitute the offending medication alongside fluid/sodium management",
+      "Double the offending medication",
+      "Give extra free water",
+      "Disregard the low sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the prescriber to evaluate and potentially discontinue/substitute the offending medication alongside fluid/sodium management\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8244,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical sign suggests severe cerebral edema from profound hyponatremia?",
+    "options": [
+      "Seizures, stupor/coma, obtundation, or respiratory compromise",
+      "Dry brittle fingernails only",
+      "Mild hunger only",
+      "Normal alert conversation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Seizures, stupor/coma, obtundation, or respiratory compromise\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8245,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse notes a patient with SIADH has a serum sodium of 131 mEq/L, mild headache, and is alert. What should the nurse monitor closely?",
+    "options": [
+      "Neurological status, fluid restriction adherence, I&O, daily weight, and repeat serum sodium levels",
+      "Serum amylase only",
+      "Bleeding time only",
+      "Visual acuity only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neurological status, fluid restriction adherence, I&O, daily weight, and repeat serum sodium levels\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8246,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which organ is the primary target of ADH for water conservation?",
+    "options": [
+      "Kidneys (distal convoluted tubule and collecting duct)",
+      "Stomach",
+      "Pancreas",
+      "Spleen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kidneys (distal convoluted tubule and collecting duct)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8247,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a serum sodium of 121 mEq/L and is drowsy. Why is keeping bed rails up (per fall policy) and assisting with ambulation important?",
+    "options": [
+      "Hyponatremia can cause confusion, dizziness, unsteadiness, and seizures, increasing fall and injury risk",
+      "Bed rails cure low sodium directly",
+      "Low sodium improves balance and strength",
+      "Falls never happen in hyponatremia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyponatremia can cause confusion, dizziness, unsteadiness, and seizures, increasing fall and injury risk\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8248,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which urine electrolyte finding is typically preserved/elevated rather than severely depleted in SIADH despite hyponatremia?",
+    "options": [
+      "Urine sodium is typically not appropriately low (often > 20–40 mEq/L) despite low serum sodium",
+      "Urine sodium is always 0 mEq/L in all cases",
+      "Urine glucose is 1,000 mg/dL",
+      "Urine contains ketones only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urine sodium is typically not appropriately low (often > 20–40 mEq/L) despite low serum sodium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8249,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH is ordered a loop diuretic alongside fluid restriction/hypertonic therapy per provider orders. Why might a loop diuretic be used in selected cases?",
+    "options": [
+      "Loop diuretics impair the renal medullary concentrating gradient and promote free-water excretion under medical supervision",
+      "Loop diuretics stop urine output completely",
+      "Loop diuretics lower serum sodium to 100 mEq/L on purpose",
+      "Loop diuretics replace all sodium with sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loop diuretics impair the renal medullary concentrating gradient and promote free-water excretion under medical supervision\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8250,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition is a classic malignant cause of SIADH?",
+    "options": [
+      "Small-cell lung cancer (ectopic ADH production)",
+      "Basal cell skin tag",
+      "Benign lipoma of the shoulder",
+      "Dental caries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Small-cell lung cancer (ectopic ADH production)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8251,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has serum sodium of 123 mEq/L. Two hours after starting ordered treatment, repeat serum sodium is 125 mEq/L and the patient is more alert. What does this indicate?",
+    "options": [
+      "Gradual, controlled upward trend in serum sodium with clinical improvement",
+      "Dangerous overcorrection in 2 hours",
+      "Worsening hyponatremia",
+      "Normal serum sodium of 140 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gradual, controlled upward trend in serum sodium with clinical improvement\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8252,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"hyponatremia\" generally mean in adult serum chemistry?",
+    "options": [
+      "Serum sodium below the normal reference range (typically < 135 mEq/L)",
+      "Serum sodium above 145 mEq/L",
+      "Serum potassium above 5.5 mEq/L",
+      "Blood glucose above 200 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum sodium below the normal reference range (typically < 135 mEq/L)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8253,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient with SIADH and notices the patient’s water pitcher is full and untouched, while an IV maintenance bag of 0.45% NaCl is infusing at 100 mL/hr. What should the nurse do?",
+    "options": [
+      "Clarify the IV fluid order/type with the provider immediately, because hypotonic IV fluids can worsen hyponatremia in SIADH",
+      "Leave the hypotonic IV running without question",
+      "Give 1,000 mL of water by mouth",
+      "Turn off all monitors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clarify the IV fluid order/type with the provider immediately, because hypotonic IV fluids can worsen hyponatremia in SIADH\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8254,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is avoiding excessive free water intake essential in SIADH?",
+    "options": [
+      "Because high ADH prevents normal water excretion, extra water is retained and further dilutes serum sodium",
+      "Because water turns into fat in SIADH",
+      "Because extra water raises serum sodium",
+      "Because water blocks oxygen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because high ADH prevents normal water excretion, extra water is retained and further dilutes serum sodium\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8255,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a sudden generalized seizure. After protecting airway and safety and calling for help/provider, which lab and nursing follow-up is critical?",
+    "options": [
+      "Assess airway/oxygenation/vitals and neuro status post-ictally, and obtain/review urgent serum sodium and follow emergency hyponatremia/seizure orders",
+      "Give oral fluids immediately while post-ictal",
+      "Ignore the seizure",
+      "Discharge home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess airway/oxygenation/vitals and neuro status post-ictally, and obtain/review urgent serum sodium and follow emergency hyponatremia/seizure orders\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8256,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which assessment finding helps distinguish SIADH from hypovolemic dehydration?",
+    "options": [
+      "Absence of clinical volume depletion/orthostasis and typically normal/slightly expanded volume without high hematocrit/BUN hemoconcentration",
+      "Low blood glucose of 30 mg/dL",
+      "High urine output of 6 L/day",
+      "Fruity breath"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Absence of clinical volume depletion/orthostasis and typically normal/slightly expanded volume without high hematocrit/BUN hemoconcentration\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8257,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH is being discharged on a daily fluid limit and sodium monitoring. Which teaching point is essential?",
+    "options": [
+      "Follow the prescribed daily fluid limit, attend lab checks for serum sodium, and report headache, nausea, confusion, muscle cramps/weakness, or dizziness promptly",
+      "Drink as much water as desired regardless of fluid restriction",
+      "Skip all follow-up blood tests",
+      "Stop prescribed medications without asking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow the prescribed daily fluid limit, attend lab checks for serum sodium, and report headache, nausea, confusion, muscle cramps/weakness, or dizziness promptly\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8258,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In SIADH, what happens to urine concentration when serum osmolality is low?",
+    "options": [
+      "Urine remains concentrated (higher osmolality/specific gravity than expected for low plasma osmolality)",
+      "Urine becomes extremely dilute with specific gravity 1.000",
+      "Urine stops completely in all cases",
+      "Urine becomes pure glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urine remains concentrated (higher osmolality/specific gravity than expected for low plasma osmolality)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8259,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is reviewing morning labs for a patient with SIADH: serum sodium 127 mEq/L, serum osmolality 262 mOsm/kg, urine osmolality 540 mOsm/kg. Which interpretation fits best?",
+    "options": [
+      "Consistent with SIADH (low serum sodium and low serum osmolality with inappropriately concentrated urine)",
+      "Consistent with uncontrolled Diabetes Insipidus",
+      "Consistent with DKA",
+      "Completely normal labs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Consistent with SIADH (low serum sodium and low serum osmolality with inappropriately concentrated urine)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8260,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing intervention helps prevent accidental extra fluid intake in a patient on fluid restriction?",
+    "options": [
+      "Communicate the fluid limit clearly across shifts and care team, measure all oral/IV fluids, and avoid leaving large pitchers of water at the bedside unless part of the measured allowance",
+      "Leave a 2-liter water pitcher next to the bed unmeasured",
+      "Give extra water with every pill without recording",
+      "Ignore IV fluid volumes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Communicate the fluid limit clearly across shifts and care team, measure all oral/IV fluids, and avoid leaving large pitchers of water at the bedside unless part of the measured allowance\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8261,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has muscle cramps, lethargy, and serum sodium of 122 mEq/L. Why do muscle cramps and weakness occur in hyponatremia?",
+    "options": [
+      "Altered extracellular/intracellular sodium and water balance affects excitable membrane potentials and neuromuscular function",
+      "Sodium builds extra muscle fibers in 1 hour",
+      "Low sodium causes high calcium tetany only",
+      "Muscle cramps never occur in hyponatremia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Altered extracellular/intracellular sodium and water balance affects excitable membrane potentials and neuromuscular function\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8262,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which hormone is secreted in excess in SIADH?",
+    "options": [
+      "Antidiuretic hormone (ADH / vasopressin)",
+      "Glucagon",
+      "Calcitonin",
+      "Thyroxine (T4)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antidiuretic hormone (ADH / vasopressin)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8263,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with SIADH has a fluid restriction of 1,000 mL/24 hr and asks for crushed ice. How should the nurse handle ice chips?",
+    "options": [
+      "Follow the provider order/facility rule and count melted ice volume (typically roughly half of ice volume, or per policy) toward the total fluid restriction",
+      "Give unlimited ice chips without counting",
+      "Ice does not melt into water",
+      "Never ask about fluid restriction rules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow the provider order/facility rule and count melted ice volume (typically roughly half of ice volume, or per policy) toward the total fluid restriction\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8264,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which complication can develop if severe hyponatremia in SIADH is left untreated?",
+    "options": [
+      "Severe cerebral edema, seizures, coma, brainstem herniation, or respiratory arrest",
+      "High blood glucose of 700 mg/dL",
+      "Fruity breath with Kussmaul breathing",
+      "Hair growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe cerebral edema, seizures, coma, brainstem herniation, or respiratory arrest\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8265,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse caring for a patient with SIADH documents daily weight: yesterday 64.0 kg, today 65.2 kg (1.2 kg gain in 24 hours). What does this suggest?",
+    "options": [
+      "Net fluid retention; report to the provider and correlate with I&O, sodium, and neurological/respiratory status",
+      "Loss of 1.2 kg of body water",
+      "Normal weight fluctuation with zero relevance",
+      "Severe dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Net fluid retention; report to the provider and correlate with I&O, sodium, and neurological/respiratory status\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8266,
+    "examTags": [
+      "MSN_SIADH_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which phrase best summarizes SIADH?",
+    "options": [
+      "Excess/inappropriate ADH causing water retention, concentrated urine, low serum osmolality, and dilutional hyponatremia",
+      "Lack of ADH causing dilute polyuria and hypernatremia",
+      "Lack of insulin causing hyperglycemia and ketoacidosis",
+      "Low blood sugar causing adrenergic and neuroglycopenic symptoms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excess/inappropriate ADH causing water retention, concentrated urine, low serum osmolality, and dilutional hyponatremia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 29384,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "A nurse administers the same anxiety scale to a stable group of patients twice, 1 week apart, and finds nearly identical scores both times. Which type of reliability is demonstrated?",
+    "options": [
+      "Test-retest reliability (stability over time)",
+      "Criterion validity",
+      "Construct validity",
+      "Face validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Test-retest reliability assesses consistency/stability across time when the attribute itself is expected to remain stable.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29385,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What does “Internal Consistency Reliability” (often measured by Cronbach's alpha) assess?",
+    "options": [
+      "How well items within a multi-item scale hang together and measure the same underlying construct (homogeneity of items)",
+      "Whether the instrument predicts future disease",
+      "Whether the cover page looks attractive",
+      "Whether two nurses use different scales"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Internal consistency checks item-to-item/item-to-total coherence across items in a scale.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29386,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Two clinical nurses independently score the same set of patient wounds using a pressure-injury grading tool at the same time and achieve high agreement. Which reliability type is this?",
+    "options": [
+      "Inter-rater reliability (equivalence across different observers/raters)",
+      "Test-retest reliability",
+      "Content validity",
+      "Predictive validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inter-rater reliability measures consistency across different assessors scoring the same observation/subject.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29387,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Validity” of a research instrument?",
+    "options": [
+      "The degree to which an instrument accurately measures what it claims or intends to measure",
+      "How fast a questionnaire is printed",
+      "How many pages a tool has",
+      "How many participants drop out"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An instrument can be reliable (consistent) without being valid (accurate for the intended concept), though validity requires adequate reliability. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 1 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29388,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "A panel of 6 obstetric nursing experts reviews a newly drafted postpartum self-care checklist to judge whether its items cover all essential domains of postpartum care thoroughly. Which validity type is being evaluated?",
+    "options": [
+      "Content validity (often quantified via Content Validity Index [CVI])",
+      "Test-retest reliability",
+      "Split-half reliability",
+      "Inter-rater reliability"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Content validity assesses whether items adequately sample the entire domain/content of the construct.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29389,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Face Validity”?",
+    "options": [
+      "A superficial/cursory impression that a tool appears on its face to measure what it intends (weakest form of validity, not sufficient alone)",
+      "Correlation with a gold-standard biological marker",
+      "Cronbach's alpha calculation",
+      "Factor analysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Face validity reflects surface appearance and acceptability rather than rigorous psychometric validation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29390,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "How does “Concurrent Validity” differ from “Predictive Validity” within Criterion Validity?",
+    "options": [
+      "Concurrent validity compares the new tool against an established criterion/gold standard measured at the SAME time; predictive validity assesses how well the tool predicts a future outcome/criterion",
+      "Predictive validity measures only eye color",
+      "Concurrent validity requires 10 years of follow-up",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both compare scores against an external criterion, differing in whether the criterion is concurrent or future.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29391,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is a “Likert Scale”?",
+    "options": [
+      "A summated rating scale offering ordered response anchors (such as Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree) to measure attitudes, perceptions, or agreement",
+      "A blood pressure cuff",
+      "A clinical thermometer",
+      "A stadiometer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Likert scales capture graded agreement or attitude intensity across multiple items.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29392,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which statement compares “Self-Administered Questionnaire” vs. “Structured Interview”? NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 2 of 11",
+    "options": [
+      "A questionnaire is completed directly by the respondent (lower interviewer cost/bias, needs literacy/comprehension and risks non-response); an interview is conducted verbally by the interviewer (higher response/clarification in low-literacy or vulnerable groups, risks social desirability or interviewer bias)",
+      "Interviews never have interviewer bias",
+      "Questionnaires always achieve 100% response",
+      "Interviews cannot use structured questions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Choosing between questionnaire and interview depends on literacy, sensitivity, sample characteristics, and bias risks.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29393,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Social Desirability Bias” during data collection?",
+    "options": [
+      "Tendency of respondents to answer questions in a way they believe is socially approved or expected rather than reporting true behavior/feelings",
+      "Bias from using a digital scale",
+      "Bias from random sampling",
+      "Bias from printing double-sided sheets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Privacy, confidentiality, and neutral non-judgmental phrasing help reduce social desirability bias.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29394,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which data collection method is a “Biophysical Measurement”?",
+    "options": [
+      "Measuring blood pressure, oxygen saturation, serum hemoglobin, weight, or fetal heart rate with validated instruments/assays",
+      "Asking an open-ended interview question",
+      "Distributing a 5-point attitude survey",
+      "Writing a narrative reflection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Biophysical tools measure physiological, anatomical, biochemical, or microbiological variables objectively.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29395,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is a “Participant Observer” vs. “Non-Participant Observer” in observational research?",
+    "options": [
+      "A participant observer engages in the group/setting activities while observing; a non-participant observer observes from outside/without taking part in group activities",
+      "A non-participant observer is blindfolded",
+      "A participant observer never takes notes",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Observation is useful for actual behavior rather than self-report alone, though observer presence can influence behavior.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29396,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which four criteria are classically used to evaluate “Trustworthiness” in qualitative research?",
+    "options": [
+      "Credibility (truth value, analogous to internal validity), Transferability (applicability/context richness), Dependability (stability/consistency over time/decisions, analogous to reliability), and Confirmability (neutrality/grounding in data rather than researcher bias)",
+      "Sensitivity, Specificity, PPV, NPV",
+      "Mean, Median, Mode, Range",
+      "Alpha, Beta, Gamma, Delta NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 3 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lincoln and Guba's trustworthiness criteria evaluate qualitative rigor appropriately without forcing rigid quantitative psychometric terms.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29397,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Member Checking” in qualitative research?",
+    "options": [
+      "Sharing transcripts, summaries, or emerging interpretations with participants to verify whether their experiences and meanings were accurately captured",
+      "Checking hospital ID cards at the door",
+      "Counting survey sheets",
+      "Running an ANOVA test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Member checking supports credibility by confirming resonance with participants' lived accounts.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29398,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why should leading or “double-barreled” questions (asking two separate things in one question, e.g., “Do you find the nurse polite and the ward quiet?”) be avoided on a questionnaire?",
+    "options": [
+      "Leading questions bias responses toward an expected answer; double-barreled questions force one answer for two distinct items, making interpretation ambiguous",
+      "Double-barreled questions are always clearer",
+      "Leading questions guarantee 100% reliability",
+      "Questionnaire items never need clarity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Splitting distinct ideas into single, neutral items improves clarity and measurement accuracy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29399,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is a “Visual Analog Scale (VAS)”?",
+    "options": [
+      "A continuous line (commonly 100 mm or 10 cm) anchored at opposite extremes (e.g., “worst imaginable pain”) where the subject marks their level",
+      "A multi-choice demographic box",
+      "A urine dipstick",
+      "A stethoscope “no pain” to"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "VAS captures fine gradations of subjective symptoms such as pain, dyspnea, or nausea.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29400,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which reliability method splits a multi-item test/scale into two equivalent halves (e.g., odd vs. even items) and correlates scores between the two halves?",
+    "options": [
+      "Split-half reliability",
+      "Inter-rater reliability",
+      "Content validity",
+      "Predictive validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Split-half correlation evaluates internal consistency across halves of an instrument.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29401,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What does “Construct Validity” evaluate?",
+    "options": [
+      "Whether an instrument accurately measures the theoretical construct/concept it claims to measure (tested via factor analysis, known-groups comparison, or convergent/discriminant evidence)",
+      "Cost of printing",
+      "Number of pages",
+      "Date of birth NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 4 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Construct validity examines whether scores behave theoretically as expected for an abstract concept (e.g., resilience, self-efficacy).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29402,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "What is the difference between “Open-Ended” and “Closed-Ended” questions?",
+    "options": [
+      "Open-ended questions allow respondents to answer freely in their own words (rich qualitative/nuanced responses, harder to code statistically); closed-ended questions provide fixed response options (easy to quantify/code, may miss unexpected answers)",
+      "Closed-ended questions have infinite words",
+      "Open-ended questions only use Yes/No",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Combining structured items with an occasional open-ended item balances quantitative coding with rich context.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29403,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is a “Focus Group Discussion (FGD)”?",
+    "options": [
+      "A moderated group interview (typically ~6–10 participants with shared characteristics/topic) that uses group interaction to explore norms, shared views, and diverse perspectives",
+      "A one-on-one blood draw",
+      "A surgical checklist",
+      "A bar graph"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Group dynamics in FGDs can stimulate discussion, though sensitive personal disclosures may be less private than in individual interviews.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29404,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why is translating and back-translating a validated instrument important when using it in a different language (such as Hindi or regional languages)?",
+    "options": [
+      "Forward translation plus independent blind back-translation and cultural/linguistic review help preserve conceptual and psychometric equivalence rather than producing awkward literal phrasing",
+      "Translation is unnecessary if words are guessed",
+      "Back-translation guarantees zero error automatically",
+      "Translated tools never need validation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cross-cultural adaptation ensures items are culturally natural and equivalent in meaning.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29405,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is an “Audit Trail” in qualitative research?",
+    "options": [
+      "Transparent chronological documentation of raw data, field notes, coding decisions, analytic memos, and theme development to support dependability and confirmability",
+      "A financial tax receipt",
+      "A pulse oximeter",
+      "A blood bag"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An audit trail lets external reviewers trace how conclusions were reached from raw data.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29406,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which statement describes “Reliability” vs. “Validity”?",
+    "options": [
+      "Reliability refers to consistency/repeatability of measurement; validity refers to accuracy/truthfulness in measuring the intended attribute",
+      "Validity means repeating a test 100 times",
+      "Reliability means accuracy without consistency",
+      "They are exact synonyms NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 5 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A scale that reads 5 kg heavier every single time is reliable (consistent) but not valid (accurate) until calibrated.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29407,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is a “Checklist” in data collection?",
+    "options": [
+      "A structured list of specific behaviors, steps, or items used to record presence/absence or completion (often “Yes/No” or checked/unchecked) during observation or review",
+      "An open-ended novel",
+      "A blood test",
+      "A statistical formula"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checklists standardize direct observation of clinical procedures or environmental readiness.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29408,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why should a researcher avoid asking ambiguous frequency terms like “sometimes” or “often” without defining them when precise frequency matters?",
+    "options": [
+      "Different respondents interpret “often” differently (e.g., once a week vs. daily), creating measurement variability",
+      "“Often” has a universal exact number for everyone",
+      "Precision reduces clarity",
+      "Frequency never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Specific anchors (e.g., variance. “number of days in the past 7 days”) reduce subjective interpretation",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29409,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Parallel-Forms (Alternate-Forms) Reliability”?",
+    "options": [
+      "Administering two equivalent/alternate versions of an instrument to the same group and correlating their scores to assess equivalence",
+      "Checking blood group",
+      "Measuring height",
+      "Writing a consent note"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alternate forms evaluate consistency across equivalent versions of a measure.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29410,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which factor can lower reliability of a physiological or clinical measurement even if the tool itself is valid?",
+    "options": [
+      "Improper technique, uncalibrated device, rushed administration, fatigue, or inconsistent timing across measurements",
+      "Using a calibrated instrument properly",
+      "Clear instructions",
+      "Consistent protocol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standardized administration and equipment calibration protect measurement reliability.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29411,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Reflexivity” in qualitative research?",
+    "options": [
+      "Critical self-reflection by the researcher on their own assumptions, clinical background, power dynamics, and role in shaping data collection and interpretation",
+      "Knee-jerk patellar tendon reflex",
+      "Calculating standard deviation",
+      "Random number generation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reflexivity strengthens confirmability and transparency in qualitative inquiry. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 6 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29412,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which statement about “Biophysical Data” is true?",
+    "options": [
+      "Biophysical data are objective physiological, clinical, or laboratory measurements that do not rely on respondent self-report recall",
+      "Biophysical data are always subjective opinions",
+      "Biophysical data require no calibration",
+      "Biophysical data cannot be analyzed quantitatively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Objective biophysical indices (e.g., HbA1c, blood pressure, wound area, SpO2) complement self-reported questionnaires.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29413,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Transferability” in qualitative research?",
+    "options": [
+      "Extent to which findings can be transferred or judged relevant to other similar contexts/settings, supported by “thick description” of context and participants",
+      "Transferring a patient by stretcher",
+      "Transferring money",
+      "Calculating p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Detailed contextual description enables readers to evaluate transferability to their own setting.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29414,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why is pretesting/pilot-testing a questionnaire or interview guide important before full data collection?",
+    "options": [
+      "It reveals confusing wording, formatting flaws, completion time, or sensitive items so revisions can be made before main data collection",
+      "It replaces main data collection",
+      "It guarantees zero bias forever",
+      "It eliminates consent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pretesting refines clarity, flow, and feasibility before committing to the full sample.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29415,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Cronbach's Alpha (α)” commonly used to measure?",
+    "options": [
+      "Internal consistency reliability of a multi-item scale (ranging from 0 to 1, with higher values indicating greater item homogeneity)",
+      "Fetal heart rate",
+      "Maternal blood pressure",
+      "Gestational age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cronbach's alpha is a standard indicator of internal consistency across scale items.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29416,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which limitation applies to “Self-Report Questionnaires”?",
+    "options": [
+      "Recall inaccuracy, social desirability bias, literacy/interpretation differences, and potentially lower response rates than face-to-face interviews",
+      "Complete inability to collect numerical scores",
+      "Always requiring invasive blood draws",
+      "Zero possibility of misunderstanding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Knowing self-report limitations helps select complementary methods or interpret findings cautiously. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 7 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29417,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is a “Semi-Structured Interview”?",
+    "options": [
+      "An interview guided by a set of core open-ended questions/topics while allowing flexibility to probe, rephrase, or follow relevant participant leads",
+      "A rigid Yes/No form with zero follow-up",
+      "A blood pressure reading",
+      "A urine test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Semi-structured interviews combine consistent topic coverage across participants with conversational depth.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29418,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why should demographic items (like age or income) often be placed cleanly and respectfully rather than starting with an intrusive question in an unexpected place?",
+    "options": [
+      "Logical sequencing and clear, non-intrusive framing encourage comfort, rapport, and honest completion",
+      "Question order never affects responses",
+      "Demographics must be hidden",
+      "Respondents dislike clear layout"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thoughtful questionnaire flow supports engagement and data quality.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29419,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Known-Groups Validity” (a form of construct validity)?",
+    "options": [
+      "Demonstrating that a tool discriminates between groups known to differ on the construct (e.g., higher depression scores in diagnosed depressed patients vs. healthy controls)",
+      "Measuring blood glucose",
+      "Counting hospital beds",
+      "Writing a bibliography"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Expected differences across known groups support construct validity.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29420,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "When observing clinical hand-hygiene compliance in a ward, why might covert or unobtrusive/less obtrusive observation be considered alongside ethics/policy rules?",
+    "options": [
+      "Because overt observation can trigger temporary behavioral change (Hawthorne effect), though ethical and institutional transparency/consent rules must always be respected",
+      "Because ethics never applies to observation",
+      "Because observation requires no planning",
+      "Because nurses never wash hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Balancing behavioral validity with ethical transparency is essential in observational nursing studies.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29421,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Record / Document Review (Secondary Data Analysis)”?",
+    "options": [
+      "Extracting data from existing records such as medical charts, registries, nursing logs, or birth registers",
+      "Interviewing 500 people live on television",
+      "Performing surgery",
+      "Drawing blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Existing records are cost-effective but depend on the accuracy, completeness, and consistency of routine clinical documentation. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 8 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29422,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why is keeping data collection instruments secure, accurate, and free of unauthorized alteration critical?",
+    "options": [
+      "To protect participant confidentiality, prevent data loss/corruption, and maintain scientific integrity",
+      "To make data hard to find",
+      "To alter scores after analysis",
+      "To skip ethics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sound data stewardship protects subjects and ensures trustworthy evidence.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29423,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: Which validity type checks whether items cover all relevant aspects of a concept based on expert judgment?",
+    "options": [
+      "Content validity",
+      "Test-retest reliability",
+      "Split-half reliability",
+      "Inter-rater reliability"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Content validity verifies domain coverage of an instrument.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29424,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which reliability type evaluates consistency between two different raters scoring the same observation?",
+    "options": [
+      "Inter-rater reliability",
+      "Content validity",
+      "Construct validity",
+      "Face validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inter-rater reliability assesses agreement across observers.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29425,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: Which reliability type assesses stability of a tool over time on an unchanged attribute?",
+    "options": [
+      "Test-retest reliability",
+      "Face validity",
+      "Content validity",
+      "Convergent validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Test-retest reliability evaluates temporal stability.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29426,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why is a “Rating Scale” (like a Likert or numeric scale) different from a simple “Checklist”?",
+    "options": [
+      "A checklist typically records presence/absence or completion categories, whereas a rating scale measures degree, frequency, intensity, or agreement along a continuum/levels",
+      "Checklists measure blood pressure",
+      "Rating scales cannot have numbers",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rating scales capture graduated levels rather than mere presence/absence. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 9 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29427,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What does “Credibility” in qualitative research correspond most closely to in quantitative research?",
+    "options": [
+      "Internal validity (confidence that findings accurately reflect participants' realities)",
+      "External font choice",
+      "Sample size formula",
+      "p-value threshold"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Credibility establishes confidence in the truth and authenticity of qualitative findings.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29428,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why should interviewers avoid interrupting, judging, or coaching respondents during a research interview?",
+    "options": [
+      "To avoid biasing participants' answers and allow authentic, uncoerced perspectives to emerge",
+      "Because interviews should take 10 seconds",
+      "Because judging improves honesty",
+      "Interviewer tone never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neutral, respectful interviewing minimizes interviewer bias.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29429,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: What is “Confirmability” in qualitative research?",
+    "options": [
+      "Degree to which findings are shaped by participants and data rather than researcher bias, motivations, or preconceptions",
+      "Confirming a patient's name",
+      "Running a t-test",
+      "Printing a barcode"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Audit trails, reflexivity, and grounded quotes support confirmability.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29430,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why is checking missing data and incomplete items immediately upon collection helpful during fieldwork?",
+    "options": [
+      "It allows polite clarification/completion while the participant is still available if an item was accidentally skipped, reducing missing-data bias",
+      "It forces people to answer against their will",
+      "It changes participants' opinions",
+      "It deletes data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prompt completeness checks prevent accidental blank items while respecting voluntary refusal.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29431,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "One-liner: Which criterion in qualitative research corresponds most closely to “Reliability” in quantitative research?",
+    "options": [
+      "Dependability (consistency and trackability of data and decisions over time)",
+      "Face validity",
+      "Odds ratio",
+      "Incidence rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dependability reflects stable, documented qualitative processes. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 10 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29432,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Why is matching the data collection tool to the variable and population essential?",
+    "options": [
+      "An appropriate, valid, reliable tool suited to participants' literacy, language, and clinical status produces accurate, meaningful data",
+      "Any random tool works for any variable",
+      "Tools do not affect data quality",
+      "Population traits never matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fit-for-purpose instruments protect data quality and participant burden.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29433,
+    "examTags": [
+      "Subject-NR-Data-Collection",
+      "subject_nr_data_collection"
+    ],
+    "subject": "Tools & Methods of Data Collection",
+    "text": "Which summary rule best guides NORCET/PGI questions on Tools and Methods of Data Collection?",
+    "options": [
+      "Reliability = consistency (test-retest, inter-rater, split-half, Cronbach's alpha); Validity = accuracy for intended construct (face, content, criterion [concurrent/predictive], construct); Qualitative trustworthiness = credibility, transferability, dependability, confirmability",
+      "Confuse reliability with validity",
+      "Treat face validity as sufficient proof of accuracy",
+      "Ignore social desirability and recall bias"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mastering reliability, validity, data collection tools, and qualitative trustworthiness covers core exam concepts cleanly. NORCET & PGI Topic Bank — Tools and Methods of Data Collection Page 11 of 11",
+    "difficulty": "MODERATE"
+  }
+]

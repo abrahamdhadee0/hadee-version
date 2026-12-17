@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23401,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is drawing blood for coagulation studies—prothrombin time (PT), International Normalized Ratio (INR), and activated partial thromboplastin time (aPTT). Which color-coded blood collection tube and additive are used?",
+    "options": [
+      "Light blue top tube containing sodium citrate (3.2% buffered sodium citrate)",
+      "Lavender/purple top tube containing EDTA",
+      "Gray top tube containing sodium fluoride and potassium oxalate",
+      "Green top tube containing lithium heparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Light blue top tubes contain sodium citrate, which reversibly binds calcium ions needed for coagulation cascade testing (PT/INR, aPTT, fibrinogen, D-dimer). The blood-to-anticoagulant ratio is strictly 9:1, so the tube must be filled to the designated fill line."
+  },
+  {
+    "id": 23402,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is collecting a specimen for a complete blood count (CBC) and hemoglobin A1c (HbA1c). Which tube should be selected, and how does its additive preserve blood cells?",
+    "options": [
+      "Lavender/purple top tube containing ethylenediaminetetraacetic acid (EDTA), which chelates calcium to prevent clotting while preserving cellular morphology",
+      "Light blue top tube containing sodium fluoride",
+      "Plain red top tube containing clot activator without anticoagulant",
+      "Dark royal blue trace-element tube with heparin only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lavender/purple EDTA tubes chelate calcium ions to prevent coagulation and maintain blood cell morphology for CBC, blood film, reticulocyte count, and HbA1c. Note that K2EDTA or K3EDTA can slightly elevate potassium if over-drawn or if cross-contamination occurs."
+  },
+  {
+    "id": 23403,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client requires a fasting blood glucose and serum lactate level, and transport to the laboratory will be delayed by 45 minutes. Which blood collection tube prevents ongoing ex vivo glycolysis by red blood cells?",
+    "options": [
+      "Gray top tube containing sodium fluoride (glycolytic inhibitor / enolase inhibitor) and potassium oxalate (anticoagulant)",
+      "Lavender top tube containing EDTA",
+      "Gold/SST tube with clot activator and gel separator",
+      "Light blue top tube with sodium citrate Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 1 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Red blood cells continue consuming glucose via glycolysis after collection, artificially lowering glucose levels over time. Sodium fluoride inhibits enolase in the glycolytic pathway, while potassium oxalate binds calcium to prevent clotting."
+  },
+  {
+    "id": 23404,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In standard phlebotomy order of draw (CLSI guidelines) when collecting multiple tubes during a single venipuncture, which sequence is correct?",
+    "options": [
+      "Blood culture bottles → Light blue (sodium citrate) → Red / Gold SST (clot activator / serum) → Green (heparin) → Lavender/Purple (EDTA) → Gray (sodium fluoride/potassium oxalate)",
+      "Lavender (EDTA) → Gray (fluoride/oxalate) → Light blue (citrate) → Blood cultures",
+      "Gray (fluoride/oxalate) → Lavender (EDTA) → Light blue (citrate) → Red (serum)",
+      "Order of draw does not matter regardless of additives"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Following the proper order of draw prevents cross-contamination of additives—especially potassium salts (K-EDTA, potassium oxalate) which can falsely elevate serum potassium, or citrate/heparin interfering with coagulation or chemistry assays."
+  },
+  {
+    "id": 23405,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why must a light blue top (sodium citrate) coagulation tube be filled completely to its fill mark (9 parts blood to 1 part sodium citrate)?",
+    "options": [
+      "Underfilling leaves excess unbound citrate in the plasma, which can bind calcium added during laboratory testing and falsely prolong PT and aPTT results",
+      "Underfilling causes hemolysis of white blood cells",
+      "Overfilling prevents red blood cells from settling",
+      "Citrate is destroyed by excess blood volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Coagulation assays rely on a fixed blood-to-citrate ratio (9:1); an underfilled tube alters the ratio and can falsely prolong clotting times (PT/INR, aPTT). Also, if a light blue tube is drawn after a winged \"butterfly\" set without a discard tube, air in the tubing dead space can cause underfilling."
+  },
+  {
+    "id": 23406,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which blood collection tube is commonly used for routine chemistry panels (electrolytes, liver function tests, renal profile, lipid profile) when serum is required?",
+    "options": [
+      "Red top tube (no anticoagulant; plain or with clot activator) or Gold/Tiger-top Serum Separator Tube (SST) with clot activator and thixotropic gel",
+      "Lavender top tube with EDTA",
+      "Gray top tube with sodium fluoride",
+      "Light blue top tube with sodium citrate Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 2 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blood in red or gold/SST tubes is allowed to clot (typically ~30 minutes) and centrifuged so serum separates above the clot or gel barrier for routine biochemistry, serology, and therapeutic drug/hormone assays."
+  },
+  {
+    "id": 23407,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube yields plasma rapidly without waiting for full coagulation and is frequently used for STAT chemistry panels or arterial/venous electrolyte/blood gas testing?",
+    "options": [
+      "Green top tube containing sodium heparin, lithium heparin, or Plasma Separator Tube (PST) with lithium heparin and gel",
+      "Lavender top tube with EDTA",
+      "Gray top tube with sodium fluoride",
+      "Pink top tube with K2EDTA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heparin inhibits thrombin formation (via antithrombin III), allowing plasma to be separated immediately by centrifugation without waiting for clot formation. Lithium heparin is avoided when measuring lithium levels, and sodium heparin is avoided when measuring sodium levels."
+  },
+  {
+    "id": 23408,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse draws a blood sample from a client and shakes the tube vigorously instead of gently inverting it. How does vigorous shaking or drawing through a tiny needle with excessive vacuum affect potassium and lactate dehydrogenase (LDH) results?",
+    "options": [
+      "Causes in vitro hemolysis, releasing intracellular potassium (K+), LDH, AST, and phosphate into serum/plasma and falsely elevating their measured values",
+      "Falsely lowers serum potassium to critical hypokalemic levels",
+      "Prevents blood from clotting in a red top tube",
+      "Converts serum into whole blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Red blood cells contain high concentrations of intracellular potassium (~100+ mEq/L) and LDH; hemolysis during specimen collection or handling causes pseudohyperkalemia and falsely elevated LDH/AST."
+  },
+  {
+    "id": 23409,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is typically used in transfusion medicine (blood bank) for ABO typing, Rh factor, and crossmatching? Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 3 of 17",
+    "options": [
+      "Pink top tube (K2EDTA specifically labeled for blood bank) or lavender top tube (EDTA) per facility protocol",
+      "Gray top tube with sodium fluoride",
+      "Green top tube with heparin",
+      "Light blue top tube with sodium citrate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blood bank type-and-screen/crossmatch specimens use EDTA anticoagulated whole blood (commonly pink top K2EDTA tubes with strict labeling/ID verification requirements) to prevent clotting while preserving red cell antigens."
+  },
+  {
+    "id": 23410,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client is scheduled for an ammonia level test. Which special pre-analytical handling requirement applies to an ammonia specimen?",
+    "options": [
+      "Place the tube (typically lavender EDTA or green heparin) immediately on crushed ice/slurry and transport rapidly to the laboratory",
+      "Keep the specimen in a warm incubator at 37°C for 2 hours",
+      "Expose the tube to direct sunlight for 1 hour",
+      "Shake the tube vigorously for 5 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ex vivo deamination of amino acids and proteins continues at room temperature, falsely raising blood ammonia levels; chilling on ice and prompt centrifugation/analysis minimize false elevation."
+  },
+  {
+    "id": 23411,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which analytes (such as bilirubin, beta-carotene, and certain vitamins/drugs) are light-sensitive and require protecting the collection tube from light (e.g., amber tube or foil wrap)?",
+    "options": [
+      "Bilirubin (and vitamins A, B2, B6, C, or porphyrins)",
+      "Sodium and chloride",
+      "Creatinine and urea",
+      "Albumin and fibrinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bilirubin undergoes photodegradation upon exposure to light, leading to falsely low measured bilirubin concentrations if not shielded from light."
+  },
+  {
+    "id": 23412,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is drawing blood from a client who has an intravenous (IV) infusion running in the left forearm. What is the safest venipuncture practice? Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 4 of 17",
+    "options": [
+      "Draw blood from the opposite arm whenever possible; if drawing from the same arm, pause the IV infusion for at least 2 minutes (per policy), draw below the IV site, and discard the first 5 mL of blood",
+      "Draw blood directly above the running IV site without pausing the infusion",
+      "Apply the tourniquet directly over an open skin lesion or infected site",
+      "Leave the tourniquet on for 5 minutes while searching for a vein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Drawing above or too close to a running IV can dilute the specimen or falsely alter electrolytes/glucose (e.g., dextrose or potassium fluids). Tourniquet application should generally be kept brief (< 1 minute) to avoid hemoconcentration."
+  },
+  {
+    "id": 23413,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is prolonged tourniquet application (> 1 minute) during venipuncture discouraged?",
+    "options": [
+      "It causes venous stasis and hemoconcentration (outward shift of water), falsely elevating concentrations of proteins, calcium, iron, and protein-bound analytes",
+      "It causes immediate clotting inside a heparin tube",
+      "It lowers serum calcium to undetectable levels",
+      "It sterilizes the skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Venous stasis increases intravascular hydrostatic pressure, forcing water into tissues and concentrating non-diffusible components such as albumin, total protein, and calcium."
+  },
+  {
+    "id": 23414,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "How should additive blood collection tubes (such as citrate, heparin, EDTA, and fluoride/oxalate tubes) be mixed after collection?",
+    "options": [
+      "Gently invert the tube end-to-end the recommended number of times immediately after collection",
+      "Shake violently up and down like a spray paint can",
+      "Tap hard against a table surface",
+      "Leave unmixed and uncentrifuged on the counter for 4 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gentle inversions (typically 3–4 for citrate, 8–10 for EDTA/heparin/fluoride tubes) mix the anticoagulant thoroughly with blood to prevent microclots while avoiding mechanical red cell lysis."
+  },
+  {
+    "id": 23415,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is collecting blood for trace element testing (such as zinc, copper, or lead). Which tube is preferred? Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 5 of 17",
+    "options": [
+      "Royal blue top tube (certified trace-element-free, with or without EDTA/heparin depending on serum/plasma/whole blood assay)",
+      "Standard uncertified green top tube",
+      "Gray top tube with oxalate",
+      "Light blue top tube with citrate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Royal blue top tubes are manufactured and tested to minimize trace metal contamination from rubber stoppers or glass/plastic walls when measuring trace elements or heavy metals."
+  },
+  {
+    "id": 23416,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is typically used for erythrocyte sedimentation rate (ESR) testing?",
+    "options": [
+      "Lavender top tube containing EDTA (or Westergren citrate method per standard)",
+      "Gray top tube containing sodium fluoride",
+      "Gold SST tube",
+      "Royal blue tube with heparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EDTA anticoagulated whole blood is routinely used for automated/modified Westergren ESR measurements, and specimens should be tested promptly (within standard stability windows) as delayed testing alters red cell rouleaux formation."
+  },
+  {
+    "id": 23417,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is commonly used for crossmatching and HLA/tissue typing or certain molecular/flow cytometry tests when anticoagulated whole blood or plasma is requested without EDTA interference?",
+    "options": [
+      "Yellow top tube containing Acid Citrate Dextrose (ACD) or Sodium Polyanethole Sulfonate (SPS) (depending on blood bank/microbiology vs. molecular/HLA use)",
+      "Gray top tube with fluoride",
+      "Light blue top tube with citrate for PT",
+      "Plain glass tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Yellow top tubes come in two main varieties: ACD (acid citrate dextrose, which preserves red cell viability for blood bank/HLA/DNA studies) and SPS (sodium polyanethole sulfonate, used for microbiology blood cultures to inhibit complement, phagocytosis, and certain antibiotics)."
+  },
+  {
+    "id": 23418,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why should serum separator tubes (gold/tiger-top SST) NOT be used for therapeutic drug monitoring of certain lipophilic drugs (such as phenobarbital or tricyclic antidepressants) when drug binding to the gel separator is a concern? Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 6 of 17",
+    "options": [
+      "Separator gels can sometimes adsorb certain drugs or alter analyte concentrations during prolonged contact, so plain non-gel tubes may be preferred per lab protocol",
+      "Gel turns the blood solid blue",
+      "Gel prevents centrifugation",
+      "Gel adds glucose to the serum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Some therapeutic drugs and hormones can partition into or be adsorbed by barrier gels; following laboratory-specific specimen requirements ensures accurate drug levels."
+  },
+  {
+    "id": 23419,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "What is the difference between serum and plasma?",
+    "options": [
+      "Plasma is the liquid portion of unclotted blood (contains fibrinogen and clotting factors), whereas serum is the liquid remaining after blood has clotted (lacks fibrinogen, which has been converted to fibrin in the clot)",
+      "Serum contains fibrinogen, whereas plasma lacks all proteins",
+      "Plasma is obtained only from urine",
+      "Serum and plasma have identical clotting factor content"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anticoagulated blood centrifuged without clotting yields plasma (retaining fibrinogen); blood allowed to clot in a plain/SST tube and centrifuged yields serum (depleted of fibrinogen and prothrombin consumed during coagulation)."
+  },
+  {
+    "id": 23420,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse draws a lavender top (EDTA) tube and accidentally pours some of that blood into a gold top (serum) tube. Which laboratory error is most likely to occur?",
+    "options": [
+      "Falsely elevated potassium (if K2EDTA/K3EDTA was used) and falsely decreased calcium and magnesium (due to chelation by EDTA)",
+      "Falsely elevated serum calcium",
+      "Falsely decreased white blood cell count",
+      "No effect on any electrolyte"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EDTA strongly chelates divalent cations (Ca2+ , Mg2+ , Zn2+) and potassium EDTA adds potassium, causing marked pseudohypocalcemia, pseudohypomagnesemia, and pseudohyperkalemia if transferred or drawn out of order. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 7 of 17"
+  },
+  {
+    "id": 23421,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "When collecting blood cultures for suspected bacteremia/sepsis, which infection- control and accuracy measure is critical?",
+    "options": [
+      "Perform proper hand hygiene, wear gloves, disinfect the site and bottle tops thoroughly with appropriate antiseptic (e.g., chlorhexidine/alcohol per policy), allow dry time, and draw before starting antimicrobials when clinically feasible",
+      "Skip skin antisepsis if the client has a high fever",
+      "Draw blood cultures through a soiled Foley catheter",
+      "Leave the blood culture bottles open to room air"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Skin antisepsis and proper dry time prevent skin commensals (such as coagulase-negative staphylococci) from contaminating blood cultures and causing false-positive results."
+  },
+  {
+    "id": 23422,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is used for arterial blood gas (ABG) analysis?",
+    "options": [
+      "Pre-heparinized blood gas syringe (typically lithium or sodium heparin), expelled of air bubbles immediately and capped/transported per protocol",
+      "Lavender EDTA tube",
+      "Gray fluoride/oxalate tube",
+      "Plain red glass tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ABG specimens require anticoagulation with heparin to prevent clotting in the blood gas analyzer, elimination of air bubbles (which equilibrate pO2 and pCO2 with room air), and prompt analysis."
+  },
+  {
+    "id": 23423,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why should blood collection tubes containing anticoagulant NOT be transferred from one tube to another?",
+    "options": [
+      "Different tubes contain incompatible additives and specific blood-to-additive ratios; transferring blood causes additive cross-contamination, hemolysis, or inaccurate test results",
+      "Transferred blood automatically turns into urine",
+      "Transferring tubes increases hemoglobin concentration",
+      "Transferring tubes is required for every CBC"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each vacuum tube is calibrated for a specific draw volume and additive; pouring blood between tubes introduces foreign anticoagulants/preservatives and compromises test validity. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 8 of 17"
+  },
+  {
+    "id": 23424,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client is having blood drawn for a lipid panel (total cholesterol, HDL, LDL, triglycerides). Which pre-test instruction is commonly verified depending on laboratory protocol?",
+    "options": [
+      "Confirm fasting status (typically 9–12 hours of water only if a fasting lipid panel is ordered, especially for triglyceride accuracy) and check for recent alcohol intake",
+      "Have the client eat a high-fat ice cream sundae 15 minutes before blood draw",
+      "Instruct the client to run a marathon immediately prior to phlebotomy",
+      "Use a gray tube with oxalate for all lipid panels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postprandial chylomicrons and triglycerides can rise after meals; confirming fasting status (when ordered) and avoiding recent alcohol ensure accurate triglyceride and calculated LDL values."
+  },
+  {
+    "id": 23425,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is used for genetic/DNA testing or viral load PCR assays when whole blood or plasma is requested?",
+    "options": [
+      "Lavender/purple top tube (EDTA) or pink top tube (K2EDTA) (heparin can inhibit PCR polymerase if used improperly)",
+      "Gray top tube with fluoride",
+      "Plain red tube without preservative",
+      "Microbiology SPS tube for all PCRs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EDTA chelates divalent cations needed by nucleases that degrade DNA/RNA and is standard for hematology and many molecular/genetic assays, whereas heparin can interfere with certain PCR amplification reactions."
+  },
+  {
+    "id": 23426,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a capillary (fingerstick or heel-stick) blood collection in infants or adults, what is the correct order of draw?",
+    "options": [
+      "Blood gas capillary specimens first → EDTA microcollection tubes (e.g., CBC) → Other additive microcollection tubes → Serum microcollection tubes last",
+      "Serum microcollection tubes first → EDTA tubes last",
+      "Random order with no priority",
+      "Always squeeze the puncture site forcefully to increase flow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In capillary microcollection, blood gases are drawn first to minimize exposure to room air, followed by hematology/EDTA tubes to avoid platelet clumping, and serum tubes last; excessive \"milking\" or squeezing is avoided because tissue fluid dilutes the sample and causes hemolysis. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 9 of 17"
+  },
+  {
+    "id": 23427,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which anticoagulant in a lavender top tube prevents coagulation?",
+    "options": [
+      "EDTA (ethylenediaminetetraacetic acid), which binds calcium (Ca2+)",
+      "Sodium fluoride",
+      "Thrombin",
+      "Clot activator silica particles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Calcium (Factor IV) is required at multiple steps of the coagulation cascade; EDTA chelates Ca2+ irreversibly under assay conditions, preventing blood from clotting."
+  },
+  {
+    "id": 23428,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which anticoagulant in a light blue top tube prevents coagulation?",
+    "options": [
+      "Sodium citrate, which reversibly binds calcium ions",
+      "Lithium heparin",
+      "Potassium oxalate",
+      "Sodium fluoride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sodium citrate chelates calcium so the specimen does not clot before testing, and the lab can add excess calcium back during PT/aPTT assays to trigger controlled clotting."
+  },
+  {
+    "id": 23429,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "How does heparin (in green top tubes) prevent blood clotting?",
+    "options": [
+      "Enhances the activity of antithrombin III to inhibit thrombin (Factor IIa) and Factor Xa",
+      "Precipitates calcium as calcium oxalate",
+      "Destroys platelets completely",
+      "Inhibits red blood cell glycolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heparin binds antithrombin III and markedly accelerates its neutralization of thrombin and activated clotting factors, preventing fibrin clot formation."
+  },
+  {
+    "id": 23430,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is a lavender top (EDTA) tube unsuitable for routine serum electrolyte (sodium, potassium, calcium) measurement?",
+    "options": [
+      "Potassium EDTA adds exogenous potassium, and EDTA chelates calcium, distorting electrolyte measurements",
+      "EDTA turns serum solid brown",
+      "EDTA destroys sodium ions",
+      "EDTA causes immediate clotting Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 10 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Electrolytes are typically measured in serum (red/gold SST) or heparinized plasma (green PST), not EDTA tubes, because EDTA alters potassium and calcium values."
+  },
+  {
+    "id": 23431,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is used when a client's hematocrit is elevated (e.g., polycythemia with Hct > 55%) and a light blue sodium citrate coagulation tube is drawn?",
+    "options": [
+      "Laboratory protocol may require adjusting the citrate volume in the tube because higher hematocrit means less plasma volume per unit of whole blood",
+      "No adjustment is ever considered for polycythemia",
+      "Use a gray top tube instead for PT/INR",
+      "Freeze the sample at −80°C before drawing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because citrate resides only in the plasma fraction, a markedly elevated hematocrit reduces plasma volume relative to the fixed citrate amount, potentially causing falsely prolonged clotting times unless adjusted per lab protocol."
+  },
+  {
+    "id": 23432,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with a history of mastectomy and axillary lymph node dissection on the right arm requires routine blood draw. Which arm should the nurse use?",
+    "options": [
+      "Use the unaffected left arm (avoiding venipuncture, IVs, and blood pressure cuffs on the affected/lymphedema-prone right arm per clinical precautions)",
+      "Use the right arm because it has larger veins",
+      "Perform a femoral arterial puncture instead without an order",
+      "Draw from the dorsum of the right hand"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Avoiding venipuncture and constrictive pressure on an arm with prior axillary lymph node dissection or lymphedema reduces risk of infection, impaired lymphatic drainage, and lymphedema."
+  },
+  {
+    "id": 23433,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "When labeling a blood specimen tube at the bedside, which action is essential to prevent specimen misidentification errors?",
+    "options": [
+      "Verify client identity using at least two client identifiers (e.g., full name and date of birth/hospital ID) and label the tube accurately in the client's presence at the bedside prior to leaving",
+      "Label the tube later at the nurses' station from memory",
+      "Write only the room number on the tube",
+      "Place the label over the barcode so the scanner cannot read it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proper two-identifier verification and immediate bedside labeling ensure patient safety and prevent catastrophic mislabeling/transfusion or treatment errors; barcodes must remain unobstructed. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 11 of 17"
+  },
+  {
+    "id": 23434,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which blood collection tube is commonly used for measuring plasma renin activity or certain endocrine/metabolic hormones when chilled/EDTA plasma is specified?",
+    "options": [
+      "Lavender top tube (EDTA) (often placed on ice and centrifuged cold per specific assay instructions)",
+      "Gray top tube with fluoride",
+      "Red plain tube left at room temperature for 6 hours",
+      "Blood culture bottle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Many peptide hormones and coagulation/renin assays require EDTA plasma and/or chilled handling to inhibit proteolytic degradation ex vivo; always follow specific laboratory collection instructions."
+  },
+  {
+    "id": 23435,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why must a blood culture bottle generally be drawn BEFORE a light blue sodium citrate tube during a multi-tube venipuncture?",
+    "options": [
+      "To maintain sterility of the blood culture collection and prevent contamination from non-sterile tube stoppers or additives",
+      "Because citrate destroys bacteria in the bottle",
+      "Because blood culture bottles do not use a vacuum",
+      "Because light blue tubes must be drawn last"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Drawing blood cultures first in the order of draw minimizes microbial contamination risk during transfer/collection."
+  },
+  {
+    "id": 23436,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is used for testing crossmatch/compatibility or direct antiglobulin test (direct Coombs test) in a neonate or adult?",
+    "options": [
+      "EDTA anticoagulated tube (pink or lavender top)",
+      "Gray top tube with sodium fluoride",
+      "Green lithium heparin tube for all blood banks",
+      "Plain dry tube with no preservative"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EDTA preserves red blood cells without complement activation or clotting, making it suitable for blood grouping, antibody screen, crossmatch, and direct Coombs testing."
+  },
+  {
+    "id": 23437,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse observes lipemic (milky/turbid) serum after centrifuging a client's blood tube. What commonly causes lipemia? Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 12 of 17",
+    "options": [
+      "Elevated chylomicrons or triglycerides (often from a recent fatty meal or hyperlipidemia), which can interfere with optical/spectrophotometric lab assays",
+      "Excessive water intake 10 minutes before draw",
+      "Low red blood cell count",
+      "Lack of sodium in the diet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High triglyceride/chylomicron levels scatter light in photometric analyzers and can cause analytical interference in several chemistry tests."
+  },
+  {
+    "id": 23438,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is used for cold agglutinin testing or cryoglobulins when the specimen must be kept warm (at 37°C) until separated?",
+    "options": [
+      "Pre-warmed tube (red/plain tube) maintained at 37°C during clotting and centrifugation so cryoglobulins or cold agglutinins do not precipitate prematurely",
+      "Tube packed in ice slurry",
+      "Gray top tube with fluoride",
+      "Lavender EDTA tube in a freezer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cryoglobulins precipitate and cold agglutinins bind red cells when cooled below body temperature; keeping the specimen warm at 37°C until serum separation prevents false results."
+  },
+  {
+    "id": 23439,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is a syringe draw sometimes chosen over an evacuated blood tube when drawing from fragile or small veins in older adults or children?",
+    "options": [
+      "The nurse can control the gentle negative pressure manually, reducing the risk of vein collapse and red blood cell hemolysis",
+      "Syringes do not require a needle",
+      "Syringes automatically separate plasma from cells",
+      "Syringes contain no plastic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High vacuum in evacuated tubes can collapse fragile veins or shear delicate red blood cells; gentle syringe aspiration allows controlled flow before transferring to appropriate tubes via a safety transfer device."
+  },
+  {
+    "id": 23440,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which action prevents needlestick injury immediately after withdrawing the needle from a vein? Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 13 of 17",
+    "options": [
+      "Activate the needle's built-in safety shield immediately and dispose of the entire needle/syringe or holder assembly into a puncture-resistant sharps container without recapping two-handed",
+      "Recap the needle using both hands",
+      "Place the uncapped needle on the bedside table while labeling the tube",
+      "Carry the uncapped needle to the utility room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immediate activation of engineered sharps safety features and prompt disposal into an approved sharps container are essential to prevent bloodborne pathogen exposure (HIV, HBV, HCV)."
+  },
+  {
+    "id": 23441,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is commonly used for measuring brain natriuretic peptide (BNP / NT- proBNP) or certain hematologic coagulation/platelet function assays?",
+    "options": [
+      "Lavender top tube (EDTA) for BNP/NT-proBNP (or specific tube per manufacturer assay)",
+      "Gray top tube with oxalate for all assays",
+      "Microbiology blood culture bottle",
+      "Distilled water tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "BNP is commonly measured in EDTA plasma (and NT-proBNP in serum or EDTA plasma per kit instructions), demonstrating why checking laboratory test directories for specific tube requirements is vital."
+  },
+  {
+    "id": 23442,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why must a Serum Separator Tube (gold/tiger-top SST) be allowed to clot upright for approximately 30 minutes before centrifugation?",
+    "options": [
+      "Complete clot formation ensures clean separation of serum and prevents fibrin strands from forming after centrifugation and clogging analyzer probes",
+      "Clotting converts red blood cells into platelets",
+      "Clotting lowers serum potassium by half",
+      "Centrifugation is impossible before 30 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Centrifuging before clotting is complete can yield incomplete serum separation or late fibrin clot formation that interferes with laboratory instrumentation."
+  },
+  {
+    "id": 23443,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube additive is present in a gray top tube used for glucose tolerance testing (OGTT) or lactate?",
+    "options": [
+      "Sodium fluoride (preservative/antiglycolytic agent) and potassium oxalate (anticoagulant)",
+      "Sodium citrate",
+      "Lithium heparin",
+      "EDTA Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 14 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gray top tubes combine sodium fluoride (inhibits glycolysis) with potassium oxalate (binds calcium to prevent clotting), ideal for glucose and lactate determinations."
+  },
+  {
+    "id": 23444,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is typically used for a peripheral blood smear (differential leukocyte count and RBC morphology)?",
+    "options": [
+      "Lavender/purple top tube containing EDTA",
+      "Gray top tube containing sodium fluoride",
+      "Plain red top tube with no additive",
+      "Light blue top tube with sodium citrate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EDTA prevents clotting while preserving blood cell shapes and staining characteristics for microscopic examination of peripheral blood smears."
+  },
+  {
+    "id": 23445,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client has a heparinized arterial or venous blood sample drawn for electrolytes/blood gases. Which specific heparin salt is preferred if measuring lithium levels or avoiding sodium/potassium bias?",
+    "options": [
+      "Lithium heparin (or balanced electrolyte heparin for blood gases/electrolytes; never lithium heparin to measure serum lithium)",
+      "Potassium oxalate",
+      "Sodium citrate",
+      "Ammonium EDTA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Selecting the appropriate heparin formulation avoids introducing exogenous ions (such as sodium or lithium) that could bias the specific test ordered."
+  },
+  {
+    "id": 23446,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why should a nurse apply firm, direct pressure with sterile gauze (without bending the elbow sharply) after venipuncture?",
+    "options": [
+      "To promote hemostasis and prevent hematoma formation; bending the elbow sharply can increase venous pressure and worsen bruising/hematoma",
+      "To force more blood out of the vein",
+      "To sterilize the needle",
+      "To speed up red blood cell lysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Direct pressure with the arm extended allows normal platelet plug and fibrin clot formation without pooling blood subcutaneously; flexing the elbow can impede venous outflow and promote hematoma. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 15 of 17"
+  },
+  {
+    "id": 23447,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which specimen transport error can cause falsely elevated plasma potassium even without visible red cell lysis?",
+    "options": [
+      "Delayed separation of serum/plasma from cells or refrigeration of whole blood (which slows Na+/K+ -ATPase and allows K+ to leak out of cells into plasma/serum)",
+      "Keeping the specimen at room temperature and centrifuging promptly",
+      "Using a clean venipuncture site",
+      "Labeling the tube at the bedside"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cooling whole blood inhibits Na+/K+ -ATPase activity, causing potassium to shift out of cells into the surrounding fluid; prompt separation of serum/plasma from cells prevents pseudohyperkalemia."
+  },
+  {
+    "id": 23448,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which tube is used when an order specifies \"serum\" for infectious disease serology (e.g., HIV, hepatitis panel, syphilis serology) or thyroid panel (TSH, free T4)?",
+    "options": [
+      "Gold/SST tube or red top tube (per laboratory protocol)",
+      "Gray top tube with sodium fluoride",
+      "Light blue top tube with sodium citrate",
+      "Microbiology SPS tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serology and endocrine immunoassays typically use serum collected in a gold/SST or red top tube after complete clotting and centrifugation."
+  },
+  {
+    "id": 23449,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "If a nurse uses a winged infusion set (\"butterfly\") to draw a light blue sodium citrate coagulation tube as the first tube, why is a discard tube recommended?",
+    "options": [
+      "Air in the tubing dead space reduces the volume of blood entering the light blue tube, altering the required 9:1 blood-to-citrate ratio",
+      "Butterfly tubing contains anticoagulants that destroy platelets",
+      "Discard tubes are used to store extra plasma",
+      "Butterfly needles cannot be used for blood draws"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The plastic tubing of a winged set holds air initially; drawing a non-additive or discard tube first clears the tubing air so the subsequent light blue citrate tube fills accurately to its mark. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 16 of 17"
+  },
+  {
+    "id": 23450,
+    "examTags": [
+      "subject_biochem_blood_collection_tubes",
+      "blood_collection_tubes"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which summary correctly matches blood collection tube color/additive with its primary clinical use?",
+    "options": [
+      "Light blue (sodium citrate) – Coagulation (PT/INR, aPTT); Lavender (EDTA) – Hematology (CBC, HbA1c); Gray (NaF/K-oxalate) – Glucose/Lactate; Gold/Red – Routine Serum Chemistry/Serology",
+      "Gray (NaF/K-oxalate) – CBC; Lavender (EDTA) – PT/INR; Light blue (sodium citrate) – Fasting glucose",
+      "Light blue (sodium citrate) – CBC; Green (heparin) – PT/INR; Red – Glucose tolerance only",
+      "All tubes use the same additive regardless of cap color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standardizing tube selection by cap color and additive—light blue (citrate) for coagulation, lavender (EDTA) for hematology/HbA1c, gray (fluoride/oxalate) for glucose/lactate, and gold/red for serum chemistry/serology—ensures accurate laboratory diagnostics. Biochemistry & Nutrition — Blood Collection Tubes (50 MCQs) Page 17 of 17"
+  }
+]

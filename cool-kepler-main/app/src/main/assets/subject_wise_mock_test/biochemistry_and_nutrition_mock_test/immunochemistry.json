@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23151,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which immunoglobulin class is the predominant antibody in secondary (anamnestic) humoral immune responses and is the only isotype that normally crosses the human placenta via FcRn?",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgE",
+      "IgD"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IgG is the most abundant serum immunoglobulin, mediates opsonization, neutralization, and complement activation, and crosses the placenta to confer passive neonatal immunity."
+  },
+  {
+    "id": 23152,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A newborn has an acute congenital infection with elevated cord/neonatal IgM. Why does elevated IgM in a newborn suggest fetal/neonatal production rather than maternal transfer?",
+    "options": [
+      "Maternal IgM does not cross the placenta normally, so fetal IgM reflects active antigen exposure in utero",
+      "IgM is synthesized only by maternal platelets",
+      "IgM is absent in all healthy adults",
+      "IgM crosses the placenta faster than IgG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pentameric IgM normally cannot cross the placental barrier, so elevated IgM in a neonate points toward intrauterine fetal infection/immune response (assuming minimal placental breach)."
+  },
+  {
+    "id": 23153,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which immunoglobulin is secreted predominantly as a dimer across mucosal surfaces (respiratory, gastrointestinal, genitourinary tracts) and in breast milk?",
+    "options": [
+      "Secretory IgA (sIgA)",
+      "IgE",
+      "IgM",
+      "IgG4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dimeric IgA acquires a secretory component during transcytosis across epithelial cells, protecting mucosal surfaces and providing passive mucosal defense via breast milk. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 1 of 14"
+  },
+  {
+    "id": 23154,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with peanut allergy develops urticaria, wheezing, and hypotension within minutes of exposure. Which immunoglobulin class binds FcεRI on mast cells and basophils to mediate Type I hypersensitivity?",
+    "options": [
+      "IgE",
+      "IgA",
+      "IgM",
+      "IgD"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Allergen cross-linking of IgE bound to high-affinity FcεRI receptors on mast cells and basophils triggers rapid degranulation of histamine, tryptase, leukotrienes, and prostaglandins."
+  },
+  {
+    "id": 23155,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about immunoglobulin structure are true? (PGIMER format) 1. A standard monomeric immunoglobulin has two heavy (H) chains and two light (L) chains linked by disulfide bonds. 2. Variable (V) regions form the antigen-binding site (Fab). 3. Constant (C) regions of heavy chains determine the isotype/class and effector functions (Fc). 4. Light chains in humans are either kappa (κ) or lambda (λ).",
+    "options": [
+      "1, 2, 3, and 4",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 4 only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Monomeric immunoglobulins (IgG, IgD, IgE) have an H2L2 structure with V domains conferring antigen specificity, CH domains determining class/effector function, and κ or λ light chains."
+  },
+  {
+    "id": 23156,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A small molecule (such as a drug or chemical) cannot elicit an antibody response on its own unless chemically coupled to a larger carrier protein. Such a molecule is termed a:",
+    "options": [
+      "Hapten",
+      "Adjuvant",
+      "Opsonin",
+      "Complement protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A hapten can bind an existing antibody/B-cell receptor but is not immunogenic alone unless conjugated to an immunogenic carrier molecule."
+  },
+  {
+    "id": 23157,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a sandwich ELISA (enzyme-linked immunosorbent assay) used to detect a specific viral antigen in patient serum, what is the role of the enzyme-conjugated secondary/detection antibody?",
+    "options": [
+      "It binds the captured antigen and converts a chromogenic or fluorogenic substrate into a measurable signal proportional to antigen amount",
+      "It replicates viral DNA inside the plate well",
+      "It dissolves plastic wells to release antibodies",
+      "It replaces the washing steps permanently Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 2 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In sandwich ELISA, a capture antibody immobilizes the antigen, a detection antibody binds it, and an attached enzyme (such as HRP or alkaline phosphatase) acts on a substrate to generate a quantifiable signal."
+  },
+  {
+    "id": 23158,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which laboratory technique separates proteins by molecular weight (typically via SDS-PAGE), transfers them onto a membrane, and probes specific target proteins using labeled antibodies?",
+    "options": [
+      "Western blot (immunoblot)",
+      "Gas chromatography",
+      "Southern blot",
+      "Nephelometry alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Western blotting detects specific proteins by size and antibody recognition (whereas Southern blot detects DNA and Northern blot detects RNA)."
+  },
+  {
+    "id": 23159,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A rapid point-of-care pregnancy urine strip detects human chorionic gonadotropin (hCG) using antibodies immobilized on a membrane strip with capillary flow. This assay format is a:",
+    "options": [
+      "Lateral flow immunochromatographic assay",
+      "Radial immunodiffusion plate",
+      "Complement fixation test",
+      "Flow cytometry cell sorter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lateral flow assays draw fluid along a porous membrane past labeled conjugate pads, test lines, and procedural control lines to provide rapid qualitative or semi-quantitative results."
+  },
+  {
+    "id": 23160,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Serum protein electrophoresis (SPEP) in a patient with multiple myeloma characteristically shows a sharp, narrow spike in which region?",
+    "options": [
+      "Gamma (or beta/gamma) region representing a monoclonal paraprotein (M-spike)",
+      "Alpha-1 antitrypsin region only",
+      "Pre-albumin region exclusively",
+      "Complete absence of albumin with no globulin bands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clonal proliferation of plasma cells in multiple myeloma produces a homogeneous monoclonal immunoglobulin (\"M-spike\"), typically migrating in the gamma region (or occasionally beta/alpha-2)."
+  },
+  {
+    "id": 23161,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which complement proteins assemble to form the membrane attack complex (MAC, C5b–C9) that inserts into target cell membranes and promotes osmotic lysis?",
+    "options": [
+      "C5b, C6, C7, C8, and polymerized C9",
+      "C1q, C1r, and C1s only",
+      "Factor B and Factor D only",
+      "C3a and C5a only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Terminal complement components C5b through C9 form the MAC pore complex; C3b acts as an opsonin, while C3a and C5a are anaphylatoxins/chemoattractants. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 3 of 14"
+  },
+  {
+    "id": 23162,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Complement component C3 is a central convergence point for which complement activation pathways?",
+    "options": [
+      "Classical, lectin, and alternative pathways",
+      "Intrinsic and extrinsic coagulation pathways only",
+      "Glycolysis and pentose phosphate pathways",
+      "Urea and citric acid cycles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Classical (antibody/immune complex–triggered), lectin (mannose-binding lectin– triggered), and alternative (spontaneous/surface-stabilized) pathways all converge on C3 convertase cleavage of C3 into C3a and C3b."
+  },
+  {
+    "id": 23163,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with systemic lupus erythematosus (SLE) during a flare often shows low serum C3 and C4 levels because:",
+    "options": [
+      "Immune complex–mediated classical complement activation consumes C3 and C4",
+      "Complement proteins are converted into red blood cells",
+      "Complement rises only during remission",
+      "C4 is not involved in classical pathway activation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immune complexes activate the classical pathway (involving C1, C4, C2, and C3), leading to consumption and lowered serum C3 and C4 during active immune complex disease."
+  },
+  {
+    "id": 23164,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about hypersensitivity types is accurate? (PGIMER format) 1. Type I is IgE-mediated immediate hypersensitivity. 2. Type II involves IgG/IgM antibodies against cell-surface or tissue antigens (e.g., autoimmune hemolytic anemia, transfusion reaction). 3. Type III is immune complex–mediated (e.g., serum sickness, Arthus reaction). 4. Type IV is T-cell–mediated delayed-type hypersensitivity (e.g., tuberculin/Mantoux reaction, contact dermatitis).",
+    "options": [
+      "1, 2, 3, and 4",
+      "1 and 3 only",
+      "2 and 4 only",
+      "1, 2, and 4 only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Coombs and Gell classification groups hypersensitivity into IgE-mediated (Type I), antibody-mediated cellular/tissue injury (Type II), immune complex–mediated (Type III), and T-cell– mediated delayed reactions (Type IV)."
+  },
+  {
+    "id": 23165,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A newborn develops jaundice and anemia due to Rh incompatibility between an Rh-negative mother and Rh-positive fetus. Which type of hypersensitivity reaction is primarily involved?",
+    "options": [
+      "Type II (cytotoxic/antibody-mediated) hypersensitivity",
+      "Type I immediate hypersensitivity",
+      "Type IV delayed hypersensitivity",
+      "Non-immune osmotic lysis alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Maternal IgG anti-D antibodies cross the placenta and bind Rh-positive fetal erythrocytes, leading to extravascular/intravascular destruction (Type II hypersensitivity). Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 4 of 14"
+  },
+  {
+    "id": 23166,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a direct Coombs test (direct antiglobulin test), antihuman globulin reagent is added to a patient's washed red blood cells to detect:",
+    "options": [
+      "IgG and/or complement (C3d) already bound in vivo to the patient's red blood cell surfaces",
+      "Free anti-A antibodies in serum only",
+      "Serum ferritin levels",
+      "Platelet count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The direct Coombs test detects antibodies or complement already attached to red cells in vivo (seen in autoimmune hemolytic anemia, hemolytic disease of the newborn, or hemolytic transfusion reactions)."
+  },
+  {
+    "id": 23167,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "An indirect Coombs test (indirect antiglobulin test) detects:",
+    "options": [
+      "Unbound (free) circulating antibodies against red cell antigens in a patient's serum/plasma",
+      "Intracellular hemoglobin variants",
+      "White blood cell DNA mutations",
+      "Serum creatinine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In the indirect Coombs test, test serum is incubated with reagent red blood cells of known antigen profile, and antihuman globulin is added to detect whether red-cell–reactive antibodies are present in the serum."
+  },
+  {
+    "id": 23168,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which acute-phase reactant protein is synthesized in the liver in response to interleukin-6 (IL-6) and rises rapidly during acute bacterial infection or inflammation?",
+    "options": [
+      "C-reactive protein (CRP)",
+      "Prealbumin (transthyretin)",
+      "Transferrin",
+      "Albumin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "CRP is a positive acute-phase protein that binds phosphorylcholine on microbes/damaged cells and activates complement; albumin, prealbumin, and transferrin typically decrease during acute inflammation."
+  },
+  {
+    "id": 23169,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a competitive immunoassay (such as competitive ELISA or radioimmunoassay), how does the signal from a labeled tracer relate to the concentration of unlabeled analyte in the patient sample?",
+    "options": [
+      "Inversely — higher unlabeled patient analyte competes for limited binding sites, reducing bound labeled tracer signal",
+      "Directly — higher patient analyte always increases tracer binding linearly",
+      "There is no relationship between analyte and signal",
+      "Competitive assays measure only nucleic acids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In competitive binding assays, unlabeled sample antigen and a fixed amount of labeled antigen compete for a limited number of antibody sites, so more patient antigen yields less bound label. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 5 of 14"
+  },
+  {
+    "id": 23170,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In an immunoassay, the \"hook effect\" (prozone phenomenon) can occur when an analyte is present at extremely high concentration, causing:",
+    "options": [
+      "A falsely low or moderate result because excess analyte saturates capture and detection antibodies separately without forming sandwich complexes",
+      "A falsely positive result in distilled water",
+      "Instant coagulation of the sample",
+      "Complete disappearance of the control line on a strip without flow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When antigen excess oversaturates both solid-phase capture antibodies and soluble labeled detection antibodies independently, fewer complete \"sandwich\" bridges form, producing a paradoxically low signal unless the sample is diluted."
+  },
+  {
+    "id": 23171,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about MHC Class I and Class II molecules are correct? (PGIMER format) 1. MHC Class I molecules present endogenous peptides (e.g., viral/intracellular) to CD8+ cytotoxic T cells. 2. MHC Class II molecules present exogenous peptides (processed by antigen-presenting cells) to CD4+ helper T cells. 3. MHC Class I is expressed on most nucleated somatic cells. 4. MHC Class II is constitutively expressed on professional antigen-presenting cells (dendritic cells, macrophages, B cells).",
+    "options": [
+      "1, 2, 3, and 4",
+      "1 and 2 only",
+      "3 and 4 only",
+      "1 and 4 only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "CD8+ T cells recognize peptide–MHC Class I complexes on nucleated cells, whereas CD4+ helper T cells recognize peptide–MHC Class II complexes on antigen-presenting cells."
+  },
+  {
+    "id": 23172,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which immunoglobulin isotype plays a key role as a B-cell receptor (BCR) alongside IgM on naive mature B lymphocytes?",
+    "options": [
+      "IgD",
+      "IgE",
+      "Secretory IgA",
+      "IgG3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naive mature B cells co-express membrane-bound IgM and IgD as B-cell antigen receptors paired with Igα/Igβ (CD79a/CD79b) signaling chains."
+  },
+  {
+    "id": 23173,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which complement fragment serves as a major opsonin coating pathogens to enhance phagocytosis via complement receptors (such as CR1) on phagocytes?",
+    "options": [
+      "C3b",
+      "C5a alone",
+      "Properdin",
+      "Bradykinin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cleavage of C3 generates C3b, which covalently attaches to microbial surfaces and promotes opsonization and phagocytosis. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 6 of 14"
+  },
+  {
+    "id": 23174,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which complement fragments act as anaphylatoxins that stimulate mast cell degranulation, increased vascular permeability, and leukocyte chemotaxis?",
+    "options": [
+      "C3a and C5a (with C5a also strongly chemotactic for neutrophils)",
+      "C1q and C2",
+      "C6 and C7",
+      "IgG and IgM"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "C3a and C5a are anaphylatoxins; C5a is particularly potent as a chemotactic factor recruiting neutrophils to sites of complement activation."
+  },
+  {
+    "id": 23175,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with hereditary angioedema has recurrent episodes of non-pruritic subcutaneous/mucosal swelling without urticaria, typically linked to deficiency or dysfunction of:",
+    "options": [
+      "C1 inhibitor (C1-INH), leading to excess bradykinin",
+      "IgE anti-peanut antibodies",
+      "Serum amylase",
+      "Hemoglobin A"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "C1 inhibitor regulates classical complement activation and the contact/kallikrein–kinin system; its deficiency increases bradykinin generation and vascular permeability."
+  },
+  {
+    "id": 23176,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which antibody is classically associated with rheumatoid arthritis (alongside rheumatoid factor) and targets citrullinated peptides/proteins?",
+    "options": [
+      "Anti-cyclic citrullinated peptide (anti-CCP) antibodies",
+      "Anti-mitochondrial antibodies (AMA)",
+      "Anti-parietal cell antibodies",
+      "Anti-acetylcholine receptor antibodies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anti-CCP antibodies have high specificity for rheumatoid arthritis, whereas anti- mitochondrial antibodies are associated with primary biliary cholangitis and anti-parietal cell antibodies with pernicious anemia/autoimmune gastritis."
+  },
+  {
+    "id": 23177,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which autoantibody is strongly associated with primary biliary cholangitis (PBC)?",
+    "options": [
+      "Anti-mitochondrial antibody (AMA, typically targeting the E2 subunit of pyruvate dehydrogenase complex)",
+      "Anti-insulin antibody",
+      "Anti-gliadin IgE alone",
+      "Anti-double-stranded DNA alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Anti-mitochondrial antibodies (especially AMA-M2 against PDC-E2) are a hallmark serologic marker of primary biliary cholangitis. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 7 of 14"
+  },
+  {
+    "id": 23178,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statements about immunofixation electrophoresis (IFE) vs. standard serum protein electrophoresis are true? (PGIMER format) 1. Immunofixation uses specific antisera (anti-IgG, IgA, IgM, κ, λ) to identify the heavy and light chain class of a monoclonal band. 2. Standard SPEP separates proteins by charge/size into albumin, α1, α2, β, and γ fractions. 3. IFE helps confirm monoclonality versus polyclonal hypergammaglobulinemia. 4. IFE measures blood glucose directly.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immunofixation combines electrophoretic separation with class-specific antibodies to characterize monoclonal immunoglobulins and distinguish them from broad polyclonal increases."
+  },
+  {
+    "id": 23179,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In nephelometry and turbidimetry, how is antigen or protein concentration (such as CRP, immunoglobulins, or complement) quantified?",
+    "options": [
+      "By measuring scattered light (nephelometry) or transmitted light attenuation (turbidimetry) as immune complexes form in solution",
+      "By counting stained nuclei under light microscopy",
+      "By measuring urinary specific gravity",
+      "By boiling serum with Benedict's reagent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When antibodies and antigens form insoluble immune complexes in liquid medium, suspended particles scatter incident light (measured off-axis in nephelometry) and reduce transmitted light (measured in-line in turbidimetry)."
+  },
+  {
+    "id": 23180,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is a \"control line\" included on lateral flow test strips?",
+    "options": [
+      "To confirm that fluid migrated properly across the strip and that the labeled conjugate/reagents functioned as intended",
+      "To diagnose pregnancy regardless of the test line",
+      "To replace sample application",
+      "To measure exact international units of enzymes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "If the control line fails to appear, the test is generally invalid because proper capillary flow or reagent activity was not confirmed."
+  },
+  {
+    "id": 23181,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which immunoglobulin subclass is typically the smallest fraction of human IgG and is less efficient at classical complement activation than IgG1 and IgG3?",
+    "options": [
+      "IgG4",
+      "IgG1",
+      "IgG3",
+      "IgM"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Among human IgG subclasses, IgG1 and IgG3 activate C1q/classical complement strongly, whereas IgG4 is a weak complement activator and participates in \"Fab-arm exchange. \" Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 8 of 14"
+  },
+  {
+    "id": 23182,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why does pentameric IgM activate the classical complement pathway very efficiently when bound to multivalent antigen?",
+    "options": [
+      "Its multiple Fc regions on a single pentamer allow multivalent binding of C1q",
+      "IgM has no Fc region",
+      "IgM consists of a single polypeptide chain",
+      "IgM binds only to albumin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "C1q requires binding to multiple Fc domains to trigger classical pathway activation; a single bound pentameric IgM molecule presents multiple Fc sites, making it highly efficient at initiating complement."
+  },
+  {
+    "id": 23183,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with selective IgA deficiency has very low/absent serum and secretory IgA with normal IgG and IgM. Which clinical pattern may be seen?",
+    "options": [
+      "Recurrent sinopulmonary or gastrointestinal mucosal infections, association with autoimmune/allergic conditions, and potential risk of anti-IgA reactions during blood transfusion",
+      "Complete absence of all lymphocytes",
+      "Hypercalcemia and nephrolithiasis",
+      "Primary hypothyroidism in all cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Selective IgA deficiency is the most common primary antibody deficiency; many individuals are mild/asymptomatic, while others have mucosal infections, autoimmunity/atopy, or anti- IgA antibodies relevant to transfusion safety."
+  },
+  {
+    "id": 23184,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statements about monoclonal vs. polyclonal antibodies are true? (PGIMER format) 1. Monoclonal antibodies arise from a single B-cell clone and recognize a single specific epitope. 2. Polyclonal antibodies are heterogeneous mixtures recognizing multiple epitopes on an antigen. 3. Monoclonal antibodies are widely used in targeted therapies and specific diagnostic assays. 4. Polyclonal antibodies always bind only one epitope.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Monoclonal antibodies target a single epitope with uniform specificity, whereas polyclonal antisera contain diverse antibodies directed against multiple epitopes."
+  },
+  {
+    "id": 23185,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In immunofluorescence microscopy, direct immunofluorescence differs from indirect immunofluorescence because:",
+    "options": [
+      "Direct uses a fluorophore-labeled primary antibody against the target antigen, whereas indirect uses an unlabeled primary antibody plus a fluorophore-labeled secondary antibody",
+      "Direct uses radioactive iodine instead of fluorophores",
+      "Indirect requires no antibodies",
+      "Direct detects only viral DNA Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 9 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Indirect immunofluorescence adds signal amplification because multiple labeled secondary antibodies can bind a single primary antibody, whereas direct immunofluorescence is faster and has fewer steps."
+  },
+  {
+    "id": 23186,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which laboratory finding supports active immune-complex–mediated inflammation (Type III) such as lupus nephritis or serum sickness?",
+    "options": [
+      "Decreased serum complement levels (such as C3 and C4) with circulating/tissue immune complexes",
+      "Elevated serum amylase alone",
+      "Elevated hemoglobin A1c",
+      "Low serum sodium with high osmolality alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immune complex deposition activates complement, often lowering C3 and C4 in active disease."
+  },
+  {
+    "id": 23187,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which protein on human red blood cells and other host cells helps protect against autologous complement lysis by accelerating decay of C3 convertases?",
+    "options": [
+      "Decay-accelerating factor (DAF / CD55) and CD59 (protectin)",
+      "Hemoglobin S",
+      "Ceruloplasmin",
+      "Fibrinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Regulatory membrane proteins such as CD55 (accelerates C3/C5 convertase decay) and CD59 (inhibits MAC assembly) protect host cells from bystander complement attack."
+  },
+  {
+    "id": 23188,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Deficiency of glycosylphosphatidylinositol (GPI)–anchored complement regulatory proteins (CD55 and CD59) on hematopoietic cells underlies which disorder?",
+    "options": [
+      "Paroxysmal nocturnal hemoglobinuria (PNH)",
+      "Phenylketonuria (PKU)",
+      "Wilson disease",
+      "Gaucher disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Somatic PIGA mutation impairs GPI anchor synthesis, depriving blood cells of CD55 and CD59 and causing complement-mediated intravascular hemolysis, thrombosis, and cytopenias in PNH."
+  },
+  {
+    "id": 23189,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is \"blocking\" (e.g., with bovine serum albumin or non-fat milk) performed after coating a microtiter plate in ELISA?",
+    "options": [
+      "To occupy remaining unoccupied plastic binding sites and reduce non-specific background binding of proteins/antibodies",
+      "To denature the capture antibody",
+      "To neutralize the substrate",
+      "To measure optical density"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blocking prevents labeled antibodies or sample proteins from adhering non-specifically to bare well surfaces, improving signal-to-noise ratio. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 10 of 14"
+  },
+  {
+    "id": 23190,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which antigen–antibody interaction force is non-covalent and contributes to specificity and affinity between epitope and paratope?",
+    "options": [
+      "Electrostatic (ionic) interactions, hydrogen bonds, hydrophobic interactions, and van der Waals forces",
+      "Permanent peptide bond formation",
+      "Nuclear fission",
+      "Disulfide bond cleavage of the antigen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reversible antigen–antibody binding relies on complementary shapes and non-covalent forces—hydrogen bonds, ionic attractions, hydrophobic interactions, and van der Waals forces."
+  },
+  {
+    "id": 23191,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statements about affinity and avidity are true? (PGIMER format) 1. Affinity is the strength of binding between a single antigen-binding site and a single epitope. 2. Avidity is the overall stability/strength of multivalent binding between antibodies and multivalent antigens. 3. IgM typically has high avidity due to multiple binding sites even if individual site affinity is moderate. 4. Affinity and avidity are always identical for IgG and IgM.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Affinity refers to a single site–epitope interaction, whereas avidity reflects the combined multivalent binding strength (e.g., decavalent/pentameric IgM)."
+  },
+  {
+    "id": 23192,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient presents with a positive tuberculin skin test (induration at 48–72 hours). Which immune mechanism mediates this reaction?",
+    "options": [
+      "Type IV delayed-type hypersensitivity involving sensitized T cells and macrophages",
+      "Immediate IgE mast cell degranulation within 2 minutes",
+      "Complement fixation by IgM within 5 minutes",
+      "Direct bacterial toxin release"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Delayed-type hypersensitivity peaks over 24–72 hours and is driven by T-cell–mediated cytokine release and macrophage activation rather than immediate IgE release."
+  },
+  {
+    "id": 23193,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which immunoglobulin is present in lowest concentration in normal human serum (less than 1% of total serum immunoglobulins)?",
+    "options": [
+      "IgE",
+      "IgG",
+      "IgA",
+      "IgM"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IgE is normally present in trace amounts in serum (IgG is highest, followed by IgA and IgM, with IgD and IgE in very low serum concentrations). Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 11 of 14"
+  },
+  {
+    "id": 23194,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "In a patient with a suspected acute hemolytic transfusion reaction due to ABO incompatibility, which laboratory pattern is expected?",
+    "options": [
+      "Positive direct Coombs test (in many cases), hemoglobinemia/hemoglobinuria, elevated LDH and indirect bilirubin, and decreased haptoglobin",
+      "Elevated haptoglobin and normal LDH",
+      "Isolated rise in serum amylase",
+      "Hypoglycemia with normal bilirubin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acute intravascular red cell destruction releases hemoglobin and LDH, depletes haptoglobin, raises indirect bilirubin, and may show a positive direct antiglobulin test."
+  },
+  {
+    "id": 23195,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which enzyme is commonly conjugated to detection antibodies in ELISA and produces a colored product upon reacting with chromogenic substrates such as TMB?",
+    "options": [
+      "Horseradish peroxidase (HRP) or alkaline phosphatase (ALP)",
+      "Creatine kinase",
+      "Lipase",
+      "Lactate dehydrogenase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "HRP and alkaline phosphatase are classic reporter enzymes in ELISA because they turnover substrate rapidly to generate measurable color, fluorescence, or chemiluminescence."
+  },
+  {
+    "id": 23196,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is serum albumin typically the largest band on serum protein electrophoresis in healthy individuals?",
+    "options": [
+      "Albumin makes up roughly half to ~60% of total plasma protein and is the most abundant plasma protein",
+      "Albumin is an immunoglobulin",
+      "Albumin migrates more slowly than gamma globulins",
+      "Albumin is synthesized by B lymphocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatic albumin accounts for the largest share of plasma protein (~3.5–5.0 g/dL in adults) and migrates fastest toward the anode in standard alkaline electrophoresis."
+  },
+  {
+    "id": 23197,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A patient with severe emphysema due to α1-antitrypsin deficiency would characteristically show a markedly decreased band in which electrophoretic region?",
+    "options": [
+      "Alpha-1 (α1) globulin region",
+      "Albumin region",
+      "Gamma globulin region",
+      "Pre-albumin region"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "α1-Antitrypsin is the major component of the α1-globulin band and protects lung elastin from neutrophil elastase. Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 12 of 14"
+  },
+  {
+    "id": 23198,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which of the following statements about active and passive immunity is accurate? (PGIMER format) 1. Active immunity involves host adaptive immune activation and immunologic memory (e.g., vaccination or natural infection). 2. Passive immunity provides immediate but temporary protection via preformed antibodies (e.g., maternal IgG, immune globulins). 3. Passive immunity typically establishes long-lasting host memory B/T cells against the pathogen. 4. Active immunization takes time to build protective antibody titers.",
+    "options": [
+      "1, 2, and 4 only",
+      "1 and 3 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Passive antibody transfer acts quickly but wanes as transferred antibodies are catabolized without generating host memory, whereas active immunization induces memory over days to weeks."
+  },
+  {
+    "id": 23199,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "What is the primary role of an adjuvant in a vaccine formulation?",
+    "options": [
+      "To enhance and shape the magnitude, breadth, and durability of the immune response to co- administered antigen",
+      "To act as a direct antibiotic killing bacteria in the vial",
+      "To replace the antigen completely",
+      "To lower body temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adjuvants (such as aluminum salts or Toll-like receptor agonists) stimulate innate immune activation and antigen presentation, improving adaptive responses especially for subunit/toxoid vaccines."
+  },
+  {
+    "id": 23200,
+    "examTags": [
+      "subject_biochem_immunochemistry",
+      "immunochemistry"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "When interpreting an infectious serology test (such as IgM vs. IgG), why might an early \"window period\" test be negative despite recent infection?",
+    "options": [
+      "Detectable specific antibodies or antigens have not yet risen above the assay's analytical threshold",
+      "The patient has no blood in the veins",
+      "Serology tests measure urine pH",
+      "Antibodies appear before pathogen exposure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "After infection, seroconversion takes time; testing during the window period can yield a false-negative antibody result, so repeat/convalescent testing or direct pathogen/nucleic-acid/antigen testing may be indicated. Quick Answer Key Q# Ans Q# Ans Q# Ans Q# Ans Q# Ans 1 A 11 A 21 A 31 A 41 A 2 A 12 A 22 A 32 A 42 A 3 A 13 A 23 A 33 A 43 A 4 A 14 A 24 A 34 A 44 A Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 13 of 14 Q# Ans Q# Ans Q# Ans Q# Ans Q# Ans 5 A 15 A 25 A 35 A 45 A 6 A 16 A 26 A 36 A 46 A 7 A 17 A 27 A 37 A 47 A 8 A 18 A 28 A 38 A 48 A 9 A 19 A 29 A 39 A 49 A 10 A 20 A 30 A 40 A 50 A Biochemistry & Nutrition — Immunochemistry (50 MCQs) Page 14 of 14"
+  }
+]

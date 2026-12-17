@@ -1,0 +1,938 @@
+[
+  {
+    "id": 25229,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Somatic death\" (systemic/clinical death of the organism as a whole) is characterized by:",
+    "options": [
+      "Irreversible cessation of circulation, respiration, and brain function so the person can no longer function as an integrated human organism",
+      "Death of one single fingernail while the heart beats normally",
+      "Temporary fainting",
+      "Mild drowsiness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Irreversible cessation of circulation, respiration, and brain function so the person can no longer function as an integrated human organism.",
+    "topic": "Death"
+  },
+  {
+    "id": 25230,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Cellular (molecular) death\" differs from somatic death because cellular death:",
+    "options": [
+      "Occurs gradually and progressively across individual tissues and cells after somatic death at rates influenced by cell metabolic demand, temperature, and oxygen supply",
+      "Happens instantaneously in every cell at the exact same millisecond",
+      "Happens before somatic death in every case",
+      "Never occurs in muscles or skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Occurs gradually and progressively across individual tissues and cells after somatic death at rates influenced by cell metabolic demand, temperature, and oxygen supply.",
+    "topic": "Death"
+  },
+  {
+    "id": 25231,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why can skeletal muscles and cornea/skin cells remain viable or excitable for a period after somatic cardiac arrest?",
+    "options": [
+      "Different tissues vary in tolerance to hypoxia and energy depletion, with neurons being most sensitive and connective/muscular/corneal tissues surviving longer",
+      "Because somatic death never stops oxygen delivery",
+      "Because cells do not require ATP",
+      "Because rigor mortis prevents cell breakdown"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Different tissues vary in tolerance to hypoxia and energy depletion, with neurons being most sensitive and connective/muscular/corneal tissues surviving longer.",
+    "topic": "Death"
+  },
+  {
+    "id": 25232,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Cardiopulmonary (circulatory-respiratory) criteria\" for determining death require confirmation of:",
+    "options": [
+      "Irreversible cessation of circulatory and respiratory functions over an appropriate observation period",
+      "Temporary holding of breath for five seconds",
+      "A single normal pulse",
+      "Blinking reflexes Death — 52 MCQs Page 1 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Irreversible cessation of circulatory and respiratory functions over an appropriate observation period.",
+    "topic": "Death"
+  },
+  {
+    "id": 25233,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Brain death / brain stem death\" criteria arose in modern medicine primarily because:",
+    "options": [
+      "Mechanical ventilation and cardiopulmonary support can maintain heartbeat and oxygenation artificially even after irreversible loss of whole-brain or brain stem function",
+      "Heartbeats are irrelevant in healthy people",
+      "Brain cells never die after severe trauma",
+      "Vital signs cannot be measured in ICUs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Mechanical ventilation and cardiopulmonary support can maintain heartbeat and oxygenation artificially even after irreversible loss of whole-brain or brain stem function.",
+    "topic": "Death"
+  },
+  {
+    "id": 25234,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Before evaluating clinical brain/brain-stem death tests, clinicians must rule out confounding or reversible conditions such as:",
+    "options": [
+      "Severe hypothermia, profound sedative/anesthetic/paralytic drug intoxication, severe metabolic/endocrine coma, or uncorrected shock",
+      "Normal room temperature",
+      "Mild headache",
+      "Normal blood glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Severe hypothermia, profound sedative/anesthetic/paralytic drug intoxication, severe metabolic/endocrine coma, or uncorrected shock.",
+    "topic": "Death"
+  },
+  {
+    "id": 25235,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "The \"apnea test\" during brain-stem death evaluation assesses whether:",
+    "options": [
+      "Spontaneous respiratory drive is absent when arterial carbon dioxide (PaCO2) rises above a defined threshold (typically ≥60 mmHg and ≥20 mmHg above baseline) while maintaining oxygenation",
+      "The patient can walk across the room",
+      "Pupils constrict to bright light",
+      "Corneal reflexes blink briskly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Spontaneous respiratory drive is absent when arterial carbon dioxide (PaCO2) rises above a defined threshold (typically ≥60 mmHg and ≥20 mmHg above baseline) while maintaining oxygenation.",
+    "topic": "Death"
+  },
+  {
+    "id": 25236,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Suspended animation\" (apparent death) refers to a state in which vital functions (breathing, heartbeat, metabolic activity) are:",
+    "options": [
+      "Markedly depressed or apparently imperceptible on casual inspection—such as in extreme hypothermia, electrocution, or severe drug depression—yet potentially reversible",
+      "Permanently destroyed beyond resuscitation",
+      "Confirmed by putrefaction and skeletonization",
+      "Identical to brain-stem death"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Markedly depressed or apparently imperceptible on casual inspection—such as in extreme hypothermia, electrocution, or severe drug depression—yet potentially reversible.",
+    "topic": "Death"
+  },
+  {
+    "id": 25237,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is careful, thorough clinical examination—rather than hasty casual checking —essential before pronouncing somatic death?",
+    "options": [
+      "Faint pulses, shallow respirations, or extreme hypothermia/sedation can mimic death superficially and require adequate auscultation/observation",
+      "Casual glances are always 100% accurate",
+      "Time of death never matters",
+      "Resuscitation is always pointless"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Faint pulses, shallow respirations, or extreme hypothermia/sedation can mimic death superficially and require adequate auscultation/observation.",
+    "topic": "Death"
+  },
+  {
+    "id": 25238,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "The five classic \"manners of death\" in forensic classification are:",
+    "options": [
+      "Natural, Accident, Suicide, Homicide, and Undetermined",
+      "Heart, Lung, Brain, Liver, and Kidney",
+      "Morning, Afternoon, Evening, Night, and Dawn",
+      "Acute, Chronic, Subacute, Latent, and Mild Death — 52 MCQs Page 2 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Natural, Accident, Suicide, Homicide, and Undetermined.",
+    "topic": "Death"
+  },
+  {
+    "id": 25239,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Natural manner of death\" means death is caused:",
+    "options": [
+      "Solely by disease or natural pathological processes (such as myocardial infarction, pneumonia, or cancer) without external trauma, poisoning, or unnatural intervention acting as a primary cause",
+      "By a gunshot wound",
+      "By intentional poisoning",
+      "By motor vehicle crash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Solely by disease or natural pathological processes (such as myocardial infarction, pneumonia, or cancer) without external trauma, poisoning, or unnatural intervention acting as a primary cause.",
+    "topic": "Death"
+  },
+  {
+    "id": 25240,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Accidental manner of death\" applies when death results from:",
+    "options": [
+      "Unintentional, unforeseen external injury, poisoning, or mishap (such as a household fall, traffic crash, or accidental overdose)",
+      "Deliberate self-harm with intent to die",
+      "Intentional infliction of fatal harm by another person",
+      "Natural age-related heart failure alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Unintentional, unforeseen external injury, poisoning, or mishap (such as a household fall, traffic crash, or accidental overdose).",
+    "topic": "Death"
+  },
+  {
+    "id": 25241,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Suicidal manner of death\" requires evidence supporting:",
+    "options": [
+      "Self-inflicted fatal injury or act with intent (or clear indication) to end one's own life",
+      "A true unintended slip on wet stairs",
+      "Natural stroke alone",
+      "Forced restraint by an assailant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Self-inflicted fatal injury or act with intent (or clear indication) to end one's own life.",
+    "topic": "Death"
+  },
+  {
+    "id": 25242,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Homicidal manner of death\" refers to death resulting from:",
+    "options": [
+      "Volitional/intentional or unlawful act of harm inflicted by another person (note: forensic classification of \"homicide\" is distinct from courtroom legal verdicts such as murder vs. manslaughter)",
+      "Natural old age",
+      "Verified suicide note and scene",
+      "Pure natural disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Volitional/intentional or unlawful act of harm inflicted by another person (note: forensic classification of \"homicide\" is distinct from courtroom legal verdicts such as murder vs. manslaughter).",
+    "topic": "Death"
+  },
+  {
+    "id": 25243,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Undetermined manner of death\" is appropriately assigned when:",
+    "options": [
+      "Available autopsy, toxicology, scene, and investigative information cannot distinguish reliably among competing manners (such as accident vs. suicide)",
+      "The investigator refuses to look at evidence",
+      "A single guess is preferred over honesty",
+      "Cause of death is unknown too"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Available autopsy, toxicology, scene, and investigative information cannot distinguish reliably among competing manners (such as accident vs. suicide).",
+    "topic": "Death"
+  },
+  {
+    "id": 25244,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In death certification, distinguishes: \"immediate cause of death\" vs. \"underlying cause of death\"",
+    "options": [
+      "The final complication/condition directly preceding death (immediate cause) versus the initiating disease or injury that started the chain of events leading to death (underlying cause)",
+      "Age versus gender",
+      "Hospital name versus street address",
+      "Two identical terms Death — 52 MCQs Page 3 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: The final complication/condition directly preceding death (immediate cause) versus the initiating disease or injury that started the chain of events leading to death (underlying cause).",
+    "topic": "Death"
+  },
+  {
+    "id": 25245,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why should clinicians avoid listing vague non-specific terminal mechanisms— such as \"cardiac arrest, \" \"respiratory failure, \" or \"senility\" —alone as the sole cause of death without specifying the underlying disease/injury?",
+    "options": [
+      "Every death involves cardiac/respiratory stop; naming only the terminal mechanism obscures the true underlying cause needed for public health mortality statistics and legal clarity",
+      "Cardiac arrest is never part of dying",
+      "Vague terms save ink",
+      "Vital statistics ignore cause of death"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Every death involves cardiac/respiratory stop; naming only the terminal mechanism obscures the true underlying cause needed for public health mortality statistics and legal clarity.",
+    "topic": "Death"
+  },
+  {
+    "id": 25246,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Sudden unexpected natural death\" (SUND) refers to:",
+    "options": [
+      "Death occurring rapidly and unexpectedly from an underlying natural disease (often cardiovascular, neurological, or respiratory) in someone seemingly well or with milder-than-expected symptoms",
+      "Death from a high-speed car crash",
+      "Death after five years of hospice care",
+      "Death from cyanide poisoning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Death occurring rapidly and unexpectedly from an underlying natural disease (often cardiovascular, neurological, or respiratory) in someone seemingly well or with milder-than-expected symptoms.",
+    "topic": "Death"
+  },
+  {
+    "id": 25247,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Agonal period\" in the dying process refers to:",
+    "options": [
+      "The terminal phase immediately preceding somatic death marked by failing circulation, irregular/agonal respirations, and waning consciousness",
+      "Late decomposition months after burial",
+      "Early childhood development",
+      "Postmortem embalming"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: The terminal phase immediately preceding somatic death marked by failing circulation, irregular/agonal respirations, and waning consciousness.",
+    "topic": "Death"
+  },
+  {
+    "id": 25248,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Agonal reflexes or movements\" (such as brief gasps or involuntary twitches during terminal hypoxia) can sometimes alarm family members or observers if not explained gently because they:",
+    "options": [
+      "Are terminal/reflexive phenomena of dying rather than evidence that the person is experiencing acute pain or recovery",
+      "Prove the person is wide awake and dancing",
+      "Always require violent restraint",
+      "Mean death never occurred"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Are terminal/reflexive phenomena of dying rather than evidence that the person is experiencing acute pain or recovery.",
+    "topic": "Death"
+  },
+  {
+    "id": 25249,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Estimation of time since death\" (postmortem interval, PMI) in forensic pathology is inherently:",
+    "options": [
+      "An approximate range based on integrated postmortem changes (algor, livor, rigor, decomposition) and environmental factors—never a pinpoint exact minute",
+      "Exact to the second in every corpse",
+      "Determined by looking at a wristwatch alone",
+      "Impossible to estimate Death — 52 MCQs Page 4 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: An approximate range based on integrated postmortem changes (algor, livor, rigor, decomposition) and environmental factors—never a pinpoint exact minute.",
+    "topic": "Death"
+  },
+  {
+    "id": 25250,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "When a patient dies in a hospital under circumstances that are sudden, suspicious, unnatural, traumatic, toxic, perioperative/anesthetic, or within statutory medicolegal categories, nursing/medical staff must:",
+    "options": [
+      "Notify authorized medical/legal authorities promptly, preserve tubes/lines/dressings/belongings as required by policy, and avoid unauthorized washing or alteration of forensic clues",
+      "Pull out every IV/catheter and scrub the body immediately without orders",
+      "Hide the death from police",
+      "Release the body casually"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Notify authorized medical/legal authorities promptly, preserve tubes/lines/dressings/belongings as required by policy, and avoid unauthorized washing or alteration of forensic clues.",
+    "topic": "Death"
+  },
+  {
+    "id": 25251,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Donation after Circulatory Determination of Death (DCDD)\" differs from \"Donation after Brain Death (DBD)\" because DCDD occurs:",
+    "options": [
+      "After planned or witnessed withdrawal of life-sustaining treatment leads to permanent cessation of circulation and respiration over a defined stand-off period, whereas DBD occurs in a mechanically ventilated brain-dead patient with ongoing circulation",
+      "Before any death is determined",
+      "Without ethical oversight",
+      "Only in unrefrigerated rooms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: After planned or witnessed withdrawal of life-sustaining treatment leads to permanent cessation of circulation and respiration over a defined stand-off period, whereas DBD occurs in a mechanically ventilated brain-dead patient with ongoing circulation.",
+    "topic": "Death"
+  },
+  {
+    "id": 25252,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A fundamental ethical safeguard in organ donation after death is the \"dead donor rule, \" which requires that:",
+    "options": [
+      "Vital organ procurement must not cause the donor's death; death must first be validly determined according to established medical and legal criteria",
+      "Organs may be removed from a living person without consent",
+      "Brain death tests are skipped",
+      "Family wishes are ignored"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Vital organ procurement must not cause the donor's death; death must first be validly determined according to established medical and legal criteria.",
+    "topic": "Death"
+  },
+  {
+    "id": 25253,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem care\" (last offices) in nursing balances technical respect with cultural, spiritual, and religious sensitivity by:",
+    "options": [
+      "Treating the deceased body with dignity, following family/cultural/religious preferences where safe and lawful, maintaining privacy, and meeting medicolegal/infection-control standards",
+      "Rushing carelessly with uncovered body parts",
+      "Ignoring grief and religious practices",
+      "Leaving patient belongings scattered"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Treating the deceased body with dignity, following family/cultural/religious preferences where safe and lawful, maintaining privacy, and meeting medicolegal/infection-control standards.",
+    "topic": "Death"
+  },
+  {
+    "id": 25254,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Certification of cause of death\" should be completed accurately and promptly by an authorized physician because death certificates serve:",
+    "options": [
+      "Vital legal functions (estate, insurance, burial/cremation permits, criminal/civil inquiries) and national/global public health mortality surveillance",
+      "Only as hospital souvenirs",
+      "As optional rough guesses",
+      "As substitutes for clinical notes Death — 52 MCQs Page 5 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Vital legal functions (estate, insurance, burial/cremation permits, criminal/civil inquiries) and national/global public health mortality surveillance.",
+    "topic": "Death"
+  },
+  {
+    "id": 25255,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Contributory causes of death\" (Part II of a standard death certificate) record:",
+    "options": [
+      "Significant conditions or diseases that contributed adversely to the fatal outcome but were NOT part of the direct causal chain listed in Part I",
+      "The exact minute of birth",
+      "Hospital parking fees",
+      "Unrelated family hobbies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Significant conditions or diseases that contributed adversely to the fatal outcome but were NOT part of the direct causal chain listed in Part I.",
+    "topic": "Death"
+  },
+  {
+    "id": 25256,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Perinatal, neonatal, and maternal death\" definitions in public health and forensic medicine are standardized so that:",
+    "options": [
+      "Mortality rates across regions and time periods can be compared consistently to identify preventable causes and strengthen maternal-child health systems",
+      "Definitions change randomly every week",
+      "Maternal deaths are hidden from counts",
+      "Stillbirths have no definition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Mortality rates across regions and time periods can be compared consistently to identify preventable causes and strengthen maternal-child health systems.",
+    "topic": "Death"
+  },
+  {
+    "id": 25257,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Stillbirth (fetal death)\" differs from \"live birth followed by neonatal death\" because a live birth involves:",
+    "options": [
+      "Any sign of life after complete expulsion or extraction from the mother—such as breathing, heartbeat, pulsation of the umbilical cord, or definite movement of voluntary muscles—regardless of gestational age",
+      "Absence of any sign of life at delivery",
+      "Survival for at least one full year",
+      "Crying loudly only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Any sign of life after complete expulsion or extraction from the mother—such as breathing, heartbeat, pulsation of the umbilical cord, or definite movement of voluntary muscles—regardless of gestational age.",
+    "topic": "Death"
+  },
+  {
+    "id": 25258,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Sudden Infant Death Syndrome (SIDS)\" is traditionally defined as:",
+    "options": [
+      "The sudden, unexpected death of an infant under one year of age that remains unexplained even after a thorough case investigation (including complete autopsy, scene examination, and clinical history review)",
+      "Suffocation under heavy blankets with clear mechanical airway obstruction",
+      "Known congenital heart defect diagnosed at birth",
+      "Infant homicide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: The sudden, unexpected death of an infant under one year of age that remains unexplained even after a thorough case investigation (including complete autopsy, scene examination, and clinical history review).",
+    "topic": "Death"
+  },
+  {
+    "id": 25259,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Sudden Unexpected Death in Epilepsy (SUDEP)\" refers to:",
+    "options": [
+      "Sudden, unexpected, witnessed or unwitnessed, non-traumatic and non-drowning death in a person with epilepsy, with or without evidence of a recent seizure, excluding documented status epilepticus, where postmortem examination reveals no other structural/toxicological cause of death",
+      "Death from a car crash during a seizure",
+      "Death from drowning in a bathtub",
+      "Death from a known brain tumor rupture Death — 52 MCQs Page 6 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Sudden, unexpected, witnessed or unwitnessed, non-traumatic and non-drowning death in a person with epilepsy, with or without evidence of a recent seizure, excluding documented status epilepticus, where postmortem examination reveals no other structural/toxicological cause of death.",
+    "topic": "Death"
+  },
+  {
+    "id": 25260,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Custodial death\" (death in police, prison, or detention custody) requires heightened legal and forensic scrutiny because:",
+    "options": [
+      "Detainees depend entirely on state custody for safety and medical care, requiring independent, transparent investigation to detect neglect, untreated illness, self-harm, or ill-treatment",
+      "Custody deaths need no investigation",
+      "Autopsies are forbidden in custody",
+      "Facts are always obvious without inquiry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Detainees depend entirely on state custody for safety and medical care, requiring independent, transparent investigation to detect neglect, untreated illness, self-harm, or ill-treatment.",
+    "topic": "Death"
+  },
+  {
+    "id": 25261,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Perioperative / anesthesia-related death\" warrants careful clinical and medicolegal review to distinguish:",
+    "options": [
+      "Underlying disease progression from preventable anesthetic, surgical, monitoring, or equipment/human-factor complications",
+      "Every surgical death as murder",
+      "Every surgical death as natural old age",
+      "Skipping mortality review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Underlying disease progression from preventable anesthetic, surgical, monitoring, or equipment/human-factor complications.",
+    "topic": "Death"
+  },
+  {
+    "id": 25262,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "When a patient is pronounced dead in a clinical unit, accurate documentation of \"time of pronouncement\" and \"who pronounced death\" is important because:",
+    "options": [
+      "It establishes a clear legal/clinical reference point in the record, distinct from estimated time of death when death occurred unwitnessed outside the hospital",
+      "Pronouncement time and unwitnessed death time are always identical",
+      "Time of death never affects legal records",
+      "Nurses never need to chart notification"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: It establishes a clear legal/clinical reference point in the record, distinct from estimated time of death when death occurred unwitnessed outside the hospital.",
+    "topic": "Death"
+  },
+  {
+    "id": 25263,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Advance directives / Do-Not-Resuscitate (DNR) / Do-Not-Attempt-Resuscitation (DNAR) orders\" apply specifically to:",
+    "options": [
+      "Withholding cardiopulmonary resuscitation (CPR) when cardiac or respiratory arrest occurs, while still providing compassionate symptom relief and comfort care aligned with goals of care",
+      "Withholding all pain relief and comfort nursing care",
+      "Forcing CPR against a valid directive",
+      "Ignoring family communication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Withholding cardiopulmonary resuscitation (CPR) when cardiac or respiratory arrest occurs, while still providing compassionate symptom relief and comfort care aligned with goals of care.",
+    "topic": "Death"
+  },
+  {
+    "id": 25264,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Grief support for bereaved families\" following a patient's death is an essential aspect of compassionate nursing care because:",
+    "options": [
+      "Clear, empathetic communication, privacy, time to say goodbye when appropriate, and accurate practical information help families begin processing loss",
+      "Families should be rushed out abruptly with no explanation",
+      "Empathy interferes with nursing duties",
+      "Grief is unimportant Death — 52 MCQs Page 7 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Clear, empathetic communication, privacy, time to say goodbye when appropriate, and accurate practical information help families begin processing loss.",
+    "topic": "Death"
+  },
+  {
+    "id": 25265,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem lividity (hypostasis)\" vs. distinction because postmortem lividity: \"bruising (contusion)\" is a classic forensic",
+    "options": [
+      "Results from gravity-driven settling of blood in dependent vessels after circulation stops and generally blanches on firm pressure early on, whereas an antemortem bruise involves extravasated blood in tissues and does not blanch like early lividity",
+      "Always proves murder",
+      "Never occurs after death",
+      "Stiffens joints"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Results from gravity-driven settling of blood in dependent vessels after circulation stops and generally blanches on firm pressure early on, whereas an antemortem bruise involves extravasated blood in tissues and does not blanch like early lividity.",
+    "topic": "Death"
+  },
+  {
+    "id": 25266,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Rigor mortis\" (postmortem rigidity) occurs primarily due to:",
+    "options": [
+      "Postmortem depletion of ATP in muscle fibers, preventing actin-myosin detachment until subsequent decomposition softens tissues",
+      "Cooling of skin below freezing",
+      "Settling of blood in the back",
+      "Drying of the cornea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Postmortem depletion of ATP in muscle fibers, preventing actin-myosin detachment until subsequent decomposition softens tissues.",
+    "topic": "Death"
+  },
+  {
+    "id": 25267,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Algor mortis\" refers to:",
+    "options": [
+      "Postmortem cooling/equilibration of the body toward ambient environmental temperature after metabolic heat production ceases",
+      "Rigidity of the jaw",
+      "Greenish discoloration of the right iliac fossa",
+      "Mummification of bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Postmortem cooling/equilibration of the body toward ambient environmental temperature after metabolic heat production ceases.",
+    "topic": "Death"
+  },
+  {
+    "id": 25268,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why can a dead body initially feel warm or cool faster or slower than expected during algor mortis?",
+    "options": [
+      "Body size/insulation, clothing/blankets, ambient temperature, air currents, wetness/immersion, and premortem fever or sepsis all alter cooling rate",
+      "Cooling rate is identical in a sauna and in snow",
+      "Body temperature never changes after death",
+      "Fever before death has zero effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Body size/insulation, clothing/blankets, ambient temperature, air currents, wetness/immersion, and premortem fever or sepsis all alter cooling rate.",
+    "topic": "Death"
+  },
+  {
+    "id": 25269,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Cadaveric spasm\" (instantaneous rigor) is described in forensic literature as:",
+    "options": [
+      "Rare immediate stiffening of muscles at the moment of death without a flaccid interval, often associated with intense physical exertion, emotional stress, or certain brain/head/spinal injuries",
+      "Ordinary late putrefaction after two weeks",
+      "Gravity blood pooling",
+      "Skin slippage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Rare immediate stiffening of muscles at the moment of death without a flaccid interval, often associated with intense physical exertion, emotional stress, or certain brain/head/spinal injuries.",
+    "topic": "Death"
+  },
+  {
+    "id": 25270,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Putrefaction\" in a corpse is driven primarily by:",
+    "options": [
+      "Bacterial enzymatic breakdown and gas production in tissues, commonly beginning externally as greenish discoloration in the right lower abdomen (cecal region)",
+      "Freezing temperatures at −20°C",
+      "Complete dehydration in arid desert air",
+      "Embalming formalin Death — 52 MCQs Page 8 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Bacterial enzymatic breakdown and gas production in tissues, commonly beginning externally as greenish discoloration in the right lower abdomen (cecal region).",
+    "topic": "Death"
+  },
+  {
+    "id": 25271,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Adipocere (grave wax)\" formation occurs when body fat undergoes hydrolysis and hydrogenation in:",
+    "options": [
+      "Damp, wet, or anaerobic environments (such as waterlogged soil or submerged bodies), forming a grayish-white waxy substance that slows further decay",
+      "Hot, dry, moving desert air",
+      "Frozen glaciers",
+      "Sterile laboratory incubators"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Damp, wet, or anaerobic environments (such as waterlogged soil or submerged bodies), forming a grayish-white waxy substance that slows further decay.",
+    "topic": "Death"
+  },
+  {
+    "id": 25272,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Mummification\" of a body occurs primarily when:",
+    "options": [
+      "Hot, dry, and ventilated conditions rapidly dehydrate tissues before putrefactive bacteria can thrive, preserving shriveled leathery skin and features",
+      "The body lies submerged in stagnant pond water",
+      "The body is frozen solid",
+      "Maggots consume all soft tissue in two days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Hot, dry, and ventilated conditions rapidly dehydrate tissues before putrefactive bacteria can thrive, preserving shriveled leathery skin and features.",
+    "topic": "Death"
+  },
+  {
+    "id": 25273,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Exsanguination\" as a cause/mechanism of death refers to:",
+    "options": [
+      "Severe loss of blood volume leading to fatal hypovolemic shock and inadequate tissue oxygen delivery",
+      "Excess fluid retention in ankles",
+      "High blood pressure alone",
+      "Normal hydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Severe loss of blood volume leading to fatal hypovolemic shock and inadequate tissue oxygen delivery.",
+    "topic": "Death"
+  },
+  {
+    "id": 25274,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Traumatic asphyxia\" (crush/compressive asphyxia) occurs when:",
+    "options": [
+      "Heavy external weight or pressure compresses the chest/abdomen, preventing respiratory chest expansion and impeding venous return",
+      "A person inhales pure helium",
+      "A person takes a mild sedative",
+      "A finger is bandaged"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Heavy external weight or pressure compresses the chest/abdomen, preventing respiratory chest expansion and impeding venous return.",
+    "topic": "Death"
+  },
+  {
+    "id": 25275,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Tache noire\" (drying of exposed sclera between partially open eyelids after death) is an example of a:",
+    "options": [
+      "Postmortem desiccation change rather than an antemortem hemorrhage or injury",
+      "Gunshot entrance wound",
+      "Fresh arterial bleed",
+      "Poisoning rash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Postmortem desiccation change rather than an antemortem hemorrhage or injury.",
+    "topic": "Death"
+  },
+  {
+    "id": 25276,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Burying / cremation / burial permit\" legal controls after death exist primarily to:",
+    "options": [
+      "Ensure death has been properly certified, prevent concealment of crime or unnatural death, and uphold public health and civil registration laws",
+      "Delay funerals for years without reason",
+      "Bypass death registration",
+      "Avoid recording names Death — 52 MCQs Page 9 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Ensure death has been properly certified, prevent concealment of crime or unnatural death, and uphold public health and civil registration laws.",
+    "topic": "Death"
+  },
+  {
+    "id": 25277,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Occupational / work-related death\" requires specific reporting and classification because:",
+    "options": [
+      "Identifying workplace hazards, occupational exposures, and preventable accidents protects surviving workers and supports legal/compensation accountability",
+      "Workplace safety never changes",
+      "Work injuries are always natural",
+      "Reporting is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Identifying workplace hazards, occupational exposures, and preventable accidents protects surviving workers and supports legal/compensation accountability.",
+    "topic": "Death"
+  },
+  {
+    "id": 25278,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "When a family asks whether a deceased loved one felt pain at the exact moment of death, a compassionate, medically accurate response typically notes that:",
+    "options": [
+      "Consciousness and cortical pain perception typically dim or cease as cerebral perfusion/oxygenation falls, and appropriate analgesia/comfort measures are used during dying",
+      "Pain increases infinitely after the brain stops",
+      "Clinical questions should be answered with cruelty",
+      "Pain cannot be discussed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Consciousness and cortical pain perception typically dim or cease as cerebral perfusion/oxygenation falls, and appropriate analgesia/comfort measures are used during dying.",
+    "topic": "Death"
+  },
+  {
+    "id": 25279,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Forensic entomology\" (studying insect colonization/development on remains) can sometimes assist in estimating minimum postmortem interval in:",
+    "options": [
+      "Exposed or decomposed remains where temperature-dependent insect life cycles provide contextual clues alongside other findings",
+      "Fresh hospital patients with normal vital signs",
+      "Living outpatient visits",
+      "Blood pressure readings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Exposed or decomposed remains where temperature-dependent insect life cycles provide contextual clues alongside other findings.",
+    "topic": "Death"
+  },
+  {
+    "id": 25280,
+    "examTags": [
+      "subject_forensic_death",
+      "forensic_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A thorough understanding of death—its clinical criteria, manners/causes, postmortem changes, legal rules, and compassionate family care—prepares nurses to act with:",
+    "options": [
+      "Clinical precision, legal compliance, evidence preservation, and humane respect at the end of life",
+      "Hasty assumptions",
+      "Neglect of medicolegal duties",
+      "Insensitivity toward grieving families"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Clinical precision, legal compliance, evidence preservation, and humane respect at the end of life.",
+    "topic": "Death"
+  }
+]

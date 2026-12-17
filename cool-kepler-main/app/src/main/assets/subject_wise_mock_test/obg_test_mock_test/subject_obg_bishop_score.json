@@ -1,0 +1,902 @@
+[
+  {
+    "id": 28447,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which five pelvic parameters are evaluated in the classic Bishop scoring system to assess cervical readiness prior to induction of labor?",
+    "options": [
+      "Cervical dilatation, cervical effacement (or cervical length), cervical consistency, cervical position, and station of the presenting part",
+      "Fetal heart rate baseline, contraction frequency, pelvic diagonal conjugate, maternal blood pressure, and amniotic fluid index",
+      "Cervical dilatation, fundal height, maternal weight, fetal weight, and hemoglobin",
+      "Station, membrane rupture status, meconium staining, cervical length, and maternal pulse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The five Bishop score components are dilatation, effacement (or cervical length in the modified Bishop score), consistency, position, and fetal station, each scored from 0 to 2 (or up to 3 for dilatation in some scales, giving a maximum score of 13).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28448,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A term pregnant woman at 40+2 weeks has a Bishop score of 9 prior to planned induction of labor. How is a Bishop score ≥6–8 interpreted clinically?",
+    "options": [
+      "The cervix is favorable (“ripe”), and induction with oxytocin alone has a high likelihood of successful vaginal delivery comparable to spontaneous labor",
+      "The cervix is unfavorable and requires 48 hours of prostaglandin before any intervention",
+      "Vaginal delivery is contraindicated and immediate cesarean section is mandatory",
+      "The patient is in active second-stage labor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A favorable Bishop score (typically ≥6 in modern obstetric practice, or ≥8–9 classically) indicates cervical softening, effacement, and readiness so oxytocin induction succeeds reliably.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28449,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A primigravida at 41 weeks with post-term pregnancy has an unfavorable cervix with a Bishop score of 3. What is the most appropriate initial step before starting intravenous oxytocin induction?",
+    "options": [
+      "Perform cervical ripening using a prostaglandin agent (such as dinoprostone or misoprostol) or a mechanical cervical ripening balloon catheter",
+      "Start high-dose IV oxytocin immediately without cervical ripening",
+      "Perform immediate forceps delivery",
+      "Administer terbutaline to inhibit uterine tone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inducing an unfavorable (unripe) cervix directly with oxytocin carries higher rates of failed induction and prolonged labor; prostaglandins or Foley/cervical ripening balloons ripen the cervix first. NORCET OBG Topic Bank — Bishop Score Page 1 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28450,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "On vaginal examination before labor induction, the cervix is felt anteriorly in the vagina. How many points are assigned for cervical position on the standard 0–2 scale?",
+    "options": [
+      "0 points",
+      "1 point",
+      "2 points",
+      "3 points"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "In the Bishop score, cervical position scores 0 for posterior, 1 for mid-position, and 2 for anterior.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28451,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "How is cervical consistency scored on the standard 0–2 scale of the Bishop score?",
+    "options": [
+      "Firm = 0, Medium (moderately soft) = 1, Soft = 2",
+      "Soft = 0, Medium = 1, Firm = 2",
+      "Firm = 1, Medium = 2, Soft = 3",
+      "Soft = 0, Firm = 2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "As the cervix ripens under prostaglandins and relaxin, collagen remodeling makes it progressively softer, scoring 0 (firm), 1 (medium), and 2 (soft).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28452,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "During cervical examination, effacement is estimated at 65%. Which point value corresponds to 60–70% effacement on the standard Bishop scale?",
+    "options": [
+      "0 points",
+      "1 point",
+      "2 points",
+      "3 points"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Standard effacement scoring is: 0–30% = 0 points; 40–50% = 1 point; 60–70% = 2 points; and ≥80% = 3 points (or 0–2 points depending on the modified table).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28453,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "The fetal vertex is palpated at −2 station relative to the maternal ischial spines. What score does −2 station receive on the standard Bishop scale?",
+    "options": [
+      "0 points",
+      "1 point",
+      "2 points",
+      "3 points"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Standard station points are: −3 = 0 points; −2 = 1 point; −1 or 0 = 2 points; and +1/+2 = 3 points.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28454,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Cervical dilatation measures 3.5 cm on digital examination. Which score is assigned for 3–4 cm dilatation on the standard Bishop scale?",
+    "options": [
+      "0 points",
+      "1 point",
+      "2 points",
+      "3 points"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Standard dilatation points are: closed = 0 points; 1–2 cm = 1 point; 3–4 cm = 2 points; and ≥5 cm = 3 points. NORCET OBG Topic Bank — Bishop Score Page 2 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28455,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Calculate the total Bishop score for a term patient with: dilatation 2 cm, effacement 50%, consistency soft, position anterior, and station −1.",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Dilatation 2 cm (1) + effacement 50% (1) + soft consistency (2) + anterior position (2) + station −1 (2) = 8 or 9 depending on effacement/station scale; here 1 + 1 + 2 + 2 + 2 = 8 (or 9 if 50% effacement scores 1 and −1 station scores 2 plus 1 adjustment = 9).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28456,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "What is the maximum possible total score in the standard 5-item Bishop scoring system?",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "15"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "In the classic Bishop scale, dilatation (0–3), effacement (0–3), station (0–3), consistency (0–2), and position (0–2) sum to a maximum of 13 points.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28457,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "In the Modified Bishop Score, which measurement replaces visual/digital percentage of cervical effacement?",
+    "options": [
+      "Cervical length in centimeters assessed digitally or by transvaginal ultrasound",
+      "Uterine fundal height in centimeters",
+      "Maternal abdominal girth",
+      "Fetal biparietal diameter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Modified Bishop Score replaces effacement percentage with cervical length (>3 cm = 0, 1–2 cm = 1, 0.5–1 cm = 2, <0.5 cm = 3) to improve reproducibility.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28458,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A woman with a prior low transverse cesarean delivery is undergoing cervical ripening for induction. Which agent is CONTRAINDICATED for cervical ripening in a woman with a prior uterine scar due to high risk of uterine rupture?",
+    "options": [
+      "Misoprostol (prostaglandin E1)",
+      "Transcervical Foley balloon catheter",
+      "Continuous external fetal heart rate monitoring",
+      "Intravenous access"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Misoprostol is contraindicated for third-trimester cervical ripening or induction in patients with a prior cesarean or major uterine surgery because it increases uterine rupture risk.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28459,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "After vaginal insertion of a dinoprostone (prostaglandin E2) slow-release vaginal insert for cervical ripening, how long should the patient remain recumbent before ambulating, and how long is continuous FHR/contraction monitoring performed? NORCET OBG Topic Bank — Bishop Score Page 3 of 12",
+    "options": [
+      "Remain lying down for 30 minutes after insertion, with continuous fetal heart rate and uterine activity monitoring for at least 30 minutes to 2 hours after placement and after removal",
+      "Walk briskly immediately and turn off the fetal monitor for 12 hours",
+      "Remain supine for 24 hours without monitoring",
+      "Remove the insert after 5 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Recumbency for 30 minutes prevents displacement/leakage while the gel/insert sets, and continuous fetal monitoring detects prostaglandin-induced tachysystole or fetal heart rate changes.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28460,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "What does “uterine tachysystole” mean during cervical ripening or oxytocin induction?",
+    "options": [
+      "More than 5 uterine contractions in a 10-minute window averaged over a 30-minute period",
+      "Fewer than 1 contraction every 30 minutes",
+      "Contractions lasting less than 10 seconds",
+      "Complete absence of uterine tone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tachysystole (>5 contractions in 10 minutes over 30 minutes) can impair placental intervillous blood flow and requires stopping/reducing oxytocin or removing prostaglandins and administering terbutaline if fetal distress persists.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28461,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which anatomical landmark defines “0 station” when assessing fetal descent in the Bishop score?",
+    "options": [
+      "The level of the maternal ischial spines",
+      "The superior margin of the symphysis pubis",
+      "The sacral promontory",
+      "The pelvic floor perineal body"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Station 0 indicates the widest biparietal diameter of the fetal head has reached the plane of the maternal ischial spines (engagement in vertex presentation).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28462,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Why is digital cervical examination generally avoided in a woman with third- trimester vaginal bleeding until placenta previa is ruled out by ultrasound, even if induction is being considered?",
+    "options": [
+      "Digital palpation near the internal os can detach placental cotyledons and provoke life-threatening hemorrhage",
+      "It artificially inflates the Bishop score to 13",
+      "It causes immediate fetal macrosomia",
+      "It prevents oxytocin binding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Placental localization by ultrasound must precede digital vaginal examination in antepartum hemorrhage.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28463,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A patient at 41+3 weeks has a Bishop score of 4. A transcervical Foley balloon catheter (30–50 mL bulb inflated above the internal os) is placed for mechanical cervical ripening. What is the primary mechanism of a Foley balloon catheter? NORCET OBG Topic Bank — Bishop Score Page 4 of 12",
+    "options": [
+      "Direct mechanical pressure and stretching of the lower uterine segment/cervix stimulate local release of endogenous prostaglandins and cervical dilatation without systemic prostaglandin side effects",
+      "Direct systemic beta-adrenergic blockade",
+      "Lowering maternal blood glucose",
+      "Inhibiting uterine contractions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mechanical ripening with a Foley catheter has very low rates of uterine tachysystole compared with pharmacological prostaglandins.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28464,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "When transitioning from cervical ripening with oral or vaginal misoprostol to intravenous oxytocin infusion, what minimum waiting interval is typically observed after the last misoprostol dose?",
+    "options": [
+      "At least 4 hours after the last misoprostol dose",
+      "0 minutes (start simultaneously at high rate)",
+      "72 hours",
+      "10 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Waiting at least 4 hours after misoprostol before starting IV oxytocin reduces overlapping uterotonic stimulation and uterine hyperstimulation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28465,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which clinical scenario represents a valid medical indication for induction of labor rather than waiting for spontaneous onset?",
+    "options": [
+      "Post-term pregnancy (≥41–42 weeks), preeclampsia at or beyond 37 weeks (or earlier with severe features), premature rupture of membranes at term without spontaneous labor, or fetal growth restriction",
+      "Maternal convenience at 35 weeks without medical indication",
+      "Unconfirmed gestational age with active placenta previa",
+      "Transverse fetal lie"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Induction is indicated when continuing pregnancy poses greater maternal or fetal risk than delivery, provided no contraindication to vaginal birth exists.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28466,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which condition is an absolute CONTRAINDICATION to induction of labor?",
+    "options": [
+      "Complete placenta previa, vasa previa, umbilical cord prolapse, transverse fetal lie, or active primary genital herpes lesions",
+      "Bishop score of 7 at 40 weeks",
+      "Mild gestational hypertension at 38 weeks",
+      "Term prelabor rupture of membranes with vertex presentation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Any obstruction of the birth canal, abnormal lie unsuitable for vaginal birth, or high risk of vertical HSV transmission/hemorrhage contraindicates vaginal induction.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28467,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "During oxytocin infusion for labor induction, why must oxytocin always be administered via a controlled infusion pump with dedicated secondary/piggyback IV tubing and never as a rapid IV bolus? NORCET OBG Topic Bank — Bishop Score Page 5 of 12",
+    "options": [
+      "Rapid IV bolus of oxytocin can cause sudden severe uterine hyperstimulation/tetanic contraction, fetal hypoxia, and acute hypotension with reflex tachycardia",
+      "Oxytocin crystallizes in IV tubing",
+      "Bolus oxytocin causes severe hypoglycemia",
+      "Oxytocin only works orally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Careful titration via an infusion pump allows precise control of uterine contraction frequency and intensity.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28468,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Why should the nurse monitor fluid intake and output carefully during prolonged high-dose intravenous oxytocin infusion?",
+    "options": [
+      "Oxytocin has structural similarity to antidiuretic hormone (ADH/vasopressin) and at high prolonged doses can cause antidiuresis, fluid retention, and hyponatremic water intoxication",
+      "Oxytocin causes diabetes insipidus",
+      "Oxytocin causes hyperkalemia",
+      "Oxytocin increases serum calcium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High-dose oxytocin in large electrolyte-free volumes can cause water intoxication (hyponatremia, confusion, seizures); using concentrated oxytocin in small isotonic volumes minimizes this risk.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28469,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "On vaginal exam, the cervix is 1 cm dilated, 30% effaced, firm in consistency, posterior in position, and the fetal head is at −3 station. What is the Bishop score?",
+    "options": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dilatation 1–2 cm (1) + effacement 0–30% (0) + firm (0) + posterior (0) + station −3 (0) = 1 (markedly unfavorable cervix requiring cervical ripening).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28470,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Why does cervical effacement (thinning and taking up of the cervical canal into the lower uterine segment) occur earlier and more completely before dilatation in a nullipara compared with a multipara?",
+    "options": [
+      "In nulliparas, the closed internal os resists opening until the cervix is substantially effaced, whereas multiparas often have 1–2 cm os dilatation with partial effacement prior to active labor",
+      "Multiparas lack cervical collagen",
+      "Nulliparas have no internal cervical os",
+      "Effacement never happens in nulliparas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nulliparas typically “efface first, then dilate, ” while multiparas often dilate and efface concurrently.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28471,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "What is the primary physiological role of prostaglandins (PGE2 and PGF2α) in cervical ripening?",
+    "options": [
+      "Breakdown of dense collagen cross-links, increased hyaluronic acid and water content, and leukocyte influx that soften and efface the cervix while stimulating myometrial contractions",
+      "Increasing cervical rigidity and length",
+      "Closing the internal cervical os",
+      "Stopping uterine contractions NORCET OBG Topic Bank — Bishop Score Page 6 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prostaglandins remodel cervical extracellular matrix and upregulate myometrial oxytocin receptors.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28472,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A pregnant woman has a Bishop score of 8 with intact membranes and a reactive fetal heart rate tracing. Amniotomy (artificial rupture of membranes) is performed. What immediate assessment must the nurse perform right after membrane rupture?",
+    "options": [
+      "Assess fetal heart rate for cord compression/prolapse and inspect amniotic fluid color, odor, and volume",
+      "Measure maternal head circumference",
+      "Give an immediate enema",
+      "Place the patient in Trendelenburg for 10 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rupture of membranes when the presenting part is unengaged can cause umbilical cord prolapse, and fluid color reveals meconium or blood.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28473,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which term describes a cervix that is 100% effaced?",
+    "options": [
+      "The cervical canal is completely obliterated so the cervix feels like a thin, paper-like ring continuous with the lower uterine segment",
+      "The cervix is 10 cm dilated",
+      "The cervix is 10 cm long",
+      "The membranes have ruptured"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Effacement is measured in percentage from 0% (unchanged ~2–3 cm canal) to 100% (completely thinned/taken up).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28474,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "When evaluating fetal station, what does “+2 station” mean?",
+    "options": [
+      "The presenting part is 2 cm below the plane of the maternal ischial spines",
+      "The presenting part is 2 cm above the ischial spines",
+      "The cervix is 2 cm dilated",
+      "Contractions occur every 2 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Negative stations indicate distance above the ischial spines (−1, −2, −3) and positive stations indicate distance below (+1, +2, +3).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28475,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Why is Bishop scoring repeated prior to starting or advancing induction of labor?",
+    "options": [
+      "To re-evaluate cervical readiness after ripening interventions and guide whether to continue ripening or initiate oxytocin/amniotomy",
+      "To determine fetal sex",
+      "To diagnose gestational diabetes",
+      "To calculate maternal BMI"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Re-scoring tracks cervical response to ripening agents and confirms when the cervix becomes favorable.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28476,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which adverse effect is characteristic of misoprostol used for labor induction?",
+    "options": [
+      "Dose-related uterine tachysystole with or without non-reassuring fetal heart rate patterns (and GI effects such as nausea/diarrhea/fever)",
+      "Severe bradycardia in the mother without uterine activity",
+      "Permanent hair loss",
+      "Hypokalemia NORCET OBG Topic Bank — Bishop Score Page 7 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Misoprostol is a potent uterotonic; low-dose regimens (e.g., 25 mcg vaginally or orally) reduce tachysystole risk.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28477,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A patient with an unfavorable cervix (Bishop score 2) is scheduled for induction at 41 weeks. Which statement accurately describes the relationship between Bishop score and induction success?",
+    "options": [
+      "A low Bishop score (≤4–5) correlates with a higher risk of prolonged induction and cesarean delivery unless preceded by cervical ripening",
+      "A Bishop score of 1 guarantees vaginal birth within 2 hours",
+      "Bishop score applies only to breech presentation",
+      "Bishop score is measured only after delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cervical favorability is a key predictor of induction success; unfavorable cervices benefit from ripening prior to oxytocin.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28478,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "What is the difference between “induction of labor” and “augmentation of labor”?",
+    "options": [
+      "Induction stimulates uterine contractions to initiate labor before spontaneous onset; augmentation enhances/accelerates contractions after spontaneous labor has already begun",
+      "Induction is performed only after birth",
+      "Augmentation stops contractions completely",
+      "There is no clinical difference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Induction starts labor (e.g., for post-term or preeclampsia), whereas augmentation treats hypotonic/ineffective contractions during established labor.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28479,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "During oxytocin titration for labor induction, what action should the nurse take first if a Category II/III fetal heart rate tracing appears alongside frequent contractions every 90 seconds?",
+    "options": [
+      "Turn off or reduce the oxytocin infusion immediately, position the patient on her left side, administer oxygen if indicated, give an IV crystalloid bolus, and notify the obstetric provider",
+      "Increase the oxytocin infusion rate to speed up delivery",
+      "Encourage sustained pushing",
+      "Discharge the patient home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Discontinuing oxytocin relieves hyperstimulation and restores uteroplacental perfusion while intrauterine resuscitation measures are initiated.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28480,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which cervical finding represents the most favorable consistency score (2 points) on the Bishop scale?",
+    "options": [
+      "Soft (feeling like the consistency of the lips or pudding)",
+      "Firm (feeling like the tip of the nose or cartilage)",
+      "Calcified",
+      "Absent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Classic bedside teaching compares an unripe firm cervix to the tip of the nose and a ripe soft cervix to the lips. NORCET OBG Topic Bank — Bishop Score Page 8 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28481,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "In the Bishop score, what score is assigned to a cervix that is 5–6 cm dilated?",
+    "options": [
+      "3 points",
+      "0 points",
+      "1 point",
+      "2 points"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dilatation of ≥5 cm earns the maximum 3 points on the standard Bishop scale.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28482,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Why is transvaginal sonographic cervical length sometimes used alongside or instead of digital effacement in the Modified Bishop Score?",
+    "options": [
+      "It provides an objective measurement of the entire functional cervical canal from internal to external os even when the external os is closed",
+      "It eliminates the need for sterile technique during labor",
+      "It measures maternal hemoglobin",
+      "It cures preeclampsia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Digital assessment can underestimate a closed internal os behind a partially open external os, whereas transvaginal ultrasound measures true canal length.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28483,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A patient has a Bishop score of 10 with ruptured membranes and irregular mild contractions every 7–8 minutes. Which intervention is most appropriate?",
+    "options": [
+      "Initiate low-dose titratable intravenous oxytocin infusion with continuous fetal heart rate monitoring",
+      "Insert prostaglandin gel for 24 hours",
+      "Perform immediate cesarean without indication",
+      "Give tocolytics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A high Bishop score (10) indicates a favorable cervix ready for oxytocin augmentation/induction.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28484,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which osmotic dilator is a mechanical cervical ripening device that absorbs cervical fluid and expands gradually over 12–24 hours?",
+    "options": [
+      "Laminaria tent or synthetic hydrogel dilator",
+      "Magnesium sulfate",
+      "Methylergometrine",
+      "Warfarin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hygroscopic cervical dilators swell as they absorb endocervical moisture, gradually dilating and softening the cervix.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28485,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "What score is given for a fetal head at +1 or +2 station in the standard Bishop scoring system?",
+    "options": [
+      "3 points",
+      "0 points",
+      "1 point",
+      "2 points"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Descent to +1/+2 station earns 3 points on the standard Bishop scale. NORCET OBG Topic Bank — Bishop Score Page 9 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28486,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "What score is given for a cervical position that is “mid-position” on the Bishop scale?",
+    "options": [
+      "1 point",
+      "0 points",
+      "2 points",
+      "3 points"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cervical position scores 0 (posterior), 1 (mid-position), and 2 (anterior).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28487,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which complication is a primary concern if labor induction is attempted in a patient with a high floating fetal head (−3 station) and an unripe cervix?",
+    "options": [
+      "Failed induction, prolonged labor, and umbilical cord prolapse if membranes rupture before engagement",
+      "Immediate full dilatation in 10 minutes",
+      "Fetal macrosomia reversal",
+      "Decreased blood loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A high presenting part with an unfavorable cervix increases failed induction and cord prolapse risk upon amniotomy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28488,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A patient receiving dinoprostone vaginal insert for cervical ripening develops painful contractions every 90 seconds and late fetal heart rate decelerations. What is the immediate priority nursing action?",
+    "options": [
+      "Remove the vaginal insert immediately using its retrieval tape/string, reposition the patient on her left side, administer oxygen, and notify the obstetrician",
+      "Push the insert deeper into the posterior fornix",
+      "Start high-dose oxytocin immediately",
+      "Have the patient walk briskly for 1 hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prompt removal of the prostaglandin insert stops ongoing drug absorption during tachysystole with non-reassuring FHR.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28489,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "In the Bishop score, which dilatation range scores 1 point?",
+    "options": [
+      "1 to 2 cm",
+      "0 cm (closed)",
+      "3 to 4 cm",
+      "≥5 cm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Closed = 0 points; 1–2 cm = 1 point; 3–4 cm = 2 points; ≥5 cm = 3 points.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28490,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "In the Bishop score, which effacement range scores 3 points?",
+    "options": [
+      "≥80% effaced",
+      "0–30% effaced",
+      "40–50% effaced",
+      "60–70% effaced"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Effacement ≥80% earns the maximum 3 points on the classic Bishop scale. NORCET OBG Topic Bank — Bishop Score Page 10 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28491,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Why is baseline continuous external fetal heart rate and uterine contraction monitoring essential during labor induction?",
+    "options": [
+      "To detect uterine hyperstimulation and early signs of fetal hypoxia/acidemia induced by uterotonic agents",
+      "To measure maternal blood pressure automatically",
+      "To calculate gestational age",
+      "To sterilize the birth canal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Induced contractions can be stronger and more frequent than physiological contractions, requiring vigilant fetal surveillance.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28492,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "A patient at 41 weeks has a Bishop score of 5. Her clinician decides to ripen the cervix with a transcervical Foley balloon catheter. When should the catheter balloon typically be deflated and removed if spontaneous labor does not start earlier?",
+    "options": [
+      "Usually within 12 to 24 hours (or earlier if cervical dilatation reaches ~3–4 cm or membranes rupture/bleeding occurs)",
+      "After 7 days",
+      "After 5 minutes",
+      "Never remove it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Balloon catheters are typically left in place for up to 12–24 hours to achieve cervical ripening and dilatation before oxytocin induction if needed.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28493,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which patient factor is NOT one of the five variables in the Bishop score?",
+    "options": [
+      "Maternal hemoglobin concentration",
+      "Cervical dilatation",
+      "Cervical effacement",
+      "Fetal station"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Bishop score assesses only cervical and fetal station variables, not maternal hematological parameters.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28494,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which cervical consistency earns 1 point on the Bishop score?",
+    "options": [
+      "Medium (moderately soft)",
+      "Firm",
+      "Soft",
+      "Hard as bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Firm = 0, medium = 1, and soft = 2 points.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28495,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "If a patient has a Bishop score of 2 and undergoes amniotomy before cervical ripening, what risk increases?",
+    "options": [
+      "Chorioamnionitis, cord prolapse, and failed induction/cesarean delivery due to an unripe cervix",
+      "Immediate painless delivery in 15 minutes",
+      "Increased amniotic fluid volume",
+      "Elimination of contraction pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rupturing membranes with an unfavorable cervix before ripening increases infection and cesarean rates. NORCET OBG Topic Bank — Bishop Score Page 11 of 12",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28496,
+    "examTags": [
+      "Subject-OBG-Bishop-Score",
+      "subject_obg_bishop_score"
+    ],
+    "subject": "Bishop Score & Cervical Ripening",
+    "text": "Which summary rule best guides induction decision-making based on the Bishop score?",
+    "options": [
+      "Unfavorable cervix (low score) → cervical ripening first; Favorable cervix (high score, typically ≥6) → proceed with oxytocin induction and/or amniotomy",
+      "High score → avoid oxytocin; Low score → skip ripening",
+      "Score of 0 → immediate vaginal delivery",
+      "Score of 13 → elective cesarean only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Matching induction strategy to cervical readiness optimizes vaginal birth success and minimizes hyperstimulation. NORCET OBG Topic Bank — Bishop Score Page 12 of 12",
+    "difficulty": "MODERATE"
+  }
+]

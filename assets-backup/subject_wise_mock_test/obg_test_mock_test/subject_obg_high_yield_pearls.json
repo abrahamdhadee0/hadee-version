@@ -1,0 +1,752 @@
+[
+  {
+    "id": 28762,
+    "question": "Using Naegele's rule, if a patient with a regular 28-day menstrual cycle reports the first day of her Last Menstrual Period (LMP) as October 10, what is her Estimated Due Date (EDD)?",
+    "options": [
+      "July 17 of the following year",
+      "January 17 of the following year",
+      "August 10 of the same year",
+      "June 10 of the following year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naegele's rule adds 7 days to LMP and adds 9 months (or subtracts 3 months and adds 1 year): October 10 + 7 days = October 17; minus 3 months = July 17 of the next year.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28763,
+    "question": "Which sign describes bluish-purple or violaceous congestion of the vaginal mucosa and cervix seen around 6–8 weeks of pregnancy due to increased pelvic vascularity?",
+    "options": [
+      "Chadwick's sign (Jacquemier's sign)",
+      "Hegar's sign",
+      "Goodell's sign",
+      "Osiander's sign"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chadwick's sign = bluish vaginal/cervical hue; Hegar's sign = compressibility/softening of the uterine isthmus (~6–8 weeks); Goodell's sign = cervical softening (~4–6 weeks).",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28764,
+    "question": "Which fetal skull diameter is the diameter of engagement in a well-flexed occiput (vertex) presentation, measuring approximately 9.5 cm?",
+    "options": [
+      "Suboccipitobregmatic diameter (~9.5 cm)",
+      "Mentovertical diameter (~13.5 cm)",
+      "Occipitofrontal diameter (~11.5 cm)",
+      "Submentobregmatic diameter (~9.5 cm, in face presentation)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Full flexion of the fetal head presents the suboccipitobregmatic diameter (~9.5 cm), the smallest engaging diameter of the vertex; brow presentation presents the largest diameter (mentovertical ~13.5 cm).",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28765,
+    "question": "What is the normal measurement of the obstetric conjugate (the shortest anteroposterior diameter of the pelvic inlet from the sacral promontory to the inner/superior surface of the symphysis pubis)?",
+    "options": [
+      "Approximately 10.5 to 11.0 cm (or ≥10–11.5 cm)",
+      "4.0 cm",
+      "20.0 cm",
+      "6.0 cm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "True conjugate (~11 cm), obstetric conjugate (~10.5–11 cm), and diagonal conjugate (~12– 12.5 cm, measured clinically from lower border of symphysis to sacral promontory). NORCET OBG Topic Bank — Some Other Important One-Liners Page 1 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28766,
+    "question": "Which type of pelvis is the classic “female” pelvis with a rounded inlet, wide forepelvis, non-prominent ischial spines, and wide subpubic arch (~90°+) most favorable for vaginal delivery?",
+    "options": [
+      "Gynecoid pelvis",
+      "Android (“male-type”) pelvis",
+      "Anthropoid pelvis",
+      "Platypelloid (flat) pelvis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gynecoid is the most favorable pelvis for childbirth; android has a heart-shaped inlet and convergent sidewalls associated with arrest/protracted labor.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28767,
+    "question": "Which five components make up the neonatal Apgar score assessed at 1 and 5 minutes of life?",
+    "options": [
+      "Appearance (skin color), Pulse (heart rate), Grimace (reflex irritability), Activity (muscle tone), and Respiration",
+      "Alertness, Pupils, Gait, Reflexes, Temperature",
+      "Apnea, Pallor, Jaundice, Edema, Weight",
+      "Albumin, Glucose, Ketones, Bilirubin, Sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each component is scored 0, 1, or 2 (total 0–10); note that resuscitation is initiated immediately based on breathing, heart rate, and tone without waiting for the 1-minute Apgar score.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28768,
+    "question": "Which vitamin is administered intramuscularly (typically 0.5–1.0 mg) to all newborns shortly after birth to prevent Vitamin K Deficiency Bleeding (VKDB / hemorrhagic disease of the newborn)?",
+    "options": [
+      "Vitamin K1 (phytonadione)",
+      "Vitamin D3",
+      "Vitamin B12",
+      "Vitamin E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Newborns have sterile guts (low vitamin K-producing bacteria) and low transplacental vitamin K stores, putting them at risk for bleeding (including intracranial hemorrhage) without prophylaxis.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28769,
+    "question": "Which ophthalmic ointment/prophylaxis is applied to newborn eyes after birth to prevent ophthalmia neonatorum caused by Neisseria gonorrhoeae?",
+    "options": [
+      "0.5% Erythromycin ophthalmic ointment (or tetracycline/povidone-iodine per local protocol)",
+      "Atropine drops",
+      "Corticosteroid eye drops",
+      "Silver nitrate orally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prompt ocular prophylaxis prevents gonococcal ophthalmia neonatorum, which can cause corneal perforation and blindness. NORCET OBG Topic Bank — Some Other Important One-Liners Page 2 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28770,
+    "question": "Which four Leopold's maneuvers are performed abdominally in late pregnancy to assess fetal lie, presentation, attitude, and engagement?",
+    "options": [
+      "First maneuver (fundal grip — what is in the fundus), Second maneuver (umbilical/lateral grip — fetal back vs. small parts), Third maneuver (Pawlik's/pelvic grip — presenting part & mobility), Fourth maneuver (pelvic/bimanual grip facing feet — cephalic prominence & descent/engagement)",
+      "Measuring blood pressure in both arms four times",
+      "Percussing the liver span",
+      "Checking deep tendon reflexes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The mother should empty her bladder beforehand and lie supine with a slight pillow/wedge under head/shoulders or right hip to avoid supine hypotension.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28771,
+    "question": "What is “fetal attitude”?",
+    "options": [
+      "The characteristic posture/relation of fetal body parts to one another (normally overall flexion: spine curved, chin on chest, arms folded, thighs flexed on abdomen)",
+      "The relationship of the fetal long axis to the maternal long axis (fetal lie)",
+      "The presenting part over the pelvic inlet (presentation)",
+      "The station of the head"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fetal lie is longitudinal vs. transverse; presentation is cephalic, breech, or shoulder; position is the relationship of the fetal denominator (e.g., occiput, sacrum, mentum) to the maternal pelvis.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28772,
+    "question": "When is “quickening” (the mother's first perception of gentle fetal movements) typically felt by a primigravida versus a multigravida?",
+    "options": [
+      "Around 18–20 weeks in a primigravida and around 16–18 weeks in a multigravida",
+      "At 4 weeks in both",
+      "At 36 weeks only",
+      "Never felt until birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Multigravidas often recognize subtle early fetal movements slightly sooner than first-time mothers.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28773,
+    "question": "Which three components make up a “Biophysical Profile (BPP)” score out of 8 (or 10 with NST) used for antepartum fetal well-being assessment?",
+    "options": [
+      "Ultrasound parameters (fetal breathing movements, gross body movements, fetal tone, amniotic fluid volume) plus Non-Stress Test (NST)",
+      "Maternal hemoglobin, platelet count, ALT, AST, and uric acid",
+      "Cervical dilatation, effacement, station, consistency, and position",
+      "Apgar score, birth weight, head circumference, length, and temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each BPP parameter scores 0 or 2; a normal score is 8/8 or 10/10 (or 6/8 with adequate amniotic fluid), whereas oligohydramnios or score ≤4 requires further evaluation or delivery depending on gestation. NORCET OBG Topic Bank — Some Other Important One-Liners Page 3 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28774,
+    "question": "What defines a “reactive” Non-Stress Test (NST) in a term fetus over a 20-minute (up to 40-minute) window?",
+    "options": [
+      "At least 2 fetal heart rate accelerations of ≥15 bpm lasting ≥15 seconds (or ≥10 bpm for ≥10 seconds in fetuses <32 weeks) associated with fetal movement",
+      "Fetal heart rate below 90 bpm for 20 minutes",
+      "Absence of any fetal movement or accelerations",
+      "Late decelerations with every contraction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accelerations coupled with fetal movement reflect an intact autonomic nervous system and adequate oxygenation.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28775,
+    "question": "Which fetal heart rate deceleration pattern is caused by transient fetal head compression during a uterine contraction, begins and ends synchronously with the contraction, and is generally benign?",
+    "options": [
+      "Early deceleration",
+      "Late deceleration",
+      "Variable deceleration",
+      "Prolonged deceleration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early decelerations mirror contractions and result from vagal stimulation due to head compression; late decelerations begin after the contraction peak and signal uteroplacental insufficiency; variable decelerations reflect umbilical cord compression.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28776,
+    "question": "What is the most common cause of “variable decelerations” on electronic fetal monitoring during labor?",
+    "options": [
+      "Umbilical cord compression (e.g., nuchal cord, oligohydramnios, or cord prolapse)",
+      "Fetal head compression",
+      "Maternal hypoglycemia",
+      "Normal fetal sleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abrupt drops in FHR with rapid recovery and variable timing/shape are characteristic of umbilical cord compression.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28777,
+    "question": "Which specific antidote reverses opioid-induced neonatal or maternal respiratory depression?",
+    "options": [
+      "Naloxone",
+      "Calcium gluconate",
+      "Protamine sulfate",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naloxone is a competitive opioid receptor antagonist (though effective positive-pressure ventilation is the primary step in neonatal resuscitation).",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28778,
+    "question": "Which antidote reverses unfractionated heparin anticoagulation?",
+    "options": [
+      "Protamine sulfate",
+      "Vitamin K",
+      "Calcium chloride",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protamine sulfate binds heparin to neutralize its anticoagulant effect. NORCET OBG Topic Bank — Some Other Important One-Liners Page 4 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28779,
+    "question": "What is the primary mechanism of “Supine Hypotensive Syndrome” in late pregnancy, and how is it relieved?",
+    "options": [
+      "Compression of the inferior vena cava (and aorta) by the gravid uterus when lying flat supine, reducing venous return and cardiac output; relieved by turning onto the left lateral side or placing a wedge under the right hip",
+      "Hyperventilation causing alkalosis",
+      "Acute hypoglycemia",
+      "Thyroid storm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Left lateral tilt or positioning shifts the heavy uterus off the inferior vena cava, restoring preload, blood pressure, and placental perfusion.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28780,
+    "question": "What is a “velamentous cord insertion”?",
+    "options": [
+      "Insertion of the umbilical cord into the fetal membranes (chorion/amnion) outside the placental margin rather than directly into the placental disc, so unprotected vessels travel in the membranes",
+      "Insertion of the cord into the center of the placenta",
+      "A cord containing 3 arteries and 1 vein",
+      "A cord shorter than 10 cm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Velamentous insertion carries risks of fetal growth restriction and vasa previa if vessels cross the internal cervical os.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28781,
+    "question": "How many blood vessels are normally present in a human umbilical cord?",
+    "options": [
+      "Two umbilical arteries (carrying deoxygenated blood from fetus to placenta) and one umbilical vein (carrying oxygenated blood from placenta to fetus)",
+      "One artery and two veins",
+      "Two veins and zero arteries",
+      "Four arteries and two veins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A single umbilical artery (two-vessel cord) is associated with increased rates of renal or congenital anomalies and growth restriction.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28782,
+    "question": "Which test is used to confirm whether watery vaginal fluid in a pregnant patient is amniotic fluid rather than urine or leukorrhea?",
+    "options": [
+      "Sterile speculum examination showing fluid pooling, Nitrazine paper turning blue (alkaline pH ~7.0–7.5 vs. acidic vaginal pH ~4.5–5.5), and microscopic “ferning” (arborization) pattern on drying",
+      "Urine dipstick for protein",
+      "Serum hemoglobin A1c",
+      "Peak expiratory flow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Amniotic fluid has a higher pH than normal vaginal secretions and crystallizes into a fern- like pattern upon air-drying. NORCET OBG Topic Bank — Some Other Important One-Liners Page 5 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28783,
+    "question": "Which condition is defined as rupture of amniotic membranes before the onset of labor, and why does risk of chorioamnionitis rise with prolonged rupture?",
+    "options": [
+      "Prelabor rupture of membranes (PROM); loss of the intact amniotic barrier allows ascending vaginal bacteria into the amniotic cavity and increases with frequent digital exams",
+      "Placenta previa; caused by high blood pressure",
+      "Preeclampsia; caused by low platelets",
+      "Ectopic pregnancy; caused by tubal ligation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Minimizing unnecessary digital vaginal examinations after membrane rupture reduces ascending intrauterine infection risk.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28784,
+    "question": "Which condition is defined by abnormally deep invasion of chorionic villi into or through the myometrium (accreta, increta, percreta)?",
+    "options": [
+      "Placenta accreta spectrum (PAS), strongly associated with prior cesarean delivery and placenta previa",
+      "Abruptio placentae",
+      "Physiological placental separation",
+      "Succenturiate lobe"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prior cesarean scars create a decidual defect allowing abnormal trophoblastic invasion and massive hemorrhage at attempted placental separation.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28785,
+    "question": "What are the three stages of normal labor?",
+    "options": [
+      "First stage: onset of true regular contractions to full cervical dilatation (10 cm) [divided into latent and active phases]; Second stage: full cervical dilatation (10 cm) to birth of the baby; Third stage: birth of the baby to complete delivery of the placenta and membranes",
+      "First stage: delivery of baby; Second stage: pregnancy test; Third stage: puerperium",
+      "Latent stage, active stage, and lactation stage only",
+      "Preterm, term, and post-term"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear staging of labor guides assessment of progress, pushing, and third-stage active management.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28786,
+    "question": "What is “crowning” during the second stage of labor?",
+    "options": [
+      "The widest diameter of the fetal presenting part encircles the vulvar ring and does not recede between contractions",
+      "The cervix closes completely",
+      "The placenta delivers before the head",
+      "The cord prolapses past the introitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Controlled perineal support/guarding as the head crowns helps prevent rapid expulsion and severe perineal lacerations.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28787,
+    "question": "After delivery of the fetal head in vertex presentation, what is the nurse's next step before assisting with delivery of the shoulders? NORCET OBG Topic Bank — Some Other Important One-Liners Page 6 of 12",
+    "options": [
+      "Check gently with a finger around the fetal neck for a nuchal umbilical cord (reducing/slipping it over the head if loose, or clamping and cutting between two clamps if tight) and allow restitution/external rotation",
+      "Pull forcefully on the fetal head downward before restitution",
+      "Administer general anesthesia immediately",
+      "Clamp the cord before the head emerges"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checking for a nuchal cord prevents cord traction/avulsion or fetal compromise during shoulder delivery.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28788,
+    "question": "Which emergency occurs when the anterior fetal shoulder impacts behind the maternal symphysis pubis after delivery of the head (“turtle sign” — head retracts against perineum without shoulder descent)?",
+    "options": [
+      "Shoulder dystocia — managed with emergency maneuvers such as McRoberts maneuver (hyperflexion of thighs against abdomen) and suprapubic pressure (never fundal pressure)",
+      "Placenta previa",
+      "Breech presentation",
+      "Eclampsia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fundal pressure is contraindicated in shoulder dystocia because it further impacts the anterior shoulder and risks uterine rupture; McRoberts and suprapubic pressure widen pelvic diameters and dislodge the shoulder.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28789,
+    "question": "Which neonatal nerve injury can result from excessive lateral traction on the fetal head/neck during difficult delivery or shoulder dystocia?",
+    "options": [
+      "Brachial plexus injury (Erb-Duchenne palsy affecting C5–C6, producing “waiter's tip” posture) or clavicular fracture",
+      "Sciatic nerve palsy",
+      "Optic nerve atrophy",
+      "Facial nerve palsy from forceps"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Avoiding excessive downward/lateral traction on the fetal neck reduces brachial plexus stretch injury.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28790,
+    "question": "What is the “Turtle Sign” in shoulder dystocia?",
+    "options": [
+      "Retraction of the delivered fetal head tightly back against the maternal perineum like a turtle pulling into its shell",
+      "Appearance of the baby's toes first",
+      "A greenish-brown umbilical cord",
+      "A heart-shaped pelvis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The turtle sign signals failure of the shoulders to traverse the pelvic inlet despite delivery of the head.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28791,
+    "question": "Which maternal position or maneuver opens the pelvic outlet and straightens the sacrum during delivery or shoulder dystocia? NORCET OBG Topic Bank — Some Other Important One-Liners Page 7 of 12",
+    "options": [
+      "McRoberts maneuver (sharp flexion/abduction of maternal hips) or hands-and-knees (Gaskin) position",
+      "Trendelenburg head-down position",
+      "Strict flat supine with legs extended",
+      "Prone position"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "McRoberts rotates the symphysis cephalad and flattens the lumbosacral angle, freeing the impacted anterior shoulder in most cases.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28792,
+    "question": "Which clinical sign of placental separation occurs after birth of the baby?",
+    "options": [
+      "Lengthening of the umbilical cord outside the vagina, a gush of dark blood, uterine fundal rise and firm globular narrowing (“uterine fundal rise/firmness”), and non-retraction of the cord when gentle upward pressure is applied above the pubis",
+      "Cessation of breathing in the mother",
+      "Falling fundal height to the xiphoid",
+      "Hardening of the breasts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Recognizing placental separation signs prevents premature cord traction before detachment.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28793,
+    "question": "What should be inspected on the placenta immediately after its delivery?",
+    "options": [
+      "Completeness of maternal cotyledons (to ensure no retained lobe/fragment), fetal surface and membranes, and cord vessel count (3 vessels) and insertion site",
+      "Only the weight in kilograms",
+      "Color of the amniotic fluid only",
+      "Nothing; discard immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A missing cotyledon or torn vessel at a membrane edge warns of retained placental tissue or succenturiate lobe that can cause PPH.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28794,
+    "question": "Which type of episiotomy cuts directly downward through the midline perineal body toward the anus, carrying higher risk of extension into the anal sphincter (3rd/4th-degree tear) than mediolateral episiotomy?",
+    "options": [
+      "Median (midline) episiotomy",
+      "Mediolateral episiotomy",
+      "Pfannenstiel incision",
+      "McBurney incision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Median episiotomies heal with less pain and better cosmetic/anatomical alignment when intact, but extend toward the rectum more often than mediolateral cuts.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28795,
+    "question": "What defines a “fourth-degree” perineal laceration?",
+    "options": [
+      "Tear extending through perineal skin, perineal muscles, external and internal anal sphincters, AND anal/rectal mucosa",
+      "Tear limited to vaginal mucosa and perineal skin only",
+      "Tear involving perineal muscles without anal sphincter",
+      "Intact perineum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Third-degree tears involve the anal sphincter complex; fourth-degree tears breach the anorectal epithelium/mucosa and require careful repair and stool-softening bowel care. NORCET OBG Topic Bank — Some Other Important One-Liners Page 8 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28796,
+    "question": "Which condition is defined by blood pressure ≥140/90 mmHg first diagnosed after 20 weeks of gestation WITHOUT proteinuria or severe end-organ dysfunction?",
+    "options": [
+      "Gestational hypertension",
+      "Eclampsia",
+      "Chronic hypertension",
+      "HELLP syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gestational hypertension is monitored closely because a subset can progress to preeclampsia.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28797,
+    "question": "Which test is used to screen for Gestational Diabetes Mellitus (GDM) typically between 24 and 28 weeks of gestation?",
+    "options": [
+      "Oral Glucose Tolerance Test (such as 75-g 2-hour OGTT or two-step 50-g GCT followed by 100-g 3-hour OGTT)",
+      "Serum creatinine",
+      "Indirect Coombs test",
+      "Thyroid scan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Screening at 24–28 weeks coincides with peak placental diabetogenic hormone levels (earlier screening is done in high-risk women).",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28798,
+    "question": "Which drug is first-line pharmacotherapy for treating diabetes mellitus (gestational or pre-existing) during pregnancy when diet and exercise do not achieve glycemic targets?",
+    "options": [
+      "Insulin (human NPH/regular or rapid-acting analogs such as insulin aspart/lispro)",
+      "Sulfonylureas in all first-line cases",
+      "Statins",
+      "Thiazolidinediones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Insulin does not cross the placenta in clinically significant amounts and allows precise titration across changing pregnancy insulin needs.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28799,
+    "question": "Which obstetric complication is strongly associated with poorly controlled maternal diabetes mellitus?",
+    "options": [
+      "Fetal macrosomia (birth weight ≥4,000–4,500 g), shoulder dystocia, polyhydramnios, congenital anomalies (with poor preconceptional control), and neonatal hypoglycemia/hypocalcemia/hyperbilirubinemia/RDS",
+      "Fetal anencephaly caused by low sugar only",
+      "Aplastic anemia",
+      "Post-term pregnancy beyond 45 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Maternal hyperglycemia stimulates fetal insulin secretion (anabolic hormone), driving excess fetal somatic growth and delaying surfactant maturation. NORCET OBG Topic Bank — Some Other Important One-Liners Page 9 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28800,
+    "question": "Why are newborns of diabetic mothers at high risk of hypoglycemia in the first hours after birth?",
+    "options": [
+      "High fetal insulin levels persist after the continuous maternal glucose supply from the umbilical cord is abruptly cut at birth",
+      "Newborns produce zero insulin",
+      "Breast milk contains poison",
+      "Newborns have high blood sugar at birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early feeding and frequent heel-stick blood glucose checks are essential in infants of diabetic mothers.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28801,
+    "question": "Which vaccination is recommended during EVERY pregnancy (ideally between 27 and 36 weeks of gestation) to pass protective maternal IgG antibodies across the placenta against neonatal pertussis (“whooping cough”)?",
+    "options": [
+      "Tdap (tetanus, diphtheria, acellular pertussis) vaccine",
+      "MMR vaccine",
+      "Varicella vaccine",
+      "BCG vaccine to the mother"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tdap in each pregnancy boosts maternal pertussis antibodies for transplacental transfer before infants are old enough to complete primary immunization.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28802,
+    "question": "Why are live attenuated vaccines (such as MMR and Varicella) contraindicated during pregnancy?",
+    "options": [
+      "Theoretical/potential risk of transmitting live vaccine virus to the fetus; they are given preconceptually or postpartum instead",
+      "They cause severe maternal hypertension",
+      "They are ineffective in adults",
+      "They cause gestational diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inactivated vaccines (such as Tdap and inactivated influenza) are safe in pregnancy, whereas live vaccines are deferred until after delivery.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28803,
+    "question": "What does “multigravida” mean, and what does “nullipara” mean?",
+    "options": [
+      "Multigravida = a woman who has been pregnant more than once (current pregnancy counts); Nullipara = a woman who has never given birth to a child who has reached viability (≥20 weeks or threshold)",
+      "Multigravida = never pregnant; Nullipara = delivered 5 babies",
+      "Multigravida = twins; Nullipara = cesarean only",
+      "They mean the exact same thing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gravida counts pregnancies regardless of outcome; para counts pregnancies carried to viable delivery (multiples count as one delivery event in standard parity). NORCET OBG Topic Bank — Some Other Important One-Liners Page 10 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28804,
+    "question": "Which condition is defined as gestation lasting ≥42+0 completed weeks (294 days or more from the first day of the LMP)?",
+    "options": [
+      "Post-term pregnancy",
+      "Preterm pregnancy",
+      "Early-term pregnancy",
+      "Ectopic pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Post-term gestation carries increased risks of uteroplacental insufficiency, oligohydramnios, meconium aspiration, macrosomia, and stillbirth.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28805,
+    "question": "Which condition is defined as birth before 37+0 completed weeks of gestation?",
+    "options": [
+      "Preterm birth",
+      "Post-term birth",
+      "Full-term birth",
+      "Abortion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preterm birth is a leading cause of neonatal morbidity and mortality due to immature lungs, thermoregulation, feeding, and neurodevelopment.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28806,
+    "question": "Which condition is defined as expulsion or extraction of a fetus/embryo weighing <500 g or prior to 20 weeks (or national viability cutoff) of gestation?",
+    "options": [
+      "Spontaneous abortion (miscarriage)",
+      "Parturition",
+      "Lactation",
+      "Involution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early pregnancy loss prior to viability is termed abortion/miscarriage.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28807,
+    "question": "What is “Braxton Hicks contractions”?",
+    "options": [
+      "Irregular, painless or mildly uncomfortable, non-progressive uterine contractions occurring during pregnancy that do not cause cervical dilatation or effacement",
+      "True active labor contractions every 3 minutes causing rapid cervical dilatation",
+      "Uterine rupture",
+      "Placental abruption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Braxton Hicks contractions often ease with rest, hydration, or position change and do not change the cervix.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28808,
+    "question": "What is “lightening” (dropping) in late pregnancy?",
+    "options": [
+      "Descent of the fetal presenting part into the true pelvis near term, often easing diaphragmatic pressure/dyspnea while increasing pelvic pressure and urinary frequency",
+      "Sudden weight loss of 10 kg",
+      "Color change of hair",
+      "Onset of jaundice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lightening often occurs 2–4 weeks before labor in nulliparas and may happen closer to labor onset in multiparas. NORCET OBG Topic Bank — Some Other Important One-Liners Page 11 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28809,
+    "question": "Which cervical change near term represents expulsion of the mucus plug mixed with a small amount of blood from cervical effacement/dilatation?",
+    "options": [
+      "“Bloody show” (operculum expulsion)",
+      "Frank hemorrhage from placenta previa",
+      "Uterine prolapse",
+      "Fistula"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bloody show is typically scant blood-tinged mucus; heavy bright red bleeding is abnormal and requires evaluation.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28810,
+    "question": "Which fetal presentation has the fetal buttocks or lower extremities (rather than the vertex) presenting at the maternal pelvic inlet?",
+    "options": [
+      "Breech presentation (frank, complete, or footling/incomplete breech)",
+      "Left occiput anterior (LOA) vertex",
+      "Face presentation",
+      "Compound vertex"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "External cephalic version (ECV) may be offered around ≥36–37 weeks in eligible singleton breech pregnancies without contraindications.",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28811,
+    "question": "What is the primary clinical goal of perinatal and maternal health nursing across all stages of reproduction?",
+    "options": [
+      "Safe motherhood and a healthy newborn through timely risk identification, evidence-based preventive care, emergency readiness, and family-centered support",
+      "Replacing clinical judgment with guesswork",
+      "Delaying emergency care until vital signs fail",
+      "Ignoring patient education"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vigilant assessment, timely escalation, and safe clinical execution are the pillars of obstetric nursing excellence. NORCET OBG Topic Bank — Some Other Important One-Liners Page 12 of 12",
+    "subject": "OBG High-Yield One-Liners & Pearls",
+    "examTag": "Subject-OBG-High-Yield",
+    "difficulty": "MODERATE"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12357,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How do benzodiazepines differ mechanistically from barbiturates at the GABAA receptor chloride ion channel?",
+    "options": [
+      "Benzodiazepines increase the FREQUENCY of Cl− channel opening, whereas barbiturates increase the DURATION of channel opening",
+      "Benzodiazepines block GABAA receptors",
+      "Barbiturates increase frequency while benzodiazepines increase duration",
+      "Both bind to NMDA glutamate receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Benzodiazepines increase the FREQUENCY of Cl− channel opening, whereas barbiturates increase the DURATION of channel opening\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12358,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why do benzodiazepines have a much wider margin of safety in overdose than barbiturates?",
+    "options": [
+      "Benzodiazepines require endogenous GABA to open channels (ceiling effect), whereas high-dose barbiturates directly open Cl− channels causing medullary respiratory arrest",
+      "Benzodiazepines are not absorbed orally",
+      "Barbiturates have a 2-minute half-life",
+      "Benzodiazepines stimulate the respiratory center"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Benzodiazepines require endogenous GABA to open channels (ceiling effect), whereas high-dose barbiturates directly open Cl− channels causing medullary respiratory arrest\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12359,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific competitive GABAA benzodiazepine-site antagonist administered intravenously to reverse benzodiazepine overdose?",
+    "options": [
+      "Flumazenil",
+      "Naloxone",
+      "Physostigmine",
+      "Protamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Flumazenil\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12360,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Flumazenil is contraindicated in patients with chronic benzodiazepine dependence or co-ingestion of tricyclic antidepressants because it can precipitate:",
+    "options": [
+      "Severe, refractory generalized tonic-clonic seizures",
+      "Hypertensive crisis",
+      "Acute renal failure",
+      "Malignant hyperthermia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe, refractory generalized tonic-clonic seizures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12361,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which three benzodiazepines (remembered as \"LOT\") undergo direct Phase II glucuronidation without hepatic CYP450 oxidation, making them safest in elderly patients and liver cirrhosis?",
+    "options": [
+      "Lorazepam, Oxazepam, and Temazepam",
+      "Diazepam, Chlordiazepoxide, and Flurazepam",
+      "Midazolam, Alprazolam, and Triazolam",
+      "Clonazepam, Clorazepate, and Nitrazepam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lorazepam, Oxazepam, and Temazepam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12362,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which benzodiazepine is the first-line treatment for acute alcohol withdrawal syndrome and prevention of delirium tremens (DTs)?",
+    "options": [
+      "Chlordiazepoxide or Diazepam (or Lorazepam in severe liver dysfunction)",
+      "Haloperidol",
+      "Buspirone",
+      "Zolpidem"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chlordiazepoxide or Diazepam (or Lorazepam in severe liver dysfunction)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12363,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which standardized clinical assessment scale is used by nurses to guide symptom-triggered benzodiazepine dosing during alcohol withdrawal?",
+    "options": [
+      "CIWA-Ar (Clinical Institute Withdrawal Assessment for Alcohol, revised)",
+      "Glasgow Coma Scale",
+      "AIMS Scale",
+      "Ramsay Sedation Scale"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CIWA-Ar (Clinical Institute Withdrawal Assessment for Alcohol, revised)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12364,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Non-benzodiazepine \"Z-drugs\" (zolpidem, zaleplon, eszopiclone) promote sleep by selectively binding to which GABAA receptor subunit?",
+    "options": [
+      "Alpha-1 (α1) subunit (hypnotic effect with minimal anticonvulsant or muscle-relaxant action)",
+      "Alpha-5 subunit",
+      "Mu-opioid receptor",
+      "Serotonin 5-HT1A receptor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alpha-1 (α1) subunit (hypnotic effect with minimal anticonvulsant or muscle-relaxant action)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12365,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which FDA black box warning applies to zolpidem, zaleplon, and eszopiclone?",
+    "options": [
+      "Complex sleep behaviors (sleep-walking, sleep-driving, sleep-eating) resulting in serious injury or death",
+      "Fatal agranulocytosis",
+      "Pulmonary fibrosis",
+      "Stevens-Johnson syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Complex sleep behaviors (sleep-walking, sleep-driving, sleep-eating) resulting in serious injury or death\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12366,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which Z-drug has the shortest elimination half-life (~1 hour), making it useful for sleep-onset insomnia or middle-of-the-night awakening without morning hangover?",
+    "options": [
+      "Zaleplon",
+      "Eszopiclone",
+      "Flurazepam",
+      "Diazepam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Zaleplon\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12367,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Eszopiclone is frequently associated with which distinctive, harmless sensory side effect?",
+    "options": [
+      "Unpleasant metallic/bitter taste (dysgeusia)",
+      "Blue-tinted vision",
+      "Tinnitus",
+      "Anosmia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unpleasant metallic/bitter taste (dysgeusia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12368,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ramelteon and tasimelteon treat sleep-onset insomnia and circadian rhythm disorders by acting as selective agonists at:",
+    "options": [
+      "Melatonin MT1 and MT2 receptors in the suprachiasmatic nucleus",
+      "GABAA receptors",
+      "Histamine H1 receptors",
+      "Orexin receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Melatonin MT1 and MT2 receptors in the suprachiasmatic nucleus\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12369,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which key clinical advantage does ramelteon possess over benzodiazepines and Z-drugs?",
+    "options": [
+      "It is NOT a controlled substance and causes no physical dependence, rebound insomnia, or abuse liability",
+      "It reverses opioid overdose",
+      "It treats status epilepticus",
+      "It is administered intravenously"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is NOT a controlled substance and causes no physical dependence, rebound insomnia, or abuse liability\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12370,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Suvorexant and lemborexant treat insomnia through which novel mechanism of action?",
+    "options": [
+      "Dual Orexin Receptor Antagonism (DORA — blocking wake-promoting orexin-A and orexin-B neuropeptides at OX1R/OX2R)",
+      "GABAA stimulation",
+      "Alpha-2 adrenergic agonism",
+      "Serotonin reuptake inhibition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dual Orexin Receptor Antagonism (DORA — blocking wake-promoting orexin-A and orexin-B neuropeptides at OX1R/OX2R)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12371,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Buspirone is an anxiolytic used for Generalized Anxiety Disorder (GAD) that acts as a partial agonist at:",
+    "options": [
+      "Serotonin 5-HT1A receptors",
+      "GABAA chloride channels",
+      "Beta-1 adrenergic receptors",
+      "NMDA receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serotonin 5-HT1A receptors\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12372,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is buspirone ineffective for acute panic attacks or alcohol withdrawal?",
+    "options": [
+      "It has a delayed onset of 2 to 4 weeks, lacks GABAergic activity, and has no anticonvulsant or sedative properties",
+      "It causes immediate respiratory arrest",
+      "It is degraded in 5 minutes",
+      "It triggers seizures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It has a delayed onset of 2 to 4 weeks, lacks GABAergic activity, and has no anticonvulsant or sedative properties\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12373,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effects are most common with benzodiazepines in elderly hospitalized patients (Beers Criteria warning)?",
+    "options": [
+      "Cognitive impairment, delirium, falls, and hip fractures",
+      "Severe hypertension",
+      "Hyperglycemia",
+      "Akathisia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cognitive impairment, delirium, falls, and hip fractures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12374,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Combining benzodiazepines with opioids carries a strict FDA black box warning because concurrent use causes:",
+    "options": [
+      "Synergistic profound sedation, severe respiratory depression, coma, and death",
+      "Hypertensive crisis",
+      "Serotonin syndrome",
+      "Acute renal tubular necrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Synergistic profound sedation, severe respiratory depression, coma, and death\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12375,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Phenobarbital is a long-acting barbiturate that induces hepatic CYP450 enzymes and is primarily utilized clinically as an:",
+    "options": [
+      "Anticonvulsant (especially for neonatal seizures and refractory status epilepticus)",
+      "First-line sleeping pill",
+      "Anxiolytic for panic disorder",
+      "Muscle relaxant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anticonvulsant (especially for neonatal seizures and refractory status epilepticus)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12376,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In barbiturate overdose, there is no specific receptor antagonist. Besides airway protection and ventilation, what measure enhances renal elimination of phenobarbital?",
+    "options": [
+      "Urinary alkalinization with intravenous sodium bicarbonate (ion trapping) and multiple-dose activated charcoal",
+      "Acidification of urine with ammonium chloride",
+      "IV flumazenil",
+      "IV naloxone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urinary alkalinization with intravenous sodium bicarbonate (ion trapping) and multiple-dose activated charcoal\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12377,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Abrupt withdrawal from chronic high-dose benzodiazepines or barbiturates is medically dangerous because it can cause:",
+    "options": [
+      "Autonomic instability, hallucinations, hyperthermia, and life-threatening status epilepticus",
+      "Mild sneezing only",
+      "Profound hypoglycemia",
+      "Bradycardia and hypothermia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Autonomic instability, hallucinations, hyperthermia, and life-threatening status epilepticus\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12378,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which benzodiazepine has an ultra-short half-life (~2–3 hours) and is notorious for causing severe rebound insomnia and anterograde amnesia (\"traveler's amnesia\")?",
+    "options": [
+      "Triazolam",
+      "Clonazepam",
+      "Diazepam",
+      "Chlordiazepoxide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Triazolam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12379,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does benzodiazepine therapy alter normal sleep architecture?",
+    "options": [
+      "Decreases sleep latency and nocturnal awakenings, while suppressing REM sleep and slow-wave (Stage N3) deep sleep",
+      "Doubles REM sleep duration",
+      "Increases Stage N3 delta sleep by 50%",
+      "Has no effect on sleep stages"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreases sleep latency and nocturnal awakenings, while suppressing REM sleep and slow-wave (Stage N3) deep sleep\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12380,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must intramuscular injection of diazepam or chlordiazepoxide generally be avoided?",
+    "options": [
+      "Painful, erratic, and slow absorption from muscle tissue due to crystallization (lorazepam and midazolam are reliably absorbed IM)",
+      "Causes immediate cardiac arrest",
+      "Destroys muscle tissue completely",
+      "Inactivated by muscle enzymes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Painful, erratic, and slow absorption from muscle tissue due to crystallization (lorazepam and midazolam are reliably absorbed IM)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12381,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which benzodiazepine is commonly used as an adjunct for skeletal muscle spasms (e.g., tetanus, acute low back spasm) in addition to anxiolysis?",
+    "options": [
+      "Diazepam",
+      "Zaleplon",
+      "Ramelteon",
+      "Buspirone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diazepam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12382,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering intravenous diazepam, why should the nurse inject slowly into a large vein and avoid flushing with incompatible solutions?",
+    "options": [
+      "Diazepam contains propylene glycol/ethanol, causing severe venous irritation, phlebitis, and precipitation in aqueous IV fluids",
+      "It causes immediate hypertension",
+      "It turns blue in sunlight",
+      "It causes hyperglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diazepam contains propylene glycol/ethanol, causing severe venous irritation, phlebitis, and precipitation in aqueous IV fluids\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12383,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a first-generation antihistamine frequently used over-the-counter as a short-term sleep aid, but causes strong anticholinergic effects in older adults?",
+    "options": [
+      "Diphenhydramine (or Doxylamine)",
+      "Loratadine",
+      "Fexofenadine",
+      "Cetirizine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diphenhydramine (or Doxylamine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12384,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Hydroxyzine is an antihistamine prescribed for acute anxiety and pruritus that offers which advantage over benzodiazepines?",
+    "options": [
+      "No potential for physical dependence or abuse",
+      "Reverses alcohol withdrawal seizures",
+      "Stronger anticonvulsant activity",
+      "Zero sedation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"No potential for physical dependence or abuse\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12385,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Suvorexant is contraindicated in patients with which sleep disorder?",
+    "options": [
+      "Narcolepsy (patients already have orexin deficiency)",
+      "Primary chronic insomnia",
+      "Jet lag",
+      "Shift-work sleep disorder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Narcolepsy (patients already have orexin deficiency)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12386,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which non-pharmacologic intervention is recommended as first-line treatment for chronic insomnia before initiating hypnotic medications?",
+    "options": [
+      "Cognitive Behavioral Therapy for Insomnia (CBT-I) and sleep hygiene education",
+      "Daily evening alcohol",
+      "Daytime napping for 3 hours",
+      "Vigorous exercise 15 minutes before bed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cognitive Behavioral Therapy for Insomnia (CBT-I) and sleep hygiene education\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12387,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why did the FDA reduce the recommended starting dose of zolpidem for women to 5 mg (immediate-release) or 6.25 mg (extended-release)?",
+    "options": [
+      "Women clear zolpidem more slowly than men, resulting in higher morning blood levels and impaired next-day driving",
+      "Women experience severe hypertension",
+      "Men do not metabolize zolpidem",
+      "Women develop agranulocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Women clear zolpidem more slowly than men, resulting in higher morning blood levels and impaired next-day driving\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12388,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Because flumazenil has a shorter half-life (~40–80 minutes) than most benzodiazepines, what critical nursing surveillance is required after initial reversal?",
+    "options": [
+      "Continuous monitoring for recurrent sedation and respiratory depression (resedation) for at least 2 hours",
+      "Discharge immediately 10 minutes after injection",
+      "Administer high-dose morphine",
+      "Restrict oxygen therapy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continuous monitoring for recurrent sedation and respiratory depression (resedation) for at least 2 hours\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12389,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which long-acting benzodiazepine is preferred for panic disorder and social anxiety disorder due to smooth inter-dose coverage and minimal rebound anxiety?",
+    "options": [
+      "Clonazepam",
+      "Triazolam",
+      "Midazolam",
+      "Zaleplon"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clonazepam\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12390,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Paradoxical reactions to benzodiazepines (increased agitation, aggression, disinhibition) occur most frequently in:",
+    "options": [
+      "Pediatric patients, elderly patients, and individuals with brain injury",
+      "Healthy young athletes",
+      "Hypothyroid patients",
+      "Asthmatic patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pediatric patients, elderly patients, and individuals with brain injury\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12391,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which hypnotic agent should be taken on an empty stomach (at least 2 hours after a meal) because high-fat food delays its onset of sleep?",
+    "options": [
+      "Zolpidem (and Ramelteon / Zaleplon)",
+      "Lurasidone",
+      "Atorvastatin",
+      "Omeprazole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Zolpidem (and Ramelteon / Zaleplon)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12392,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Chronic benzodiazepine use during pregnancy, particularly near delivery, can cause which neonatal syndrome?",
+    "options": [
+      "\"Floppy infant syndrome\" (hypotonia, hypothermia, lethargy, poor feeding) and neonatal withdrawal",
+      "Neural tube defects exclusively",
+      "Macrosomia",
+      "Craniosynostosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Floppy infant syndrome\" (hypotonia, hypothermia, lethargy, poor feeding) and neonatal withdrawal\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12393,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is used for alcohol relapse prevention by inhibiting aldehyde dehydrogenase, causing violent flushing, nausea, and hypotension if alcohol is consumed?",
+    "options": [
+      "Disulfiram",
+      "Naltrexone",
+      "Acamprosate",
+      "Thiamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Disulfiram\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12394,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which vitamin must ALWAYS be administered prior to or alongside intravenous glucose in a malnourished patient with acute alcohol withdrawal to prevent Wernicke's encephalopathy?",
+    "options": [
+      "Thiamine (Vitamin B1) 100 mg IV/IM",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thiamine (Vitamin B1) 100 mg IV/IM\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12395,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acamprosate maintains abstinence in alcohol use disorder and is preferred over naltrexone in patients with:",
+    "options": [
+      "Severe alcoholic liver disease/cirrhosis (acamprosate is excreted unchanged by the kidneys, whereas naltrexone is hepatically metabolized)",
+      "End-stage renal failure",
+      "Active opioid use",
+      "Severe hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe alcoholic liver disease/cirrhosis (acamprosate is excreted unchanged by the kidneys, whereas naltrexone is hepatically metabolized)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12396,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does naltrexone reduce alcohol cravings and relapse in alcohol use disorder?",
+    "options": [
+      "Blocks mu-opioid receptors, blunting endogenous endorphin-mediated dopamine reward from alcohol",
+      "Causes acetaldehyde accumulation",
+      "Stimulates GABAA receptors",
+      "Blocks dopamine D2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blocks mu-opioid receptors, blunting endogenous endorphin-mediated dopamine reward from alcohol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12397,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which barbiturate is a prodrug metabolized in the liver to phenobarbital and is used for essential tremor and seizures?",
+    "options": [
+      "Primidone",
+      "Thiopental",
+      "Secobarbital",
+      "Pentobarbital"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Primidone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12398,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Benzodiazepines are contraindicated in patients with untreated severe obstructive sleep apnea (OSA) because they:",
+    "options": [
+      "Relax upper airway pharyngeal dilator muscles and blunt hypoxic/hypercapnic ventilatory drive",
+      "Cause central insomnia",
+      "Elevate blood pressure",
+      "Induce bronchospasm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Relax upper airway pharyngeal dilator muscles and blunt hypoxic/hypercapnic ventilatory drive\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12399,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a non-benzodiazepine sedative-hypnotic historically associated with \"Mickey Finn\" knockout drops (combined with ethanol) and causes severe GI irritation?",
+    "options": [
+      "Chloral hydrate",
+      "Buspirone",
+      "Ramelteon",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chloral hydrate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12400,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is flurazepam avoided in elderly patients with insomnia?",
+    "options": [
+      "Its active metabolite (N-desalkylflurazepam) has an elimination half-life of 40–100+ hours, causing severe cumulative daytime sedation and falls",
+      "It has a 10-minute half-life",
+      "It causes severe insomnia",
+      "It is nephrotoxic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Its active metabolite (N-desalkylflurazepam) has an elimination half-life of 40–100+ hours, causing severe cumulative daytime sedation and falls\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12401,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which benzodiazepine is commonly utilized in critical care for continuous sedation of mechanically ventilated patients, though prolonged infusion can cause lipid-free accumulation?",
+    "options": [
+      "Midazolam or Lorazepam (propofol and dexmedetomidine are now preferred to reduce ICU delirium)",
+      "Triazolam",
+      "Temazepam",
+      "Oxazepam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Midazolam or Lorazepam (propofol and dexmedetomidine are now preferred to reduce ICU delirium)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12402,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When tapering a patient off long-term alprazolam therapy, clinicians often switch first to a long-acting benzodiazepine like diazepam or clonazepam because:",
+    "options": [
+      "A long half-life provides smooth, gradual plasma decline and minimizes severe inter-dose rebound anxiety and withdrawal",
+      "Alprazolam cannot be cut in half",
+      "Diazepam reverses tolerance instantly",
+      "Clonazepam has a 1-hour half-life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A long half-life provides smooth, gradual plasma decline and minimizes severe inter-dose rebound anxiety and withdrawal\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12403,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ramelteon should NOT be co-administered with which SSRI because potent CYP1A2 inhibition increases ramelteon exposure over 100-fold?",
+    "options": [
+      "Fluvoxamine",
+      "Sertraline",
+      "Escitalopram",
+      "Paroxetine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluvoxamine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12404,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which schedule under controlled substance regulations applies to most benzodiazepines and Z-drugs (e.g., diazepam, lorazepam, zolpidem)?",
+    "options": [
+      "Schedule IV (moderate/low abuse potential relative to Schedule II/III)",
+      "Schedule I (no medical use)",
+      "Non-controlled OTC",
+      "Schedule II"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Schedule IV (moderate/low abuse potential relative to Schedule II/III)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12405,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect is associated with chronic high-dose ramelteon therapy?",
+    "options": [
+      "Decreased testosterone and increased prolactin levels (amenorrhea, galactorrhea, decreased libido)",
+      "Agranulocytosis",
+      "Severe QTc prolongation",
+      "Nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreased testosterone and increased prolactin levels (amenorrhea, galactorrhea, decreased libido)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12406,
+    "examTags": [
+      "PHARM_SEDATIVES_HYPNOTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary nursing priority immediately after administering an oral hypnotic (such as zolpidem or temazepam) to a hospitalized patient at bedtime?",
+    "options": [
+      "Ensure the patient is in bed with side rails up (per protocol), call bell within reach, and instruct them not to ambulate unassisted",
+      "Encourage a brisk walk down the hallway",
+      "Administer a caffeinated beverage",
+      "Check blood glucose every 15 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ensure the patient is in bed with side rails up (per protocol), call bell within reach, and instruct them not to ambulate unassisted\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

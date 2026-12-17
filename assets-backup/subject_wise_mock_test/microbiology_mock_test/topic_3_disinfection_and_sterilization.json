@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23701,
+    "question": "Which term accurately defines a validated process that destroys or eliminates ALL forms of microbial life, including bacterial endospores?",
+    "options": [
+      "Disinfection",
+      "Antisepsis",
+      "Sterilization",
+      "Sanitization"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Sterilization is an absolute state denoting complete elimination of all viable microorganisms including highly resistant bacterial spores.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23702,
+    "question": "In descending order of resistance to chemical germicides, which infectious agent sits at the VERY TOP (most resistant) of the microbial resistance hierarchy?",
+    "options": [
+      "Bacterial endospores",
+      "Prions",
+      "Mycobacteria",
+      "Non-enveloped viruses"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Resistance hierarchy (highest to lowest): Prions > Bacterial spores > Coccidia > Mycobacteria > Non-enveloped viruses > Fungi > Vegetative bacteria > Enveloped viruses.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23703,
+    "question": "Which class of microorganisms is the EASIEST to inactivate using routine chemical disinfectants due to its outer lipid bilayer?",
+    "options": [
+      "Bacterial spores (Bacillus)",
+      "Enveloped viruses (e.g., HIV, HBV, Influenza, SARS-CoV-2)",
+      "Non-enveloped viruses (e.g., Norovirus, Poliovirus)",
+      "Mycobacterium tuberculosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Lipid envelopes are readily disrupted by alcohols, detergents, and low-level disinfectants, rendering enveloped viruses non-infectious.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23704,
+    "question": "According to Spaulding's classification, surgical instruments, cardiac catheters, and implants that enter sterile tissue or the vascular system are classified as:",
+    "options": [
+      "Critical items (require sterilization)",
+      "Semi-critical items (require high-level disinfection)",
+      "Non-critical items (require low-level disinfection)",
+      "Environmental surfaces"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Critical items pose a high risk of infection if contaminated with any microorganism and must be sterile before use.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23705,
+    "question": "Flexible gastrointestinal endoscopes, laryngoscope blades, and respiratory therapy equipment contact intact mucous membranes and are classified as:",
+    "options": [
+      "Critical items",
+      "Semi-critical items (minimum high-level disinfection)",
+      "Non-critical items",
+      "Single-use sharps"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Semi-critical items contact intact mucous membranes or non-intact skin and require at least High-Level Disinfection (HLD) free of all microorganisms except high numbers of bacterial spores.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23706,
+    "question": "Stethoscopes, blood pressure cuffs, and bedside rails come into contact only with intact skin and belong to which Spaulding category?",
+    "options": [
+      "Critical items",
+      "Semi-critical items",
+      "Non-critical items",
+      "High-risk surgical devices"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Intact skin acts as an effective barrier; non-critical items require cleaning followed by low- or intermediate-level disinfection.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23707,
+    "question": "Why is thorough manual or enzymatic cleaning (decontamination) mandatory BEFORE any disinfection or sterilization cycle?",
+    "options": [
+      "Soap kills all bacterial endospores",
+      "Organic matter (blood, pus, biofilm) physically shields microbes and chemically inactivates disinfectants",
+      "Cleaning increases the temperature of the autoclave",
+      "Water dissolves stainless steel"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "You cannot sterilize or disinfect a dirty instrument; bioburden prevents penetration of steam, gas, or liquid germicides.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23708,
+    "question": "The \"D-value\" (Decimal Reduction Time) of a sterilization process is defined as the time or dose required to reduce a specific microbial population by:",
+    "options": [
+      "10% (0.1 log10)",
+      "50% (0.3 log10)",
+      "90% (1 log10 reduction)",
+      "99.9999% (6 log10 reduction)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "One D-value reduces viable microorganisms by 90% (one tenfold step); achieving a Sterility Assurance Level (SAL) of 10−6 typically requires a 12-D process.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23709,
+    "question": "What is the fundamental difference between a disinfectant and an antiseptic?",
+    "options": [
+      "Disinfectants kill spores while antiseptics do not",
+      "Disinfectants are applied to inanimate objects/surfaces, whereas antiseptics are formulated for safe application on living skin or tissues",
+      "Antiseptics are always stronger than disinfectants",
+      "Disinfectants are gaseous while antiseptics are solid"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Antiseptics have low tissue toxicity for use on living skin/mucosa, whereas disinfectants may be toxic or corrosive to human tissue.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23710,
+    "question": "Which prions decontamination protocol is recommended for surgical instruments exposed to high-risk CNS tissues of Creutzfeldt-Jakob Disease (CJD) patients?",
+    "options": [
+      "Standard 121 °C autoclave for 15 minutes",
+      "70% isopropyl alcohol wipe for 5 minutes",
+      "Immersion in 1 N NaOH (or 20,000 ppm sodium hypochlorite) for 1 hour followed by gravity/prevacuum autoclaving at 134 °C",
+      "UV light exposure for 30 minutes"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Prions resist standard autoclaving, alcohol, and aldehydes; stringent alkaline/chlorine treatment combined with extended 134 °C steam sterilization is required.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23711,
+    "question": "What are the standard holding temperature, chamber pressure, and holding time for routine gravity-displacement steam sterilization (autoclaving)?",
+    "options": [
+      "100 °C at 5 psi for 30 minutes",
+      "121 °C at 15 psi (above atmospheric pressure) for 15–20 minutes",
+      "160 °C at 0 psi for 2 hours",
+      "63 °C at 10 psi for 30 minutes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Saturated steam under 15 psi pressure reaches 121 °C, rapidly coagulating and denaturing microbial proteins upon releasing latent heat of condensation.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23712,
+    "question": "Why is moist heat (autoclaving) significantly more effective at lower temperatures and shorter times than dry heat?",
+    "options": [
+      "Water dissolves cell walls directly",
+      "Steam possesses high penetrating power and transfers large amounts of latent heat upon condensation, causing rapid protein coagulation",
+      "Dry heat creates vacuum pockets",
+      "Moist heat generates ozone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Saturated steam releases ~540 cal/g of latent heat when condensing on cooler surfaces, accelerating thermal denaturation compared to oxidative dry heat.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23713,
+    "question": "Which of the following materials should NOT be sterilized by autoclaving?",
+    "options": [
+      "Surgical stainless-steel forceps",
+      "Aqueous nutrient broth",
+      "Anhydrous oils, petroleum jelly, talcum powder, and heat-sensitive plastics",
+      "Cotton surgical drapes"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Steam cannot penetrate water-immiscible oils/powders, and high temperatures melt heat- labile plastics/endoscopes.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23714,
+    "question": "What are the standard time-temperature parameters for sterilization using a hot- air oven (dry heat)?",
+    "options": [
+      "121 °C for 15 minutes",
+      "160 °C for 2 hours (or 170 °C for 1 hour)",
+      "100 °C for 60 minutes",
+      "72 °C for 15 seconds"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hot-air ovens sterilize glassware, sharp cutting instruments (without dulling edges), oils, and powders via protein denaturation and oxidative damage.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23715,
+    "question": "Tyndallization (fractional sterilization) involves steaming at 100 °C for 20 minutes on three consecutive days primarily to:",
+    "options": [
+      "Sterilize surgical implants",
+      "Sterilize heat-sensitive sugar or gelatin media by allowing surviving spores to germinate between heatings",
+      "Destroy prions in brain tissue",
+      "Replace autoclaving in operating rooms"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Day 1 kills vegetative cells; overnight incubation at 37 °C allows spores to germinate into heat-sensitive vegetative forms killed on Days 2 and 3.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23716,
+    "question": "Inspissation (heating at 80 °C–85 °C for 30 minutes on three successive days) is used to solidify and sterilize which egg- or serum-based medium?",
+    "options": [
+      "MacConkey agar",
+      "Lowenstein-Jensen (LJ) medium and Loeffler's serum slope",
+      "Nutrient broth",
+      "Sabouraud dextrose agar"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Temperatures above 85 °C would crack or over-coagulate egg/serum proteins, so inspissation is used for LJ medium (M. tuberculosis) and Loeffler's serum (C. diphtheriae).",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23717,
+    "question": "Holder method and Flash (HTST) pasteurization of milk operate at which respective parameters?",
+    "options": [
+      "63 °C for 30 minutes; 72 °C for 15 seconds",
+      "100 °C for 10 minutes; 121 °C for 15 minutes",
+      "50 °C for 1 hour; 80 °C for 5 minutes",
+      "134 °C for 3 minutes; 160 °C for 2 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pasteurization eliminates non-sporing milk-borne pathogens (Coxiella burnetii, Mycobacterium bovis, Brucella, Salmonella) without boiling the milk; it is NOT sterilization.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23718,
+    "question": "Which radiation method is considered \"cold sterilization\" and is widely used commercially to sterilize pre-packaged disposable plastic syringes, sutures, and catheters?",
+    "options": [
+      "Ultraviolet (UV-C) light at 254 nm",
+      "Ionizing gamma radiation (Cobalt-60)",
+      "Infrared radiation",
+      "Visible blue light"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gamma rays from Cobalt-60 have deep penetrating power and induce lethal double-strand DNA breaks without raising product temperature.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23719,
+    "question": "Non-ionizing ultraviolet (UV) radiation at 254–260 nm inactivates microorganisms primarily by inducing:",
+    "options": [
+      "Protein coagulation",
+      "Covalent pyrimidine (thymine) dimers in DNA",
+      "Cell wall peptidoglycan hydrolysis",
+      "Membrane lipid saponification"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "UV-C radiation is absorbed by DNA bases, forming adjacent thymine dimers that block DNA replication and transcription, though it has poor penetrating power.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23720,
+    "question": "What is the standard pore size of membrane filters used to sterilize heat-labile liquids such as sera, antibiotics, and vitamin solutions?",
+    "options": [
+      "5.0 µm",
+      "1.0 µm",
+      "0.22 µm",
+      "0.001 µm"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "A 0.22 µm cellulose ester/polyethersulfone membrane retains virtually all bacteria (though viruses and Mycoplasma can pass through).",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23721,
+    "question": "High-Efficiency Particulate Air (HEPA) filters used in biosafety cabinets and airborne isolation rooms remove at least what percentage of airborne particles ≥0.3 µm in diameter?",
+    "options": [
+      "85.0%",
+      "95.0%",
+      "99.97%",
+      "50.0%"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "HEPA filters capture ≥99.97% of particles ≥0.3 µm (the most penetrating particle size) via interception, impaction, and diffusion.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23722,
+    "question": "Why is 70% ethyl or isopropyl alcohol a much more effective bactericidal agent than 100% absolute alcohol?",
+    "options": [
+      "Water acts as a catalyst for protein denaturation and slows evaporation to increase contact time",
+      "100% alcohol dissolves glass bottles",
+      "Water makes alcohol sporicidal",
+      "70% alcohol releases free chlorine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pure 100% alcohol rapidly dehydrates surface proteins, forming a protective crust around the bacterium, whereas 30% water enables penetration and coagulation.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23723,
+    "question": "Which limitation applies to ethyl and isopropyl alcohols in hospital infection control?",
+    "options": [
+      "They are ineffective against Mycobacterium tuberculosis",
+      "They lack sporicidal activity and are rapidly inactivated by organic matter",
+      "They leave a sticky toxic residue on skin",
+      "They require activation with sodium bicarbonate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Alcohols are intermediate-level disinfectants (bactericidal, tuberculocidal, fungicidal, virucidal against enveloped viruses) but do NOT kill bacterial endospores.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23724,
+    "question": "Alkaline 2% glutaraldehyde (Cidex) functions as a high-level disinfectant in 20 minutes and a chemical sterilant when immersed for:",
+    "options": [
+      "2 minutes",
+      "10 hours",
+      "30 seconds",
+      "24 hours at 100 °C"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Activated 2% alkaline glutaraldehyde alkylates sulfhydryl and amino groups; it achieves HLD in 20 minutes and sterilization in 10 hours, remaining active for 14 days.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23725,
+    "question": "Ortho-phthalaldehyde (OPA, 0.55%) offers which major advantage over 2% glutaraldehyde for high-level disinfection of endoscopes?",
+    "options": [
+      "It requires no activation, has faster mycobactericidal activity (5–12 minutes), and emits negligible irritating fumes",
+      "It is completely sporicidal in 1 minute",
+      "It does not stain skin or clothing",
+      "It is safe for intravenous injection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "OPA needs no activator and acts rapidly against mycobacteria, though it stains proteins (skin/instruments) gray if inadequately cleaned.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23726,
+    "question": "What concentration of freshly prepared sodium hypochlorite (household bleach) is standardly recommended for disinfecting large blood spills (>10 mL) on hospital floors?",
+    "options": [
+      "0.01% (100 ppm)",
+      "0.5% to 1.0% (5,000 to 10,000 ppm available chlorine)",
+      "10% (100,000 ppm)",
+      "0.001% (10 ppm)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "High concentrations (5,000–10,000 ppm; 1:10 dilution of household bleach) overcome organic blood inactivation; 1,000 ppm (0.1%) is used for smaller spills or general surfaces.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23727,
+    "question": "Which chemical agent is an alkylating gas used for low-temperature sterilization of heat- and moisture-sensitive medical devices, requiring prolonged aeration due to toxicity?",
+    "options": [
+      "Carbon dioxide",
+      "Ethylene oxide (EtO)",
+      "Nitrous oxide",
+      "Argon gas"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Ethylene oxide penetrates packaging and plastics at 37 °C–55 °C, alkylating DNA/proteins; because EtO is flammable, mutagenic, and irritating, items require 8–12 hours of mechanical aeration.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23728,
+    "question": "Hydrogen peroxide gas plasma sterilization (e.g., STERRAD) converts vaporized H2O2 into reactive free radicals using radiofrequency energy and yields which non- toxic end products?",
+    "options": [
+      "Chlorine gas and hydrochloric acid",
+      "Water vapor and oxygen",
+      "Formaldehyde and methanol",
+      "Ammonia and carbon monoxide"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gas plasma sterilizes heat-sensitive instruments in ~28–55 minutes with zero toxic residue (only H2O and O2), though it cannot process cellulose/linen or long narrow lumens.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23729,
+    "question": "Peracetic acid (0.2%–0.35%) is widely used in automated endoscope reprocessors because it is rapidly sporicidal even at low temperatures and breaks down into:",
+    "options": [
+      "Acetic acid, water, and oxygen",
+      "Phenol and benzene",
+      "Glutaraldehyde and formaldehyde",
+      "Ethylene glycol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peracetic acid is a potent oxidizing sterilant effective even in the presence of organic matter, decomposing into harmless acetic acid, water, and oxygen.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23730,
+    "question": "Chlorhexidine gluconate (2%–4%) is a premier surgical scrub and skin antiseptic because it disrupts bacterial cytoplasmic membranes and exhibits prolonged:",
+    "options": [
+      "Sporicidal power",
+      "Substantivity (persistent residual antibacterial activity bound to stratum corneum)",
+      "Bleaching action on fabrics",
+      "Ototoxicity when applied to intact palms"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Chlorhexidine binds electrostatically to skin proteins, maintaining antimicrobial suppression for hours (note: avoid contact with eyes and middle ear due to neuro/ototoxicity).",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23731,
+    "question": "Povidone-iodine is classified as an iodophor, which means iodine is complexed with a neutral carrier polymer (polyvinylpyrrolidone) in order to:",
+    "options": [
+      "Release free iodine slowly, reducing skin irritation and staining while preserving broad- spectrum microbicidal activity",
+      "Make iodine strictly bacteriostatic",
+      "Prevent iodine from killing viruses",
+      "Neutralize alcohol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iodophors provide sustained release of free active iodine (I2) with much lower toxicity and staining than tincture of iodine.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23732,
+    "question": "Quaternary ammonium compounds (\"quats\" such as benzalkonium chloride) are low-level disinfectants that are notably susceptible to contamination by which Gram- negative rod?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Pseudomonas aeruginosa (and Burkholderia cepacia)",
+      "Bacillus anthracis",
+      "Clostridium perfringens"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Pseudomonas and Burkholderia species can survive and even multiply in dilute aqueous quaternary ammonium solutions and cotton-soaked containers.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23733,
+    "question": "Which phenolic derivative was historically used in neonatal nurseries as an anti- staphylococcal wash until found to cause neurotoxicity and vacuolar encephalopathy in premature infants?",
+    "options": [
+      "Triclosan",
+      "Hexachlorophene",
+      "Chloroxylenol (Dettol)",
+      "Cresol"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hexachlorophene is absorbed through immature neonatal skin, causing myelin vacuolation and cerebral edema.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23734,
+    "question": "Silver nitrate (1% Credé drops) or erythromycin ointment is instilled into newborn eyes immediately after birth to prevent ophthalmia neonatorum caused by:",
+    "options": [
+      "Pseudomonas aeruginosa",
+      "Neisseria gonorrhoeae",
+      "Staphylococcus epidermidis",
+      "Candida albicans"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Silver ions precipitate bacterial proteins and prevent blinding gonococcal conjunctivitis acquired during passage through the birth canal.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23735,
+    "question": "Formaldehyde gas generated by heating formalin with potassium permanganate was historically used for room fumigation, which is now discouraged because formaldehyde is:",
+    "options": [
+      "Completely non-toxic",
+      "A recognized human carcinogen and severe respiratory/ocular irritant",
+      "Explosive at room temperature",
+      "Ineffective against bacteria"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Formaldehyde is carcinogenic and irritating; modern terminal decontamination favors vaporized hydrogen peroxide (VHP) or thorough surface disinfection.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23736,
+    "question": "Which organism's endospores serve as the gold-standard BIOLOGICAL indicator for validating steam autoclaves and hydrogen peroxide gas plasma sterilizers?",
+    "options": [
+      "Bacillus atrophaeus",
+      "Geobacillus stearothermophilus",
+      "Clostridium tetani",
+      "Staphylococcus aureus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Geobacillus stearothermophilus (formerly Bacillus stearothermophilus) produces highly thermostable spores ideal for testing moist heat and gas plasma.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23737,
+    "question": "Endospores of Bacillus atrophaeus (formerly Bacillus subtilis var. niger) are used as the biological indicator for which two sterilization methods?",
+    "options": [
+      "Steam autoclave and boiling water",
+      "Dry heat (hot-air oven) and ethylene oxide (EtO) gas sterilization",
+      "Membrane filtration and UV light",
+      "Pasteurization and tyndallization"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bacillus atrophaeus spores exhibit superior resistance to dry heat and ethylene oxide alkylation.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23738,
+    "question": "Which bacterial spores are used as the biological indicator for validating ionizing gamma radiation sterilization?",
+    "options": [
+      "Bacillus pumilus",
+      "Escherichia coli",
+      "Mycobacterium bovis",
+      "Candida albicans"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bacillus pumilus spores possess high radioresistance and validate Cobalt-60 gamma irradiation cycles.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23739,
+    "question": "What is the purpose of the Bowie-Dick test performed daily in an empty prevacuum (dynamic-air-removal) steam sterilizer?",
+    "options": [
+      "To measure residual ethylene oxide",
+      "To verify efficacy of vacuum air removal and detect air leaks or non-condensable gases",
+      "To culture live spores over 7 days",
+      "To sharpen surgical scissors"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Trapped air pockets prevent steam penetration and create cold spots; a uniform color change on the Bowie-Dick test pack confirms proper air removal.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23740,
+    "question": "Autoclave tape with diagonal stripes that turn black upon heating is classified as an ISO Class 1 chemical indicator, which proves ONLY that:",
+    "options": [
+      "The interior of the pack is completely sterile",
+      "The package has been exposed to a heat process (differentiating processed from unprocessed packs)",
+      "All bacterial spores inside the load were killed",
+      "The holding time reached 20 minutes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "External process indicators (Class 1) change color upon exposure to temperature alone and do not verify steam penetration or sterilization efficacy.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23741,
+    "question": "Which type of indicator provides the ONLY direct proof that sterilization conditions were actually lethal to living microorganisms?",
+    "options": [
+      "Digital pressure gauge",
+      "External autoclave tape",
+      "Biological indicator (spore test)",
+      "Bowie-Dick sheet"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Biological indicators challenge the sterilizer with standardized populations (~106) of resistant bacterial endospores.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23742,
+    "question": "In a Central Sterile Supply Department (CSSD), workflow must follow a strict unidirectional pathway moving from:",
+    "options": [
+      "Sterile storage → Clean assembly → Decontamination",
+      "Decontamination (soiled) zone → Clean assembly/packaging zone → Sterilization → Sterile storage",
+      "Sterilization → Decontamination → Sterile storage",
+      "Clean assembly → Soiled receiving → Operating room"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Unidirectional flow (with negative air pressure in decontamination and positive air pressure in sterile storage) prevents recontamination of sterile supplies.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23743,
+    "question": "Under \"event-related sterility\" standards, how long does a properly packaged and sterilized instrument pack remain sterile?",
+    "options": [
+      "Strictly 7 days regardless of storage",
+      "Indefinitely, unless an event compromises package integrity (moisture, tear, puncture, dropped on floor, broken seal)",
+      "Strictly 24 hours",
+      "Only until the biological indicator expires"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sterility is event-related rather than time-related; intact dry packages stored in controlled environments remain sterile until opened or damaged.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23744,
+    "question": "If a sterilized surgical pack emerges from the autoclave with wet spots on its outer wrap (\"wet pack\"), how must it be handled?",
+    "options": [
+      "Dry it with a clean towel and place it on the sterile shelf",
+      "Consider it contaminated, reject it, repackage, and re-sterilize",
+      "Use it immediately before the moisture evaporates",
+      "Spray it with 70% alcohol"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Moisture creates a wicking pathway allowing microorganisms from non-sterile surfaces or hands to migrate inside the package.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23745,
+    "question": "When loading rigid basins or jars into a steam autoclave, how should they be positioned?",
+    "options": [
+      "Upright with lids tightly sealed",
+      "On their sides (tilted) with lids unsealed/ajar so air can drain downward and steam can enter",
+      "Inverted completely flat against a solid metal shelf",
+      "Stacked tightly inside one another"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Because air is heavier than steam, tilting containers on their sides allows air to escape downward by gravity displacement.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23746,
+    "question": "The Rideal-Walker test and Chick-Martin test are classic microbiological assays used to determine the:",
+    "options": [
+      "Minimum inhibitory concentration (MIC) of oral antibiotics",
+      "Phenol coefficient (germicidal potency of a disinfectant compared to pure phenol)",
+      "Endotoxin level in intravenous fluids",
+      "Air exchange rate in operating theaters"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The Rideal-Walker and Chick-Martin (which adds organic yeast/feces) tests measure disinfectant efficacy against Salmonella Typhi relative to phenol.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23747,
+    "question": "The Kelsey-Sykes capacity test evaluates a chemical disinfectant's ability to:",
+    "options": [
+      "Remain effective when challenged with repeated incremental additions of bacterial suspension under clean and dirty conditions",
+      "Sterilize surgical sutures",
+      "Inactivate prions",
+      "Kill protozoa in drinking water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Kelsey-Sykes test simulates real-world in-use contamination by adding three successive microbial inocula at 10-minute intervals.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23748,
+    "question": "What is the primary mechanism by which chlorine-based disinfectants (sodium hypochlorite) kill microorganisms?",
+    "options": [
+      "Formation of undissociated hypochlorous acid (HOCl), which oxidizes vital sulfhydryl enzymes and nucleic acids",
+      "Alkylation of guanine bases",
+      "Inhibition of 30S ribosomal subunits",
+      "Chelation of magnesium ions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypochlorous acid (HOCl) is neutral, penetrates microbial cell walls easily, and oxidizes critical cellular enzymes; efficacy is highest at slightly acidic to neutral pH.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23749,
+    "question": "Which skin antiseptic is contraindicated for use on infants under 2 months of age due to risks of skin chemical burns and systemic absorption?",
+    "options": [
+      "Sterile normal saline",
+      "Chlorhexidine gluconate (especially alcohol-based preparations in premature neonates)",
+      "Mild soap and water",
+      "Sterile distilled water"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "FDA and infection control guidelines advise caution or avoidance of chlorhexidine in infants <2 months old because of erythema, chemical burns, and percutaneous absorption.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  },
+  {
+    "id": 23750,
+    "question": "If a routine biological indicator (spore test) in an implantable surgical load turns positive after incubation, what is the mandatory immediate action?",
+    "options": [
+      "Ignore it if the autoclave tape turned black",
+      "Quarantine the sterilizer, recall all items processed since the last negative spore test, and reprocess them",
+      "Wash the instruments with soap and release them",
+      "Repeat the spore test next month"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A positive biological indicator signals sterilization failure; all loads back to the last negative BI must be recalled and re-sterilized, and the sterilizer taken out of service until repaired and re-validated.",
+    "tags": [
+      "subject_micro_disinfection_sterilization"
+    ]
+  }
+]

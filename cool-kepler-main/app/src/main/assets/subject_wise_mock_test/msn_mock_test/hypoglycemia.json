@@ -1,0 +1,686 @@
+[
+  {
+    "id": 8267,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In diabetes management, a blood glucose level below which threshold is commonly used to alert for and treat hypoglycemia?",
+    "options": [
+      "< 70 mg/dL",
+      "< 140 mg/dL",
+      "< 200 mg/dL",
+      "< 100 mg/dL in non-hypoglycemic states"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 70 mg/dL\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8268,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptoms are classic ADRENERGIC (autonomic) signs of hypoglycemia?",
+    "options": [
+      "Sweating (diaphoresis), shakiness/tremor, palpitations/tachycardia, nervousness/anxiety, and hunger",
+      "Fruity breath with Kussmaul breathing",
+      "Dilute polyuria of 6 L/day with hypernatremia",
+      "Bulging eyes with lid lag"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sweating (diaphoresis), shakiness/tremor, palpitations/tachycardia, nervousness/anxiety, and hunger\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8269,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptoms are classic NEUROGLYCOPENIC (central nervous system glucose deprivation) signs of hypoglycemia?",
+    "options": [
+      "Confusion, slurred speech, dizziness/lightheadedness, blurred vision, drowsiness, bizarre behavior, seizures, or coma",
+      "Dry skin and constipation only",
+      "High urine specific gravity with hyponatremia",
+      "Pinpoint pupils from opioids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Confusion, slurred speech, dizziness/lightheadedness, blurred vision, drowsiness, bizarre behavior, seizures, or coma\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8270,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A conscious, alert patient with diabetes has a blood glucose of 54 mg/dL, feels sweaty and shaky, and can swallow safely. Following the \"15–15 rule\" per protocol, what should the nurse give?",
+    "options": [
+      "Approximately 15–20 g of fast-acting simple carbohydrate (such as ~4 oz / 120 mL fruit juice or regular soda, or glucose tablets per protocol), then recheck blood glucose after 15 minutes",
+      "A large steak and butter meal",
+      "A dose of rapid-acting insulin",
+      "Wait 2 hours before rechecking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 15–20 g of fast-acting simple carbohydrate (such as ~4 oz / 120 mL fruit juice or regular soda, or glucose tablets per protocol), then recheck blood glucose after 15 minutes\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8271,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a blood glucose of 42 mg/dL and is unconscious/unresponsive with no gag/swallow reflex. Which treatment is appropriate?",
+    "options": [
+      "Do not give oral liquids/food; administer prescribed IV dextrose (e.g., 50% dextrose per protocol) or glucagon (IM/intranasal per protocol), recheck glucose, and notify the provider",
+      "Pour fruit juice into the patient’s mouth",
+      "Give oral glucose gel to an unconscious patient without airway protection",
+      "Give more insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do not give oral liquids/food; administer prescribed IV dextrose (e.g., 50% dextrose per protocol) or glucagon (IM/intranasal per protocol), recheck glucose, and notify the provider\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8272,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is a complex carbohydrate / protein snack (such as crackers with cheese or a small meal) often recommended after blood glucose rises back to ≥ 70 mg/dL if the next meal is more than ~1 hour away?",
+    "options": [
+      "To help sustain blood glucose stability after initial fast-acting carbohydrate correction and prevent recurrent hypoglycemia",
+      "To cause extreme hyperglycemia of 500 mg/dL",
+      "To replace IV dextrose in coma",
+      "To lower blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To help sustain blood glucose stability after initial fast-acting carbohydrate correction and prevent recurrent hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8273,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Fifteen minutes after giving 15 g of fast-acting carbohydrate for a blood glucose of 52 mg/dL, the repeat fingerstick glucose is 62 mg/dL and the patient still feels mildly shaky. What should the nurse do?",
+    "options": [
+      "Repeat another ~15 g of fast-acting carbohydrate per protocol and recheck blood glucose in another 15 minutes (and notify provider if persistent/recurrent)",
+      "Give insulin",
+      "Stop checking glucose",
+      "Have the patient run laps"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Repeat another ~15 g of fast-acting carbohydrate per protocol and recheck blood glucose in another 15 minutes (and notify provider if persistent/recurrent)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8274,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does glucagon raise blood glucose in severe hypoglycemia?",
+    "options": [
+      "By stimulating hepatic glycogenolysis (breaking down stored glycogen into glucose in the liver) and gluconeogenesis",
+      "By driving glucose into fat cells",
+      "By stimulating insulin release from beta cells",
+      "By increasing urine output"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"By stimulating hepatic glycogenolysis (breaking down stored glycogen into glucose in the liver) and gluconeogenesis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8275,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes drinks alcohol on an empty stomach after taking insulin/sulfonylurea and develops confusion, slurred speech, and a blood glucose of 44 mg/dL. Why is alcohol-associated hypoglycemia risky?",
+    "options": [
+      "Alcohol inhibits hepatic gluconeogenesis and can mask or mimic hypoglycemia symptoms while increasing risk of delayed/prolonged low blood sugar",
+      "Alcohol raises blood glucose permanently",
+      "Alcohol has no effect on the liver or glucose",
+      "Alcohol prevents insulin from working"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alcohol inhibits hepatic gluconeogenesis and can mask or mimic hypoglycemia symptoms while increasing risk of delayed/prolonged low blood sugar\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8276,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"hypoglycemia unawareness\"?",
+    "options": [
+      "Reduced or absent early adrenergic warning symptoms (such as shakiness or sweating) before neuroglycopenic symptoms or severe hypoglycemia occur, often after repeated low blood sugars",
+      "High blood sugar without symptoms",
+      "Inability to feel pain in the toes only",
+      "Excessive thirst with high urine output"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced or absent early adrenergic warning symptoms (such as shakiness or sweating) before neuroglycopenic symptoms or severe hypoglycemia occur, often after repeated low blood sugars\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8277,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking a non-selective beta-blocker (such as propranolol) alongside insulin develops a blood glucose of 56 mg/dL. Which early sign of hypoglycemia may be blunted or masked by the beta-blocker?",
+    "options": [
+      "Tachycardia/palpitations (and sometimes tremor), whereas sweating often still occurs",
+      "Fruity breath odor",
+      "Polyuria",
+      "Exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachycardia/palpitations (and sometimes tremor), whereas sweating often still occurs\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8278,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which common nursing/patient error can precipitate hypoglycemia in a patient taking insulin?",
+    "options": [
+      "Injecting insulin and skipping/delaying a meal, taking an incorrect/excessive dose, or doing unplanned strenuous exercise without adjusting intake/monitoring",
+      "Drinking plain water",
+      "Sleeping in a cool room",
+      "Checking blood glucose before meals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Injecting insulin and skipping/delaying a meal, taking an incorrect/excessive dose, or doing unplanned strenuous exercise without adjusting intake/monitoring\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8279,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a blood glucose of 48 mg/dL, is awake, and is ordered 15 g of fast-acting carbohydrate. Why is ice cream or a chocolate candy bar generally a slower choice than glucose tablets or juice?",
+    "options": [
+      "Fat in chocolate or ice cream slows gastric emptying and delays absorption of sugar compared with pure simple carbohydrates like glucose tablets or juice",
+      "Chocolate has zero sugar",
+      "Ice cream lowers blood sugar further",
+      "Fat speeds up sugar absorption into blood in 2 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fat in chocolate or ice cream slows gastric emptying and delays absorption of sugar compared with pure simple carbohydrates like glucose tablets or juice\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8280,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which counter-regulatory hormones normally rise to help restore blood glucose when levels fall?",
+    "options": [
+      "Glucagon and epinephrine (along with cortisol and growth hormone)",
+      "Insulin",
+      "Aldosterone alone",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glucagon and epinephrine (along with cortisol and growth hormone)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8281,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient is NPO for a procedure and has a blood glucose of 58 mg/dL. The patient is alert and able to swallow, and the provider/protocol permits oral glucose/dextrose gel or small ordered carbohydrate correction. Why must the nurse check NPO/procedure instructions while treating low glucose?",
+    "options": [
+      "Treating hypoglycemia promptly is a safety priority, and the nurse should notify the anesthesia/procedural team of the low glucose and treatment given",
+      "Allow a patient with blood glucose of 58 mg/dL to become unconscious before acting",
+      "Never inform the procedural team",
+      "Give insulin to raise glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Treating hypoglycemia promptly is a safety priority, and the nurse should notify the anesthesia/procedural team of the low glucose and treatment given\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8282,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is Whipple’s triad in clinical evaluation of hypoglycemia?",
+    "options": [
+      "(1) Symptoms/signs consistent with hypoglycemia, (2) a low plasma/blood glucose concentration, and (3) resolution of symptoms when glucose is raised",
+      "(1) Fever, (2) stiff neck, and (3) rash",
+      "(1) Polyuria, (2) polydipsia, and (3) polyphagia",
+      "(1) Hypertension, (2) bradycardia, and (3) irregular breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(1) Symptoms/signs consistent with hypoglycemia, (2) a low plasma/blood glucose concentration, and (3) resolution of symptoms when glucose is raised\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8283,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "After receiving IM glucagon for severe hypoglycemia, a patient wakes up and becomes alert. What should the nurse do next?",
+    "options": [
+      "Recheck blood glucose, monitor neurological status and vital signs, offer oral carbohydrate/snack once awake and able to swallow safely, and notify the provider",
+      "Leave the patient alone and stop checking glucose",
+      "Give another injection of regular insulin",
+      "Encourage immediate heavy exercise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recheck blood glucose, monitor neurological status and vital signs, offer oral carbohydrate/snack once awake and able to swallow safely, and notify the provider\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8284,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which non-diabetic condition can cause hypoglycemia?",
+    "options": [
+      "Adrenal insufficiency, severe hepatic failure, sepsis/critical illness, insulinoma, or certain medications/alcohol",
+      "Mild myopia",
+      "Seasonal hay fever",
+      "Normal healthy fasting for 4 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adrenal insufficiency, severe hepatic failure, sepsis/critical illness, insulinoma, or certain medications/alcohol\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8285,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes has a blood glucose of 49 mg/dL, is trembling and anxious, and asks why their heart is beating fast. What is the best nursing response?",
+    "options": [
+      "\"Low blood sugar triggers adrenaline release to help raise your glucose, which causes a fast heartbeat, sweating, and shakiness; let’s treat your low blood sugar right away and recheck it.\"",
+      "\"Your heart is beating fast because your blood sugar is 600 mg/dL.\"",
+      "\"A fast heart rate means you need less sugar.\"",
+      "\"Ignore the shakiness and go to sleep.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Low blood sugar triggers adrenaline release to help raise your glucose, which causes a fast heartbeat, sweating, and shakiness; let’s treat your low blood sugar right away and recheck it.\"\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8286,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is a late/severe sign of untreated hypoglycemia?",
+    "options": [
+      "Seizures, unresponsiveness/coma, or profound confusion/neurological impairment",
+      "Mild hunger alone",
+      "Slight warmth",
+      "Normal alertness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Seizures, unresponsiveness/coma, or profound confusion/neurological impairment\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8287,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a blood glucose of 61 mg/dL and is vomiting. They are awake enough to follow commands but cannot keep oral fluids down. What should the nurse do?",
+    "options": [
+      "Notify the provider promptly for parenteral/IV dextrose (or glucagon per protocol) rather than forcing oral fluids that may be vomited or aspirated",
+      "Force 250 mL of juice repeatedly while vomiting",
+      "Give insulin",
+      "Wait 3 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the provider promptly for parenteral/IV dextrose (or glucagon per protocol) rather than forcing oral fluids that may be vomited or aspirated\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8288,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is it important to recheck blood glucose ~15 minutes after treating a hypoglycemic episode?",
+    "options": [
+      "To verify that blood glucose has risen to a safe level (e.g., ≥ 70 mg/dL) and determine if repeat treatment is needed",
+      "To measure HbA1c",
+      "To check serum amylase",
+      "Because blood sugar never changes in 15 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To verify that blood glucose has risen to a safe level (e.g., ≥ 70 mg/dL) and determine if repeat treatment is needed\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8289,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse finds a patient with Type 1 diabetes confused, slurring words, and staggering in the room. Blood glucose is 45 mg/dL. What is the first priority?",
+    "options": [
+      "Assess airway/swallowing safety and treat hypoglycemia immediately per protocol (oral fast-acting carb if awake and swallowing safely, or IV dextrose/glucagon if unable to swallow safely), stay with the patient, and recheck glucose",
+      "Leave the patient to walk to the cafeteria alone",
+      "Give a sleeping pill",
+      "Administer insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess airway/swallowing safety and treat hypoglycemia immediately per protocol (oral fast-acting carb if awake and swallowing safely, or IV dextrose/glucagon if unable to swallow safely), stay with the patient, and recheck glucose\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8290,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which insulin has a rapid onset (~10–20 minutes) and peaks around ~1–3 hours, creating a hypoglycemia window if food is delayed?",
+    "options": [
+      "Rapid-acting analog insulin (such as insulin lispro, aspart, or glulisine)",
+      "Insulin glargine (long-acting)",
+      "Oral metformin",
+      "Glucagon"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid-acting analog insulin (such as insulin lispro, aspart, or glulisine)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8291,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with renal failure is taking insulin and experiences frequent episodes of hypoglycemia. Why can kidney disease contribute to hypoglycemia?",
+    "options": [
+      "Reduced renal insulin clearance/degradation prolongs insulin action, and impaired renal gluconeogenesis can further lower glucose",
+      "Kidney failure stops insulin from leaving the body",
+      "High creatinine turns insulin into sugar",
+      "Renal failure increases appetite to 10× normal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced renal insulin clearance/degradation prolongs insulin action, and impaired renal gluconeogenesis can further lower glucose\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8292,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which beverage/item is a typical fast-acting carbohydrate source used in hypoglycemia protocols?",
+    "options": [
+      "Glucose tablets or ~4 oz (120 mL) of regular fruit juice or regular (non-diet) soda (per protocol)",
+      "Diet soda (sugar-free)",
+      "Black coffee without sugar",
+      "Plain water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glucose tablets or ~4 oz (120 mL) of regular fruit juice or regular (non-diet) soda (per protocol)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8293,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes wakes up with morning headache, night sweats, and a blood glucose of 52 mg/dL after taking evening intermediate/basal insulin. What should the nurse suspect?",
+    "options": [
+      "Nocturnal (overnight) hypoglycemia; treat promptly and notify the provider to review evening insulin dose/timing and bedtime snack/monitoring",
+      "Normal healthy morning routine",
+      "Hyperosmolar state",
+      "Diabetes insipidus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nocturnal (overnight) hypoglycemia; treat promptly and notify the provider to review evening insulin dose/timing and bedtime snack/monitoring\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8294,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should nurses avoid giving insulin when a patient’s blood glucose is < 70 mg/dL (unless a very rare specialized exception is explicitly ordered)?",
+    "options": [
+      "Insulin lowers blood glucose further and can worsen hypoglycemia to severe neuroglycopenia, seizures, or coma",
+      "Insulin has no effect on blood glucose",
+      "Insulin raises blood glucose to 400 mg/dL",
+      "Insulin cures low potassium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin lowers blood glucose further and can worsen hypoglycemia to severe neuroglycopenia, seizures, or coma\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8295,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A family member asks how to help a loved one with diabetes who becomes unconscious during a suspected low blood sugar episode at home. What is the best guidance?",
+    "options": [
+      "Do not put food or liquid into an unconscious person’s mouth; administer prescribed glucagon if available and trained, place on their side if safe/appropriate, and call emergency medical services immediately",
+      "Pour juice or milk into their mouth while lying flat",
+      "Shake them violently to wake them up",
+      "Wait 4 hours before calling for help"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do not put food or liquid into an unconscious person’s mouth; administer prescribed glucagon if available and trained, place on their side if safe/appropriate, and call emergency medical services immediately\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8296,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing observation is important during the first 1–2 hours after a patient has had a severe hypoglycemic episode?",
+    "options": [
+      "Repeat blood glucose checks, neurological status/alertness, vital signs, and ensuring adequate follow-up intake/medical review",
+      "Checking only fingernail length",
+      "Stopping all glucose checks",
+      "Discharging without reassessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Repeat blood glucose checks, neurological status/alertness, vital signs, and ensuring adequate follow-up intake/medical review\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8297,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is about to go for physical therapy. Their blood glucose is 66 mg/dL and they feel slightly shaky. What should the nurse do before therapy?",
+    "options": [
+      "Hold physical therapy temporarily, treat the hypoglycemia per protocol (~15 g fast-acting carb), recheck glucose in 15 minutes, and proceed only once glucose is safe and symptoms resolve",
+      "Send the patient to vigorous therapy right away",
+      "Give insulin before therapy",
+      "Ignore the 66 mg/dL reading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold physical therapy temporarily, treat the hypoglycemia per protocol (~15 g fast-acting carb), recheck glucose in 15 minutes, and proceed only once glucose is safe and symptoms resolve\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8298,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which organ stores glycogen that can be broken down into glucose (glycogenolysis) to help counter hypoglycemia?",
+    "options": [
+      "Liver (and skeletal muscle glycogen supports local muscle contraction)",
+      "Gallbladder",
+      "Thyroid gland",
+      "Bladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Liver (and skeletal muscle glycogen supports local muscle contraction)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8299,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a fingerstick glucose of 58 mg/dL and no symptoms, while taking an insulin secretagogue. Why should this still be treated per protocol?",
+    "options": [
+      "A glucose < 70 mg/dL can progress to symptomatic neuroglycopenia or impair awareness, so prompt treatment and follow-up are indicated",
+      "Asymptomatic low glucose is always safe to ignore",
+      "Low glucose cures high blood pressure",
+      "No recheck is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A glucose < 70 mg/dL can progress to symptomatic neuroglycopenia or impair awareness, so prompt treatment and follow-up are indicated\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8300,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is NOT a sign of hypoglycemia?",
+    "options": [
+      "Fruity breath odor with deep rapid Kussmaul respirations",
+      "Sweating and tremor",
+      "Confusion, dizziness, or slurred speech",
+      "Palpitations and hunger"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fruity breath odor with deep rapid Kussmaul respirations\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8301,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with diabetes is receiving continuous tube feeding, and their tube feeding is suddenly turned off for 3 hours while their basal/bolus insulin schedule continues unchanged. What risk arises?",
+    "options": [
+      "Hypoglycemia because carbohydrate delivery from tube feeding stopped while insulin remained active",
+      "Hyperosmolar coma from lack of sugar",
+      "Diabetes insipidus",
+      "Hyperkalemia of 9.0 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypoglycemia because carbohydrate delivery from tube feeding stopped while insulin remained active\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8302,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is checking blood glucose before going to bed important for someone at risk of nocturnal hypoglycemia?",
+    "options": [
+      "It allows timely intervention (such as a small ordered/appropriate snack or provider guidance) if blood glucose is low or trending low before sleep",
+      "It replaces morning glucose checks",
+      "It prevents the need for insulin",
+      "Blood sugar cannot drop during sleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It allows timely intervention (such as a small ordered/appropriate snack or provider guidance) if blood glucose is low or trending low before sleep\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8303,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with a blood glucose of 40 mg/dL receives IV dextrose per protocol. What should the nurse monitor at the IV site during infusion?",
+    "options": [
+      "Confirm patent IV access and monitor for infiltration or extravasation (as concentrated dextrose solutions can irritate veins/tissues if infiltrated)",
+      "Ignore the IV site completely",
+      "Infuse through a leaking/infiltrated IV",
+      "Disconnect IV tubing without care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Confirm patent IV access and monitor for infiltration or extravasation (as concentrated dextrose solutions can irritate veins/tissues if infiltrated)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8304,
+    "examTags": [
+      "MSN_HYPOGLYCEMIA_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the primary fuel source the brain depends on under normal physiological conditions?",
+    "options": [
+      "Glucose (alongside oxygen)",
+      "Triglycerides alone",
+      "Uric acid",
+      "Creatinine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glucose (alongside oxygen)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

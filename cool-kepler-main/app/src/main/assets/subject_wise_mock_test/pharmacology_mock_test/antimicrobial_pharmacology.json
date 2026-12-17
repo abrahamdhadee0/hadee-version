@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12507,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rapid intravenous infusion of vancomycin (<60 minutes) causes erythematous flushing of the face, neck, and upper torso (\"Red Man Syndrome\") due to:",
+    "options": [
+      "Direct non-IgE-mediated mast cell histamine release (managed by slowing infusion over 60–120 minutes and giving diphenhydramine)",
+      "True IgE anaphylaxis requiring permanent discontinuation",
+      "Acute hemolysis",
+      "Stevens-Johnson syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Direct non-IgE-mediated mast cell histamine release (managed by slowing infusion over 60–120 minutes and giving diphenhydramine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12508,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which two major organ toxicities require therapeutic trough monitoring (target 10–20 mcg/mL) during intravenous vancomycin and aminoglycoside (gentamicin, amikacin) therapy?",
+    "options": [
+      "Nephrotoxicity (rising creatinine/oliguria) and Ototoxicity (tinnitus, vertigo, sensorineural hearing loss)",
+      "Hepatotoxicity and cardiotoxicity",
+      "Pulmonary fibrosis and pancreatitis",
+      "Retinopathy and agranulocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nephrotoxicity (rising creatinine/oliguria) and Ototoxicity (tinnitus, vertigo, sensorineural hearing loss)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12509,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which cephalosporin is the ONLY third-generation cephalosporin eliminated predominantly via biliary/fecal excretion (requiring no renal dose adjustment) and must NEVER be mixed with calcium-containing IV fluids (Ringer's Lactate) in neonates?",
+    "options": [
+      "Ceftriaxone (forms fatal calcium-ceftriaxone precipitates in neonatal lungs and kidneys)",
+      "Cefazolin",
+      "Cefepime",
+      "Cephalexin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ceftriaxone (forms fatal calcium-ceftriaxone precipitates in neonatal lungs and kidneys)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12510,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which fifth-generation cephalosporin is uniquely active against Methicillin-Resistant Staphylococcus aureus (MRSA)?",
+    "options": [
+      "Ceftaroline",
+      "Ceftazidime",
+      "Cefuroxime",
+      "Cefotaxime"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ceftaroline\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12511,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Imipenem is always co-formulated with cilastatin because cilastatin:",
+    "options": [
+      "Inhibits renal brush-border dehydropeptidase-I, preventing imipenem inactivation and nephrotoxic metabolite formation",
+      "Expands Gram-positive spectrum",
+      "Enhances oral absorption",
+      "Prevents seizures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibits renal brush-border dehydropeptidase-I, preventing imipenem inactivation and nephrotoxic metabolite formation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12512,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which monobactam antibiotic acts exclusively against aerobic Gram-negative rods (including Pseudomonas) and exhibits NO cross-allergenicity in patients with severe penicillin anaphylaxis?",
+    "options": [
+      "Aztreonam",
+      "Piperacillin/tazobactam",
+      "Meropenem",
+      "Cefepime"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aztreonam\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12513,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tetracyclines (doxycycline, minocycline) are strictly contraindicated in pregnant women and children under 8 years of age because they:",
+    "options": [
+      "Chelate calcium in developing teeth and bones, causing permanent yellow-brown tooth discoloration and impaired bone growth",
+      "Cause Gray baby syndrome",
+      "Induce kernicterus",
+      "Cause tendon rupture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chelate calcium in developing teeth and bones, causing permanent yellow-brown tooth discoloration and impaired bone growth\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12514,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which nursing instruction is essential for a patient prescribed oral doxycycline?",
+    "options": [
+      "Take with a full glass of water while upright (to prevent pill esophagitis), avoid dairy/antacids within 2 hours, and wear sunscreen (photosensitivity)",
+      "Take with milk at bedtime",
+      "Double the dose if sunburned",
+      "Store in the freezer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Take with a full glass of water while upright (to prevent pill esophagitis), avoid dairy/antacids within 2 hours, and wear sunscreen (photosensitivity)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12515,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fluoroquinolones (ciprofloxacin, levofloxacin) carry FDA black box warnings for:",
+    "options": [
+      "Tendinitis and Achilles tendon rupture, peripheral neuropathy, CNS effects, and aortic aneurysm/dissection",
+      "Agranulocytosis",
+      "Pulmonary fibrosis",
+      "Gingival hyperplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tendinitis and Achilles tendon rupture, peripheral neuropathy, CNS effects, and aortic aneurysm/dissection\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12516,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Macrolides (erythromycin, clarithromycin, azithromycin) inhibit bacterial protein synthesis at the 50S ribosomal subunit and require ECG caution due to:",
+    "options": [
+      "QTc interval prolongation and risk of Torsades de Pointes",
+      "PR shortening",
+      "Acute myocardial infarction",
+      "Severe hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"QTc interval prolongation and risk of Torsades de Pointes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12517,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antibiotic carries the highest risk of inducing Clostridioides difficile-associated pseudomembranous colitis (treated with oral vancomycin or fidaxomicin)?",
+    "options": [
+      "Clindamycin (alongside fluoroquinolones and broad-spectrum cephalosporins)",
+      "Nitrofurantoin",
+      "Isoniazid",
+      "Ethambutol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clindamycin (alongside fluoroquinolones and broad-spectrum cephalosporins)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12518,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Linezolid is an oxazolidinone used for VRE and MRSA. Prolonged therapy (>2 weeks) requires weekly CBC monitoring due to reversible:",
+    "options": [
+      "Thrombocytopenia (myelosuppression), plus serotonin syndrome risk if combined with SSRIs (linezolid is a weak MAO inhibitor)",
+      "Polycythemia",
+      "Severe hyperkalemia",
+      "Nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thrombocytopenia (myelosuppression), plus serotonin syndrome risk if combined with SSRIs (linezolid is a weak MAO inhibitor)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12519,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Daptomycin is a cyclic lipopeptide effective against MRSA bacteremia/endocarditis, but is NEVER used to treat pneumonia because:",
+    "options": [
+      "Pulmonary surfactant binds and inactivates daptomycin",
+      "It causes severe bronchospasm",
+      "It does not enter blood vessels",
+      "It causes pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pulmonary surfactant binds and inactivates daptomycin\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12520,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What key adverse effect requires weekly Creatine Phosphokinase (CPK) monitoring during daptomycin therapy?",
+    "options": [
+      "Rhabdomyolysis / skeletal myopathy",
+      "Acute pancreatitis",
+      "Ototoxicity",
+      "Optic neuritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rhabdomyolysis / skeletal myopathy\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12521,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Trimethoprim-sulfamethoxazole (TMP-SMX / Co-trimoxazole) inhibits sequential steps in bacterial folate synthesis and must be avoided in:",
+    "options": [
+      "G6PD deficiency (hemolytic anemia), near-term pregnancy/neonates (kernicterus), and sulfa allergy (Stevens-Johnson syndrome)",
+      "Pneumocystis jirovecii pneumonia",
+      "Uncomplicated UTI",
+      "Nocardiosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"G6PD deficiency (hemolytic anemia), near-term pregnancy/neonates (kernicterus), and sulfa allergy (Stevens-Johnson syndrome)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12522,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patients prescribed metronidazole must be strictly warned to abstain from alcohol during and for 48–72 hours after therapy to prevent:",
+    "options": [
+      "A disulfiram-like reaction (severe flushing, throbbing headache, nausea, vomiting, abdominal cramps)",
+      "Acute liver necrosis",
+      "Seizures",
+      "Renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A disulfiram-like reaction (severe flushing, throbbing headache, nausea, vomiting, abdominal cramps)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12523,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which first-line antitubercular drug causes peripheral neuropathy (prevented by daily Pyridoxine / Vitamin B6 25–50 mg) and hepatotoxicity?",
+    "options": [
+      "Isoniazid (INH)",
+      "Ethambutol",
+      "Streptomycin",
+      "Pyrazinamide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Isoniazid (INH)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12524,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient starting Rifampicin for tuberculosis should be reassured that which harmless body fluid change will occur?",
+    "options": [
+      "Harmless red-orange discoloration of urine, sweat, saliva, and tears (may permanently stain soft contact lenses)",
+      "Blue-green urine",
+      "Black stools",
+      "Purple skin rash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Harmless red-orange discoloration of urine, sweat, saliva, and tears (may permanently stain soft contact lenses)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12525,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which first-line antitubercular drug requires baseline and monthly visual acuity (Snellen chart) and red-green color discrimination (Ishihara) testing due to retrobulbar optic neuritis?",
+    "options": [
+      "Ethambutol",
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ethambutol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12526,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pyrazinamide is associated with hepatotoxicity and which metabolic abnormality that can precipitate acute gout?",
+    "options": [
+      "Hyperuricemia (inhibits renal urate excretion)",
+      "Hypoglycemia",
+      "Hypercalcemia",
+      "Hyponatremia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperuricemia (inhibits renal urate excretion)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12527,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which aminoglycoside antitubercular drug is strictly contraindicated in pregnancy due to fetal eighth cranial nerve damage (congenital deafness)?",
+    "options": [
+      "Streptomycin",
+      "Isoniazid",
+      "Rifampicin",
+      "Ethambutol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Streptomycin\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12528,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Amphotericin B deoxycholate (\"Amphoterrible\") is used for severe systemic fungal infections and classically causes:",
+    "options": [
+      "Infusion-related fever/rigors (\"shake and bake\"), dose-limiting nephrotoxicity, hypokalemia, and hypomagnesemia (liposomal formulations reduce nephrotoxicity)",
+      "Severe hyperkalemia",
+      "Hypertension",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infusion-related fever/rigors (\"shake and bake\"), dose-limiting nephrotoxicity, hypokalemia, and hypomagnesemia (liposomal formulations reduce nephrotoxicity)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12529,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fluconazole, itraconazole, and voriconazole inhibit fungal ergosterol synthesis by blocking which enzyme?",
+    "options": [
+      "Fungal cytochrome P450 14-alpha-demethylase",
+      "Squalene epoxidase",
+      "Beta-1,3-D-glucan synthase",
+      "Thymidylate synthase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fungal cytochrome P450 14-alpha-demethylase\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12530,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Voriconazole is the drug of choice for invasive aspergillosis and is associated with which unique transient adverse effect?",
+    "options": [
+      "Transient visual disturbances (photopsia, altered color perception, blurred vision) and photosensitivity",
+      "Ototoxicity",
+      "Gingival hyperplasia",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Transient visual disturbances (photopsia, altered color perception, blurred vision) and photosensitivity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12531,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Caspofungin and micafungin belong to the echinocandin antifungal class and act by inhibiting synthesis of:",
+    "options": [
+      "Beta-(1,3)-D-glucan in the fungal cell wall",
+      "Ergosterol",
+      "Fungal DNA",
+      "Chitin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Beta-(1,3)-D-glucan in the fungal cell wall\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12532,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering intravenous acyclovir for herpes simplex encephalitis or varicella-zoster, the nurse must maintain aggressive IV hydration and infuse slowly over 1 hour to prevent:",
+    "options": [
+      "Obstructive crystal nephropathy (acyclovir precipitates in renal tubules)",
+      "Hemolytic anemia",
+      "Hypoglycemia",
+      "Acute pancreatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Obstructive crystal nephropathy (acyclovir precipitates in renal tubules)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12533,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ganciclovir and valganciclovir are first-line treatments for Cytomegalovirus (CMV) retinitis/colitis and carry a major dose-limiting toxicity of:",
+    "options": [
+      "Severe myelosuppression (neutropenia and thrombocytopenia)",
+      "Nephrolithiasis",
+      "Hepatotoxicity",
+      "Optic neuritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe myelosuppression (neutropenia and thrombocytopenia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12534,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oseltamivir treats influenza A and B by inhibiting viral neuraminidase, and must be initiated within what timeframe of symptom onset for optimal efficacy?",
+    "options": [
+      "Within 48 hours of symptom onset",
+      "Within 10 days",
+      "Only after pneumonia develops",
+      "2 weeks post-recovery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 48 hours of symptom onset\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12535,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tenofovir disoproxil fumarate (TDF) is an NRTI used in HIV and Hepatitis B that requires monitoring for:",
+    "options": [
+      "Proximal renal tubular dysfunction (Fanconi syndrome) and decreased bone mineral density",
+      "Hypersensitivity rash",
+      "Pancreatitis",
+      "CNS vivid dreams"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Proximal renal tubular dysfunction (Fanconi syndrome) and decreased bone mineral density\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12536,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prior to initiating the HIV antiretroviral abacavir, genetic screening for which allele is mandatory to prevent a fatal multi-organ hypersensitivity reaction?",
+    "options": [
+      "HLA-B*5701",
+      "HLA-B27",
+      "BRCA1",
+      "CYP2C19"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HLA-B*5701\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12537,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which HIV integrase strand transfer inhibitor (INSTI) is a cornerstone of first-line antiretroviral therapy (ART) due to high barrier to resistance?",
+    "options": [
+      "Dolutegravir (or Bictegravir)",
+      "Zidovudine",
+      "Efavirenz",
+      "Indinavir"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dolutegravir (or Bictegravir)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12538,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Efavirenz (an NNRTI) is notorious for causing which early adverse effects when starting HIV therapy?",
+    "options": [
+      "Vivid abnormal dreams, nightmares, dizziness, and dysphoria (take on an empty stomach at bedtime)",
+      "Severe hypertension",
+      "Nephrolithiasis",
+      "Ototoxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vivid abnormal dreams, nightmares, dizziness, and dysphoria (take on an empty stomach at bedtime)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12539,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous antimalarial is the drug of choice for severe complicated Plasmodium falciparum malaria in adults, children, and pregnant women?",
+    "options": [
+      "Intravenous Artesunate",
+      "Oral chloroquine",
+      "Primaquine",
+      "Mefloquine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Artesunate\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12540,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Primaquine is administered for 14 days to eradicate dormant liver hypnozoites (radical cure) in Plasmodium vivax and P. ovale malaria. What test is mandatory BEFORE starting primaquine?",
+    "options": [
+      "Glucose-6-Phosphate Dehydrogenase (G6PD) enzyme screen (and pregnancy test) to prevent acute intravascular hemolytic anemia",
+      "Serum amylase",
+      "Audiometry",
+      "Echocardiogram"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glucose-6-Phosphate Dehydrogenase (G6PD) enzyme screen (and pregnancy test) to prevent acute intravascular hemolytic anemia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12541,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Chloroquine retinopathy (\"bull's-eye maculopathy\") requires periodic ophthalmic screening when used long-term for malaria prophylaxis or:",
+    "options": [
+      "Systemic Lupus Erythematosus / Rheumatoid Arthritis (hydroxychloroquine)",
+      "Tuberculosis",
+      "Hypertension",
+      "Diabetes mellitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Systemic Lupus Erythematosus / Rheumatoid Arthritis (hydroxychloroquine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12542,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Albendazole and mebendazole treat intestinal helminths (ascariasis, hookworm, pinworm) and neurocysticercosis by:",
+    "options": [
+      "Binding parasite beta-tubulin, inhibiting microtubule polymerization and glucose uptake",
+      "Opening chloride channels",
+      "Inhibiting acetylcholinesterase",
+      "Blocking folic acid synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Binding parasite beta-tubulin, inhibiting microtubule polymerization and glucose uptake\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12543,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ivermectin treats strongyloidiasis, onchocerciasis (river blindness), and scabies by potentiating parasite:",
+    "options": [
+      "Glutamate-gated chloride channels, causing tonic paralysis of the helminth/arthropod",
+      "Sodium channels",
+      "Calcium channels",
+      "Dopamine receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glutamate-gated chloride channels, causing tonic paralysis of the helminth/arthropod\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12544,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Praziquantel is the drug of choice for schistosomiasis and tapeworm infections (taeniasis) by increasing parasite membrane permeability to:",
+    "options": [
+      "Calcium (Ca2+), inducing tetanic muscle contraction and tegumental vacuolization",
+      "Sodium",
+      "Potassium",
+      "Magnesium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium (Ca2+), inducing tetanic muscle contraction and tegumental vacuolization\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12545,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is nitrofurantoin used ONLY for uncomplicated lower urinary tract infections (cystitis) and NOT for pyelonephritis or bacteremia?",
+    "options": [
+      "It achieves bactericidal concentrations exclusively in urine and fails to reach therapeutic levels in renal parenchyma or plasma",
+      "It is inactivated by blood",
+      "It causes anaphylaxis in pyelonephritis",
+      "It only kills viruses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It achieves bactericidal concentrations exclusively in urine and fails to reach therapeutic levels in renal parenchyma or plasma\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12546,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which broad-spectrum antibiotic class inhibits bacterial DNA gyrase (topoisomerase II) and topoisomerase IV, and should be separated from calcium, iron, and zinc supplements?",
+    "options": [
+      "Fluoroquinolones (ciprofloxacin, levofloxacin, moxifloxacin)",
+      "Penicillins",
+      "Carbapenems",
+      "Glycopeptides"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluoroquinolones (ciprofloxacin, levofloxacin, moxifloxacin)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12547,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which beta-lactamase inhibitor is combined with amoxicillin (Augmentin) or piperacillin (Zosyn) to protect the penicillin ring from bacterial beta-lactamase destruction?",
+    "options": [
+      "Clavulanic acid, Sulbactam, or Tazobactam",
+      "Cilastatin",
+      "Probenecid",
+      "Leucovorin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clavulanic acid, Sulbactam, or Tazobactam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12548,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is probenecid occasionally co-administered with penicillin G (e.g., for neurosyphilis)?",
+    "options": [
+      "Probenecid blocks renal organic anion tubular secretion of penicillin, doubling its plasma half-life and serum concentration",
+      "Probenecid prevents penicillin allergy",
+      "Probenecid dissolves kidney stones",
+      "Probenecid kills spirochetes directly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Probenecid blocks renal organic anion tubular secretion of penicillin, doubling its plasma half-life and serum concentration\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12549,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When treating secondary syphilis with intramuscular benzathine penicillin G, a patient develops fever, chills, myalgias, and worsening rash within 6–12 hours. What is this reaction?",
+    "options": [
+      "Jarisch-Herxheimer reaction (caused by massive release of spirochetal endotoxins/pyrogens; treat supportively with antipyretics, do NOT stop antibiotics)",
+      "Severe anaphylaxis",
+      "Stevens-Johnson syndrome",
+      "Red man syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Jarisch-Herxheimer reaction (caused by massive release of spirochetal endotoxins/pyrogens; treat supportively with antipyretics, do NOT stop antibiotics)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12550,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which aminoglycoside characteristic allows high-dose once-daily (extended-interval) dosing in patients with normal renal function?",
+    "options": [
+      "Concentration-dependent bactericidal killing and a prolonged post-antibiotic effect (PAE), while reducing renal cortical accumulation",
+      "Time-dependent killing with zero PAE",
+      "Complete hepatic metabolism",
+      "36-hour half-life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Concentration-dependent bactericidal killing and a prolonged post-antibiotic effect (PAE), while reducing renal cortical accumulation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12551,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Chloramphenicol is rarely used systemically in developed countries due to idiosyncratic irreversible aplastic anemia and which neonatal toxicity?",
+    "options": [
+      "Gray Baby Syndrome (ashen-gray cyanosis, hypotension, hypothermia, cardiovascular collapse due to immature hepatic glucuronidation)",
+      "Kernicterus",
+      "Tooth staining",
+      "Cartilage damage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gray Baby Syndrome (ashen-gray cyanosis, hypotension, hypothermia, cardiovascular collapse due to immature hepatic glucuronidation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12552,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which oral antifungal agent used for onychomycosis (nail fungus) inhibits squalene epoxidase and requires baseline LFT monitoring?",
+    "options": [
+      "Terbinafine",
+      "Nystatin",
+      "Griseofulvin",
+      "Caspofungin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Terbinafine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12553,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Nystatin oral suspension is prescribed for oropharyngeal candidiasis (thrush). What is the proper administration technique?",
+    "options": [
+      "\"Swish and swallow\" (or swish and spit) after meals, avoiding food or drink for 30 minutes afterward",
+      "Mix into hot coffee",
+      "Administer intramuscularly",
+      "Swallow whole immediately with water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Swish and swallow\" (or swish and spit) after meals, avoiding food or drink for 30 minutes afterward\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12554,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bedaquiline and delamanid are second-line agents for Multidrug-Resistant Tuberculosis (MDR-TB) that require close ECG surveillance due to:",
+    "options": [
+      "QTc prolongation and arrhythmia risk",
+      "Severe bradycardia",
+      "Heart block",
+      "Myocarditis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"QTc prolongation and arrhythmia risk\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 12555,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Nirmatrelvir/ritonavir (Paxlovid) is an oral antiviral for high-risk COVID-19 that requires careful medication reconciliation before prescribing because ritonavir is a potent inhibitor of:",
+    "options": [
+      "CYP3A4 (causing major drug-drug interactions with statins, anticoagulants, tacrolimus, and antiarrhythmics)",
+      "Acetylcholinesterase",
+      "Renal tubular secretion",
+      "Monoamine oxidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CYP3A4 (causing major drug-drug interactions with statins, anticoagulants, tacrolimus, and antiarrhythmics)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12556,
+    "examTags": [
+      "PHARM_ANTIMICROBIALS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Before administering the first dose of any ordered intravenous antibiotic in a septic patient, what critical nursing step must be completed?",
+    "options": [
+      "Obtain blood and site cultures BEFORE infusing the antibiotic (without delaying therapy > 45 minutes) and verify allergy history",
+      "Wait 24 hours for culture sensitivities before starting antibiotics",
+      "Administer antihistamines routinely to all patients",
+      "Dilute all antibiotics in hypertonic saline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Obtain blood and site cultures BEFORE infusing the antibiotic (without delaying therapy > 45 minutes) and verify allergy history\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

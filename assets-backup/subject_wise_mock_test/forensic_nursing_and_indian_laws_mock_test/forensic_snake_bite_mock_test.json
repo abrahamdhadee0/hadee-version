@@ -1,0 +1,752 @@
+[
+  {
+    "id": 25945,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "A \"dry bite\" after a snakebite refers to:",
+    "options": [
+      "A bite in which fangs puncture the skin without injecting venom",
+      "A bite occurring only in desert habitats",
+      "A bite that causes immediate coagulopathy without local marks",
+      "A bite inflicted by a non-venomous snake only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Venomous snakes can strike and puncture skin without releasing venom, causing local marks without systemic envenomation."
+  },
+  {
+    "id": 25946,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Early ptosis, diplopia, dysphagia, and descending bulbar/respiratory muscle weakness after a snakebite indicate:",
+    "options": [
+      "Neurotoxic envenomation",
+      "Isolated mild urticaria",
+      "Primary osteomyelitis",
+      "Benign syncope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elapid neurotoxins act pre-synaptically or post-synaptically at the neuromuscular junction, causing descending paralysis starting with extraocular muscles."
+  },
+  {
+    "id": 25947,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Viperid envenomation is classically associated with:",
+    "options": [
+      "Prominent local pain/swelling, blistering/necrosis, and consumption coagulopathy with bleeding",
+      "Isolated painless ptosis without bleeding",
+      "Immediate cessation of sweating without coagulopathy",
+      "Purely auditory hallucinations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Viper venoms contain metalloproteinases, phospholipases, and procoagulant enzymes causing tissue injury and defibrinogenation/coagulopathy."
+  },
+  {
+    "id": 25948,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "The 20-minute whole blood clotting test (20WBCT) is used clinically to assess:",
+    "options": [
+      "Coagulopathy (incoagulable blood indicating systemic envenomation)",
+      "Serum potassium concentration",
+      "Blood alcohol level",
+      "Visual acuity present."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "If venous blood placed in a clean, dry glass tube remains liquid after 20 minutes, coagulopathy is Snake Bite — 50 Multiple Choice Questions Page 1 of 12"
+  },
+  {
+    "id": 25949,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which first-aid measure is recommended in pre-hospital management of a snakebite?",
+    "options": [
+      "Reassure the patient, immobilize the bitten limb in a neutral/functional position, remove tight jewelry/clothing, and transport urgently to hospital",
+      "Incise and suck the fang marks with the mouth",
+      "Apply a tight arterial tourniquet for several hours",
+      "Pack the limb in dry ice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immobilization and calm urgent transport reduce venom spread and prevent ischemic or necrotic harm from incisions or tourniquets."
+  },
+  {
+    "id": 25950,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why are traditional incisions, suction, and tight tourniquets discouraged in routine snakebite first aid?",
+    "options": [
+      "They are ineffective at removing venom and increase risks of severe bleeding, infection, nerve injury, or limb ischemia",
+      "They convert venom into a harmless vaccine",
+      "They speed up antivenom synthesis in the body",
+      "They prevent all allergic reactions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cutting or constricting tissues worsens local necrosis, hemorrhage, and compartment risk without reliably clearing injected venom."
+  },
+  {
+    "id": 25951,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Pressure-immobilization bandaging is primarily studied/used for certain neurotoxic elapid bites when:",
+    "options": [
+      "Limb movement is minimized and the bandage is applied carefully over the limb without cutting off arterial circulation, then released under medical supervision",
+      "The patient has severe open gangrene",
+      "There is no hospital access anywhere",
+      "Applied as a tourniquet with no pulse distal to it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pressure-immobilization slows lymphatic venom spread in selected neurotoxic bites, though improper application can cause ischemia and rapid release can trigger a venom surge."
+  },
+  {
+    "id": 25952,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "The definitive specific treatment for systemic snake envenomation is:",
+    "options": [
+      "Appropriate antivenom (antivenin)",
+      "High-dose oral vitamin C",
+      "Routine prophylactic antibiotics for all dry bites",
+      "Hyperbaric oxygen alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Antivenom neutralizes circulating venom toxins and is indicated when signs of systemic or severe progressive local envenomation appear. Snake Bite — 50 Multiple Choice Questions Page 2 of 12"
+  },
+  {
+    "id": 25953,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which statement regarding skin testing before antivenom administration is widely supported in modern clinical guidelines?",
+    "options": [
+      "Routine intradermal/conjunctival skin testing is not reliably predictive of anaphylaxis and should not delay life-saving antivenom",
+      "A negative skin test guarantees zero risk of anaphylaxis",
+      "Skin testing should always delay treatment for 24 hours",
+      "Antivenom is only given if a skin test is positive"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Skin tests have poor predictive value for acute hypersensitivity reactions and delay essential therapy; resuscitation readiness is essential."
+  },
+  {
+    "id": 25954,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "If an acute anaphylactic reaction occurs during antivenom infusion, the first-line emergency medication is:",
+    "options": [
+      "Intramuscular epinephrine (adrenaline)",
+      "Oral loratadine",
+      "Subcutaneous insulin",
+      "Intravenous calcium chloride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Epinephrine is the primary treatment for anaphylaxis, reversing airway edema, bronchospasm, and vasodilation."
+  },
+  {
+    "id": 25955,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Serum sickness after antivenom administration typically presents:",
+    "options": [
+      "Several days to two weeks later with fever, arthralgia/arthritis, rash, and lymphadenopathy",
+      "Within 30 seconds of starting the infusion as stridor",
+      "As isolated ptosis within 5 minutes",
+      "As immediate tooth discoloration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serum sickness is a delayed immune-complex (Type III) hypersensitivity reaction occurring days after foreign protein exposure."
+  },
+  {
+    "id": 25956,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which complication can follow severe venom-induced consumption coagulopathy and shock?",
+    "options": [
+      "Acute kidney injury (acute tubular necrosis / cortical necrosis)",
+      "Isolated myopia",
+      "Congenital clubfoot",
+      "Acute appendicitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypotension, hemoglobinuria/myoglobinuria, and microvascular thrombosis can cause acute renal failure in envenomation."
+  },
+  {
+    "id": 25957,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Dark brown or reddish urine (\"cola-colored\" urine) after certain snakebites may reflect:",
+    "options": [
+      "Myoglobinuria (from rhabdomyolysis) or hemoglobinuria (from intravascular hemolysis)",
+      "Normal hydration",
+      "Pure glucose in urine",
+      "Excessive dietary carrots Snake Bite — 50 Multiple Choice Questions Page 3 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Myotoxic or hemolytic venoms release myoglobin or hemoglobin, coloring urine dark and threatening renal tubules."
+  },
+  {
+    "id": 25958,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why is fasciotomy not performed routinely in every swollen viper-bitten limb?",
+    "options": [
+      "Venom-induced swelling often mimics compartment syndrome clinically, and surgery in an uncoagulable patient can cause severe hemorrhage; compartment pressures should be measured/evaluated carefully",
+      "Fasciotomy neutralizes venom directly",
+      "Viper bites never cause swelling",
+      "Antivenom is contraindicated after fasciotomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Antivenom and limb elevation often reduce swelling; fasciotomy is reserved for confirmed compartment syndrome after coagulopathy correction."
+  },
+  {
+    "id": 25959,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which clinical sign is typically one of the earliest manifestations of neurotoxic snakebite paralysis?",
+    "options": [
+      "Ptosis (drooping eyelids)",
+      "Loss of vibration sense in the toes alone",
+      "Hearing loss",
+      "Clubbing of fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ptosis and external ophthalmoplegia frequently appear early before bulbar and respiratory muscle weakness develop."
+  },
+  {
+    "id": 25960,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "In neurotoxic envenomation with respiratory muscle weakness, which life-saving measure is critical?",
+    "options": [
+      "Airway protection and mechanical ventilation support alongside antivenom",
+      "Placing the patient in a sauna",
+      "Administering sedatives to suppress breathing",
+      "Withholding oxygen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Respiratory failure from diaphragmatic and bulbar paralysis is a leading cause of death in neurotoxic bites and requires ventilatory support."
+  },
+  {
+    "id": 25961,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Can antivenom reverse already-established synaptic damage or paralysis immediately in all cases?",
+    "options": [
+      "Some neurotoxins bind tightly or act pre-synaptically so recovery of paralysis can take hours to days even after antivenom neutralizes circulating venom",
+      "Antivenom cures all paralysis in one second",
+      "Antivenom has no effect on circulating venom",
+      "Antivenom replaces mechanical ventilation in apnea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neutralizing free venom halts further progression, while recovery from bound neurotoxins depends on neuromuscular recovery. Snake Bite — 50 Multiple Choice Questions Page 4 of 12"
+  },
+  {
+    "id": 25962,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which feature helps distinguish a venomous snakebite from a non-venomous snakebite on inspection, though clinical signs remain paramount?",
+    "options": [
+      "Presence of one or two prominent fang puncture wounds (with or without surrounding tooth marks), though non-venomous or single-fang strikes can vary",
+      "Presence of feathers around the wound",
+      "Absence of skin break in all venomous bites",
+      "Color of the victim's hair"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fang marks suggest a venomous snake, but wound appearance alone cannot reliably rule in or rule out envenomation; clinical monitoring is essential."
+  },
+  {
+    "id": 25963,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Pit vipers possess specialized heat-sensing organs located:",
+    "options": [
+      "Between the eye and the nostril on each side of the head (loreal pit)",
+      "On the tip of the tail",
+      "Inside the stomach",
+      "Along the dorsal midline scales"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The loreal pit organ detects infrared thermal radiation from warm-blooded prey."
+  },
+  {
+    "id": 25964,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Sea snake envenomation is most classically associated with:",
+    "options": [
+      "Myotoxicity causing severe muscle pain, stiffness, myoglobinuria, and hyperkalemia",
+      "Isolated hair growth",
+      "Acute gouty arthritis of the big toe",
+      "Chronic cataracts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sea snake venoms contain myotoxins and neurotoxins, causing generalized myalgia, tenderness, and myoglobinuric renal injury."
+  },
+  {
+    "id": 25965,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "In forensic autopsy of a fatal snakebite, which external and internal findings may be observed?",
+    "options": [
+      "Fang punctures with surrounding ecchymosis/edema/blistering, regional lymphangitis/lymphadenitis, visceral hemorrhages, and pulmonary edema or aspiration",
+      "Charred bones and pugilistic attitude",
+      "Exit bullet wound with beveling",
+      "Ligature furrow around the neck with chin-ward slope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Autopsy looks for fang marks, local tissue reaction, regional lymph node changes, and systemic hemorrhagic or asphyxial/shock effects."
+  },
+  {
+    "id": 25966,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why should a dead snake brought to the hospital or morgue be handled with caution?",
+    "options": [
+      "Reflex biting mechanisms can persist briefly after death, and severed heads can still envenomate on contact",
+      "Dead snakes always fly",
+      "Dead snakes emit radiation",
+      "Venom disappears only after ten years Snake Bite — 50 Multiple Choice Questions Page 5 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A recently killed or decapitated venomous snake can still deliver venom reflexively if handled carelessly."
+  },
+  {
+    "id": 25967,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Most snakebites in humans occur on the:",
+    "options": [
+      "Lower extremities (feet/ankles/lower legs) during walking or agricultural/outdoor work, or hands if handled",
+      "Scalp during sleep indoors",
+      "Palms during reading",
+      "Eyelids during swimming"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Feet and lower legs are most commonly bitten when stepping near hidden snakes; hands are bitten when snakes are handled or provoked."
+  },
+  {
+    "id": 25968,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which factor influences the severity of clinical envenomation after a snakebite?",
+    "options": [
+      "Snake species and size, amount and potency of venom injected, bite site and depth, victim size/age/comorbidities, and time to care",
+      "Day of the week alone",
+      "Victim's shoe brand",
+      "Phase of the moon"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Venom dose, toxicity, anatomical location, victim physiology, and delays in treatment determine severity."
+  },
+  {
+    "id": 25969,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why is baseline and serial monitoring of coagulation status and neurological checks vital after a bite?",
+    "options": [
+      "Systemic envenomation may have a delayed onset after initial presentation",
+      "Coagulation never changes after envenomation",
+      "Neurological signs only occur after discharge",
+      "Monitoring replaces antivenom"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Delayed coagulopathy or neurotoxicity can develop hours after the bite, requiring serial observation."
+  },
+  {
+    "id": 25970,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Monovalent versus polyvalent antivenom differs in that:",
+    "options": [
+      "Monovalent neutralizes venom from a single species or closely related group; polyvalent neutralizes venoms from multiple species",
+      "Polyvalent is given orally and monovalent intravenously",
+      "Monovalent is made from plant extracts",
+      "Polyvalent never causes hypersensitivity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Polyvalent antivenom covers multiple regional venomous species when the exact offending species is uncertain. Snake Bite — 50 Multiple Choice Questions Page 6 of 12"
+  },
+  {
+    "id": 25971,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which sign suggests impending respiratory failure in a patient with neurotoxic snakebite?",
+    "options": [
+      "Shallow/rapid breathing, paradoxical abdominal movement, inability to count aloud on a single breath, or hypoxia/hypercapnia",
+      "Loud clear singing",
+      "Strong handgrip and normal gag reflex",
+      "Sudden weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bulbar weakness (pooling secretions, weak gag/cough) and respiratory muscle fatigue precede respiratory arrest."
+  },
+  {
+    "id": 25972,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Local tissue necrosis at the bite site is primarily driven by:",
+    "options": [
+      "Cytolytic enzymes, metalloproteinases, hyaluronidases, and ischemia/edema in necrotic venoms",
+      "Lack of sunlight",
+      "Normal platelet count",
+      "High serum calcium alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proteolytic and phospholipase enzymes degrade extracellular matrix and cell membranes, causing local tissue destruction."
+  },
+  {
+    "id": 25973,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "What is the role of tetanus prophylaxis in snakebite management?",
+    "options": [
+      "Assess tetanus immunization status and administer tetanus toxoid / immune globulin as indicated for a contaminated puncture wound",
+      "Tetanus never occurs after a snakebite",
+      "Give tetanus vaccine only if the snake is non-venomous",
+      "Avoid tetanus prophylaxis in all bite wounds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A snakebite breaks the skin and can introduce Clostridium tetani, so vaccination status should be reviewed."
+  },
+  {
+    "id": 25974,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which systemic manifestation can occur in severe viper envenomation due to capillary leak and vasodilation?",
+    "options": [
+      "Hypotension and hypovolemic/distributive shock",
+      "Isolated hyperthyroidism",
+      "Chronic constipation without pain",
+      "Excessive lacrimation alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fluid shifts into swollen tissues, hemorrhage, and vasoactive mediators can precipitate shock."
+  },
+  {
+    "id": 25975,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "In forensic pathology, why must a suspected snakebite be carefully differentiated from other puncture wounds?",
+    "options": [
+      "Arthropod/insect bites, thorns, needles, or small sharp instruments can mimic puncture marks and require contextual, anatomical, and toxicological correlation",
+      "All puncture wounds on the leg are snakebites",
+      "Microscopy cannot examine skin",
+      "Forensic pathology ignores wound context Snake Bite — 50 Multiple Choice Questions Page 7 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Puncture lesions have varied causes; scene evidence, wound spacing/pattern, local reaction, and systemic findings guide interpretation."
+  },
+  {
+    "id": 25976,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which laboratory abnormality is commonly associated with severe rhabdomyolysis after myotoxic snakebite?",
+    "options": [
+      "Markedly elevated serum creatine kinase (CK), hyperkalemia, and hypocalcemia (early) / hyperphosphatemia",
+      "Markedly low serum creatine kinase",
+      "Severe hyponatremia alone without CK elevation",
+      "Normal electrolytes in all severe cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Damaged skeletal muscle releases creatine kinase, potassium, and phosphate into circulation."
+  },
+  {
+    "id": 25977,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why are children often at higher risk of severe systemic envenomation than adults for a given venom dose?",
+    "options": [
+      "Smaller body mass yields a higher venom-to-body-weight ratio",
+      "Children have more venom in their blood",
+      "Children's skin is thicker than adults'",
+      "Children cannot receive antivenom"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A similar volume of injected venom distributes into a smaller body volume in children, increasing systemic severity."
+  },
+  {
+    "id": 25978,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which symptom indicates bulbar palsy in neurotoxic envenomation?",
+    "options": [
+      "Difficulty swallowing (dysphagia), pooling of saliva, slurred speech (dysarthria), and nasal regurgitation",
+      "Painful heel spur",
+      "Tinnitus with normal swallowing",
+      "Flank tenderness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cranial/bulbar nerve involvement impairs airway protection and swallowing, increasing aspiration risk."
+  },
+  {
+    "id": 25979,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Spontaneous systemic bleeding (such as epistaxis, gingival bleeding, hematuria, or hematemesis) points toward:",
+    "options": [
+      "Venom-induced coagulopathy / thrombocytopenia / vascular endothelial damage",
+      "Simple dry skin",
+      "Mild seasonal allergy",
+      "Normal clotting cascade"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spontaneous bleeding indicates significant hemostatic disturbance requiring prompt antivenom and supportive care. Snake Bite — 50 Multiple Choice Questions Page 8 of 12"
+  },
+  {
+    "id": 25980,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "What is a primary preventive measure against snakebites in rural or endemic areas?",
+    "options": [
+      "Wearing closed footwear/boots and long trousers, using a light at night, avoiding reaching into holes/woodpiles blindly, and clearing debris around dwellings",
+      "Walking barefoot in tall grass at night",
+      "Sleeping directly on the ground without protection",
+      "Catching wild snakes barehanded"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protective footwear, lighting, safe tool use, and environmental management substantially reduce bite risk."
+  },
+  {
+    "id": 25981,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Pituitary hemorrhage (Sheehan-like pituitary apoplexy) is a recognized late/systemic complication in severe envenomation by certain:",
+    "options": [
+      "Vipers (such as Russell's viper in endemic regions)",
+      "Non-venomous pythons",
+      "Earthworms",
+      "Freshwater frogs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe coagulopathy, vascular injury, and shock after certain viper bites can cause anterior pituitary infarction/hemorrhage."
+  },
+  {
+    "id": 25982,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "How does hyaluronidase in snake venom contribute to envenomation?",
+    "options": [
+      "It depolymerizes hyaluronic acid in connective tissue (\"spreading factor\"), facilitating venom diffusion",
+      "It blocks neuromuscular transmission directly",
+      "It forms a protective clot over the wound",
+      "It neutralizes toxins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hyaluronidase breaks down tissue ground substance, enabling deeper and wider spread of other venom components."
+  },
+  {
+    "id": 25983,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why should antivenom be infused slowly initially (or per protocol) with close monitoring?",
+    "options": [
+      "To detect early hypersensitivity/infusion reactions promptly and allow rate adjustment or emergency treatment",
+      "Because rapid infusion crystallizes the antivenom in the vein",
+      "To prevent antivenom from entering the bloodstream",
+      "Because antivenom works only after 48 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gradual initiation with close observation helps manage acute infusion reactions early while delivering the full neutralizing dose. Snake Bite — 50 Multiple Choice Questions Page 9 of 12"
+  },
+  {
+    "id": 25984,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which finding would NOT be expected from snake envenomation alone?",
+    "options": [
+      "A rifled metallic bullet core embedded in bone",
+      "Fang puncture marks with local edema",
+      "Coagulopathy with prolonged clotting time",
+      "Descending paralysis with ptosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A metallic bullet fragment indicates firearm trauma rather than a snakebite."
+  },
+  {
+    "id": 25985,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "In a patient with coagulopathy after a viper bite, when does clotting function typically begin to recover after adequate antivenom?",
+    "options": [
+      "Often within hours (commonly around 6 hours or more depending on venom/antivenom dynamics) as hepatic synthesis restores clotting factors once venom is neutralized",
+      "Never, even after antivenom",
+      "Only after ten years",
+      "Before any antivenom is given"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Once circulating procoagulant venom is neutralized, the liver synthesizes new fibrinogen and clotting factors over several hours."
+  },
+  {
+    "id": 25986,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Persistent incoagulability despite initial antivenom dosing suggests:",
+    "options": [
+      "Ongoing venom antigenemia/insufficient antivenom dose or depot absorption from the bite site, warranting repeat clotting testing and additional antivenom per protocol",
+      "Complete cure of coagulopathy",
+      "Need to stop all observation",
+      "Presence of a viral rash only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Repeat coagulation checks guide whether additional antivenom is required to neutralize ongoing venom release."
+  },
+  {
+    "id": 25987,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which statement about non-venomous snakebites is accurate?",
+    "options": [
+      "They lack specialized venom delivery for systemic envenomation, though teeth can still cause puncture/laceration wounds, pain, and secondary infection",
+      "They always cause fatal coagulopathy",
+      "They require antivenom",
+      "They never break the skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-venomous snakes do not envenomate, but bite wounds still require cleaning, bleeding control, and infection/tetanus assessment."
+  },
+  {
+    "id": 25988,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "What is the key principle of fluid management in snakebite with hypotension or rhabdomyolysis?",
+    "options": [
+      "Careful intravenous fluid resuscitation guided by hemodynamic and renal/urine output status while avoiding fluid overload in acute kidney injury",
+      "Complete fluid restriction in severe hypovolemic shock",
+      "Giving unlimited fluids despite anuria and pulmonary edema",
+      "Using alcohol infusions Snake Bite — 50 Multiple Choice Questions Page 10 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Balanced fluid therapy supports perfusion and urine output while monitoring volume status closely if renal impairment develops."
+  },
+  {
+    "id": 25989,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which ocular sign may appear in neurotoxic envenomation in addition to ptosis?",
+    "options": [
+      "Diplopia and external ophthalmoplegia (and sometimes pupillary changes)",
+      "Arcus senilis",
+      "Pinguecula",
+      "Color blindness from birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Extraocular muscle weakness causes double vision and restricted eye movements."
+  },
+  {
+    "id": 25990,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Why is accurate documentation of time of bite, progression of symptoms, and antivenom administration important?",
+    "options": [
+      "It guides clinical serial assessment, treatment response, and forensic/medico-legal reconstruction when required",
+      "It replaces physical examination",
+      "It has no clinical or legal value",
+      "It eliminates the need for laboratory tests"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Timely clinical records track envenomation evolution and support accurate medico-legal documentation."
+  },
+  {
+    "id": 25991,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Phospholipases A2 in snake venoms can contribute to:",
+    "options": [
+      "Cell membrane phospholipid hydrolysis, myotoxicity, neurotoxicity, hemolysis, and inflammatory mediator release",
+      "Synthesis of hemoglobin",
+      "Bone mineralization",
+      "Tooth enamel hardening"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Snake venom phospholipases A2 have diverse toxic activities including myonecrosis, presynaptic neurotoxicity, and membrane damage."
+  },
+  {
+    "id": 25992,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "If a bite occurs in a region with both neurotoxic and hemotoxic snakes and the species is unknown, what should clinicians do?",
+    "options": [
+      "Monitor both neurological and bleeding/coagulation parameters closely and administer appropriate regional polyvalent antivenom when systemic signs appear",
+      "Ignore coagulation tests if ptosis is absent",
+      "Wait until cardiac arrest occurs",
+      "Discharge immediately without observation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mixed or unknown species presentations require comprehensive neurological and coagulation monitoring plus regional antivenom when indicated. Snake Bite — 50 Multiple Choice Questions Page 11 of 12"
+  },
+  {
+    "id": 25993,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "Which of the following is a sign of localized tissue inflammation/envenomation at the bite site?",
+    "options": [
+      "Pain, edema, erythema, warmth, bruising, or hemorrhagic bullae",
+      "Painless white hair",
+      "Normal skin with no tenderness or swelling",
+      "Hard calcified bone spur"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Local envenomation commonly causes swelling, pain, bruising, and sometimes blistering or necrosis around the bite."
+  },
+  {
+    "id": 25994,
+    "examCategory": "subject_forensic_snake_bite",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Snake Bite",
+    "question": "The primary goal of emergency snakebite management is to:",
+    "options": [
+      "Preserve airway, breathing, and circulation, neutralize venom timely with appropriate antivenom, and prevent or treat complications such as respiratory failure, shock, bleeding, and renal injury",
+      "Perform an immediate limb amputation for every bite",
+      "Avoid hospital referral for all bites",
+      "Rely solely on herbal pastes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rapid stabilization, timely antivenom when indicated, and organ-supportive care save lives and limit disability. Envenomation Syndrome Summary Clinical Syndrome Hallmark Features Neurotoxic Ptosis, diplopia, bulbar weakness, descending paralysis Hemotoxic / Vasculotoxic Local swelling/necrosis, spontaneous bleeding, incoagulable blood Myotoxic Generalized myalgia/tenderness, dark urine (myoglobinuria), high CK Key Monitoring & Care Airway/ventilatory support, serial respiratory checks, antivenom 20WBCT / coagulation profile, shock & renal monitoring, antivenom CK, electrolytes, urine output/renal protection, antivenom Snake Bite — 50 Multiple Choice Questions Page 12 of 12"
+  }
+]

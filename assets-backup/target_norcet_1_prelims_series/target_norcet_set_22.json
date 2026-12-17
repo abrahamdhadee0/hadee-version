@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 28047,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with diabetic ketoacidosis (DKA) has a blood glucose of 490 mg/dL, arterial pH 7.22, and serum potassium of 4.6 mEq/L. When should potassium supplementation be initiated during IV regular insulin therapy?",
+    "options": [
+      "Only when potassium exceeds 6.0 mEq/L is established and K+ is <5.3 mEq/L",
+      "Early during insulin infusion once adequate urine output",
+      "Never during DKA",
+      "Only after oral intake resumes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Insulin drives potassium back into cells and corrects acidosis, which can rapidly unmask total- body potassium depletion and cause hypokalemia; potassium is added to IV fluids once urine output is adequate and levels are below threshold.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28048,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client at 10 weeks gestation has hyperemesis and uterine size larger than expected for dates, with a “snowstorm” appearance on pelvic ultrasound and markedly elevated hCG. This suggests:",
+    "options": [
+      "Hydatidiform mole (molar pregnancy) abortion",
+      "Normal twin pregnancy",
+      "Threatened abortion",
+      "Missed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hydatidiform mole involves abnormal trophoblastic proliferation with vesicles (“snowstorm” pattern), high hCG levels, excessive nausea/vomiting, and uterine size often greater than expected for gestational age.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28049,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which finding in a newborn indicates physiological jaundice rather than pathological jaundice?",
+    "options": [
+      "Jaundice appearing within the first 24 hours of life resolving within 1–2 weeks in term infants 3 weeks in a formula-fed infant",
+      "Jaundice appearing after 24–72 hours and",
+      "Direct bilirubin >2 mg/dL",
+      "Jaundice persisting beyond"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Physiological jaundice typically appears after the first 24 hours due to immature hepatic conjugation and red cell turnover, peaking around days 3–5 and fading over 1–2 weeks in term newborns.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28050,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "In community health, what does the Maternal Mortality Ratio (MMR) express?",
+    "options": [
+      "Maternal deaths per 100,000 live births",
+      "Maternal deaths per 1,000 total population",
+      "Neonatal deaths per 1,000 live births",
+      "Stillbirths per 100 pregnancies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MMR measures maternal deaths from pregnancy-related causes during pregnancy or within 42 days of termination per 100,000 live births.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28051,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with bipolar disorder taking valproic acid reports right upper quadrant abdominal pain, persistent nausea, and lethargy. Which lab test is priority?",
+    "options": [
+      "Liver function tests (AST, ALT, bilirubin) and ammonia",
+      "Fasting glucose",
+      "Uric acid",
+      "TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Valproic acid carries a boxed warning for hepatotoxicity and pancreatitis; abdominal pain, nausea, and lethargy warrant immediate hepatic transaminase and clinical evaluation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28052,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with acute decompensated heart failure has severe dyspnea, crackles throughout lung fields, and SpO2 of 84%. Which initial position and intervention help most?",
+    "options": [
+      "High Fowler’s (or sitting upright with legs dependent) and supplemental oxygen",
+      "Supine with legs elevated",
+      "Trendelenburg position",
+      "Left lateral with head flat"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Upright positioning and dangling legs decrease venous return to the congested pulmonary circulation while supplemental oxygen supports tissue oxygenation during acute pulmonary edema.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28053,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which action is appropriate when assisting a client with a postpartum epidural catheter removal?",
+    "options": [
+      "Assess coagulation status/platelets per protocol, position safely, inspect catheter tip upon removal, and monitor neurological recovery",
+      "Pull rapidly against resistance",
+      "Leave the dressing off without inspection",
+      "Disregard lower-limb numbness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Safe catheter removal includes verifying coagulation parameters/timing per policy, gentle removal without resistance, checking that the tip is intact, and monitoring motor/sensory return.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28054,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A 7-year-old child with acute post-streptococcal glomerulonephritis (APSGN) has tea-colored urine, periorbital edema, and blood pressure of 148/96 mmHg. Which diet is indicated?",
+    "options": [
+      "Low-sodium (and fluid/potassium restriction if oliguric) fluids",
+      "High-potassium snacks",
+      "High-sodium salty diet",
+      "Unlimited"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "APSGN involves sodium and water retention leading to hypertension and edema; sodium restriction (and fluid/potassium limits if oliguria is present) helps control blood pressure and volume overload.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28055,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which intervention is part of primary prevention for neural tube defects in women of childbearing age?",
+    "options": [
+      "Folic acid supplementation prior to conception and in early pregnancy",
+      "Spinal MRI at birth",
+      "Physical therapy after closure",
+      "Vitamin K injection at 6 months"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neural tube closure occurs within the first 28 days after conception; periconceptional folic acid significantly reduces the risk of neural tube defects.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28056,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client experiencing a manic episode is hyperverbal and writes rapid, rhyming notes. Which psychiatric term describes speech driven by sound or rhyme rather than meaning?",
+    "options": [
+      "Clang association",
+      "Echolalia",
+      "Neologism",
+      "Circumstantiality"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clang association is a pattern of speech in which word choice is governed by rhyming or similar sounds rather than logical meaning, frequently seen in mania.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28057,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with a deep partial-thickness burn covering 22% total body surface area is in the first 24 hours of resuscitation. Which parameter best indicates adequate fluid resuscitation?",
+    "options": [
+      "Urine output of at least 0.5 mL/kg/hr in adults Systolic BP <80 mmHg",
+      "Dry oral mucosa",
+      "Capillary refill >4 seconds",
+      "D."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hourly urine output (≥0.5 mL/kg/hr in adults; ≥1 mL/kg/hr in children) is the primary bedside indicator of end-organ perfusion during acute burn fluid resuscitation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28058,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which finding is an early clinical sign of postpartum endometritis?",
+    "options": [
+      "Fever, uterine tenderness, and foul-smelling lochia",
+      "Firm fundus with painless lochia alba",
+      "Mild breast engorgement",
+      "Normal temperature of 36.8°C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum endometritis (infection of the decidua/endometrium) typically presents with fever, lower abdominal/uterine tenderness, subinvolution, and malodorous lochia.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28059,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A newborn has bilious vomiting in the first 24–48 hours of life and failure to pass meconium. Which condition should be suspected?",
+    "options": [
+      "Intestinal obstruction or Hirschsprung disease",
+      "Physiological reflux",
+      "Normal meconium passage",
+      "Umbilical granuloma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bilious vomiting in a neonate is a surgical red flag for intestinal obstruction (such as atresia, malrotation with volvulus, or Hirschsprung disease) requiring prompt evaluation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28060,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "In community health nursing, what is the main purpose of an epidemiological spot map?",
+    "options": [
+      "Display geographic clustering of cases to identify environmental or exposure sources",
+      "Measure hospital bed occupancy",
+      "Calculate drug expiry dates",
+      "Record staff attendance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spot maps plot case locations spatially to reveal clustering around contaminated water sources, vector habitats, or workplace exposures.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28061,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with severe depression has been silent and withdrawn for two weeks and suddenly becomes cheerful and gives away personal belongings. What is the nurse’s immediate priority?",
+    "options": [
+      "Assess suicide risk closely and maintain safety precautions Assume depression is completely cured without assessment",
+      "Discharge the client immediately",
+      "Leave the client alone to pack",
+      "C."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A sudden shift to calm or giving away possessions in severe depression can signal that the client has resolved to attempt suicide; immediate suicide risk assessment and safety monitoring are essential.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28062,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which instruction is essential for a client prescribed warfarin?",
+    "options": [
+      "Maintain a consistent intake of vitamin K-rich foods and keep scheduled INR checks daily for routine pain",
+      "Eat large amounts of kale one day and none for weeks once stable",
+      "Take aspirin",
+      "Skip INR monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Large fluctuations in dietary vitamin K alter warfarin anticoagulation; consistent vitamin K intake and regular INR monitoring help keep anticoagulation in the target range.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28063,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "During labor, variable decelerations appear on the fetal heart rate monitor. They are primarily caused by:",
+    "options": [
+      "Umbilical cord compression",
+      "Uteroplacental insufficiency",
+      "Fetal head compression alone",
+      "Maternal hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Variable decelerations have abrupt onset and recovery and reflect umbilical cord compression; changing maternal position helps relieve cord pressure.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28064,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which immunization is administered at 9 completed months under India’s Universal Immunization Programme?",
+    "options": [
+      "Measles-Rubella (MR) 1st dose and PCV booster / Vitamin A 1st dose",
+      "DPT 1st dose",
+      "BCG",
+      "Hepatitis B birth dose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "At 9–12 completed months, children receive MR first dose, PCV booster (where introduced), JE vaccine (in endemic districts), and the first dose of Vitamin A supplementation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28065,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which waste segregation container is used for used needles, syringes (with fixed needles), and scalpel blades?",
+    "options": [
+      "White puncture-proof translucent container",
+      "Yellow bag",
+      "Black bag",
+      "Green bin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sharps waste (needles, syringes with fixed needles, scalpels, blades) goes into a puncture-proof, leak-proof white container (or hub cutter/sharps pit per protocol) to prevent needlestick injuries.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28066,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with generalized anxiety disorder practices progressive muscle relaxation. What is the therapeutic benefit of this technique?",
+    "options": [
+      "Reduces somatic muscle tension and autonomic arousal",
+      "Erases long-term memories",
+      "Replaces psychiatric evaluation",
+      "Causes sedation comparable to general anesthesia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progressive muscle relaxation systematically tenses and releases muscle groups, lowering physiological tension and anxiety arousal.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28067,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with cirrhosis has asterixis (liver flap), confusion, and fetor hepaticus. Which agent helps lower ammonia levels in hepatic encephalopathy?",
+    "options": [
+      "Lactulose",
+      "Morphine sulfate",
+      "Furosemide bolus without monitoring",
+      "Acetaminophen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lactulose acidifies the colon, converting ammonia (NH3) to non-absorbable ammonium (NH4 +) and promoting laxation to reduce circulating ammonia in hepatic encephalopathy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28068,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "When preparing to administer oxytocin to induce or augment labor, what is a key safety requirement?",
+    "options": [
+      "Infuse via an infusion pump with continuous fetal heart rate and uterine contraction monitoring Infuse rapidly by IV push",
+      "Omit fetal heart rate monitoring",
+      "Administer without IV",
+      "access"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oxytocin can cause uterine tachysystole and fetal distress; controlled pump infusion with continuous monitoring of contractions and fetal heart rate is mandatory. B.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28069,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with Kawasaki disease is in the acute phase. Which clinical signs are characteristic?",
+    "options": [
+      "Prolonged fever, bilateral non-purulent conjunctivitis, strawberry tongue, rash, and extremity changes",
+      "Koplik spots and cough",
+      "Butterfly malar rash after sun exposure",
+      "Purulent arthritis of one knee only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Kawasaki disease is an acute medium-vessel vasculitis presenting with persistent fever, mucocutaneous inflammation (conjunctival injection, red cracked lips/strawberry tongue), polymorphous rash, and hand/foot erythema or edema, risking coronary artery aneurysms.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28070,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "What is the primary role of an Accredited Social Health Activist (ASHA) in rural community health?",
+    "options": [
+      "Community mobilization, health education, antenatal/immunization support, and linkage to health services",
+      "Performing cesarean sections",
+      "Managing tertiary ICU ventilators",
+      "Conducting forensic autopsies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ASHA workers serve as community health activists and bridges between households and public health facilities, supporting maternal care, immunization, sanitation, and disease control.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28071,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with dementia becomes agitated during evening bathing (“sundowning”). Which nursing adjustment is most helpful?",
+    "options": [
+      "Schedule bathing earlier in the day with calm, familiar routines and adequate lighting",
+      "Argue with the client about the time of day",
+      "Dim all lights to pitch black",
+      "Introduce multiple unfamiliar caregivers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Evening fatigue and reduced lighting can worsen confusion and agitation; shifting tasks to earlier hours, maintaining consistent routines, and providing soft lighting reduce sundowning.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28072,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with a history of Peptic Ulcer Disease reports sudden, severe epigastric pain with board-like rigid abdomen and rebound tenderness. What complication is suspected?",
+    "options": [
+      "Perforation with peritonitis",
+      "Mild dyspepsia",
+      "Constipation",
+      "Esophageal candidiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abrupt severe epigastric pain accompanied by a rigid, board-like abdomen and peritoneal signs indicates ulcer perforation requiring urgent surgical evaluation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28073,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which sign is considered a “presumptive” sign of pregnancy?",
+    "options": [
+      "Amenorrhea, nausea/vomiting, breast tenderness, and fatigue",
+      "Ultrasound visualization of fetus",
+      "Fetal movement felt by examiner",
+      "Positive fetal heart tones on Doppler"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Presumptive signs are subjective maternal symptoms (amenorrhea, nausea, fatigue, breast changes); probable signs include uterine/cervical changes or urine hCG, and positive signs confirm the fetus directly (fetal heart tones, ultrasound, examiner-felt movement).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28074,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with bacterial conjunctivitis has purulent eye discharge and crusted eyelids. How should the nurse clean the eye?",
+    "options": [
+      "Wipe gently from inner canthus to outer canthus using a fresh moistened pad for each wipe from outer canthus to inner canthus with one cloth",
+      "Rub eyelids with dry gauze",
+      "Wipe",
+      "Patch both eyes tightly shut"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wiping from inner to outer canthus with a clean disposable pad per stroke prevents debris and organisms from entering the lacrimal duct or cross-contaminating the other eye.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28075,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which indicator measures the number of deaths of infants under 28 completed days of life per 1,000 live births?",
+    "options": [
+      "Neonatal Mortality Rate (NMR)",
+      "Crude Death Rate",
+      "Maternal Mortality Ratio",
+      "Case Fatality Rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neonatal mortality rate measures deaths occurring within the first 28 days of life per 1,000 live births.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28076,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which nursing approach is best when a client with anorexia nervosa resists meal completion?",
+    "options": [
+      "Maintain a calm, non-punitive, consistent mealtime structure with set time limits and post-meal observation",
+      "Force-feed by arguing at the table",
+      "Allow the client to leave immediately for the bathroom",
+      "Bargaining over calories during the meal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-judgmental consistency, clear mealtime expectations, avoiding power struggles, and supervising after meals help prevent purging while supporting nutritional recovery.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28077,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with myasthenic crisis has severe respiratory muscle weakness and difficulty swallowing. Which intervention has highest priority?",
+    "options": [
+      "Airway protection, respiratory monitoring, and ventilatory support readiness",
+      "Warm foot soak",
+      "Routine skin care only",
+      "High-fiber diet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Myasthenic crisis involves severe respiratory and bulbar muscle weakness that can cause rapid respiratory failure; airway patency and ventilation take top priority.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28078,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which finding indicates the onset of true labor rather than Braxton Hicks contractions?",
+    "options": [
+      "Regular contractions increasing in frequency, duration, and intensity with progressive cervical dilation and effacement abdomen only",
+      "Irregular contractions relieved by walking or rest",
+      "Contractions confined to lower",
+      "Absence of cervical change over hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "True labor contractions occur at regular intervals, intensify over time, radiate from back to abdomen, do not stop with position change or rest, and produce cervical dilation/effacement.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28079,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A 5-year-old child has a mild febrile illness and is prescribed acetaminophen. What is a critical safety instruction for parents?",
+    "options": [
+      "Measure liquid doses with a calibrated syringe/cup (not a household spoon) and avoid exceeding maximum daily dose",
+      "Combine multiple acetaminophen-containing cold products freely",
+      "Give aspirin routinely for viral fever",
+      "Double the dose if fever persists for 1 hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Household spoons vary widely in volume and can cause acetaminophen overdose/hepatotoxicity; accurate dosing devices and checking combination products prevent accidental toxicity (and aspirin is avoided in pediatric viral illnesses due to Reye syndrome risk).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28080,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which mosquito species primarily transmits urban and rural lymphatic filariasis?",
+    "options": [
+      "Culex quinquefasciatus",
+      "Aedes albopictus",
+      "Anopheles stephensi",
+      "Phlebotomus argentipes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Culex quinquefasciatus is the principal vector of bancroftian lymphatic filariasis, whereas sandflies (Phlebotomus) transmit kala-azar (visceral leishmaniasis).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28081,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with schizophrenia has poverty of speech, flat affect, and social withdrawal. These are classified as:",
+    "options": [
+      "Negative symptoms",
+      "Positive symptoms",
+      "Acute extrapyramidal symptoms",
+      "Somatoform symptoms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Negative symptoms reflect a diminution or loss of normal emotional expression, motivation, speech, or social engagement (such as affective flattening, alogia, and avolition).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28082,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client receiving total parenteral nutrition (TPN) suddenly develops chest pain, dyspnea, and tachycardia. Which complication should the nurse suspect first?",
+    "options": [
+      "Catheter-related air embolism or pneumothorax Bradycardia",
+      "Mild constipation",
+      "Rash on the foot",
+      "D."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sudden respiratory distress and chest pain in a central venous/TPN client require immediate assessment for air embolism or pneumothorax; clamp the line if indicated, place in left lateral Trendelenburg if air embolism is suspected per protocol, and administer oxygen.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28083,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "When teaching a postpartum mother about breast engorgement relief, what is effective?",
+    "options": [
+      "Frequent effective breastfeeding or milk expression, warm compresses prior to feeding if needed, and cool compresses after",
+      "Binding breasts tightly and stopping all milk removal",
+      "Restricting all fluids",
+      "Applying harsh soap to nipples"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Frequent milk removal prevents stasis, while gentle warmth before feeding can aid milk flow and cold packs after feeding help reduce vascular congestion and discomfort.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28084,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which finding in an infant with pyloric stenosis is expected on arterial blood gas or electrolyte panel?",
+    "options": [
+      "Hypochloremia, hypokalemia, and metabolic alkalosis Hyperkalemia with low pH",
+      "Respiratory acidosis",
+      "Hyperchloremic metabolic acidosis",
+      "C."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Repeated vomiting of gastric acid removes H+ and Cl− , causing hypochloremic metabolic alkalosis alongside potassium depletion from vomiting and renal potassium wasting.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28085,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "What is the recommended initial action after a percutaneous needlestick injury with a contaminated needle?",
+    "options": [
+      "Wash the site thoroughly with soap and water (do not squeeze or scrub harshly), report immediately, and initiate post-exposure evaluation",
+      "Ignore it if gloves were worn",
+      "Apply bleach directly to open skin",
+      "Wait two weeks before reporting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immediate washing with soap and running water, prompt incident reporting, and timely risk assessment for HIV, HBV, and HCV post-exposure prophylaxis are essential.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28086,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client in alcohol withdrawal has a rising CIWA-Ar score and visual hallucinations. Which nursing action is priority?",
+    "options": [
+      "Administer prescribed benzodiazepine therapy, maintain a calm low-stimulus environment, and protect",
+      "Place in dark isolation without monitoring",
+      "Offer caffeinated coffee",
+      "Restraint as first safety measure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Symptom-triggered benzodiazepine dosing guided by withdrawal scales, calm lighting, and safety monitoring prevent progression to severe delirium tremens and seizures.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28087,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with glaucoma is prescribed pilocarpine ophthalmic drops. How does pilocarpine lower intraocular pressure?",
+    "options": [
+      "Constricts the pupil (miosis) and pulls open the trabecular meshwork to increase aqueous humor outflow",
+      "Dilates the pupil widely",
+      "Blocks aqueous drainage completely",
+      "Increases lens thickness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilocarpine is a cholinergic miotic that contracts the ciliary muscle and constricts the pupil, widening the drainage angle and enhancing aqueous humor outflow.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28088,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A pregnant client at 32 weeks gestation has severe persistent epigastric pain, visual disturbances, and a platelet count of 82,000/μL with elevated AST/ALT. This suggests:",
+    "options": [
+      "HELLP syndrome / severe preeclampsia infection",
+      "Iron deficiency only",
+      "Normal third-trimester heartburn",
+      "Simple urinary tract"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hemolysis, Elevated Liver enzymes, and Low Platelets (HELLP) is a severe manifestation of preeclampsia/eclampsia that can present with epigastric/right upper quadrant pain and requires urgent obstetric care.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28089,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with acute epiglottitis is sitting leaning forward with drooling and stridor. What should be immediately available at bedside?",
+    "options": [
+      "Airway resuscitation and emergency intubation/tracheostomy equipment",
+      "Oral suction catheter for self-use",
+      "Ice pack for abdomen",
+      "Sedative suppository"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acute epiglottitis can progress rapidly to complete upper airway occlusion; emergency airway management equipment and experienced airway support must be immediately accessible.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28090,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which nutrient is critical in preventing xerophthalmia and night blindness in children?",
+    "options": [
+      "Vitamin A",
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin B12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin A is essential for retinal rhodopsin synthesis and epithelial integrity; deficiency causes night blindness, Bitot’s spots, xerophthalmia, and keratomalacia.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28091,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with schizophrenia asks the nurse, bad?” Which response is most therapeutic? “Do you hear those voices telling me I’m",
+    "options": [
+      "“I don’t hear voices, but I know they sound frightening to you. Let’s focus on what’s happening right ” now.",
+      "“Yes, they are talking about you. ”",
+      "“Voices aren’t real, stop listening to them. ”",
+      "“Why would voices say that?”"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acknowledging the client’s emotional experience without validating the hallucination as shared reality builds trust while redirecting attention to safe, present reality.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28092,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with chronic kidney disease is prescribed epoetin alfa. Which lab value best reflects therapeutic effectiveness?",
+    "options": [
+      "Rising hemoglobin and hematocrit",
+      "Lower serum potassium",
+      "Decreased serum calcium",
+      "Lower INR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Epoetin alfa stimulates erythropoiesis in the bone marrow to treat anemia of chronic kidney disease, evaluated by hemoglobin and hematocrit trends (while monitoring blood pressure and iron stores).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28093,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "During the third stage of labor, which sign indicates placental separation?",
+    "options": [
+      "Lengthening of the umbilical cord, a gush of blood, and uterus becoming globular and rising slightly Cessation of all contractions with soft boggy uterus",
+      "Fetal head crowning",
+      "Rupture of",
+      "membranes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Classic signs of placental separation include lengthening of the visible cord, a sudden trickle or gush of blood, and the uterus changing from discoid to globular and rising higher in the abdomen. B.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28094,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A newborn has a heart rate of 88 bpm and apnea 30 seconds after birth despite drying, warming, and stimulation. What is the next step according to neonatal resuscitation principles?",
+    "options": [
+      "Initiate positive-pressure ventilation (PPV) Administer epinephrine immediately",
+      "Place back on mother’s chest without ventilation",
+      "Perform chest compressions alone",
+      "C."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In neonatal resuscitation, apnea/gasping or a heart rate below 100 bpm after initial steps requires prompt positive-pressure ventilation (PPV) to establish effective lung inflation and oxygenation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28095,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which strategy is most effective for preventing mosquito breeding around households?",
+    "options": [
+      "Eliminating stagnant water in coolers, containers, tires, and roof gutters weekly",
+      "Spraying perfume indoors",
+      "Leaving water pots uncovered",
+      "Planting tall weeds around windows"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Source reduction by emptying, covering, or disposing of standing water where mosquitoes breed interrupts vector proliferation at its origin.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28096,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client on antidepressant therapy asks why SSRIs should not be stopped abruptly. What is the key clinical reason?",
+    "options": [
+      "Abrupt discontinuation can cause antidepressant discontinuation syndrome (dizziness, flu-like symptoms, paresthesias, irritability)",
+      "SSRIs cause instant addiction like opioids",
+      "Stopping suddenly cures depression faster",
+      "SSRIs stay in the body for one year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stopping SSRIs or SNRIs abruptly can trigger discontinuation symptoms such as dizziness, nausea, paresthesias, and mood changes; tapering under medical guidance minimizes these effects.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28097,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with a suspected stroke arrives within 90 minutes of symptom onset. What is the priority nursing action?",
+    "options": [
+      "Rapid neurological assessment, check blood glucose, maintain airway/oxygenation, and expedite urgent non-contrast CT scan",
+      "Give oral fluids to test swallowing immediately",
+      "Delay imaging for 12 hours",
+      "Lower blood pressure aggressively regardless of thrombolytic eligibility"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Time-critical stroke care focuses on rapid neurological evaluation, ruling out hypoglycemia, supporting oxygenation, and obtaining urgent brain imaging to distinguish ischemic from hemorrhagic stroke.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28098,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which prenatal lab test is routinely performed to check immunity against rubella?",
+    "options": [
+      "Rubella IgG antibody titer",
+      "Fasting lipid panel",
+      "Serum uric acid",
+      "Sputum AFB"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rubella IgG testing identifies prior immunity or susceptibility; non-immune women are advised to receive MMR vaccine postpartum (not during pregnancy, as it is a live vaccine).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28099,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with cystic fibrosis is prescribed pancreatic enzymes. How should capsules be given if the child cannot swallow them whole?",
+    "options": [
+      "Sprinkle beads on a small amount of acidic food (like applesauce) without crushing or chewing,",
+      "Crush beads into powder and mix in hot milk",
+      "Give only once a week followed by fluid in boiling water",
+      "Dissolve"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enteric-coated enzyme beads protect enzymes from gastric acid; crushing or chewing destroys the coating and can irritate oral mucosa, while hot foods can inactivate enzymes.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28100,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "What does “herd immunity” in a population mean?",
+    "options": [
+      "Resistance of a group to infection spread when a high proportion of individuals are immune, protecting susceptible members",
+      "Immunity inherited only from cattle",
+      "Immunity lasting only one day",
+      "Immunity achieved solely by quarantine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Herd immunity reduces transmission of an infectious agent when a sufficiently high percentage of the population is immune (typically via vaccination), indirectly protecting individuals who cannot be vaccinated.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28101,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which nursing intervention supports a client experiencing grief after a significant loss?",
+    "options": [
+      "Listen empathetically, normalize grief responses, and allow expression of feelings at the client’s pace",
+      "Tell the client to stop crying",
+      "Rush the client through grief stages",
+      "Avoid mentioning the loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Compassionate presence, active listening, and validating diverse grief expressions support healthy mourning without imposing rigid timelines.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28102,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with syndrome of inappropriate antidiuretic hormone secretion (SIADH) is likely to exhibit:",
+    "options": [
+      "Hyponatremia, concentrated urine (high urine osmolality), and fluid retention without edema",
+      "Hypernatremia and polyuria",
+      "Dehydration with low urine osmolality",
+      "Hypokalemic metabolic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excess ADH causes water retention and dilutional hyponatremia with inappropriately concentrated urine and low serum osmolality, typically without peripheral edema.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28103,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client at 36 weeks gestation has a positive Group B Streptococcus (GBS) vaginal/rectal culture. When is intrapartum antibiotic prophylaxis indicated?",
+    "options": [
+      "During active labor / rupture of membranes prior to delivery",
+      "Two months before delivery as a single oral pill",
+      "Only after discharge home",
+      "Never if vaginal delivery is planned"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intrapartum IV antibiotics (such as penicillin) given during labor help prevent vertical transmission of Group B Streptococcus to the neonate.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28104,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which sign suggests dehydration in an infant with acute gastroenteritis?",
+    "options": [
+      "Sunken fontanelle, dry mucous membranes, tented skin turgor, and fewer wet diapers",
+      "Bulging fontanelle and bounding pulse",
+      "Moist tongue with copious tears",
+      "Edema of eyelids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fluid deficit in infants manifests with depressed anterior fontanelle, dry oral mucosa, decreased skin turgor, lethargy, and reduced urine output/wet diapers.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28105,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which sanitation method is most appropriate for safe disposal of human excreta in rural areas to prevent fecal-borne disease?",
+    "options": [
+      "Sanitary latrine (such as twin-pit pour-flush or septic system)",
+      "Dumping raw sewage in open drains",
+      "Shallow surface heaps",
+      "Open defecation near water sources"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sanitary latrines contain fecal pathogens safely away from flies, hands, food, and drinking water sources, breaking fecal-oral transmission chains.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28106,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client taking an antipsychotic develops restlessness, pacing, and an inability to sit still (“inner restlessness”). This extrapyramidal symptom is:",
+    "options": [
+      "Akathisia",
+      "Tardive dyskinesia",
+      "Pseudoparkinsonism",
+      "Acute dystonia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Akathisia is characterized by subjective inner restlessness and motor compulsion to move/pace, which can be mistaken for worsening agitation or anxiety if unrecognized.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28107,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with iron deficiency anemia has a hemoglobin of 7.8 g/dL and reports fatigue and exertional dyspnea. Which nursing action is priority?",
+    "options": [
+      "Pace activities, provide rest periods, assist with ambulation, and monitor cardiopulmonary tolerance",
+      "Encourage strenuous exercise immediately",
+      "Restrict all protein",
+      "Omit vital sign checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reduced oxygen-carrying capacity causes fatigue and dyspnea on exertion; pacing activities and supporting rest conserve energy and prevent falls.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28108,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "During a pelvic exam in pregnancy, Bluish-purple discoloration of the vaginal mucosa and cervix is known as:",
+    "options": [
+      "Chadwick sign",
+      "Hegar sign",
+      "Goodell sign",
+      "Ballottement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chadwick sign is violaceous/bluish coloration of the vaginal and cervical mucosa due to increased pelvic vascularity; Hegar sign is lower uterine segment softening, and Goodell sign is cervical softening.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28109,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A 3-year-old child has a suspected Wilms tumor (nephroblastoma). Which nursing precaution is critical during physical assessment?",
+    "options": [
+      "Avoid unnecessary palpation of the abdomen and place a “Do Not Palpate Abdomen” sign the flank deeply every hour",
+      "Perform vigorous abdominal massage",
+      "Palpate",
+      "Measure abdominal girth with firm pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Palpating a Wilms tumor can rupture its capsule and disseminate tumor cells into the peritoneal cavity; gentle care and avoiding abdominal palpation are essential.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28110,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "What does a “sensitivity” of 95% on a diagnostic screening test indicate?",
+    "options": [
+      "Ability to correctly identify 95% of individuals who actually have the disease (low false-negative rate)",
+      "Ability to identify 95% of disease-free people",
+      "Cost of the test",
+      "Duration of illness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sensitivity is the probability that a truly diseased person tests positive (true positives divided by all actual cases); high sensitivity minimizes false negatives and is valuable for screening.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28111,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with panic disorder asks how diaphragmatic breathing helps during anxiety. What is the accurate explanation?",
+    "options": [
+      "Slows rapid breathing, reduces hyperventilation-induced hypocapnia/dizziness, and activates parasympathetic relaxation",
+      "Increases respiratory rate to 40/min",
+      "Replaces therapy permanently",
+      "Causes hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Slow, controlled diaphragmatic breathing counters hyperventilation (which lowers CO2 and causes lightheadedness/tingling) and calms autonomic arousal.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28112,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with rheumatoid arthritis has morning joint stiffness lasting over an hour and symmetrical joint swelling. Which teaching supports joint protection?",
+    "options": [
+      "Balance rest and low-impact exercise, use larger joints rather than small finger joints when carrying, and avoid holding one position too long",
+      "Perform forceful joint stretching during acute flare",
+      "Maintain complete bedrest for months",
+      "Lift heavy loads with extended fingers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Joint protection principles preserve joint structures by distributing loads across larger joints, avoiding prolonged static positions, and balancing rest with gentle range-of-motion/low-impact activity.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28113,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which condition is characterized by painful uterine contractions and cervical dilation before 37 completed weeks of gestation?",
+    "options": [
+      "Preterm labor",
+      "Post-term pregnancy",
+      "False labor",
+      "Inevitable abortion at 8 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Labor occurring after viability and before 37 completed weeks of gestation with regular contractions and cervical change is termed preterm labor.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28114,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with an acute asthma exacerbation has wheezing, tachypnea, and accessory muscle use. Which medication class provides rapid bronchodilation?",
+    "options": [
+      "Short-acting beta-2 agonist (SABA) such as albuterol alone",
+      "Sedative",
+      "Oral antibiotic",
+      "Long-acting antihistamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inhaled short-acting beta-2 agonists rapidly relax airway smooth muscle to relieve acute bronchospasm, typically paired with systemic corticosteroids to reduce airway inflammation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28115,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which public health program in India focuses on reproductive, maternal, newborn, child, and adolescent health?",
+    "options": [
+      "RMNCH+A strategy",
+      "National Vector Borne Disease Control only",
+      "Industrial Safety Act",
+      "Urban Transport Mission"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The RMNCH+A (Reproductive, Maternal, Newborn, Child, and Adolescent Health) approach integrates continuum-of-care interventions across life stages.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28116,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which statement reflects therapeutic active listening?",
+    "options": [
+      "Maintaining attentive posture, avoiding distractions, and summarizing key feelings to confirm understanding",
+      "Checking phone messages while nodding",
+      "Finishing the client’s sentences",
+      "Giving unsolicited advice immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Active listening involves focused attention, non-verbal openness, and clarifying or summarizing to show the client they are heard and understood.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28117,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with deep partial-thickness hand burns is at risk for contractures. Which nursing intervention prevents contractures?",
+    "options": [
+      "Appropriate splinting/positioning and active/passive range-of-motion exercises as ordered fingers flexed tightly without extension",
+      "Leaving hands dependent at all times",
+      "Keeping",
+      "Avoiding movement indefinitely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Functional positioning, splinting, and scheduled range-of-motion exercises help maintain joint mobility and prevent disabling burn contractures.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28118,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which newborn reflex is elicited by stroking the outer sole of the foot from heel toward the great toe?",
+    "options": [
+      "Babinski (plantar) reflex",
+      "Moro reflex",
+      "Rooting reflex",
+      "Tonic neck reflex"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stroking the lateral sole from heel to ball of the foot elicits the Babinski reflex (dorsiflexion of the great toe with fanning of other toes in infants, which is abnormal after infancy).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28119,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with celiac disease requires lifelong avoidance of which proteins?",
+    "options": [
+      "Gluten (found in wheat, barley, and rye) triglycerides",
+      "Casein in goat milk only",
+      "Sucrose",
+      "Medium-chain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Celiac disease is an immune-mediated enteropathy triggered by dietary gluten (wheat, barley, rye), causing villous atrophy and malabsorption; a strict gluten-free diet allows mucosal healing.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28120,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which indicator measures the number of deaths among children aged 1 to 4 years per 1,000 population in that age group?",
+    "options": [
+      "Child mortality rate (1–4 years)",
+      "Stillbirth rate",
+      "Crude birth rate",
+      "General fertility rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Child mortality rate specifically tracks deaths between 1 and 4 completed years of age, reflecting environmental, nutritional, and infectious hazards in early childhood.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28121,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with severe alcohol use disorder asks about maintenance medications to reduce alcohol craving after detoxification. Which medication is used for relapse prevention?",
+    "options": [
+      "Naltrexone or acamprosate",
+      "Epinephrine",
+      "Atropine",
+      "Heparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naltrexone (an opioid receptor antagonist) reduces heavy drinking and cravings, while acamprosate helps support abstinence maintenance after withdrawal.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28122,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with heart failure is prescribed furosemide. Which electrolyte imbalance requires close monitoring?",
+    "options": [
+      "Hypokalemia (and hypovolemia/hyponatremia)",
+      "Hyperkalemia only",
+      "Hypercalcemia",
+      "Metabolic acidosis exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Loop diuretics such as furosemide inhibit sodium and chloride reabsorption in the ascending limb of the loop of Henle, increasing potassium excretion and risk of hypokalemia.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28123,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "During pregnancy, a client has supine hypotension (vena cava syndrome). What is the immediate nursing action?",
+    "options": [
+      "Turn the client onto her left side Have her stand motionless",
+      "Elevate legs 90 degrees while supine",
+      "Administer insulin",
+      "D."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In later pregnancy, the gravid uterus can compress the inferior vena cava and aorta when supine; turning onto the left side relieves compression and restores venous return and cardiac output.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28124,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which sign suggests respiratory distress in a newborn?",
+    "options": [
+      "Tachypnea (>60 breaths/min), nasal flaring, grunting, and intercostal/subcostal retractions",
+      "Regular breathing at 42 breaths/min while sleeping",
+      "Quiet crying",
+      "Warm pink extremities"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Normal newborn respiratory rate is roughly 30–60 breaths/min; rates above 60/min, grunting, nasal flaring, and retractions indicate respiratory distress requiring prompt evaluation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28125,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which disease is caused by Mycobacterium tuberculosis?",
+    "options": [
+      "Tuberculosis",
+      "Cholera",
+      "Typhoid fever",
+      "Diphtheria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tuberculosis is caused by Mycobacterium tuberculosis (spread via airborne droplet nuclei), whereas cholera is caused by Vibrio cholerae, typhoid by Salmonella typhi, and diphtheria by Corynebacterium diphtheriae.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28126,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client in group therapy dominates conversation and interrupts others. How should the group leader intervene?",
+    "options": [
+      "Politely redirect, set a time/turn-taking boundary, and invite quieter members to share",
+      "End the group immediately",
+      "Ignore all other members",
+      "Criticize the client harshly in front of everyone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Setting firm yet respectful boundaries on speaking time helps maintain balanced participation and group safety.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28127,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with a newly applied plaster cast on the right forearm reports severe pain unrelieved by analgesics, pallor, and paresthesia in the fingers. What is the priority action?",
+    "options": [
+      "Notify the provider immediately and assess neurovascular status for possible compartment syndrome",
+      "Reassure that severe unrelieved pain is normal for 3 days",
+      "Apply a tight elastic wrap over the cast",
+      "Place a heavy weight on the cast"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pain out of proportion or unrelieved by analgesia, paresthesia, pallor, pulselessness, or paralysis are classic signs of compartment syndrome or vascular compromise requiring urgent intervention.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28128,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which contraceptive method protects against both pregnancy and sexually transmitted infections?",
+    "options": [
+      "Male or female condom (used consistently and correctly) Copper intrauterine device alone",
+      "Calendar rhythm method alone",
+      "Combined oral contraceptive pill alone",
+      "C."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Barrier condoms are the primary contraceptive method that also reduces transmission of sexually transmitted infections, including HIV.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28129,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A child with acute diarrhea has “some dehydration” with no shock. Which oral rehydration therapy (ORT) approach is indicated?",
+    "options": [
+      "Administer Low-Osmolarity Oral Rehydration Solution (ORS) in small frequent sips and continue age- appropriate feeding",
+      "Give plain undiluted fruit juice or soda",
+      "Withhold all food and fluids for 24 hours",
+      "Give routine antidiarrheal loperamide to a young child"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low-osmolarity ORS replaces water and electrolytes effectively while continued feeding supports enterocyte recovery; sugary drinks and routine antimotility drugs in young children are avoided.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28130,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "What does “incidence rate” measure in epidemiology?",
+    "options": [
+      "Rate of new cases of a disease developing in a population at risk over a specified time period",
+      "Total existing cases at one point in time",
+      "Proportion of deaths among cases",
+      "Number of hospital beds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Incidence measures newly diagnosed or occurring cases over a defined period among individuals at risk, making it key for studying causation and acute outbreaks.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28131,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with severe anxiety says, How should the nurse respond? “I feel like I’m losing control and going crazy. ”",
+    "options": [
+      "together. ” “You are safe here right now, and these intense feelings of anxiety will pass. Let’s take slow breaths",
+      "“Maybe you are losing control. ”",
+      "“Stop being dramatic. ”",
+      "“I have to leave you alone. ”"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reassuring the client of safety, normalizing that acute anxiety subsides, and guiding slow breathing help reduce fear of losing control.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28132,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with a history of gout should be advised to limit which dietary triggers?",
+    "options": [
+      "High-purine foods (such as organ meats, certain seafood) and alcohol (especially beer)",
+      "Water and low-fat dairy",
+      "Cherries",
+      "Whole vegetables"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Purine metabolism produces uric acid; limiting purine-rich organ meats/seafood and alcohol while maintaining hydration helps reduce gout flares.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28133,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which finding on a newborn’s skin is harmless and typically resolves without treatment?",
+    "options": [
+      "Erythema toxicum neonatorum or Mongolian spots",
+      "Generalized petechiae",
+      "Deep cyanosis",
+      "Omphalitis with purulent drainage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Erythema toxicum (benign newborn rash with blotchy red areas and small papules/pustules) and Mongolian spots (bluish-slate pigmentation over lumbosacral/gluteal areas) are benign findings requiring reassurance rather than treatment.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28134,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which childhood vaccine is administered subcutaneously at 9–12 months and again at 16–24 months under India’s schedule?",
+    "options": [
+      "Measles-Rubella (MR) vaccine",
+      "Hepatitis B birth dose",
+      "BCG",
+      "Rotavirus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Under India’s Universal Immunization Programme, MR-1 is given at 9–12 completed months and MR-2 at 16–24 completed months.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28135,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which practice best prevents healthcare-associated infections during routine patient care?",
+    "options": [
+      "Strict hand hygiene before and after patient contact and before clean/aseptic procedures the same gloves for multiple patients",
+      "Skipping handwashing when wearing gloves",
+      "Wearing",
+      "Reusing single- use syringes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hand hygiene (with alcohol-based hand rub when hands are not visibly soiled or soap and water) is the single most effective measure to prevent healthcare-associated transmission.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28136,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with obsessive-compulsive disorder washes hands 40 times a day, causing cracked, bleeding skin. Which nursing intervention addresses immediate physical health?",
+    "options": [
+      "Provide gentle skin barrier care/emollients and schedule agreed-upon handwashing times sink permanently without support",
+      "Scold the client for damaging skin",
+      "Lock the",
+      "Apply harsh alcohol scrubs to broken skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protecting damaged skin barriers with gentle emollients while collaboratively structuring handwashing limits addresses both physical injury and compulsive behavior.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28137,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with a nasogastric tube ordered for intermittent enteral feeding requires verification before feeding. What is a primary safety step?",
+    "options": [
+      "Confirm tube placement per facility protocol (such as pH/radiographic confirmation when indicated) and elevate head of bed at least 30–45 degrees",
+      "Place client completely flat during feeding",
+      "Administer cold formula straight from freezer",
+      "Flush with large volume despite resistance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Verifying gastric placement per policy and maintaining head-of-bed elevation (≥30–45°) during and after feeding reduce the risk of aspiration and misplacement.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28138,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which hormone supports maintenance of the endometrium during early pregnancy?",
+    "options": [
+      "Progesterone",
+      "Oxytocin",
+      "Follicle-stimulating hormone",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone (initially from the corpus luteum and later the placenta) maintains the secretory endometrium, decreases uterine contractility, and supports early pregnancy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28139,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A 10-month-old infant with iron-deficiency anemia is started on oral iron. Which teaching should the nurse give to prevent accidental pediatric poisoning?",
+    "options": [
+      "Store iron supplements securely out of reach of children in child-resistant containers",
+      "Keep bottles on the low coffee table",
+      "Tell older siblings to give extra drops",
+      "Transfer iron drops into a juice bottle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Iron overdose is a leading cause of fatal poisoning in young children; safe storage out of reach is essential.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28140,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which term refers to a sudden increase in disease cases above what is normally expected in a specific area and time?",
+    "options": [
+      "Outbreak / Epidemic",
+      "Endemic baseline",
+      "Pandemic global spread",
+      "Herd immunity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An epidemic (or outbreak, often used for a more localized surge) occurs when disease incidence exceeds expected levels in a defined population and timeframe.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28141,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with somatic symptom disorder focuses intensely on physical aches despite normal medical workups. What is an appropriate nursing stance?",
+    "options": [
+      "Acknowledge symptoms without reinforcing invalidism, shift focus gradually toward coping and daily functioning, and avoid unnecessary repeated tests",
+      "Tell the client “It’s all in your head”",
+      "Reinforce that the client is gravely ill",
+      "Ignore all complaints"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Validating that the discomfort feels real to the client while avoiding excessive medicalization and encouraging functional coping supports therapeutic progress.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28142,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "A client with peripheral arterial disease of the lower extremities has intermittent claudication and cool, hairless skin. Which position helps arterial blood flow to the feet?",
+    "options": [
+      "Dependent positioning (level or slightly lower than heart) rather than high elevation high above heart level continuously",
+      "Applying tight knee-high stockings bottles to ischemic feet",
+      "Elevating legs",
+      "Applying direct hot water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gravity assists arterial inflow in peripheral arterial disease, whereas high leg elevation decreases arterial perfusion; heat should be avoided on ischemic limbs due to burn risk.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28143,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which vitamin is administered intramuscularly to newborns shortly after birth to prevent hemorrhagic disease of the newborn?",
+    "options": [
+      "Vitamin K1 (phytonadione)",
+      "Vitamin C",
+      "Vitamin E",
+      "Vitamin B6"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Newborns have low vitamin K stores and an immature gut microbiome needed to synthesize vitamin K; a single IM dose of vitamin K supports synthesis of clotting factors II, VII, IX, and X.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28144,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "Which developmental play style is typical of a 4-year-old preschool child?",
+    "options": [
+      "Cooperative or associative play with imagination and role-playing",
+      "Solitary infant play only",
+      "Parallel play without interaction",
+      "Competitive team sports with formal rules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preschoolers (3–5 years) engage in imaginative, associative, and cooperative play, exploring roles and sharing toys, whereas toddlers commonly show parallel play.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28145,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "What is the primary goal of community-based rehabilitation (CBR) for a person with a disability?",
+    "options": [
+      "Maximize functional independence, social inclusion, and quality of life within the person’s own community",
+      "Institutionalize permanently away from family",
+      "Limit participation in community life",
+      "Focus solely on hospital inpatient care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Community-based rehabilitation promotes equal opportunities, functional independence, family involvement, and full community participation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 28146,
+    "category": "TARGET_NORCET_SET_22",
+    "question": "When obtaining informed consent for a surgical procedure, what is the nurse’s role?",
+    "options": [
+      "Verify that consent is voluntary and signed by a competent client after the provider explains risks, benefits, and alternatives, and witness the signature per policy",
+      "Explain surgical risks and alternatives independently",
+      "Sign on behalf of a competent adult without authorization",
+      "Force consent if the client is hesitant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The practitioner performing the procedure explains risks, benefits, indications, and alternatives; the nurse verifies voluntariness, understanding/competence, and witnesses the signature according to institutional policy.",
+    "difficulty": "Hard"
+  }
+]

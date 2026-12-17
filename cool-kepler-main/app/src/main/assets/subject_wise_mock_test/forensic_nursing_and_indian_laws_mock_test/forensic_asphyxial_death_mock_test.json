@@ -1,0 +1,902 @@
+[
+  {
+    "id": 25077,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In forensic pathology, \"asphyxia\" broadly refers to:",
+    "options": [
+      "Interference with oxygen uptake, transport, or utilization leading to hypoxia and hypercapnia",
+      "Sudden rupture of the gallbladder",
+      "Chronic elevation of serum cholesterol",
+      "Benign enlargement of the thyroid gland"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Asphyxial processes impair normal oxygenation and carbon dioxide elimination, causing hypoxic/hypercapnic injury.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25078,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which category includes hanging, ligature strangulation, and manual strangulation?",
+    "options": [
+      "Neck compression (mechanical asphyxia involving the neck)",
+      "Submersion in liquid alone",
+      "Carbon monoxide inhalation alone",
+      "Burns and scalds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hanging and strangulation apply constricting or compressing force to the neck structures, airways, and vessels.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25079,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In typical hanging, the ligature mark on the neck is characteristically:",
+    "options": [
+      "Oblique, highest toward the point of suspension, often incomplete/interrupted, and situated above the thyroid cartilage",
+      "Strictly horizontal all the way around below the cricoid cartilage in every case",
+      "Located exclusively on the soles of the feet",
+      "Always accompanied by a bullet exit wound"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Suspension traction pulls the ligature upward toward the suspension point, creating a high, oblique, often incomplete furrow.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25080,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In ligature strangulation, the ligature mark is typically:",
+    "options": [
+      "More commonly horizontal or transversely oriented around the neck, often at or below the level of the thyroid cartilage, with more prominent congestion/petechiae",
+      "Always shaped like a spiral staircase on the forearm",
+      "Absent even when severe force is applied",
+      "Restricted to the palm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Strangulation ligatures frequently encircle the neck horizontally or transversely and often produce marked venous congestion and petechiae. Asphyxial Death — 50 Multiple Choice Questions Page 1 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25081,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What does \"complete hanging\" versus \"partial hanging\" mean in forensic terminology?",
+    "options": [
+      "In complete hanging the entire body is suspended off the ground; in partial hanging some part of the body touches or is supported by a surface",
+      "Complete hanging occurs only in water; partial hanging occurs only indoors",
+      "Partial hanging never causes death",
+      "Complete hanging requires a two-meter drop"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Partial hanging occurs when feet, knees, or body partially touch the ground or furniture; death can still result from relatively modest suspension forces.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25082,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is careful layered neck dissection performed in a bloodless field at autopsy of suspected neck compression?",
+    "options": [
+      "To avoid postmortem dissection artifacts and accurately detect subtle hemorrhage in strap muscles, hyoid bone, thyroid cartilage, or carotid sheath",
+      "To speed up decomposition",
+      "To remove the brain first",
+      "Because neck structures never bruise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clearing blood and draining neck vessels before layered dissection prevents confusing postmortem artifact with antemortem trauma.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25083,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Fracture of the hyoid bone or superior horns of the thyroid cartilage in neck compression is:",
+    "options": [
+      "More common in older individuals due to ossification/calcification and requires careful evaluation for antemortem vital reaction",
+      "Present in 100% of infants",
+      "Always caused by postmortem lividity",
+      "An indicator of diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ossification of laryngeal cartilages and hyoid increases with age, making fractures more likely in older adults and requiring vital reaction assessment.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25084,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Petechial hemorrhages (Tardieu-type / conjunctival / scleral / epicardial petechiae) in asphyxial deaths are primarily related to:",
+    "options": [
+      "Acute venous hypertension/congestion and hypoxic endothelial damage in thin-walled vessels (non-specific on their own)",
+      "Bacterial fermentation after death",
+      "High dietary calcium",
+      "Normal pupil dilation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Petechiae commonly result from elevated venous pressure and vascular fragility/hypoxia, though they are non-specific and can occur in non-asphyxial conditions too. Asphyxial Death — 50 Multiple Choice Questions Page 2 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25085,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Are petechial hemorrhages pathognomonic (exclusive proof) of asphyxia?",
+    "options": [
+      "No; they are supportive/consistent findings that can occur in various asphyxial and non-asphyxial conditions and may even be absent in rapid deaths",
+      "Yes; they prove strangulation by themselves in every case",
+      "Yes; they never appear in cardiac death",
+      "No; they only appear in living healthy people"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Petechiae are non-specific and must always be interpreted alongside autopsy, scene, and toxicological findings.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25086,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Smothering refers to asphyxia caused by:",
+    "options": [
+      "Mechanical closure or obstruction of the external airways (nose and mouth)",
+      "Compression of the neck by a rope",
+      "Immersion in fresh water",
+      "Inhalation of nitrogen gas alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Smothering blocks air entry at the nose and mouth (for example by hand, pillow, or plastic bag over the head).",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25087,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In manual smothering or manual strangulation, external clues on the face or neck may include:",
+    "options": [
+      "Crescentic fingernail abrasions, bruises around the lips/nose/chin or neck, or mucosal lacerations of the inner lips against teeth",
+      "Clean surgical sutures",
+      "Powder tattooing around a navel",
+      "Frostbite blisters on the ears"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fingernail marks, finger-pad bruises, and inner lip abrasions/lacerations against teeth are classic external indicators to look for carefully.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25088,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Choking differs from smothering in that choking involves:",
+    "options": [
+      "Obstruction of the internal airways (pharynx, larynx, or trachea) by a foreign body or aspirated material",
+      "External pressure on the chest wall only",
+      "Submersion in seawater",
+      "Ligature around the ankle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Choking is internal airway occlusion by food, bolus, vomitus, or a foreign object.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25089,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Traumatic (crush) asphyxia occurs when:",
+    "options": [
+      "Heavy weight or external pressure on the chest/abdomen prevents respiratory chest wall expansion and impairs venous return",
+      "A person inhales helium",
+      "A person touches a live wire",
+      "A person has mild anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mechanical restriction of chest/diaphragmatic excursion impairs ventilation and causes marked cervicofacial congestion/petechiae. Asphyxial Death — 50 Multiple Choice Questions Page 3 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25090,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Mask-like\" congestion (Perthes pressure / traumatic asphyxia appearance) classically shows:",
+    "options": [
+      "Deep violaceous congestion, cyanosis, and petechial hemorrhages over the head, neck, and upper chest below a line of compression",
+      "Bright cherry-red skin everywhere",
+      "Complete absence of blood vessels",
+      "Jaundice of the sclera alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chest compression impedes superior vena cava/jugular return, producing striking facial/neck congestion and petechiae.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25091,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Positional (postural) asphyxia occurs when:",
+    "options": [
+      "Body position compromises airway patency or chest/diaphragmatic expansion and the person cannot self-rescue (e.g., due to intoxication, sedation, injury, or restraint)",
+      "A person stands upright on a flat floor",
+      "A person swims in a pool",
+      "A person takes an antacid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Restrictive or awkward body postures can impair breathing when impaired consciousness, fatigue, or entrapment prevents repositioning.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25092,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In drowning, a frequent external finding in fresh bodies is:",
+    "options": [
+      "Fine, persistent, blood-tinged or white foam (\"froth\") at the nostrils and mouth, along with washerwoman skin (maceration) on hands/feet",
+      "Charred skin with pugilistic posture",
+      "Entrance gunshot wound",
+      "Dry parchment-like skin with zero moisture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Frothy fluid at the mouth/nostrils (from mixing of air, mucus, edema fluid, and water) and palmar/plantar maceration are classic drowning features.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25093,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Washerwoman's skin\" (wrinkled, pale, sodden skin of palms and soles) after immersion indicates:",
+    "options": [
+      "Prolonged contact with water/fluid, though it is not proof of drowning by itself as it can occur in bodies placed in water after death",
+      "Death caused by dehydration",
+      "High blood pressure during life",
+      "A fungal nail infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cutaneous maceration reflects water immersion and can develop both antemortem and postmortem. Asphyxial Death — 50 Multiple Choice Questions Page 4 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25094,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Emphysema aquosum (overdistended, voluminous, waterlogged lungs) at autopsy of drowning reflects:",
+    "options": [
+      "Fluid aspiration, airway obstruction by foam/fluid, and air trapping during drowning efforts",
+      "Normal deflated collapsed lungs in every case",
+      "Lung cancer",
+      "Rib fractures alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Drowning lungs are often heavy, voluminous, edematous, and contain froth/fluid in airways.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25095,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Diatom testing in suspected drowning is used to:",
+    "options": [
+      "Support drowning when microscopic siliceous algae (diatoms) matching the drowning medium are found in distal tissues such as bone marrow, kidneys, or liver, interpreted cautiously alongside contamination controls",
+      "Measure blood alcohol",
+      "Determine eye color",
+      "Count white blood cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Diatoms entering the circulation via aspirated water may lodge in distant organs, requiring strict contamination control and careful interpretation.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25096,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why can a body recovered from water not be assumed to have drowned without full investigation?",
+    "options": [
+      "The person could have died of a natural cardiac/neurological event, trauma, or poisoning before entering water, or been placed in water postmortem",
+      "Water deaths never have causes other than drowning",
+      "Autopsy is never needed if water is nearby",
+      "Postmortem submersion leaves no clues"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Natural disease, injury, intoxication, or postmortem disposal must be evaluated before concluding drowning.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25097,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which postmortem change is caused by gravity settling blood into dependent vessels after circulation stops?",
+    "options": [
+      "Postmortem lividity (hypostasis)",
+      "Rigor mortis",
+      "Putrefaction",
+      "Saponification (adipocere)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Livor mortis is gravity-dependent pooling of blood in dependent skin/organs after death.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25098,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In hanging, where is postmortem lividity typically distributed if the body remains suspended?",
+    "options": [
+      "Predominantly in the lower limbs, distal arms, and hands (\"glove and stocking\" dependent distribution)",
+      "Exclusively on the top of the scalp",
+      "Only inside the stomach",
+      "Absent everywhere Asphyxial Death — 50 Multiple Choice Questions Page 5 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gravity draws blood downward into the lower extremities and hanging hands when a body hangs vertically.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25099,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is the manner of death (suicide, homicide, accident) in hanging or strangulation never determined by autopsy findings alone?",
+    "options": [
+      "Manner of death requires integrating scene investigation, ligature/knot/suspension mechanics, history, toxicology, and pathology; for example, homicidal hanging or staged scenes must be considered",
+      "Autopsy alone always tells intent",
+      "Hanging is always accidental",
+      "Strangulation is always suicidal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pathology establishes mechanism and injuries, while scene context and investigation help establish manner of death.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25100,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Autoerotic asphyxia typically involves:",
+    "options": [
+      "Accidental hypoxic/asphyxial death (often involving neck compression or chest restriction) during solitary sexual practices, frequently with self-rescue/padding mechanisms and absence of suicidal intent",
+      "Planned group assault",
+      "Accidental carbon monoxide leak in a car",
+      "Acute appendicitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Autoerotic fatalities are characteristically accidental and require careful, sensitive scene and forensic evaluation.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25101,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is \"café coronary\" in forensic and emergency medicine?",
+    "options": [
+      "Sudden collapse or death during a meal—often mistaken for a heart attack—caused by airway obstruction (choking) by a large bolus of food",
+      "A cup of espresso causing arrhythmia",
+      "A hereditary heart murmur",
+      "A rash on the chest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaction of a food bolus in the laryngopharynx/airway can cause rapid asphyxial collapse mimicking acute myocardial infarction.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25102,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Confined-space asphyxia can occur due to:",
+    "options": [
+      "Oxygen depletion (displacement by inert/toxic gases such as methane, nitrogen, or carbon dioxide) or toxic gas inhalation in poorly ventilated spaces such as tanks, wells, or silos",
+      "Excessive sunlight",
+      "High atmospheric oxygen",
+      "Drinking cold water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enclosed spaces can harbor oxygen-poor atmospheres or asphyxiant/toxic gases, endangering both victims and unequipped rescuers. Asphyxial Death — 50 Multiple Choice Questions Page 6 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25103,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why are rescuers at high risk in confined-space asphyxial incidents?",
+    "options": [
+      "Entering an oxygen-deficient or toxic atmosphere without respiratory protection and rescue equipment can quickly incapacitate rescuers too",
+      "Rescuers are immune to low oxygen",
+      "Gases vanish when someone enters",
+      "Ropes cannot be used in wells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Multiple rescuer fatalities occur when individuals enter hazardous confined spaces without proper protective gear.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25104,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Carbon monoxide causes cellular hypoxia primarily because:",
+    "options": [
+      "It binds hemoglobin with high affinity to form carboxyhemoglobin, shifting the oxyhemoglobin dissociation curve to the left and impairing oxygen delivery",
+      "It dissolves bones",
+      "It turns blood blue with sulfur",
+      "It increases oxygen release to tissues"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Carboxyhemoglobin reduces oxygen carrying capacity and prevents unloading of remaining oxygen in peripheral tissues.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25105,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A classic (though not invariable) postmortem color associated with significant carbon monoxide poisoning is:",
+    "options": [
+      "Cherry-red or bright pink lividity and blood/tissues",
+      "Jet-black skin everywhere",
+      "Bright green muscles",
+      "Deep purple fingernails only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Carboxyhemoglobin imparts a cherry-pink hue to lividity and tissues, though it may be masked by dark skin, decomposition, or co-exposures.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25106,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Hydrogen cyanide acts as a histotoxic asphyxiant by:",
+    "options": [
+      "Inhibiting cytochrome c oxidase in mitochondrial electron transport, preventing cellular oxygen utilization",
+      "Blocking all red blood cell production",
+      "Causing immediate bone fracture",
+      "Lowering body temperature to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cyanide halts oxidative phosphorylation so cells cannot use delivered oxygen even when venous blood appears oxygenated.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25107,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In fire-related deaths, finding soot in the larynx, trachea, and bronchi generally indicates:",
+    "options": [
+      "The person was breathing/alive during the fire (antemortem inhalation), whereas absence of soot does not automatically exclude fire death",
+      "The person died ten years earlier",
+      "The body was painted with ink after death",
+      "No heat was present Asphyxial Death — 50 Multiple Choice Questions Page 7 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Soot deep in the airways indicates active respiration in smoke, while rapid incapacitation or minimal smoke can occur in some cases.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25108,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why should the ligature in a hanging or strangulation case be removed carefully at autopsy?",
+    "options": [
+      "To preserve any knot pattern, ligature material, trace fibers/DNA, and underlying skin furrow without cutting through the knot itself",
+      "To throw the ligature away immediately",
+      "Because knots have no forensic relevance",
+      "To burn it before photographs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preserving the knot and ligature intact supports scene correlation, tie/knot analysis, and trace evidence examination.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25109,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Parchmentization of a ligature mark occurs when:",
+    "options": [
+      "Abrasion/compression removes or dries the superficial epidermis, leaving a firm, brownish, leathery band after death",
+      "Water swells the skin into thick white folds",
+      "Bone grows over the neck",
+      "Hair turns white instantly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Epidermal drying over an abraded or compressed furrow produces a hard, brownish, parchment- like appearance.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25110,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which neck structure is U-shaped and suspended by ligaments without direct articulation with other bones?",
+    "options": [
+      "Hyoid bone",
+      "Patella",
+      "Clavicle",
+      "Calcaneus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The hyoid bone is a horseshoe-shaped bone in the upper neck that can fracture under direct or indirect neck compression.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25111,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Inward-pointing fractures of the superior horns of the thyroid cartilage are classically associated with:",
+    "options": [
+      "Lateral compression of the neck (such as in strangulation or hanging)",
+      "Toe stubbing",
+      "Ear piercing",
+      "Wrist sprain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lateral compressive forces on the thyroid laminae can fracture the superior horns, requiring careful distinction from artifact. Asphyxial Death — 50 Multiple Choice Questions Page 8 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25112,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is asphyxia sometimes termed a \"diagnosis of exclusion\" or synthesis in forensic pathology?",
+    "options": [
+      "Classic asphyxial signs such as congestion and petechiae are non-specific, so natural diseases, trauma, and toxicology must be evaluated alongside scene and physical findings",
+      "Asphyxia never leaves any autopsy findings",
+      "Toxicology is never done in asphyxial deaths",
+      "Scene details are irrelevant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because congestion and petechiae are non-specific, a sound asphyxial diagnosis integrates pathology, scene facts, and ancillary tests.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25113,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In suspected drowning, why is examining the airways, lungs, and pleural cavities important?",
+    "options": [
+      "To document frothy fluid, aspirated debris/mud/weed, lung weight/volume changes, and rule out natural causes or pleural effusions",
+      "To measure stomach acid pH only",
+      "To check toenail length",
+      "To test hearing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Airway and pulmonary findings, along with exclusion of natural pathology and toxicology, support drowning assessment.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25114,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Dry drowning\" (a term historically used when minimal water is found in the lungs) is critically re-evaluated in modern forensic medicine because:",
+    "options": [
+      "Terminal relaxation often allows some fluid entry, and deaths near/in water can involve laryngospasm, cardiac arrhythmia, hypothermia, trauma, or natural disease rather than a distinct separate entity",
+      "Water can never enter the lungs during submersion",
+      "Dry drowning happens only in deserts",
+      "It requires no autopsy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Modern forensic pathology avoids relying on \"dry drowning\" as a catch-all and investigates airway, cardiac, neural, and environmental factors carefully.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25115,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is \"cold-water immersion\" (or cold shock response) when a person suddenly enters cold water?",
+    "options": [
+      "An involuntary inspiratory gasp, hyperventilation, and sympathetic tachycardia/vasoconstriction that can provoke aspiration or cardiac arrhythmia",
+      "Immediate deep sleep with slow heart rate",
+      "Instant boiling of blood",
+      "Painless muscle relaxation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sudden cold water contact triggers an involuntary gasp reflex and autonomic surge that increase drowning and cardiac risk. Asphyxial Death — 50 Multiple Choice Questions Page 9 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25116,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In mechanical asphyxia of the neck, occlusion of which structures contributes to rapid loss of consciousness?",
+    "options": [
+      "Jugular veins and carotid arteries (and/or airway depending on force and position)",
+      "Femoral arteries only",
+      "Renal veins",
+      "Subclavian nerves alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neck compression impedes cerebral venous drainage and carotid arterial flow as well as airway airflow.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25117,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is it important to inspect the oral cavity and tongue in suspected smothering or choking?",
+    "options": [
+      "To identify obstructing foreign bodies/food boluses, tongue bite/hemorrhage, or inner lip/gum injuries from pressure against teeth",
+      "To check for dental cavities only",
+      "Because the mouth is never involved",
+      "To measure tongue length for fun"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oral examination can reveal airway foreign bodies or mucosal trauma from smothering/seizure/struggle.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25118,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In positional asphyxia, which group is particularly vulnerable?",
+    "options": [
+      "Individuals impaired by alcohol/sedatives/drugs, neurological/physical disability, exhaustion, or entrapment in narrow spaces",
+      "Healthy marathon runners resting on a bench",
+      "People sleeping comfortably in bed",
+      "Individuals wearing loose cotton shirts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired consciousness, motor limitation, or mechanical entrapment prevents shifting out of a breathing-restricted posture.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25119,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which finding can appear in advanced decomposition and potentially mimic or obscure antemortem neck injuries if not interpreted carefully?",
+    "options": [
+      "Bloating, purging, tissue softening, and blood-stained fluid accumulation in tissues",
+      "Fresh surgical staples",
+      "Instant bone healing",
+      "Crystal-clear blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Decomposition alters tissue color, swelling, and fluid distribution, requiring caution when evaluating neck or other injuries.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25120,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why are toxicological specimens (blood, vitreous humor, urine, gastric contents) routinely collected in asphyxial deaths? Asphyxial Death — 50 Multiple Choice Questions Page 10 of 12",
+    "options": [
+      "Sedatives, opioids, alcohol, carbon monoxide, or other toxins can cause respiratory depression, impair self-rescue, or contribute to death",
+      "Toxicology is only for traffic accidents",
+      "Drugs cannot affect breathing",
+      "Vitreous humor cannot be sampled"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Toxicology identifies impairing or toxic substances that may explain respiratory depression, positional vulnerability, or fire/gas exposure.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25121,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What does a \"ligature furrow\" mean in forensic pathology?",
+    "options": [
+      "The grooved indentation or mark left on the skin by a constricting cord, wire, rope, or strap",
+      "A natural wrinkle on the forehead",
+      "A scar from chickenpox",
+      "A normal crease on the elbow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A ligature furrow is the depression or skin mark corresponding to the applied ligature.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25122,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In manual strangulation, injuries are typically produced by:",
+    "options": [
+      "Pressure from hands, fingers, or forearm applied directly to the neck",
+      "Submersion in a swimming pool",
+      "A single punch to the shin",
+      "Wearing a tight scarf indoors without force"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Manual strangulation involves direct compression of the neck by hands or arm/forearm.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25123,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is scene correlation essential in evaluating a hanging death?",
+    "options": [
+      "It assesses suspension point, ligature type, presence or absence of a chair/support, accessibility of knot, door/window security, and potential staging or struggle",
+      "The autopsy room shows the entire house",
+      "Scene details never match autopsy",
+      "Knots are identical in all cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Scene reconstruction provides critical context for interpreting mechanical forces and distinguishing suicide, accident, or homicide.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25124,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which of the following is a chemical/histotoxic asphyxiant rather than a purely mechanical airway blocker?",
+    "options": [
+      "Hydrogen cyanide",
+      "Food bolus in the trachea",
+      "Pillow over the nose and mouth",
+      "Heavy beam across the chest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cyanide interferes with cellular oxygen utilization at the mitochondrial level. Asphyxial Death — 50 Multiple Choice Questions Page 11 of 12",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25125,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "When examining a body recovered from water, why should external injuries be distinguished from postmortem water/bottom/vessel trauma?",
+    "options": [
+      "Currents, rocks, propellers, or recovery gear can cause abrasions or lacerations after death that lack vital reaction",
+      "Water never causes postmortem marks",
+      "All marks on a drowned body are antemortem",
+      "Vital reaction is impossible to assess"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bodies in water can sustain postmortem scrapes or impacts against submerged objects or vessels.",
+    "topic": "Asphyxial Death"
+  },
+  {
+    "id": 25126,
+    "examTags": [
+      "subject_forensic_asphyxial_death",
+      "forensic_asphyxial_death_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A complete forensic opinion in a suspected asphyxial death rests on:",
+    "options": [
+      "Integrating external and internal autopsy findings, histology/toxicology/ancillary tests, and investigative scene facts",
+      "Guessing from a single photograph",
+      "Ignoring internal neck examination",
+      "Assuming manner without evidence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Synthesizing pathology, ancillary testing, and scene evidence provides the most reliable medical- legal conclusion. Asphyxial Categories at a Glance Category Primary Mechanism Key Forensic Focus Hanging & Strangulation Smothering & Choking Traumatic & Positional Drowning / Immersion Neck compression (suspension vs. ligature/manual force) External nose/mouth occlusion or internal airway obstruction Chest compression or restrictive posture preventing breathing Fluid submersion/aspiration and immersion effects Ligature mark direction/level, bloodless neck dissection, hyoid/larynx, scene Facial/lip/oral trauma, foreign body/bolus in airway, toxicology Thoracic/abdominal compression, cervicofacial congestion, incapacitation context Foam at mouth/nostrils, lung changes, excluding prior natural/toxic/traumatic cause Asphyxial Death — 50 Multiple Choice Questions Page 12 of 12",
+    "topic": "Asphyxial Death"
+  }
+]

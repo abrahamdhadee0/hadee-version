@@ -1,0 +1,938 @@
+[
+  {
+    "id": 12105,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What does the Minimum Alveolar Concentration (MAC) of an inhaled general anesthetic measure?",
+    "options": [
+      "Speed of induction and emergence",
+      "Potency of the inhaled anesthetic (alveolar concentration preventing movement in 50% of patients to surgical incision)",
+      "Blood-gas solubility coefficient",
+      "Hepatic metabolism rate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Potency of the inhaled anesthetic (alveolar concentration preventing movement in 50% of patients to surgical incision)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12106,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which inhaled anesthetic has the highest Minimum Alveolar Concentration (MAC ~104%), making it the least potent inhaled agent requiring hyperbaric conditions to achieve surgical anesthesia alone?",
+    "options": [
+      "Halothane",
+      "Isoflurane",
+      "Nitrous oxide (N2O)",
+      "Sevoflurane"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Nitrous oxide (N2O)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12107,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "The speed of induction and recovery of an inhaled anesthetic is inversely proportional to which physical property?",
+    "options": [
+      "Oil:gas partition coefficient",
+      "Blood:gas partition coefficient",
+      "Molecular weight",
+      "Vapor pressure"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Blood:gas partition coefficient\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12108,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which volatile inhaled anesthetic has the lowest blood:gas partition coefficient (0.42), providing the most rapid induction and emergence?",
+    "options": [
+      "Halothane",
+      "Isoflurane",
+      "Desflurane",
+      "Enflurane"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Desflurane\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12109,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is sevoflurane the preferred volatile anesthetic for inhalational mask induction in pediatric patients?",
+    "options": [
+      "It is sweet-smelling, non-pungent, and does not irritate the airway or trigger laryngospasm",
+      "It has the lowest MAC of all anesthetics",
+      "It produces zero cardiovascular effects",
+      "It requires no vaporizer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is sweet-smelling, non-pungent, and does not irritate the airway or trigger laryngospasm\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 12110,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Halothane is rarely used in modern adult anesthesia primarily because repeated exposure can cause:",
+    "options": [
+      "Immune-mediated fulminant halothane hepatitis and catecholamine-sensitized ventricular arrhythmias",
+      "Nephrogenic diabetes insipidus",
+      "Irreversible deafness",
+      "Severe methemoglobinemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immune-mediated fulminant halothane hepatitis and catecholamine-sensitized ventricular arrhythmias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12111,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Nitrous oxide is strictly contraindicated in patients with pneumothorax, bowel obstruction, or middle ear surgery because it:",
+    "options": [
+      "Diffuses into closed air-filled body cavities 34 times faster than nitrogen exits, dangerously expanding cavity volume/pressure",
+      "Triggers severe bronchospasm",
+      "Causes acute renal tubular necrosis",
+      "Suppresses bone marrow instantaneously"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diffuses into closed air-filled body cavities 34 times faster than nitrogen exits, dangerously expanding cavity volume/pressure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12112,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prolonged exposure to nitrous oxide can lead to megaloblastic anemia and subacute combined degeneration of the spinal cord by inactivating:",
+    "options": [
+      "Vitamin B12 (cobalamin)-dependent methionine synthase",
+      "Vitamin K epoxide reductase",
+      "Dihydrofolate reductase",
+      "Pyridoxal phosphate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vitamin B12 (cobalamin)-dependent methionine synthase\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12113,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is \"diffusion hypoxia\" associated with nitrous oxide, and how does the nurse prevent it at the end of anesthesia?",
+    "options": [
+      "Rapid outpouring of N2O into alveoli dilutes alveolar oxygen; prevented by administering 100% oxygen for 5–10 minutes after discontinuing N2O",
+      "Bronchospasm prevented by IV atropine",
+      "Methemoglobinemia treated with methylene blue",
+      "Pulmonary embolism prevented by heparin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid outpouring of N2O into alveoli dilutes alveolar oxygen; prevented by administering 100% oxygen for 5–10 minutes after discontinuing N2O\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12114,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous anesthetic is formulated in a white lipid emulsion (soybean oil, egg lecithin) and provides rapid induction (30 seconds) with antiemetic properties?",
+    "options": [
+      "Propofol",
+      "Ketamine",
+      "Etomidate",
+      "Thiopental"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Propofol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12115,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which strict aseptic nursing practice is mandatory when administering a continuous propofol infusion in the ICU?",
+    "options": [
+      "Discard open vials and change IV tubing every 12 hours because the lipid emulsion supports rapid bacterial growth",
+      "Store open vials at room temperature for 48 hours",
+      "Mix propofol with blood products in the same lumen",
+      "Administer without cardiac monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Discard open vials and change IV tubing every 12 hours because the lipid emulsion supports rapid bacterial growth\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12116,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Propofol Infusion Syndrome (PRIS), associated with high-dose infusions (>4 mg/kg/hr for >48 hours), presents with:",
+    "options": [
+      "Refractory metabolic acidosis, rhabdomyolysis, hyperkalemia, lipemia, and cardiac failure",
+      "Severe hypertension and hypernatremia",
+      "Hypoglycemia and alkalosis",
+      "Thrombocytosis and fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Refractory metabolic acidosis, rhabdomyolysis, hyperkalemia, lipemia, and cardiac failure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12117,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ketamine produces \"dissociative anesthesia\" (catatonia, amnesia, analgesia) by antagonizing which central receptor?",
+    "options": [
+      "NMDA glutamate receptors",
+      "GABAA receptors",
+      "Mu-opioid receptors",
+      "Muscarinic M1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NMDA glutamate receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12118,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is ketamine uniquely advantageous for anesthesia induction in patients with severe asthma or hemorrhagic shock?",
+    "options": [
+      "It stimulates sympathetic outflow (increasing BP and HR) and produces potent bronchodilation",
+      "It causes profound vasodilation and bradycardia",
+      "It completely abolishes pharyngeal reflexes",
+      "It lowers intracranial pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It stimulates sympathetic outflow (increasing BP and HR) and produces potent bronchodilation\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12119,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What common psychological adverse reaction occurs during emergence from ketamine anesthesia, and how is it prevented?",
+    "options": [
+      "Vivid unpleasant hallucinations and emergence delirium; prevented by premedication with a benzodiazepine (midazolam)",
+      "Severe depression treated with SSRIs",
+      "Catatonic stupor treated with naloxone",
+      "Acute mania treated with lithium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vivid unpleasant hallucinations and emergence delirium; prevented by premedication with a benzodiazepine (midazolam)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12120,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Etomidate is associated with which notable endocrine adverse effect, especially when used as a continuous infusion?",
+    "options": [
+      "Adrenocortical suppression via reversible inhibition of 11-beta-hydroxylase (reducing cortisol synthesis)",
+      "Thyroid storm",
+      "Syndrome of Inappropriate Antidiuretic Hormone (SIADH)",
+      "Hyperaldosteronism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adrenocortical suppression via reversible inhibition of 11-beta-hydroxylase (reducing cortisol synthesis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12121,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Thiopental sodium is an ultra-short-acting barbiturate whose rapid awakening after a single bolus is due to:",
+    "options": [
+      "Rapid redistribution from the brain to skeletal muscle and adipose tissue",
+      "Immediate renal excretion within 5 minutes",
+      "Hydrolysis by plasma pseudocholinesterase",
+      "Exhalation via the lungs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid redistribution from the brain to skeletal muscle and adipose tissue\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12122,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Barbiturates like thiopental and methohexital are strictly contraindicated in patients with which inherited metabolic disorder?",
+    "options": [
+      "Acute Intermittent Porphyria (due to induction of ALA synthase)",
+      "Glucose-6-phosphate dehydrogenase (G6PD) deficiency",
+      "Phenylketonuria",
+      "Sickle cell trait"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute Intermittent Porphyria (due to induction of ALA synthase)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12123,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dexmedetomidine produces \"cooperative sedation\" and analgesia without significant respiratory depression by acting as a selective agonist at:",
+    "options": [
+      "Central alpha-2 adrenergic receptors in the locus coeruleus",
+      "GABAA receptors",
+      "NMDA receptors",
+      "Dopamine D2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central alpha-2 adrenergic receptors in the locus coeruleus\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12124,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which Guedel stage of ether anesthesia represents the ideal plane for performing surgical procedures?",
+    "options": [
+      "Stage I (Analgesia)",
+      "Stage II (Excitement/Delirium)",
+      "Stage III (Surgical Anesthesia)",
+      "Stage IV (Medullary Paralysis)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Stage III (Surgical Anesthesia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12125,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Local anesthetics block nerve impulse conduction by binding to the intracellular side of which ion channel?",
+    "options": [
+      "Voltage-gated sodium (Na+) channels",
+      "Voltage-gated calcium (Ca2+) channels",
+      "Ligand-gated chloride (Cl−) channels",
+      "ATP-sensitive potassium (K+) channels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Voltage-gated sodium (Na+) channels\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12126,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In what chronological order are sensory and motor modalities lost following local anesthetic administration?",
+    "options": [
+      "Motor paralysis → Touch → Temperature → Pain",
+      "Autonomic/Pain → Temperature → Touch → Proprioception → Skeletal muscle motor tone",
+      "Touch → Motor → Pain → Autonomic",
+      "All modalities are lost simultaneously"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Autonomic/Pain → Temperature → Touch → Proprioception → Skeletal muscle motor tone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12127,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are local anesthetics significantly less effective when injected into infected, abscessed tissue?",
+    "options": [
+      "Acidic pH of infected tissue ionizes the weakly basic local anesthetic, preventing it from crossing the lipid nerve membrane",
+      "Bacteria enzymatically digest amide bonds",
+      "Alkaline pus precipitates the drug",
+      "Hyperemia washes away the drug instantly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acidic pH of infected tissue ionizes the weakly basic local anesthetic, preventing it from crossing the lipid nerve membrane\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12128,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Epinephrine (1:100,000 or 1:200,000) is added to lidocaine solutions primarily to:",
+    "options": [
+      "Cause local vasoconstriction, prolonging duration of anesthesia, reducing systemic toxicity, and decreasing bleeding",
+      "Alkalinize the solution to prevent stinging",
+      "Directly block sodium channels",
+      "Prevent allergic reactions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cause local vasoconstriction, prolonging duration of anesthesia, reducing systemic toxicity, and decreasing bleeding\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12129,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Local anesthetic solutions containing epinephrine are strictly contraindicated for nerve blocks in which anatomical regions?",
+    "options": [
+      "Fingers, toes, nose, ears, and penis (end-artery territories due to risk of ischemic necrosis)",
+      "Dental inferior alveolar nerve blocks",
+      "Forearm laceration repair",
+      "Epidural analgesia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fingers, toes, nose, ears, and penis (end-artery territories due to risk of ischemic necrosis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12130,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following local anesthetics belongs to the ESTER class (metabolized by plasma pseudocholinesterase and carrying higher allergic potential via PABA)?",
+    "options": [
+      "Procaine, Tetracaine, and Benzocaine",
+      "Lidocaine and Bupivacaine",
+      "Ropivacaine and Mepivacaine",
+      "Prilocaine and Articaine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Procaine, Tetracaine, and Benzocaine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12131,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How are AMIDE local anesthetics (lidocaine, bupivacaine, ropivacaine) primarily metabolized?",
+    "options": [
+      "By hepatic cytochrome P450 microsomal enzymes",
+      "By plasma pseudocholinesterase",
+      "Excreted 100% unchanged in urine",
+      "By pulmonary endothelial esterases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"By hepatic cytochrome P450 microsomal enzymes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12132,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What are the classic early prodromal signs of Local Anesthetic Systemic Toxicity (LAST) following inadvertent intravascular injection?",
+    "options": [
+      "Circumoral numbness, metallic taste, tinnitus, dizziness, and visual disturbances progressing to seizures",
+      "Severe diarrhea and pinpoint pupils",
+      "Profound hypothermia and jaundice",
+      "Polyuria and polydipsia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Circumoral numbness, metallic taste, tinnitus, dizziness, and visual disturbances progressing to seizures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12133,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which local anesthetic possesses the highest cardiotoxicity, causing refractory ventricular arrhythmias and cardiac arrest if injected intravenously?",
+    "options": [
+      "Bupivacaine",
+      "Lidocaine",
+      "Procaine",
+      "Chloroprocaine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bupivacaine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12134,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific life-saving intravenous antidote administered during severe Local Anesthetic Systemic Toxicity (LAST) with cardiovascular collapse?",
+    "options": [
+      "20% Intravenous Lipid Emulsion (Intralipid)",
+      "Sodium bicarbonate",
+      "Atropine",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"20% Intravenous Lipid Emulsion (Intralipid)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12135,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which topical anesthetic cream is a eutectic mixture of lidocaine 2.5% and prilocaine 2.5% (EMLA) used before pediatric venipuncture?",
+    "options": [
+      "EMLA cream (applied under an occlusive dressing 60 minutes prior to procedure)",
+      "Capsaicin cream",
+      "Silver sulfadiazine",
+      "Mupirocin ointment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"EMLA cream (applied under an occlusive dressing 60 minutes prior to procedure)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 12136,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Excessive application of prilocaine or benzocaine in infants can trigger which hematologic emergency?",
+    "options": [
+      "Methemoglobinemia (chocolate-colored blood and cyanosis unresponsive to oxygen)",
+      "Thrombocytopenia",
+      "Hemophilia A",
+      "Polycythemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Methemoglobinemia (chocolate-colored blood and cyanosis unresponsive to oxygen)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12137,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the maximum safe single dose of plain lidocaine versus lidocaine with epinephrine in an adult?",
+    "options": [
+      "Plain: 4.5 mg/kg (max 300 mg); With epinephrine: 7 mg/kg (max 500 mg)",
+      "Plain: 1 mg/kg; With epinephrine: 2 mg/kg",
+      "Plain: 15 mg/kg; With epinephrine: 20 mg/kg",
+      "Both are limited to 100 mg total"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Plain: 4.5 mg/kg (max 300 mg); With epinephrine: 7 mg/kg (max 500 mg)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12138,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Post-dural puncture headache (PDPH) following spinal anesthesia is best described as:",
+    "options": [
+      "A severe fronto-occipital headache that worsens dramatically upon sitting or standing and improves when lying flat",
+      "A unilateral throbbing headache accompanied by visual aura",
+      "A headache that worsens when lying supine",
+      "Pain confined exclusively to the lumbar puncture site"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A severe fronto-occipital headache that worsens dramatically upon sitting or standing and improves when lying flat\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12139,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which position should the nurse place a patient in immediately if high spinal anesthesia causes sudden hypotension and bradycardia?",
+    "options": [
+      "Supine with modest leg elevation (or slight Trendelenburg if hyperbaric anesthetic has fixed) and rapid IV crystalloid bolus plus ephedrine/phenylephrine",
+      "High Fowler's position",
+      "Prone position",
+      "Reverse Trendelenburg position"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supine with modest leg elevation (or slight Trendelenburg if hyperbaric anesthetic has fixed) and rapid IV crystalloid bolus plus ephedrine/phenylephrine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12140,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does succinylcholine differ in mechanism from non-depolarizing neuromuscular blockers like vecuronium?",
+    "options": [
+      "Succinylcholine persistently depolarizes the motor end-plate (causing initial fasciculations followed by flaccid paralysis), whereas vecuronium competitively blocks nicotinic receptors",
+      "Succinylcholine inhibits acetylcholinesterase",
+      "Vecuronium causes intense muscle fasciculations",
+      "Succinylcholine is reversed by neostigmine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Succinylcholine persistently depolarizes the motor end-plate (causing initial fasciculations followed by flaccid paralysis), whereas vecuronium competitively blocks nicotinic receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12141,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must neostigmine NEVER be administered to reverse neuromuscular blockade caused by succinylcholine?",
+    "options": [
+      "Neostigmine inhibits acetylcholinesterase and plasma pseudocholinesterase, prolonging Phase I depolarization blockade",
+      "Neostigmine triggers malignant hyperthermia",
+      "Neostigmine causes severe hypertension",
+      "Neostigmine precipitates in blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neostigmine inhibits acetylcholinesterase and plasma pseudocholinesterase, prolonging Phase I depolarization blockade\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12142,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering neostigmine to reverse non-depolarizing neuromuscular blockade (e.g., pancuronium or vecuronium), which drug must be co-administered to prevent severe bradycardia and bronchospasm?",
+    "options": [
+      "Glycopyrrolate or Atropine (antimuscarinic agent)",
+      "Epinephrine",
+      "Propranolol",
+      "Midazolam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glycopyrrolate or Atropine (antimuscarinic agent)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12143,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sugammadex reverses neuromuscular blockade induced by rocuronium and vecuronium through which unique mechanism?",
+    "options": [
+      "Direct selective chemical encapsulation of the steroidal neuromuscular blocker molecules in plasma",
+      "Inhibition of acetylcholinesterase",
+      "Stimulation of nicotinic receptors",
+      "Enhancement of hepatic metabolism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Direct selective chemical encapsulation of the steroidal neuromuscular blocker molecules in plasma\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12144,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which non-depolarizing neuromuscular blocker is eliminated via spontaneous non-enzymatic Hofmann elimination in plasma, making it safe in severe hepatic and renal failure?",
+    "options": [
+      "Cisatracurium (and Atracurium)",
+      "Pancuronium",
+      "Vecuronium",
+      "Rocuronium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cisatracurium (and Atracurium)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12145,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the earliest reliable clinical sign of Malignant Hyperthermia during general anesthesia?",
+    "options": [
+      "Unexplained abrupt rise in end-tidal carbon dioxide (ETCO2), masseter muscle rigidity, and sinus tachycardia",
+      "Late core temperature rise to 41°C",
+      "Hypokalemia and metabolic alkalosis",
+      "Profound bradycardia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unexplained abrupt rise in end-tidal carbon dioxide (ETCO2), masseter muscle rigidity, and sinus tachycardia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12146,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Glycopyrrolate is preferred over atropine as a preanesthetic antisialagogue (to dry airway secretions) because glycopyrrolate:",
+    "options": [
+      "Is a quaternary amine that does not cross the blood-brain barrier, avoiding central anticholinergic delirium and causing less tachycardia",
+      "Stimulates salivary glands",
+      "Crosses the placenta rapidly",
+      "Has a half-life of 2 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Is a quaternary amine that does not cross the blood-brain barrier, avoiding central anticholinergic delirium and causing less tachycardia\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12147,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is commonly administered preoperatively to reduce gastric acid volume and prevent aspiration pneumonitis (Mendelson's syndrome)?",
+    "options": [
+      "Famotidine (H2 blocker) or Sodium citrate (non-particulate antacid)",
+      "Aluminum hydroxide particulate suspension",
+      "Morphine sulfate",
+      "Succinylcholine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Famotidine (H2 blocker) or Sodium citrate (non-particulate antacid)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12148,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient with atypical plasma pseudocholinesterase deficiency receives a standard intubating dose of succinylcholine. What clinical complication occurs?",
+    "options": [
+      "Prolonged neuromuscular paralysis and apnea lasting 2 to 6 hours requiring mechanical ventilation",
+      "Complete resistance to paralysis",
+      "Immediate hypertensive crisis",
+      "Acute hemolytic anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prolonged neuromuscular paralysis and apnea lasting 2 to 6 hours requiring mechanical ventilation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12149,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which volatile anesthetic agent reacts with desiccated carbon dioxide absorbents (soda lime/Baralyme) to produce carbon monoxide?",
+    "options": [
+      "Desflurane (and Enflurane/Isoflurane)",
+      "Nitrous oxide",
+      "Xenon",
+      "Propofol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Desflurane (and Enflurane/Isoflurane)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12150,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Compound A, a potentially nephrotoxic vinyl ether, is formed when which volatile anesthetic interacts with strong base CO2 absorbents under low fresh gas flow?",
+    "options": [
+      "Sevoflurane",
+      "Halothane",
+      "Desflurane",
+      "Isoflurane"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sevoflurane\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12151,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous anesthetic is frequently utilized for conscious sedation during short endoscopic procedures due to rapid onset and anterograde amnesia?",
+    "options": [
+      "Midazolam",
+      "Thiopental",
+      "Phenobarbital",
+      "Haloperidol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Midazolam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12152,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "During Bier block (intravenous regional anesthesia) of an upper extremity, which local anesthetic is strictly contraindicated due to fatal cardiac arrest upon tourniquet release?",
+    "options": [
+      "Bupivacaine (0.5% lidocaine without epinephrine is used instead)",
+      "Preservative-free lidocaine",
+      "Prilocaine",
+      "Chloroprocaine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bupivacaine (0.5% lidocaine without epinephrine is used instead)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12153,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the \"second gas effect\" observed when nitrous oxide is co-administered with a potent volatile anesthetic like sevoflurane?",
+    "options": [
+      "Rapid uptake of large volumes of N2O concentrates the co-administered volatile anesthetic in the alveoli, accelerating induction",
+      "N2O chemically neutralizes sevoflurane",
+      "N2O doubles the MAC of sevoflurane",
+      "N2O prevents alveolar ventilation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid uptake of large volumes of N2O concentrates the co-administered volatile anesthetic in the alveoli, accelerating induction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12154,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which assessment finding in the Post-Anesthesia Care Unit (PACU) best confirms adequate recovery from non-depolarizing neuromuscular blockade prior to extubation?",
+    "options": [
+      "Sustained head lift for 5 seconds, strong handgrip, and Train-of-Four (TOF) ratio ≥ 0.9",
+      "Pupillary constriction",
+      "Presence of bowel sounds",
+      "Heart rate of 90 bpm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sustained head lift for 5 seconds, strong handgrip, and Train-of-Four (TOF) ratio ≥ 0.9\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12155,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is commonly administered intravenously in the PACU to treat severe post-anesthetic shivering?",
+    "options": [
+      "Meperidine (pethidine) 12.5 to 25 mg IV",
+      "Naloxone",
+      "Neostigmine",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Meperidine (pethidine) 12.5 to 25 mg IV\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12156,
+    "examTags": [
+      "PHARM_ANESTHETICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which short-acting opioid is routinely combined with propofol during Total Intravenous Anesthesia (TIVA) because its clearance by non-specific plasma esterases is independent of infusion duration (context-sensitive half-time ~3–4 minutes)?",
+    "options": [
+      "Remifentanil",
+      "Morphine",
+      "Methadone",
+      "Codeine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remifentanil\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

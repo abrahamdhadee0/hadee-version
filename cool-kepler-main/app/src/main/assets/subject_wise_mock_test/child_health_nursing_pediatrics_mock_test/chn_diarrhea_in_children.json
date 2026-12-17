@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15487,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In pediatric diarrhea management, what is the primary physiological mechanism of Oral Rehydration Salts (ORS)?",
+    "options": [
+      "Sodium-glucose coupled cotransport across the intestinal mucosa promotes water and sodium absorption even during secretory diarrhea",
+      "Direct paralysis of intestinal smooth muscle",
+      "Destroying all gut bacteria within 5 minutes",
+      "Replacing the need for all calories and zinc"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sodium-glucose coupled cotransport across the intestinal mucosa promotes water and sodium absorption even during secretory diarrhea\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15488,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Under standard WHO / IMNCI dehydration classification, which sign indicates \"Some Dehydration\" (Plan B)?",
+    "options": [
+      "Restless or irritable behavior, sunken eyes, drinks eagerly/thirsty, and skin pinch goes back slowly",
+      "Lethargic or unconscious, unable to drink/drinking poorly, and skin pinch goes back very slowly (≥ 2 seconds)",
+      "Alert, calm, normal eyes, drinks normally, and skin pinch goes back immediately (\"No Dehydration\")",
+      "Fixed dilated pupils with normal skin turgor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Restless or irritable behavior, sunken eyes, drinks eagerly/thirsty, and skin pinch goes back slowly\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15489,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is zinc supplementation recommended alongside ORS in children with acute diarrhea?",
+    "options": [
+      "It reduces duration and severity of the current diarrheal episode and lowers the risk of recurrent episodes over the next 2–3 months",
+      "It replaces the need to give ORS",
+      "It cures viral gastroenteritis in a single hour",
+      "It causes intentional vomiting to clear toxins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It reduces duration and severity of the current diarrheal episode and lowers the risk of recurrent episodes over the next 2–3 months\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15490,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the standard recommended course of zinc supplementation for a child with diarrhea (per WHO/IMNCI guidelines)?",
+    "options": [
+      "Given daily for 10–14 consecutive days (typically 10 mg/day for infants under 6 months and 20 mg/day for children 6 months to 5 years, per protocol)",
+      "Only a single dose on day 1",
+      "Given for 6 months continuously",
+      "Given only if the child has a broken bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Given daily for 10–14 consecutive days (typically 10 mg/day for infants under 6 months and 20 mg/day for children 6 months to 5 years, per protocol)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15491,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A child with \"Severe Dehydration\" (Plan C) is lethargic and unable to drink ORS. What is the priority initial management?",
+    "options": [
+      "Immediate intravenous (IV) fluid resuscitation (such as Ringer’s lactate per protocol) while monitoring vital signs and hydration closely",
+      "Forcing large volumes of fluid by mouth while the child is drowsy/unconscious",
+      "Withholding all fluids for 12 hours",
+      "Giving anti-diarrheal antimotility drugs immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediate intravenous (IV) fluid resuscitation (such as Ringer’s lactate per protocol) while monitoring vital signs and hydration closely\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15492,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are antimotility drugs (such as loperamide) generally avoided or contraindicated in children with acute infectious diarrhea?",
+    "options": [
+      "They can cause paralytic ileus, central nervous system sedation/respiratory depression (especially in young children), and prolong/worsen retention of pathogens in dysentery",
+      "They are too expensive to manufacture",
+      "They increase urine output excessively",
+      "They replace ORS effectively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They can cause paralytic ileus, central nervous system sedation/respiratory depression (especially in young children), and prolong/worsen retention of pathogens in dysentery\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15493,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the recommended approach to feeding a child with acute diarrhea once rehydrated / during illness?",
+    "options": [
+      "Continue breastfeeding and offer age-appropriate nutrient-rich foods frequently (plus extra food during recovery)",
+      "Starve the child or stop breast milk until stools become completely solid",
+      "Give only plain tea and sugary soda",
+      "Restrict all food for 3 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continue breastfeeding and offer age-appropriate nutrient-rich foods frequently (plus extra food during recovery)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15494,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How is \"persistent diarrhea\" defined in pediatric clinical guidelines?",
+    "options": [
+      "Diarrhea of presumed infectious etiology that begins acutely and lasts for 14 days or longer",
+      "Two soft stools in one morning",
+      "Constipation lasting 5 days",
+      "Diarrhea lasting less than 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diarrhea of presumed infectious etiology that begins acutely and lasts for 14 days or longer\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15495,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical presentation characterizes \"dysentery\"?",
+    "options": [
+      "Diarrheal stools containing visible blood (often with mucus, fever, and tenesmus/cramping)",
+      "Clear watery stools without blood",
+      "Hard pellet-like stools",
+      "Dry cough without bowel symptoms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diarrheal stools containing visible blood (often with mucus, fever, and tenesmus/cramping)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15496,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a caregiver mixes a standard ORS packet at home, what is an essential nursing instruction?",
+    "options": [
+      "Mix the entire packet in the exact recommended volume of clean/boiled-and-cooled water, stir well, use within 24 hours, and discard leftover solution after 24 hours",
+      "Boil the mixed ORS solution vigorously for 30 minutes after dissolving the powder",
+      "Add extra salt and sugar to make it stronger",
+      "Use a tiny pinch of powder in a whole bucket of water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mix the entire packet in the exact recommended volume of clean/boiled-and-cooled water, stir well, use within 24 hours, and discard leftover solution after 24 hours\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15497,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What should a caregiver do if a child with diarrhea vomits shortly after taking a sip of ORS?",
+    "options": [
+      "Wait about 5–10 minutes, then resume giving ORS slowly in small, frequent sips/spoonfuls",
+      "Stop all fluids permanently",
+      "Force a large cup all at once immediately",
+      "Give an antiemetic without clinical evaluation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Wait about 5–10 minutes, then resume giving ORS slowly in small, frequent sips/spoonfuls\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15498,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which vaccine helps protect infants against one of the leading viral causes of severe dehydrating diarrhea in young children?",
+    "options": [
+      "Rotavirus vaccine",
+      "BCG vaccine",
+      "Hepatitis B birth dose only",
+      "Tetanus toxoid alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rotavirus vaccine\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15499,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is exclusive breastfeeding for the first 6 months protective against diarrheal illness in infants?",
+    "options": [
+      "Breast milk provides hygienic nutrition, secretory IgA, lactoferrin, oligosaccharides, and immune factors while avoiding contaminated water/bottles",
+      "Breast milk causes osmotic diarrhea",
+      "Breast milk requires adding unboiled water",
+      "Breast milk contains no antibodies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Breast milk provides hygienic nutrition, secretory IgA, lactoferrin, oligosaccharides, and immune factors while avoiding contaminated water/bottles\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15500,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In a child with acute diarrhea, which finding suggests possible electrolyte imbalance (such as hypokalemia or hyponatremia/hypernatremia)?",
+    "options": [
+      "Muscle weakness, abdominal distension/ileus, lethargy, irritability, or altered sensorium",
+      "Clear lung fields and normal play",
+      "Normal capillary refill and moist mucous membranes",
+      "Steady expected weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Muscle weakness, abdominal distension/ileus, lethargy, irritability, or altered sensorium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15501,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Under IMNCI / WHO Plan A (home treatment for no dehydration), what extra fluid guidance is given after each loose stool?",
+    "options": [
+      "Give extra fluids (such as ORS, breast milk, or appropriate clean fluids): up to ~50–100 mL after each loose stool for children under 2 years, and ~100–200 mL for older children (or as tolerated/per protocol)",
+      "Give zero extra fluids when a stool occurs",
+      "Give only undiluted fruit juice or sweetened soda",
+      "Restrict fluids to prevent more stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Give extra fluids (such as ORS, breast milk, or appropriate clean fluids): up to ~50–100 mL after each loose stool for children under 2 years, and ~100–200 mL for older children (or as tolerated/per protocol)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15502,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding is a key indicator of skin turgor / dehydration when performing a skin pinch test?",
+    "options": [
+      "Pinching skin on the abdomen/lateral flank and observing whether it returns immediately, slowly, or very slowly (≥ 2 seconds)",
+      "Pinching the fingernail bed",
+      "Checking pupil diameter",
+      "Measuring head circumference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pinching skin on the abdomen/lateral flank and observing whether it returns immediately, slowly, or very slowly (≥ 2 seconds)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15503,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which hygiene practice is essential in preventing faeco-oral transmission of diarrheal pathogens?",
+    "options": [
+      "Handwashing with soap and water (especially after using the toilet/cleaning a child and before preparing/eating food), safe water, and sanitary disposal of stools",
+      "Leaving soiled diapers uncovered near food preparation areas",
+      "Using unwashed hands after changing a diaper",
+      "Drinking untreated stagnant water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Handwashing with soap and water (especially after using the toilet/cleaning a child and before preparing/eating food), safe water, and sanitary disposal of stools\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15504,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should sugary drinks (such as sweetened sodas or undiluted sweet juices) be avoided as rehydration fluids in children with diarrhea?",
+    "options": [
+      "High sugar concentration/osmolality can draw water into the gut lumen and worsen osmotic diarrhea while lacking balanced electrolytes",
+      "They contain high levels of sodium and zinc",
+      "They immediately stop viral replication",
+      "They prevent hyponatremia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High sugar concentration/osmolality can draw water into the gut lumen and worsen osmotic diarrhea while lacking balanced electrolytes\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15505,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sign in a child with diarrhea is a danger sign requiring immediate medical attention?",
+    "options": [
+      "Inability to drink or breastfeed, repeated vomiting, lethargy/unconsciousness, blood in stool, or high fever/convulsions",
+      "Playing happily with normal thirst and moist mouth",
+      "Passing normal urine every few hours",
+      "Taking ORS in small sips comfortably"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inability to drink or breastfeed, repeated vomiting, lethargy/unconsciousness, blood in stool, or high fever/convulsions\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15506,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child is on Plan B (Some Dehydration) in a clinic/facility, what is a key nursing responsibility during the initial rehydration period?",
+    "options": [
+      "Administer calculated ORS over a set period (commonly ~4 hours), monitor hydration signs and intake/output, and reclassify hydration status afterward",
+      "Leave the child alone without checking intake or behavior",
+      "Give antibiotics to every child with simple watery diarrhea",
+      "Restrict all oral intake for 4 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer calculated ORS over a set period (commonly ~4 hours), monitor hydration signs and intake/output, and reclassify hydration status afterward\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15507,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is routine empirical antibiotic therapy NOT recommended for uncomplicated acute watery diarrhea in children?",
+    "options": [
+      "Most acute watery diarrhea is viral and self-limiting; unnecessary antibiotics promote antimicrobial resistance and can worsen symptoms/dysbiosis",
+      "Antibiotics replace the need for fluids",
+      "Antibiotics cure dehydration immediately",
+      "Viral particles are destroyed by antibacterial drugs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Most acute watery diarrhea is viral and self-limiting; unnecessary antibiotics promote antimicrobial resistance and can worsen symptoms/dysbiosis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15508,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which diaper/perineal care practice helps prevent irritant diaper dermatitis during frequent diarrheal stools?",
+    "options": [
+      "Cleanse gently with warm water/soft cloth after soiled stools, pat dry without harsh rubbing, expose skin to air briefly when safe, and apply protective barrier cream/ointment",
+      "Scrub skin harshly with stiff brushes",
+      "Leave wet/soiled diapers on for many hours",
+      "Apply talc powder in thick caked layers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cleanse gently with warm water/soft cloth after soiled stools, pat dry without harsh rubbing, expose skin to air briefly when safe, and apply protective barrier cream/ointment\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15509,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is a classic sign of severe dehydration on inspection of the eyes and oral mucosa?",
+    "options": [
+      "Sunken eyes and dry tongue/mouth with absent or minimal tears",
+      "Bulging eyeballs with excessive watery tearing",
+      "Drooling saliva continuously with normal skin pinch",
+      "Rosy moist lips with rapid bounce-back skin pinch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sunken eyes and dry tongue/mouth with absent or minimal tears\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15510,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should weight measurement be recorded when a child presents with acute diarrhea?",
+    "options": [
+      "Body weight helps estimate fluid deficit severity, guide fluid/medication calculations, and track rehydration response",
+      "Weight never changes during dehydration",
+      "Weight is only measured once at birth",
+      "Weight replaces clinical hydration signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Body weight helps estimate fluid deficit severity, guide fluid/medication calculations, and track rehydration response\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15511,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which food choice is generally appropriate during recovery from acute diarrhea in a child taking solids?",
+    "options": [
+      "Small, frequent, energy- and nutrient-dense meals suited to age (such as cereals/rice, lentils, yogurt, bananas, vegetables) plus extra meal/snack during convalescence",
+      "Only plain water for two weeks",
+      "Heavy greasy fried foods exclusively",
+      "High-sugar candy only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Small, frequent, energy- and nutrient-dense meals suited to age (such as cereals/rice, lentils, yogurt, bananas, vegetables) plus extra meal/snack during convalescence\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15512,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What does \"acute diarrhea\" generally refer to in terms of duration?",
+    "options": [
+      "Passage of three or more loose or liquid stools per day (or more frequent than normal for the individual) lasting less than 14 days",
+      "One firm stool every two days",
+      "Diarrhea lasting longer than 3 months",
+      "Abdominal pain without stool changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Passage of three or more loose or liquid stools per day (or more frequent than normal for the individual) lasting less than 14 days\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15513,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is low-osmolarity ORS favored over older higher-osmolarity formulas?",
+    "options": [
+      "It reduces stool output, vomiting, and the need for unscheduled IV therapy while safely replacing sodium and water",
+      "It contains more sugar and causes severe osmotic diarrhea",
+      "It is given intravenously only",
+      "It prevents absorption of water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It reduces stool output, vomiting, and the need for unscheduled IV therapy while safely replacing sodium and water\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15514,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A mother asks when to bring her child back immediately after receiving Plan A home care instructions. What should the nurse teach?",
+    "options": [
+      "Return immediately if the child cannot drink or breastfeed, becomes sicker/lethargic, develops fever, has blood in stool, or does not improve in a couple of days",
+      "Never return even if the child is unconscious",
+      "Return only after 6 months",
+      "Return only if the child is hungry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Return immediately if the child cannot drink or breastfeed, becomes sicker/lethargic, develops fever, has blood in stool, or does not improve in a couple of days\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15515,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which condition is a critical nutritional risk exacerbated by repeated or prolonged episodes of diarrhea in young children?",
+    "options": [
+      "Acute malnutrition / growth faltering",
+      "Excess height gain",
+      "Hyperthyroidism",
+      "Polycythemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute malnutrition / growth faltering\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15516,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child is receiving IV rehydration for severe dehydration, what should the nurse monitor closely?",
+    "options": [
+      "Level of consciousness, vital signs, IV site patency/infiltration, hydration status, and urine output",
+      "Only room temperature",
+      "Shoe laces",
+      "Hair growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Level of consciousness, vital signs, IV site patency/infiltration, hydration status, and urine output\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15517,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is it important to wash hands after cleaning a child who has diarrhea?",
+    "options": [
+      "Enteric pathogens present in stool can easily contaminate hands and spread infection to others or back to the child",
+      "Stool is sterile in diarrhea",
+      "Handwashing harms the skin barrier",
+      "It only matters in operating rooms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enteric pathogens present in stool can easily contaminate hands and spread infection to others or back to the child\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15518,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In a breastfed infant with mild/no dehydration from diarrhea, what should the mother be advised to do with breastfeeding?",
+    "options": [
+      "Continue breastfeeding more frequently and for longer/as desired",
+      "Stop breastfeeding for 48 hours",
+      "Replace all breast feeds with plain water",
+      "Feed only once a day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continue breastfeeding more frequently and for longer/as desired\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15519,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which stool characteristic helps distinguish dysentery from simple watery diarrhea?",
+    "options": [
+      "Visible blood in the stool",
+      "Yellow color",
+      "Soft consistency",
+      "Presence of undigested vegetable bits"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Visible blood in the stool\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15520,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is a common pitfall when caregivers prepare homemade or packet ORS without measuring water properly?",
+    "options": [
+      "Using too little water (making an overly concentrated hypertonic solution) or too much water (diluting electrolytes)",
+      "Boiling water before mixing",
+      "Stirring with a clean spoon",
+      "Giving small sips"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Using too little water (making an overly concentrated hypertonic solution) or too much water (diluting electrolytes)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15521,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which community-level intervention reduces childhood diarrheal mortality and morbidity over time?",
+    "options": [
+      "Expanding access to ORS and zinc, promoting breastfeeding and rotavirus vaccination, and improving safe water, sanitation, and hygiene (WASH)",
+      "Discouraging ORS use",
+      "Relying solely on anti-diarrheal pills",
+      "Stopping growth monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Expanding access to ORS and zinc, promoting breastfeeding and rotavirus vaccination, and improving safe water, sanitation, and hygiene (WASH)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15522,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Key clinical signs assessed to classify dehydration in a child with diarrhea include: (A) General condition / mental state (alert/restless vs. lethargic/unconscious) (B) Eyes (normal vs. sunken) (C) Thirst / ability to drink (drinks normally vs. thirsty/eager vs. unable to drink/drinking poorly) (D) Skin pinch return (immediate vs. slow vs. very slow) (E) Patellar tendon reflex",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15523,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Benefits of zinc supplementation in childhood diarrhea include: (A) Shorter duration of the diarrheal episode (B) Reduced severity/stool volume (C) Lower risk of subsequent diarrheal episodes in the following 2–3 months (D) Support for intestinal mucosal recovery (E) Eliminating the need for rehydration fluids",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15524,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Feeding recommendations during and after diarrheal illness in children include: (A) Continuing breastfeeding (B) Offering small, frequent, age-appropriate meals rather than starving the child (C) Providing extra nutrient-rich food during recovery to regain weight (D) Avoiding sugary sodas or overly sweetened drinks (E) Withholding all food for 5 days",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15525,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Danger signs in a child with diarrhea that require urgent medical care include: (A) Unable to drink or breastfeed (B) Lethargic or unconscious (C) Repeated vomiting (D) Blood in the stool (E) Drinking ORS calmly and passing normal urine",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15526,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Preventive measures against childhood diarrhea include: (A) Exclusive breastfeeding for the first 6 months (B) Rotavirus vaccination (C) Handwashing with soap and water (D) Safe drinking water and sanitary waste/stool disposal (E) Feeding food with unwashed hands after changing a soiled diaper",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15527,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Proper preparation and administration of ORS include: (A) Dissolving the packet in the specified volume of clean water (B) Giving small, frequent sips or spoonfuls, especially if vomiting occurs (C) Discarding mixed ORS after 24 hours (D) Not adding extra salt or sugar to the mixed packet (E) Boiling the mixed electrolyte solution for an hour",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15528,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "True statements regarding persistent diarrhea and dysentery: (A) Persistent diarrhea lasts 14 days or longer (B) Dysentery involves visible blood in the stool (C) Both require careful assessment of hydration and nutritional status (D) Dysentery warrants targeted clinical evaluation and appropriate antibiotic therapy per guidelines (E) Both are defined as a single normal stool",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15529,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Reasons to avoid routine antimotility agents in children with acute diarrhea include: (A) Risk of paralytic ileus (B) Risk of CNS sedation or respiratory depression in young children (C) Potential worsening/prolongation of invasive infections (D) Failure to replace lost water and electrolytes (E) Proven superiority over ORS in all cases",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15530,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Nursing assessment of a child with dehydration should include: (A) Hydration status, vital signs, and mental alertness (B) Weight and intake/output (including stool frequency/character and urine) (C) Mucous membranes, skin turgor, and capillary refill (D) Perineal skin integrity (E) Ignoring vomiting frequency",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15531,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Perineal skin care during frequent diarrheal stools includes: (A) Promptly changing soiled diapers (B) Gentle cleansing and patting dry rather than rubbing (C) Applying a protective barrier ointment/cream (D) Monitoring for erythema or skin breakdown (E) Scrubbing with harsh soap or alcohol",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15532,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Features associated with \"Severe Dehydration\" in a child may include: (A) Lethargy or unconsciousness (B) Inability to drink or drinking very poorly (C) Sunken eyes and very slow skin pinch return (D) Need for prompt IV fluid resuscitation per protocol (E) Alert playfulness with normal tears and immediate skin pinch return",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15533,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Fluids that are generally NOT recommended as primary rehydration drinks for children with diarrhea include: (A) Carbonated sodas / sweet soft drinks (B) Undiluted high-sugar juices (C) Sweetened tea or sugary sports drinks (D) Plain water alone as the sole replacement for electrolyte loss in dehydration (E) Low-osmolarity ORS",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15534,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child vomits while receiving ORS: (A) Pausing briefly (e.g., 5–10 minutes) can help (B) Restarting with small, frequent sips or spoonfuls improves tolerance (C) Assessing for persistent vomiting or signs of severe dehydration is important (D) Continuing to support hydration rather than giving up entirely is key (E) Forcing a full glass down the throat while the child is choking is safe",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15535,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Consequences of untreated or poorly managed childhood diarrhea can include: (A) Hypovolemic shock and death (B) Electrolyte disturbances (C) Acute malnutrition and growth faltering (D) Increased susceptibility to subsequent infections (E) Guaranteed weight gain",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15536,
+    "examTags": [
+      "chn_diarrhea_in_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Essential caregiver counseling points at discharge or clinic visit for diarrhea include: (A) How to prepare and give ORS and complete the full zinc course (B) Continuing breastfeeding and age-appropriate nutrition (C) Recognizing danger signs requiring immediate return (D) Hand hygiene and safe water/sanitation practices (E) Stopping zinc as soon as the first semi-formed stool appears",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

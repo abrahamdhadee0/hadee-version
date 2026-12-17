@@ -1,0 +1,902 @@
+[
+  {
+    "id": 9471,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the normal range for International Normalized Ratio (INR) in a healthy person not taking anticoagulants?",
+    "options": [
+      "Approximately 0.8 to 1.2",
+      "2.0 to 3.0",
+      "4.5 to 6.0",
+      "0.1 to 0.3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 0.8 to 1.2\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9472,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking warfarin for atrial fibrillation has an INR of 5.8, oozing gums, and epistaxis. Which reversal agent is commonly ordered by the physician?",
+    "options": [
+      "Vitamin K (phytonadione) and/or prothrombin complex concentrate / FFP per protocol",
+      "Protamine sulfate",
+      "Calcium gluconate",
+      "Atropine sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vitamin K (phytonadione) and/or prothrombin complex concentrate / FFP per protocol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9473,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving continuous IV unfractionated heparin has an aPTT of 88 seconds (normal baseline ~30 seconds; therapeutic target ~50–75 seconds). Which antidote reverses heparin?",
+    "options": [
+      "Protamine sulfate",
+      "Vitamin K",
+      "Naloxone",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Protamine sulfate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9474,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which coagulation test is primarily used to monitor unfractionated heparin therapy?",
+    "options": [
+      "aPTT (Activated Partial Thromboplastin Time)",
+      "INR alone",
+      "HbA1c",
+      "Serum lipase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"aPTT (Activated Partial Thromboplastin Time)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9475,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which coagulation test is primarily used to monitor oral warfarin therapy?",
+    "options": [
+      "PT / INR",
+      "Bleeding time (BT)",
+      "RBC count",
+      "Serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PT / INR\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9476,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the typical normal range for Prothrombin Time (PT)?",
+    "options": [
+      "Approximately 10 to 13.5 seconds (lab-dependent)",
+      "45 to 60 seconds",
+      "1 to 3 minutes",
+      "150 to 450 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 10 to 13.5 seconds (lab-dependent)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9477,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the typical normal range for Activated Partial Thromboplastin Time (aPTT)?",
+    "options": [
+      "Approximately 25 to 35 seconds (lab-dependent)",
+      "5 to 8 seconds",
+      "120 to 180 seconds",
+      "0.8 to 1.2 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 25 to 35 seconds (lab-dependent)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9478,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Bleeding Time (BT) primarily evaluates:",
+    "options": [
+      "Primary hemostasis (platelet function/count and capillary constriction)",
+      "Warfarin dosing",
+      "Red blood cell hemoglobin content",
+      "Renal glomerular filtration rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Primary hemostasis (platelet function/count and capillary constriction)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9479,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Normal Ivy Bleeding Time is approximately:",
+    "options": [
+      "2 to 8 minutes",
+      "20 to 30 minutes",
+      "10 to 15 seconds",
+      "45 to 60 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"2 to 8 minutes\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9480,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Normal Clotting Time (CT) by Lee-White/capillary methods is generally around:",
+    "options": [
+      "4 to 10 minutes (method-dependent)",
+      "10 to 20 seconds",
+      "60 to 90 minutes",
+      "0.5 to 1.0 minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"4 to 10 minutes (method-dependent)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9481,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "An adult male has a hemoglobin of 8.2 g/dL, RBC count of 3.1 million/µL, fatigue, and dyspnea on exertion. What condition is indicated?",
+    "options": [
+      "Significant anemia",
+      "Polycythemia",
+      "Normal hematology",
+      "Thrombocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Significant anemia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9482,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Normal adult hemoglobin is approximately:",
+    "options": [
+      "Males: ~13.5–18.0 g/dL; Females: ~12.0–16.0 g/dL",
+      "Males: ~6.0–8.0 g/dL; Females: ~5.0–7.0 g/dL",
+      "Males: ~22–26 g/dL; Females: ~20–24 g/dL",
+      "Males: ~2–4 g/dL; Females: ~2–4 g/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Males: ~13.5–18.0 g/dL; Females: ~12.0–16.0 g/dL\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9483,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Normal adult Red Blood Cell (RBC) count is approximately:",
+    "options": [
+      "Males: ~4.5–6.0 million/µL; Females: ~4.0–5.4 million/µL",
+      "Males: ~1.0–2.0 million/µL; Females: ~1.0–1.8 million/µL",
+      "Males: ~15–20 million/µL; Females: ~14–18 million/µL",
+      "Males: ~4,000–11,000/µL; Females: ~4,000–11,000/µL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Males: ~4.5–6.0 million/µL; Females: ~4.0–5.4 million/µL\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9484,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Normal adult White Blood Cell (WBC) count is generally:",
+    "options": [
+      "4,000 to 11,000 cells/µL",
+      "150,000 to 450,000 cells/µL",
+      "12 to 16 cells/µL",
+      "500 to 1,000 cells/µL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"4,000 to 11,000 cells/µL\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9485,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Normal adult platelet count is approximately:",
+    "options": [
+      "150,000 to 450,000 /µL",
+      "10,000 to 25,000 /µL",
+      "4,000 to 11,000 /µL",
+      "1.0 to 2.0 million /µL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"150,000 to 450,000 /µL\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9486,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking daily aspirin for coronary artery disease has a prolonged bleeding time (BT) of 11 minutes, while platelet count is 240,000/µL. Why is BT prolonged?",
+    "options": [
+      "Aspirin inhibits platelet aggregation/function even when platelet count is normal",
+      "Aspirin destroys all white blood cells",
+      "Aspirin raises blood glucose",
+      "Aspirin normalizes clotting time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aspirin inhibits platelet aggregation/function even when platelet count is normal\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9487,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with end-stage liver cirrhosis has PT of 21 seconds, INR of 2.4, and low serum albumin. What explains the prolonged PT/INR?",
+    "options": [
+      "Impaired hepatic synthesis of coagulation factors",
+      "Excessive dietary vitamin C",
+      "Overactive thyroid gland",
+      "High platelet count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired hepatic synthesis of coagulation factors\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9488,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on warfarin therapy asks why eating large amounts of green leafy vegetables (such as spinach or kale) is discussed during anticoagulation counseling. The nurse explains:",
+    "options": [
+      "\"Large sudden changes in vitamin K intake can alter warfarin’s effectiveness and INR.\"",
+      "\"Leafy greens contain heparin.\"",
+      "\"Vitamin K destroys red blood cells.\"",
+      "\"Green vegetables lower serum potassium to zero.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Large sudden changes in vitamin K intake can alter warfarin’s effectiveness and INR.\"\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9489,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which blood component is primarily transfused to treat symptomatic anemia or acute blood loss with low hemoglobin?",
+    "options": [
+      "Packed Red Blood Cells (PRBCs)",
+      "Albumin 5% only",
+      "Fresh frozen plasma alone for iron deficiency",
+      "Normal saline without crossmatch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Packed Red Blood Cells (PRBCs)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9490,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has a platelet count of 14,000/µL with petechiae on the lower extremities. Which nursing precaution is essential?",
+    "options": [
+      "Use a soft toothbrush, electric razor, avoid IM injections/rectal temperatures unless ordered, and observe for bleeding",
+      "Perform vigorous chest percussion and frequent venipunctures",
+      "Administer aspirin for mild headache",
+      "Encourage flossing with waxed string"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Use a soft toothbrush, electric razor, avoid IM injections/rectal temperatures unless ordered, and observe for bleeding\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9491,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Hemophilia A is classically associated with deficiency of which clotting factor and prolongation of which test?",
+    "options": [
+      "Factor VIII deficiency; prolonged aPTT (with normal PT)",
+      "Factor VII deficiency; prolonged PT only",
+      "Platelet excess; short BT",
+      "Vitamin B12 deficiency; high INR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Factor VIII deficiency; prolonged aPTT (with normal PT)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9492,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV heparin develops a sudden drop in platelet count from 230,000/µL to 85,000/µL along with new leg swelling. What should the nurse suspect?",
+    "options": [
+      "Heparin-induced thrombocytopenia (HIT)",
+      "Normal physiological aging",
+      "Iron overload",
+      "Seasonal influenza"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Heparin-induced thrombocytopenia (HIT)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9493,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lab value reflects the volume percentage of red blood cells in whole blood?",
+    "options": [
+      "Hematocrit (Hct / PCV)",
+      "INR",
+      "aPTT",
+      "Serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hematocrit (Hct / PCV)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9494,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A severely dehydrated patient has a hemoglobin of 17.8 g/dL and hematocrit of 53%. After rehydration, repeat hemoglobin is 14.2 g/dL. Why did the initial value look higher?",
+    "options": [
+      "Hemoconcentration from reduced plasma volume",
+      "Acute leukemia",
+      "Hemolytic transfusion reaction",
+      "Laboratory error only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hemoconcentration from reduced plasma volume\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9495,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clotting factors are vitamin K-dependent?",
+    "options": [
+      "Factors II, VII, IX, and X (plus proteins C and S)",
+      "Factors I and V only",
+      "Factors VIII and XII only",
+      "Platelet factor 4 alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Factors II, VII, IX, and X (plus proteins C and S)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9496,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has neutropenia (WBC 1,200/µL; ANC 450/µL). Which nursing intervention is critical?",
+    "options": [
+      "Strict hand hygiene, infection surveillance (even subtle fever), avoiding sick contacts/crowds, and safe food/environmental precautions",
+      "Encouraging visits from anyone with a cold",
+      "Delaying fever evaluation",
+      "Removing all hygiene measures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strict hand hygiene, infection surveillance (even subtle fever), avoiding sick contacts/crowds, and safe food/environmental precautions\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9497,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on warfarin has an INR of 1.3 (target INR 2.0–3.0). What does this mean?",
+    "options": [
+      "Subtherapeutic anticoagulation; potentially higher risk of clot formation",
+      "Supratherapeutic/dangerously high bleeding risk",
+      "Exact target range achieved",
+      "Need for protamine sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Subtherapeutic anticoagulation; potentially higher risk of clot formation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9498,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Before administering a subcutaneous dose of heparin, what should the nurse check?",
+    "options": [
+      "Baseline/recent coagulation and platelet values, injection site integrity, and avoid rubbing the site afterward",
+      "Serum amylase and lipase",
+      "Urine specific gravity only",
+      "Apical pulse rate for bradycardia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Baseline/recent coagulation and platelet values, injection site integrity, and avoid rubbing the site afterward\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9499,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the primary physiological role of erythrocytes (RBCs)?",
+    "options": [
+      "Transport oxygen from lungs to tissues and assist in carbon dioxide transport via hemoglobin",
+      "Produce antibodies",
+      "Form primary platelet plugs",
+      "Secrete insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Transport oxygen from lungs to tissues and assist in carbon dioxide transport via hemoglobin\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9500,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with disseminated intravascular coagulation (DIC) has prolonged PT and aPTT, low fibrinogen, elevated D-dimer, and low platelets. Why do both bleeding and clotting occur?",
+    "options": [
+      "Widespread microvascular fibrin clotting consumes clotting factors and platelets, causing bleeding from depletion",
+      "Bone marrow makes only platelets",
+      "Vitamin K is excess",
+      "Red blood cells turn into white blood cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Widespread microvascular fibrin clotting consumes clotting factors and platelets, causing bleeding from depletion\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9501,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which red cell index measures average red blood cell volume (size)?",
+    "options": [
+      "MCV (Mean Corpuscular Volume)",
+      "INR",
+      "aPTT",
+      "BT"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"MCV (Mean Corpuscular Volume)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9502,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking long-term broad-spectrum antibiotics and eating poorly has an INR of 2.6 despite not taking warfarin. What likely contributed?",
+    "options": [
+      "Vitamin K deficiency (from reduced intake and altered gut flora)",
+      "High hemoglobin",
+      "Hypercalcemia",
+      "Polycythemia vera"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vitamin K deficiency (from reduced intake and altered gut flora)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9503,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which test measures the extrinsic and common coagulation pathways?",
+    "options": [
+      "PT (Prothrombin Time)",
+      "aPTT",
+      "RBC count",
+      "Hematocrit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PT (Prothrombin Time)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9504,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which test measures the intrinsic and common coagulation pathways?",
+    "options": [
+      "aPTT (Activated Partial Thromboplastin Time)",
+      "PT",
+      "Fasting glucose",
+      "Serum creatinine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"aPTT (Activated Partial Thromboplastin Time)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9505,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse draws a coagulation tube (light blue top / sodium citrate) and notices it is only one-third full. Why is tube fill important?",
+    "options": [
+      "An improper blood-to-citrate ratio can falsely prolong PT/aPTT results",
+      "It changes the patient’s blood group",
+      "It turns serum into urine",
+      "It stops clotting permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An improper blood-to-citrate ratio can falsely prolong PT/aPTT results\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9506,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Leukocytosis refers to a WBC count that is:",
+    "options": [
+      "Elevated above the normal reference range (> ~11,000/µL)",
+      "Below 1,000/µL",
+      "Zero",
+      "Equal to platelet count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevated above the normal reference range (> ~11,000/µL)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9507,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with iron-deficiency anemia is started on oral ferrous sulfate. What teaching improves absorption and reduces GI upset?",
+    "options": [
+      "Take as directed (often with vitamin C/juice if tolerated), expect dark/black stools, and avoid taking with calcium/antacids/tea/coffee at the same time",
+      "Take with large doses of calcium carbonate and tea",
+      "Stop taking if stools turn dark green/black",
+      "Chew enteric-coated tablets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Take as directed (often with vitamin C/juice if tolerated), expect dark/black stools, and avoid taking with calcium/antacids/tea/coffee at the same time\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9508,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Thrombocytopenia is defined as a platelet count that is:",
+    "options": [
+      "Below the normal lower limit (< ~150,000/µL)",
+      "Above 600,000/µL",
+      "Above 1,000,000/µL",
+      "Equal to normal Hb"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Below the normal lower limit (< ~150,000/µL)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9509,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient is receiving IV heparin and develops hematuria and bleeding around the IV site. After stopping the infusion per protocol, which lab test is most helpful to evaluate anticoagulation?",
+    "options": [
+      "aPTT",
+      "HbA1c",
+      "Lipase",
+      "Uric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"aPTT\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9510,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cell type is primarily responsible for primary hemostasis (platelet plug formation)?",
+    "options": [
+      "Platelets (thrombocytes)",
+      "Eosinophils",
+      "Basophils",
+      "Monocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Platelets (thrombocytes)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9511,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with a mechanical mitral heart valve on warfarin has a target INR around 2.5–3.5 (per cardiologist order). Today’s INR is 2.8. What does this indicate?",
+    "options": [
+      "INR is within the prescribed target range",
+      "INR is critically low and requires immediate transfusion",
+      "INR is dangerously high with active hemorrhage",
+      "Warfarin should be stopped permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"INR is within the prescribed target range\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9512,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which finding is common in severe anemia?",
+    "options": [
+      "Pallor, fatigue, tachycardia, exertional dyspnea, and low Hb/Hct",
+      "Bradycardia and hypertension always",
+      "High platelet count above 1,000,000/µL",
+      "Elevated blood pH above 7.60"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pallor, fatigue, tachycardia, exertional dyspnea, and low Hb/Hct\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9513,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse notes prolonged bleeding after a routine fingerstick in a patient with normal platelet count and normal PT/INR, but prolonged aPTT. Which pathway is primarily affected?",
+    "options": [
+      "Intrinsic (and/or common) coagulation pathway",
+      "Extrinsic-only pathway",
+      "Renal tubular pathway",
+      "Pancreatic exocrine pathway"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intrinsic (and/or common) coagulation pathway\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9514,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is the INR standardized across laboratories?",
+    "options": [
+      "To allow consistent comparison of PT results regardless of thromboplastin reagent sensitivity",
+      "To measure white blood cell differential",
+      "To replace hemoglobin testing",
+      "To measure urine protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To allow consistent comparison of PT results regardless of thromboplastin reagent sensitivity\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9515,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has hemoglobin of 6.8 g/dL and is ordered 1 unit of PRBCs. Before starting the transfusion, the nurse must:",
+    "options": [
+      "Verify patient identity and blood unit details with another qualified nurse per policy, obtain baseline vital signs, and ensure patent IV access",
+      "Hang the blood with dextrose 5% in water",
+      "Infuse over 8 hours regardless of policy",
+      "Skip vital signs until the bag is empty"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Verify patient identity and blood unit details with another qualified nurse per policy, obtain baseline vital signs, and ensure patent IV access\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9516,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which solution is compatible with blood product administration?",
+    "options": [
+      "0.9% Sodium Chloride (Normal Saline)",
+      "Dextrose 5% in water (D5W)",
+      "Lactated Ringer’s (avoid per standard blood transfusion compatibility rules)",
+      "Hypotonic 0.225% saline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.9% Sodium Chloride (Normal Saline)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9517,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Ten minutes into a PRBC transfusion, a patient develops chills, fever, flank pain, and hypotension. What is the nurse’s first action?",
+    "options": [
+      "Stop the transfusion immediately, keep the IV line open with fresh normal saline using new tubing, and notify the physician/blood bank",
+      "Increase the transfusion rate to finish quickly",
+      "Give oral antipyretics and continue the same bag",
+      "Lower the head of the bed and leave"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop the transfusion immediately, keep the IV line open with fresh normal saline using new tubing, and notify the physician/blood bank\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9518,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does a low reticulocyte count in an anemic patient suggest?",
+    "options": [
+      "Inadequate bone marrow red blood cell production response",
+      "Rapid bone marrow regeneration",
+      "Normal high RBC turnover",
+      "Dehydration only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inadequate bone marrow red blood cell production response\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9519,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on warfarin starts taking a new medication that inhibits warfarin metabolism, and the INR rises from 2.4 to 4.6. What is the clinical implication?",
+    "options": [
+      "Increased risk of bleeding due to elevated INR above the usual 2.0–3.0 range",
+      "Increased risk of immediate stroke from under-anticoagulation",
+      "No effect on clotting",
+      "Warfarin is no longer active"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased risk of bleeding due to elevated INR above the usual 2.0–3.0 range\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9520,
+    "examTags": [
+      "MSN_BLOOD_COAGULATION_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition commonly elevates WBC count as part of the body’s immune response?",
+    "options": [
+      "Bacterial infection or acute inflammation",
+      "Mild dehydration alone",
+      "Low serum sodium alone",
+      "High vitamin D alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bacterial infection or acute inflammation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

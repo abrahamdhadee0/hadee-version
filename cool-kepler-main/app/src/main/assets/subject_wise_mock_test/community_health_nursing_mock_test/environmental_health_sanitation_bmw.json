@@ -1,0 +1,902 @@
+[
+  {
+    "id": 11849,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most reliable bacteriological indicator of recent fecal contamination of drinking water?",
+    "options": [
+      "Escherichia coli (thermotolerant coliforms — must be ZERO per 100 mL of drinking water)",
+      "Staphylococcus aureus",
+      "Clostridium perfringens (indicates remote fecal pollution)",
+      "Pseudomonas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Escherichia coli (thermotolerant coliforms — must be ZERO per 100 mL of drinking water)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11850,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the recommended minimum FREE RESIDUAL CHLORINE concentration required in routine chlorinated drinking water after a 1-hour contact period (and during cholera/diarrhea outbreaks or swimming pools)?",
+    "options": [
+      "0.5 mg/L (0.5 ppm) for routine drinking water; 1.0 mg/L in swimming pools; 2.0 mg/L during waterborne outbreaks/post-disaster",
+      "0.01 mg/L",
+      "10 mg/L",
+      "50 mg/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.5 mg/L (0.5 ppm) for routine drinking water; 1.0 mg/L in swimming pools; 2.0 mg/L during waterborne outbreaks/post-disaster\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11851,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which apparatus is used in public health to estimate the exact chlorine demand of a water sample (such as a village well) to determine the required dose of bleaching powder?",
+    "options": [
+      "Horrock’s Apparatus (6 white cups + 1 black cup; first white cup showing definite blue color with starch-iodide indicator gives the number of level scoops [2 g] of bleaching powder per 455 liters of water)",
+      "Kata thermometer",
+      "Sling psychrometer",
+      "Anemometer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Horrock’s Apparatus (6 white cups + 1 black cup; first white cup showing definite blue color with starch-iodide indicator gives the number of level scoops [2 g] of bleaching powder per 455 liters of water)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11852,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is \"Breakpoint Chlorination\" in municipal water treatment?",
+    "options": [
+      "The exact point at which the chlorine demand of organic matter and ammonia in water has been fully satisfied, and any further chlorine added appears directly as free residual chlorine",
+      "Boiling water for 10 minutes",
+      "Adding alum to settle turbidity",
+      "Filtering through sand"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The exact point at which the chlorine demand of organic matter and ammonia in water has been fully satisfied, and any further chlorine added appears directly as free residual chlorine\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11853,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In a Slow Sand Filter (biological filtration), what is the vital slimy gelatinous layer formed on the top of the sand bed consisting of algae, plankton, diatoms, and bacteria that removes 99.9% of pathogens?",
+    "options": [
+      "Schmutzdecke (vital layer / biological zoogleal layer)",
+      "Alum floc",
+      "Activated charcoal",
+      "Underdrainage gravel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Schmutzdecke (vital layer / biological zoogleal layer)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11854,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "High concentration of Nitrates (>50 mg/L) in well water contaminated by agricultural fertilizers causes which potentially fatal condition in bottle-fed infants?",
+    "options": [
+      "Infantile Methemoglobinemia (\"Blue Baby Syndrome\" — nitrates convert to nitrites in infant gut, oxidizing Fe2+ in hemoglobin to Fe3+)",
+      "Dental fluorosis",
+      "Goiter",
+      "Riboflavin deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infantile Methemoglobinemia (\"Blue Baby Syndrome\" — nitrates convert to nitrites in infant gut, oxidizing Fe2+ in hemoglobin to Fe3+)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11855,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What are the acceptable (desirable) and maximum permissible limits of Fluoride in drinking water in India according to BIS (IS 10500)?",
+    "options": [
+      "Desirable: 1.0 mg/L (0.5–0.8 mg/L prevents dental caries); Maximum permissible: 1.5 mg/L (>1.5 mg/L causes dental mottling; >3–6 mg/L causes crippling skeletal fluorosis)",
+      "10 mg/L",
+      "50 mg/L",
+      "0.001 mg/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Desirable: 1.0 mg/L (0.5–0.8 mg/L prevents dental caries); Maximum permissible: 1.5 mg/L (>1.5 mg/L causes dental mottling; >3–6 mg/L causes crippling skeletal fluorosis)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11856,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Hardness of water is caused primarily by dissolved bicarbonates, sulfates, and chlorides of which two cations?",
+    "options": [
+      "Calcium and Magnesium",
+      "Sodium and Potassium",
+      "Iron and Copper",
+      "Lead and Mercury"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium and Magnesium\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11857,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which fine particulate air pollutant has an aerodynamic diameter ≤ 2.5 micrometers, penetrates deep into pulmonary alveoli and systemic circulation, and causes cardiopulmonary mortality?",
+    "options": [
+      "PM2.5 (Fine particulate matter)",
+      "Coarse dust >100 microns",
+      "Nitrogen gas",
+      "Water vapor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PM2.5 (Fine particulate matter)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 11858,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which gas is the SINGLE best indoor chemical indicator of human occupancy and poor room ventilation?",
+    "options": [
+      "Carbon dioxide (CO2)",
+      "Sulfur dioxide",
+      "Ozone",
+      "Argon"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Carbon dioxide (CO2)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11859,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which instrument is used to measure the cooling power of air (assessing thermal comfort and air velocity in hospital wards and workplaces)?",
+    "options": [
+      "Kata Thermometer",
+      "Horrock’s apparatus",
+      "Audiometer",
+      "Lux meter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kata Thermometer\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11860,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to WHO and Indian industrial noise standards, continuous daily exposure to noise above what decibel (dB) level for 8 hours/day causes irreversible Noise-Induced Hearing Loss (NIHL)?",
+    "options": [
+      "45 dB",
+      "85 dB(A) (threshold of auditory damage; pain threshold is ~140 dB)",
+      "20 dB",
+      "60 dB"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"85 dB(A) (threshold of auditory damage; pain threshold is ~140 dB)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11861,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the minimum floor space (per capita) recommended for an adult in a habitable living room to prevent overcrowding and respiratory/contact disease transmission?",
+    "options": [
+      "50 to 100 sq. ft per person (2 persons in 110 sq. ft room; children 1–10 years count as half a unit, infants <12 months not counted)",
+      "10 sq. ft per person",
+      "500 sq. ft per person",
+      "20 sq. ft per person"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"50 to 100 sq. ft per person (2 persons in 110 sq. ft room; children 1–10 years count as half a unit, infants <12 months not counted)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11862,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In a sanitary Water-Seal Latrine (RCA Latrine — Research-cum-Action), what is the ideal depth of the water seal that prevents foul gases and flies from escaping?",
+    "options": [
+      "2 cm (0.75 inches; 20 mm)",
+      "25 cm",
+      "0.1 mm",
+      "50 cm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"2 cm (0.75 inches; 20 mm)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11863,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In modern Sewage Treatment Plants, the \"Activated Sludge Process\" represents which stage of sewage purification?",
+    "options": [
+      "Primary treatment (screening and grit chamber)",
+      "Secondary (Biological) treatment using aerobic microorganisms to oxidize dissolved organic matter",
+      "Tertiary chemical disinfection",
+      "Sludge incineration"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Secondary (Biological) treatment using aerobic microorganisms to oxidize dissolved organic matter\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11864,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which solid waste disposal method is considered the most sanitary and economical for urban municipal refuse when controlled properly?",
+    "options": [
+      "Open indiscriminate dumping",
+      "Controlled Tipping / Sanitary Landfill (trench, ramp, or area method covered daily with earth)",
+      "Dumping into rivers",
+      "Backyard burning"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Controlled Tipping / Sanitary Landfill (trench, ramp, or area method covered daily with earth)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11865,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the Biomedical Waste (BMW) Management Rules, 2016 (amended 2018/2019), into which color-coded bag/container should human anatomical waste, soiled dressings, cotton swabs contaminated with blood/body fluids, and expired/discarded medicines be segregated?",
+    "options": [
+      "Yellow bag (incineration / deep burial)",
+      "Red bag",
+      "Blue cardboard box",
+      "White translucent puncture-proof container"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Yellow bag (incineration / deep burial)\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 11866,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Into which color-coded container under BMW Management Rules 2016 should contaminated recyclable plastic waste such as IV tubing, IV bottles, catheters, urine bags, vacutainers, and syringes (without needles) be discarded?",
+    "options": [
+      "Yellow bag",
+      "Red bag (autoclaving/microwaving/hydroclaving followed by shredding and recycling — NEVER incinerate PVC plastics due to toxic dioxin/furan emissions)",
+      "Blue box",
+      "Black municipal bin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Red bag (autoclaving/microwaving/hydroclaving followed by shredding and recycling — NEVER incinerate PVC plastics due to toxic dioxin/furan emissions)\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 11867,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under BMW Management Rules 2016, what goes into the WHITE translucent puncture-proof container and the BLUE puncture-proof cardboard box respectively?",
+    "options": [
+      "White: Metallic sharps (needles, scalpels, blades, syringes with fixed needles); Blue: Broken/unbroken glassware and metallic body implants",
+      "White: Food waste; Blue: Anatomical waste",
+      "White: Cotton swabs; Blue: Urine bags",
+      "Both are for general paper waste"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"White: Metallic sharps (needles, scalpels, blades, syringes with fixed needles); Blue: Broken/unbroken glassware and metallic body implants\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 11868,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Within what maximum time limit must untreated Biomedical Waste be transported and disposed of at a Common Biomedical Waste Treatment Facility (CBWTF)?",
+    "options": [
+      "Within 48 hours",
+      "Within 7 days",
+      "Within 15 days",
+      "Within 1 month"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 48 hours\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11869,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the standard operating temperature, pressure, and holding time for steam sterilization in a hospital Autoclave?",
+    "options": [
+      "121°C at 15 psi (lbs/sq inch) pressure for 15–30 minutes (or 134°C at 30 psi for 3–5 minutes)",
+      "100°C at 0 psi for 5 minutes",
+      "60°C for 10 minutes",
+      "250°C dry heat for 1 minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"121°C at 15 psi (lbs/sq inch) pressure for 15–30 minutes (or 134°C at 30 psi for 3–5 minutes)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11870,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How do you distinguish an adult resting Anopheles mosquito from a Culex mosquito on a wall?",
+    "options": [
+      "Anopheles rests at an angle (45°) to the surface with spotted wings; Culex rests parallel (hunchbacked) to the surface with unspotted wings",
+      "Anopheles has white stripes on legs (tiger mosquito)",
+      "Culex rests at 90°",
+      "Both look identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anopheles rests at an angle (45°) to the surface with spotted wings; Culex rests parallel (hunchbacked) to the surface with unspotted wings\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11871,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which larvivorous fish species are widely introduced into wells, ornamental tanks, and ponds in India as biological control agents against mosquito larvae?",
+    "options": [
+      "Gambusia affinis (mosquito fish) and Poecilia reticulata (Guppy)",
+      "Rohu and Catla",
+      "Tilapia and Pomfret",
+      "Shark and Tuna"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gambusia affinis (mosquito fish) and Poecilia reticulata (Guppy)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11872,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which chemical is used as a space spray / fogging agent for adult mosquito knockdown during Dengue outbreaks, and which synthetic pyrethroid is used to impregnate Long-Lasting Insecticidal Nets (LLINs)?",
+    "options": [
+      "Malathion / Pyrethrum (space spray); Deltamethrin / Permethrin / Alpha-cypermethrin (LLINs)",
+      "Bleaching powder",
+      "Alum",
+      "Sodium bicarbonate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Malathion / Pyrethrum (space spray); Deltamethrin / Permethrin / Alpha-cypermethrin (LLINs)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11873,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How can the Housefly (Musca domestica) transmit typhoid, cholera, dysentery, and trachoma?",
+    "options": [
+      "Mechanical transmission (via hairy foot pads, body hairs, vomit drop, and fecal spots) — NOT biological multiplication",
+      "Biological cyclopropagative transmission via bite",
+      "Transovarial transmission",
+      "Airborne aerosol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mechanical transmission (via hairy foot pads, body hairs, vomit drop, and fecal spots) — NOT biological multiplication\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11874,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which rodenticide is a single-dose acute poison vs. a multi-dose anticoagulant rodenticide safer for household use?",
+    "options": [
+      "Zinc phosphide (acute single-dose); Warfarin / Bromadiolone (anticoagulant — antidote is Vitamin K1)",
+      "DDT; Malathion",
+      "Alum; Lime",
+      "Chlorine; Ozone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Zinc phosphide (acute single-dose); Warfarin / Bromadiolone (anticoagulant — antidote is Vitamin K1)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11875,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which skin infestation caused by the itch mite Sarcoptes scabiei spreads rapidly in overcrowded households/hostels and is treated by applying 5% Permethrin cream from neck to toe overnight (treating all family contacts simultaneously)?",
+    "options": [
+      "Scabies (classically affects finger webs, wrists, axillae, periumbilical area, and genitalia; spares face in adults)",
+      "Pediculosis capitis",
+      "Tinea capitis",
+      "Psoriasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Scabies (classically affects finger webs, wrists, axillae, periumbilical area, and genitalia; spares face in adults)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11876,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which environmental disaster in December 1984 in Bhopal, India, caused thousands of acute deaths and chronic pulmonary/ocular morbidity due to accidental release of a toxic industrial gas?",
+    "options": [
+      "Methyl Isocyanate (MIC) gas leak from Union Carbide pesticide plant",
+      "Carbon monoxide leak",
+      "Sulfur hexafluoride leak",
+      "Methane explosion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Methyl Isocyanate (MIC) gas leak from Union Carbide pesticide plant\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11877,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which greenhouse gas is the primary driver of global warming and climate change, while which pollutant class caused stratospheric Ozone Layer depletion (addressed by the Montreal Protocol)?",
+    "options": [
+      "Carbon dioxide (CO2) and Methane (CH4); Chlorofluorocarbons (CFCs)",
+      "Oxygen and Nitrogen",
+      "Helium and Neon",
+      "Hydrogen and Argon"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Carbon dioxide (CO2) and Methane (CH4); Chlorofluorocarbons (CFCs)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11878,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the immediate first-aid nursing intervention for a patient presenting with Heat Stroke (core body temperature >40°C / 104°F, hot dry flushed skin, and CNS dysfunction/delirium)?",
+    "options": [
+      "Rapid external cooling (cold/ice-water immersion, ice packs to neck/axillae/groin, tepid sponging with continuous fanning) and airway/IV fluid support — antipyretics like paracetamol are INEFFECTIVE",
+      "Wrapping in warm blankets",
+      "Giving aspirin only",
+      "Waiting 2 hours before cooling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid external cooling (cold/ice-water immersion, ice packs to neck/axillae/groin, tepid sponging with continuous fanning) and airway/IV fluid support — antipyretics like paracetamol are INEFFECTIVE\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11879,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In Disaster Management, what does the \"Disaster Cycle\" sequence consist of?",
+    "options": [
+      "Disaster Impact → Response (Search, Rescue, Triage, First Aid) → Recovery/Rehabilitation → Mitigation & Preparedness",
+      "Response only",
+      "Litigation → Punishment",
+      "None of the above"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Disaster Impact → Response (Search, Rescue, Triage, First Aid) → Recovery/Rehabilitation → Mitigation & Preparedness\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 11880,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In Mass Casualty Disaster Triage (START system), what do the four color tags (Red, Yellow, Green, Black) signify?",
+    "options": [
+      "Red: Immediate/Highest priority (life-threatening but salvageable); Yellow: Delayed/Urgent (serious, can wait 1–2 hrs); Green: Minor/Walking wounded; Black: Deceased or expectant/unsalvageable",
+      "Red: Minor injuries; Green: Critical ICU",
+      "Black: Priority 1 surgery",
+      "Yellow: Dead"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Red: Immediate/Highest priority (life-threatening but salvageable); Yellow: Delayed/Urgent (serious, can wait 1–2 hrs); Green: Minor/Walking wounded; Black: Deceased or expectant/unsalvageable\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 11881,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most common post-disaster public health priority immediately following floods, earthquakes, or cyclones?",
+    "options": [
+      "Provision of safe drinking water, emergency sanitation, shelter, and measles/tetanus/diarrhea surveillance (dead bodies do NOT cause epidemics unless from cholera/Ebola)",
+      "Mass indiscriminate vaccination against typhoid/cholera",
+      "Spraying streets with perfume",
+      "Cosmetic surgery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provision of safe drinking water, emergency sanitation, shelter, and measles/tetanus/diarrhea surveillance (dead bodies do NOT cause epidemics unless from cholera/Ebola)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 11882,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the recommended daily per capita water supply norm for domestic and drinking needs in urban vs. rural areas in India?",
+    "options": [
+      "Urban: 135–150 liters per capita per day (lpcd); Rural (Jal Jeevan Mission): 55 lpcd",
+      "2 liters per day",
+      "1,000 liters per day",
+      "10 liters per day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urban: 135–150 liters per capita per day (lpcd); Rural (Jal Jeevan Mission): 55 lpcd\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11883,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How is a \"Sanitary Well\" constructed to prevent surface contamination of groundwater?",
+    "options": [
+      "Located ≥15 m from pollution sources, lined inside with brick/cement down to ≥6 m (20 ft), parapet wall 70–75 cm high, sloping cement platform (1 m wide) with drain, covered top, and handpump/dedicated bucket",
+      "Open mud pit adjacent to cattle shed",
+      "Flat ground level without parapet",
+      "Inside a septic tank"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Located ≥15 m from pollution sources, lined inside with brick/cement down to ≥6 m (20 ft), parapet wall 70–75 cm high, sloping cement platform (1 m wide) with drain, covered top, and handpump/dedicated bucket\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11884,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which parasitic disease caused by Dracunculus medinensis was eradicated from India in 2000 through safe water supply, filtering water through fine mesh, and abolishing step wells?",
+    "options": [
+      "Guinea worm disease (Dracunculiasis — transmitted by ingesting water containing infected Cyclops water fleas)",
+      "Filariasis",
+      "Kala-azar",
+      "Malaria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Guinea worm disease (Dracunculiasis — transmitted by ingesting water containing infected Cyclops water fleas)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11885,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which heavy metal naturally contaminating deep tube-well groundwater in West Bengal, Bihar, and Bangladesh causes hyperkeratosis of palms/soles, \"raindrop\" skin pigmentation, and Blackfoot disease?",
+    "options": [
+      "Arsenic (permissible limit in drinking water: ≤ 0.01 mg/L or 10 ppb)",
+      "Zinc",
+      "Calcium",
+      "Magnesium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Arsenic (permissible limit in drinking water: ≤ 0.01 mg/L or 10 ppb)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11886,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In hospital infection control, what is the recommended freshly prepared Sodium Hypochlorite concentration used to disinfect a large blood or body fluid spill (>10 mL) on the floor?",
+    "options": [
+      "1% Sodium Hypochlorite (10,000 ppm available chlorine) with 10–20 minutes contact time (0.5% for routine disinfection/small spills)",
+      "0.001%",
+      "50%",
+      "Plain tap water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1% Sodium Hypochlorite (10,000 ppm available chlorine) with 10–20 minutes contact time (0.5% for routine disinfection/small spills)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 11887,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the ideal daytime and nighttime illumination level (in Lux) recommended for hospital wards and operating rooms?",
+    "options": [
+      "General ward: 100–300 Lux; Operating theater field: 10,000–50,000 Lux",
+      "5 Lux in operating room",
+      "1,00,000 Lux in sleeping ward",
+      "1 Lux everywhere"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"General ward: 100–300 Lux; Operating theater field: 10,000–50,000 Lux\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11888,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the recommended minimum window area for natural lighting and cross-ventilation in a habitable room?",
+    "options": [
+      "At least 10% to 20% of the floor area (with doors and windows combined equal to 2/5th of floor area)",
+      "1% of floor area",
+      "Zero windows",
+      "80% of floor area"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 10% to 20% of the floor area (with doors and windows combined equal to 2/5th of floor area)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11889,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which air pollution event in December 1952 caused over 4,000 excess cardiopulmonary deaths in 5 days due to sulfur dioxide and smoke trapped by temperature inversion?",
+    "options": [
+      "The Great London Smog of 1952",
+      "Chernobyl disaster",
+      "Fukushima disaster",
+      "Minamata incident"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The Great London Smog of 1952\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11890,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How does Carbon Monoxide (CO) from incomplete combustion of fuels/vehicle exhaust cause acute fatal tissue hypoxia?",
+    "options": [
+      "Binds to hemoglobin with ~200–250 times higher affinity than oxygen, forming Carboxyhemoglobin (cherry-red skin/mucosa) and shifting the oxyhemoglobin dissociation curve to the left",
+      "Destroys alveoli directly",
+      "Causes bronchospasm only",
+      "Lowers blood glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Binds to hemoglobin with ~200–250 times higher affinity than oxygen, forming Carboxyhemoglobin (cherry-red skin/mucosa) and shifting the oxyhemoglobin dissociation curve to the left\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11891,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which method of household water purification kills all vegetative bacteria, viruses, protozoan cysts (Giardia, Cryptosporidium), and helminth eggs within 1–5 minutes of rolling boil?",
+    "options": [
+      "Boiling (rolling boil for 1–5 minutes; store in the same covered vessel)",
+      "Simple cloth straining",
+      "Adding alum only",
+      "Sunlight for 5 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Boiling (rolling boil for 1–5 minutes; store in the same covered vessel)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11892,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is \"SODIS\" (Solar Water Disinfection), a low-cost household water treatment method endorsed by WHO?",
+    "options": [
+      "Exposing clear transparent PET plastic bottles filled with low-turbidity water to direct sunlight for 6 hours (UV-A radiation + thermal heating)",
+      "Storing water in dark clay pots",
+      "Freezing water",
+      "Adding salt"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exposing clear transparent PET plastic bottles filled with low-turbidity water to direct sunlight for 6 hours (UV-A radiation + thermal heating)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11893,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which septic tank retention period is recommended for domestic sewage sedimentation and anaerobic digestion before effluent enters a soakage pit?",
+    "options": [
+      "24 hours (1 day)",
+      "5 minutes",
+      "6 months",
+      "1 hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"24 hours (1 day)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11894,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which biological vector index measures the density of rat fleas on rodents to assess Plague epidemic risk?",
+    "options": [
+      "Total Flea Index (average number of fleas per rat) and Cheopis Index (average number of Xenopsylla cheopis per rat; >1 indicates plague hazard)",
+      "Breteau Index",
+      "Spleen Rate",
+      "Pearl Index"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Total Flea Index (average number of fleas per rat) and Cheopis Index (average number of Xenopsylla cheopis per rat; >1 indicates plague hazard)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11895,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the maximum permissible turbidity of safe drinking water in Nephelometric Turbidity Units (NTU) so that chlorination remains effective?",
+    "options": [
+      "< 1 NTU (desirable) and never > 5 NTU (suspended particles shield microbes from chlorine)",
+      "50 NTU",
+      "100 NTU",
+      "25 NTU"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 1 NTU (desirable) and never > 5 NTU (suspended particles shield microbes from chlorine)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11896,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which radiation unit measures the biological equivalent dose absorbed by human tissue (used in monitoring occupational radiation exposure of hospital radiography/cath-lab nurses)?",
+    "options": [
+      "Sievert (Sv) / Rem (occupational limit: 20 mSv/year averaged over 5 years; pregnant workers ≤1 mSv to fetus)",
+      "Decibel",
+      "Lux",
+      "Pascal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sievert (Sv) / Rem (occupational limit: 20 mSv/year averaged over 5 years; pregnant workers ≤1 mSv to fetus)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11897,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which vector breeds specifically in dirty, polluted stagnant water such as open drains, cesspools, and septic tanks?",
+    "options": [
+      "Culex quinquefasciatus (vector of Bancroftian Filariasis)",
+      "Anopheles (clean water)",
+      "Aedes aegypti (clean artificial containers)",
+      "Mansonia (aquatic plants like Pistia)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Culex quinquefasciatus (vector of Bancroftian Filariasis)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11898,
+    "examTags": [
+      "CHN_ENVIRONMENTAL_HEALTH_BMW_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the core principle of the \"One Health\" approach promoted by WHO, FAO, WOAH, and UNEP?",
+    "options": [
+      "Recognizing that the health of humans, domestic and wild animals, plants, and the wider environment are closely linked and interdependent",
+      "Treating only human hospital patients",
+      "Separating veterinary and medical departments completely",
+      "Focusing exclusively on space medicine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recognizing that the health of humans, domestic and wild animals, plants, and the wider environment are closely linked and interdependent\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": 15687,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "According to WHO classification of neonatal temperature (axillary/rectal), which range defines \"cold stress\" (mild hypothermia) and \"moderate hypothermia\"?",
+    "options": [
+      "Normal: 36.5°C to 37.5°C; Cold stress: 36.0°C to 36.4°C; Moderate hypothermia: 32.0°C to 35.9°C; Severe hypothermia: < 32.0°C",
+      "Normal: 34.0°C to 35.0°C; Severe hypothermia: < 36.0°C",
+      "Normal: 38.0°C to 39.0°C; Cold stress: 37.0°C to 37.9°C",
+      "Moderate hypothermia: 36.6°C to 37.4°C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Normal: 36.5°C to 37.5°C; Cold stress: 36.0°C to 36.4°C; Moderate hypothermia: 32.0°C to 35.9°C; Severe hypothermia: < 32.0°C\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15688,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How do newborns primarily generate heat in response to cold exposure since infants cannot shiver effectively?",
+    "options": [
+      "Non-shivering thermogenesis via metabolic breakdown of brown adipose tissue (brown fat) located around the scapulae, neck, axillae, mediastinum, and kidneys",
+      "Vigorous skeletal muscle shivering from birth",
+      "Sweating profusely to trap heat",
+      "High-dose thyroid hormone injections"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Non-shivering thermogenesis via metabolic breakdown of brown adipose tissue (brown fat) located around the scapulae, neck, axillae, mediastinum, and kidneys\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15689,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Immediately after birth, a wet newborn is placed on a cold metal examination table in a drafty room. Which three heat-loss mechanisms are occurring simultaneously?",
+    "options": [
+      "Evaporation (drying of amniotic fluid from skin), conduction (direct contact with cold metal table), and convection (air currents/drafts moving across skin)",
+      "Osmosis, filtration, and diffusion",
+      "Sublimation and condensation",
+      "Active transport only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Evaporation (drying of amniotic fluid from skin), conduction (direct contact with cold metal table), and convection (air currents/drafts moving across skin)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15690,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the immediate \"warm chain\" nursing action right at delivery to prevent heat loss in a term newborn?",
+    "options": [
+      "Dry the baby thoroughly with a warm towel immediately, discard the wet towel, place the baby skin- to-skin on the mother’s chest/abdomen, cover with a warm blanket and cap, and delay the first bath",
+      "Give a warm soapy bath at 5 minutes of age",
+      "Place the unclothed baby under an air conditioner vent",
+      "Delay drying until after the mother’s placenta is delivered 30 minutes later"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dry the baby thoroughly with a warm towel immediately, discard the wet towel, place the baby skin- to-skin on the mother’s chest/abdomen, cover with a warm blanket and cap, and delay the first bath\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15691,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A newborn has moderate hypothermia (temperature 34.2°C) and is otherwise stable without severe complications. Which rewarming method is appropriate?",
+    "options": [
+      "Active rewarming using Kangaroo Mother Care (skin-to-skin contact), a radiant warmer, or a warmed incubator while checking temperature every 30–60 minutes and monitoring blood glucose",
+      "Plunging the infant into hot bath water (45°C)",
+      "Placing a heating pad directly on bare skin without temperature control",
+      "Ignoring temperature and waiting 24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Active rewarming using Kangaroo Mother Care (skin-to-skin contact), a radiant warmer, or a warmed incubator while checking temperature every 30–60 minutes and monitoring blood glucose\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15692,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a newborn is cared for on an open radiant warmer in \"servo (skin) control\" mode, where is the skin temperature probe attached, and how should it be secured?",
+    "options": [
+      "Attached flat against clean dry skin on the right upper quadrant of the abdomen (avoiding bony prominences, brown fat/liver hotspots if contraindicated by unit protocol, or areas where the baby lies directly on the probe), covered with a reflective foil-backed probe cover/patch, and set to target ~36.5°C",
+      "Hanging freely in mid-air 20 cm above the baby",
+      "Taped around the baby’s ankle with tight adhesive tape",
+      "Dipped in water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Attached flat against clean dry skin on the right upper quadrant of the abdomen (avoiding bony prominences, brown fat/liver hotspots if contraindicated by unit protocol, or areas where the baby lies directly on the probe), covered with a reflective foil-backed probe cover/patch, and set to target ~36.5°C\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15693,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why does a hypothermic newborn rapidly develop hypoglycemia and metabolic acidosis?",
+    "options": [
+      "Cold stress increases glucose consumption and lipolysis/free fatty acid oxidation, depleting glycogen stores and generating organic acids while peripheral vasoconstriction and hypoperfusion worsen lactic acidosis",
+      "Cold stops insulin secretion permanently and causes diabetic ketoacidosis",
+      "Cold increases hepatic glycogen synthesis tenfold",
+      "Cold converts lactic acid into glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cold stress increases glucose consumption and lipolysis/free fatty acid oxidation, depleting glycogen stores and generating organic acids while peripheral vasoconstriction and hypoperfusion worsen lactic acidosis\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 15694,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical signs are commonly observed in a newborn with hypothermia?",
+    "options": [
+      "Cool skin (especially feet/hands/abdomen), lethargy/poor activity, poor feeding/sucking, weak cry, bradycardia/tachypnea, and in severe cases sclerema (skin hardening)",
+      "Bounding tachycardia with flushed sweating skin and hyperactive kicking",
+      "High-pitched screaming with bulging fontanelle and temperature 39.5°C",
+      "Clear pink skin with vigorous sucking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cool skin (especially feet/hands/abdomen), lethargy/poor activity, poor feeding/sucking, weak cry, bradycardia/tachypnea, and in severe cases sclerema (skin hardening)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15695,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why do preterm and low-birth-weight (LBW) infants lose heat even faster than term infants?",
+    "options": [
+      "Higher surface-area-to-volume ratio, thin permeable skin with minimal keratin/epidermal barrier, very little subcutaneous fat and brown fat stores, and immature metabolic/vasomotor control",
+      "Excess thick layers of body fat that block warmth",
+      "Higher body mass relative to surface area",
+      "Adult-level sweat glands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Higher surface-area-to-volume ratio, thin permeable skin with minimal keratin/epidermal barrier, very little subcutaneous fat and brown fat stores, and immature metabolic/vasomotor control\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15696,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is Kangaroo Mother Care (KMC) and how does it help prevent/treat hypothermia?",
+    "options": [
+      "Early, continuous, prolonged skin-to-skin contact between the infant (wearing only diaper, hat, and socks) and mother’s/caregiver’s bare chest, combined with exclusive breastfeeding and supportive follow-up—providing thermal synchrony without burns or power failures",
+      "Keeping the infant in a dark cage without touching the mother",
+      "Feeding solid rice cereal at 2 days of age",
+      "Submerging the baby in a kangaroo pouch made of plastic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Early, continuous, prolonged skin-to-skin contact between the infant (wearing only diaper, hat, and socks) and mother’s/caregiver’s bare chest, combined with exclusive breastfeeding and supportive follow-up—providing thermal synchrony without burns or power failures\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15697,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which heat-loss mechanism is minimized by placing a pre-warmed blanket or mattress over a cold examination/resuscitation surface before placing the infant down?",
+    "options": [
+      "Conduction (heat transfer by direct physical contact between two surfaces of different temperatures)",
+      "Evaporation",
+      "Radiation",
+      "Convection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Conduction (heat transfer by direct physical contact between two surfaces of different temperatures)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15698,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which heat-loss mechanism is reduced by keeping doors and windows closed and avoiding fans/drafts blowing across the infant?",
+    "options": [
+      "Convection (heat loss to moving air currents/drafts)",
+      "Conduction",
+      "Evaporation",
+      "Osmosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Convection (heat loss to moving air currents/drafts)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15699,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which heat-loss mechanism occurs when heat radiates from a warm infant’s body to a nearby cold windowpane or cold incubator wall without direct contact?",
+    "options": [
+      "Radiation",
+      "Conduction",
+      "Evaporation",
+      "Filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Radiation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15700,
+    "examTags": [
+      "chn_hypothermia_newborns_children",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When is the first routine bath typically recommended for a healthy term newborn in hospital/community settings?",
+    "options": [
+      "After temperature is stable (ideally delayed for at least 24 hours, or at least 6 hours after birth once stable and feeding well), using warm water in a warm room and drying/wrapping immediately",
+      "At 2 minutes of life in cool water",
+      "Immediately after delivery before drying",
+      "Only at 3 months of age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"After temperature is stable (ideally delayed for at least 24 hours, or at least 6 hours after birth once stable and feeding well), using warm water in a warm room and drying/wrapping immediately\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

@@ -1,0 +1,752 @@
+[
+  {
+    "id": 24406,
+    "question": "Which zone of the Operating Theatre (OT) suite requires full surgical attire, surgical masks, head covers, and dedicated OT footwear?",
+    "options": [
+      "Unrestricted zone (receiving/waiting area)",
+      "Semi-restricted zone (corridors, sterile storage, clean core)",
+      "Restricted zone (operating rooms and scrub sink areas)",
+      "Administrative reception desk"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The restricted zone houses active operating rooms and scrub areas, requiring masks in addition to scrub suits and caps to protect open sterile fields.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24407,
+    "question": "According to Association of periOperative Registered Nurses (AORN) sterile technique standards, which areas of a sterile surgical gown are considered sterile once worn?",
+    "options": [
+      "The entire gown including the back and axillae",
+      "The front of the gown from the chest (axillary line) to the level of the sterile field/waist, and the sleeves from 2 inches above the elbow to the cuff",
+      "Below the waist and the back of the gown",
+      "Only the collar and cuffs"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The back, neck/shoulders, axillae, and areas below waist/table level are always considered unsterile.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24408,
+    "question": "What width of the outer border around a draped sterile instrument table (back table or Mayo stand) is universally considered unsterile?",
+    "options": [
+      "1 inch (2.5 cm) border",
+      "0.1 inch",
+      "6 inches",
+      "The entire top surface"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A 1-inch (2.5 cm) margin around the perimeter of any sterile drape or peel pouch is treated as contaminated; only the top horizontal surface is sterile.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24409,
+    "question": "While opening a sterile wrapped instrument pack on a back table, in which direction should the circulating nurse open the FIRST (outermost) flap?",
+    "options": [
+      "Toward themselves first",
+      "Away from themselves (the farthest flap first), followed by the side flaps, and the nearest flap last",
+      "Left flap first, then away",
+      "Any random order"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Opening the farthest flap first prevents the unsterile arm from reaching across the exposed sterile interior of the pack.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24410,
+    "question": "How should two scrubbed, sterile surgical team members pass each other inside the operating room to avoid contamination?",
+    "options": [
+      "Face-to-back",
+      "Back-to-back or front-to-front (sterile-to-sterile or unsterile-to-unsterile)",
+      "Brushing past the circulating nurse",
+      "Turning their backs toward the open surgical incision"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sterile areas must only contact sterile areas (front-to-front) and unsterile areas only unsterile areas (back-to-back); scrubbed personnel must always face the sterile field.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24411,
+    "question": "What is \"strike-through contamination\" in the operating room, and how must it be managed immediately?",
+    "options": [
+      "Moisture soaking through a sterile drape or gown from an unsterile surface beneath, wicking microorganisms upward; it must be covered immediately with an impervious sterile drape or replaced",
+      "Dropping a non-sterile sponge on the floor",
+      "Turning off the overhead surgical light",
+      "A power failure in the autoclave"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Capillary action through wet fabric creates a microbial pathway between unsterile and sterile surfaces, rendering the wet area contaminated.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24412,
+    "question": "During a pre-operative surgical hand scrub, how must hands and forearms be held while rinsing and walking into the operating room?",
+    "options": [
+      "Hands held higher than the elbows so water runs downward from cleanest (fingertips) to least clean (elbows)",
+      "Hands hanging down below the waist",
+      "Hands clasped behind the back",
+      "Elbows higher than the hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Keeping hands above elbow level prevents contaminated water from upper arms from flowing back onto scrubbed hands.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24413,
+    "question": "Which gloving method is mandatory for a scrub nurse who has just donned a sterile surgical gown?",
+    "options": [
+      "Closed-gloving technique (hands remain inside the gown cuffs until pulled into the sterile gloves)",
+      "Open-gloving technique with bare hands",
+      "Non-sterile exam gloving",
+      "Gloving before gowning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Closed gloving prevents bare skin from ever touching the outside of the sterile glove or gown sleeve.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24414,
+    "question": "What are the recommended environmental parameters inside a standard operating room to suppress airborne microbial growth and maintain patient normothermia?",
+    "options": [
+      "Positive air pressure relative to corridors, ≥20 air changes per hour (HEPA filtered), temperature 20 °C–24 °C, and relative humidity 20%–60%",
+      "Negative air pressure with open windows",
+      "Temperature 35 °C and humidity 95%",
+      "2 air changes per hour without filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Positive pressure pushes airborne microbes out of the OR when doors open, while controlled humidity prevents static sparks and microbial proliferation.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24415,
+    "question": "When preparing the patient's skin with an alcohol-based surgical antiseptic (such as 2% chlorhexidine gluconate in 70% isopropyl alcohol), what critical fire-safety precaution must the OT nurse enforce before electrocautery use?",
+    "options": [
+      "Allow the antiseptic solution to dry completely (minimum 3 minutes) and prevent pooling beneath the patient or drapes before applying drapes or activating electrosurgery",
+      "Apply drapes immediately while the skin is wet",
+      "Use 100% oxygen directly over the wet alcohol prep",
+      "Wipe off the antiseptic with sterile water immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pooled alcohol vapors trapped under surgical drapes can ignite from an electrocautery spark, causing catastrophic surgical fires (the \"fire triad\": oxidizer, ignition source, fuel). Nurse",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24416,
+    "question": "What are the three distinct time phases of the World Health Organization (WHO) Surgical Safety Checklist?",
+    "options": [
+      "Admission, Discharge, and Follow-up",
+      "Sign In (before induction of anesthesia), Time Out (before skin incision), and Sign Out (before patient leaves the operating room)",
+      "Scrubbing, Gowning, and Gloving",
+      "Induction, Intubation, and Extubation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The WHO 19-item checklist cuts surgical mortality and major complications by over 30% through structured team pauses at three critical checkpoints.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24417,
+    "question": "During which phase of the WHO Surgical Safety Checklist does the ENTIRE surgical team pause to verbally confirm patient identity, correct surgical site/side, procedure, and prophylactic antibiotic administration within 60 minutes?",
+    "options": [
+      "Sign In",
+      "Time Out (immediately prior to skin incision)",
+      "Sign Out",
+      "Post-anesthesia discharge"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "confirms timely antimicrobial prophylaxis. \"Time Out\" prevents wrong-patient, wrong-site, and wrong-procedure sentinel events and",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24418,
+    "question": "Which verification steps occur during the \"Sign Out\" phase of the WHO Surgical Safety Checklist before the patient leaves the OR?",
+    "options": [
+      "Confirmation of procedure name recorded, completion of sponge/instrument/needle counts, accurate labeling of surgical specimens, and review of equipment issues and key recovery concerns",
+      "Checking the patient's fasting status",
+      "Marking the surgical site with an indelible pen",
+      "Testing the pulse oximeter battery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sign Out closes the safety loop on retained surgical items, specimen identification, and PACU care priorities.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24419,
+    "question": "Which nursing role in the operating room remains UNSTERILE, manages the overall OR environment, documents intraoperative care, opens sterile supplies onto the field, and acts as the patient's advocate?",
+    "options": [
+      "Scrub nurse",
+      "Circulating nurse (registered nurse)",
+      "First surgical assistant",
+      "Perfusionist"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The circulating nurse coordinates safety checks, positioning, grounding pad placement, counts, specimen handling, and communication outside the sterile field.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24420,
+    "question": "Which responsibility belongs specifically to the SCRUB NURSE within the sterile field?",
+    "options": [
+      "Witnessing the surgical informed consent in the holding area",
+      "Preparing and organizing the sterile Mayo stand and back table, passing instruments safely to the surgeon, maintaining tissue/specimen integrity on the field, and performing surgical counts with the circulating nurse",
+      "Transporting the patient from the ward",
+      "Administering general anesthesia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The scrub nurse anticipates surgical steps, keeps instruments clean and accounted for, and enforces sterile field boundaries.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24421,
+    "question": "In perioperative safety communication, what does the assertive escalation framework \"CUS\" stand for when a nurse spots a critical safety breach?",
+    "options": [
+      "Clean, Utilize, Sterilize",
+      "\"I am Concerned — I am Uncomfortable — This is a Safety issue!\"",
+      "Check, Update, Sign",
+      "Count, Unpack, Store"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Derived from TeamSTEPPS, CUS empowers any team member to stop the line respectfully when patient safety is threatened.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24422,
+    "question": "When should surgical site marking be performed, and by whom?",
+    "options": [
+      "By the circulating nurse after the patient is draped",
+      "Prior to transport to the OR while the patient is awake and involved, by the operating surgeon (or proceduralist) using an indelible skin marker",
+      "By the PACU nurse after surgery",
+      "Only on midline single-organ incisions"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Site marking is mandatory for all procedures involving laterality (left/right), multiple structures (fingers/toes), or multiple levels (spine), visible after prepping and draping.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24423,
+    "question": "Prophylactic intravenous surgical antibiotics (such as cefazolin) should ideally be infused within what timeframe prior to surgical skin incision to achieve bactericidal tissue concentrations?",
+    "options": [
+      "Within 60 minutes prior to incision (or within 120 minutes for vancomycin and fluoroquinolones)",
+      "24 hours before surgery",
+      "Only after skin closure",
+      "6 hours after incision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Timing infusion within 60 minutes (and redosing for prolonged procedures >2 half-lives or blood loss >1,500 mL) markedly lowers surgical site infection (SSI) rates.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24424,
+    "question": "At which four standard checkpoints must surgical counts (sponges, sharps, and instruments) be performed audibly and concurrently by the scrub person and circulating nurse?",
+    "options": [
+      "(1) Baseline before incision, (2) Before closure of a cavity within a cavity (e.g., uterus), (3) Before wound closure begins (peritoneum/fascia), and (4) At skin closure / end of procedure",
+      "Only once at the end of the day",
+      "Only when a sponge looks missing",
+      "Before the patient arrives in the hospital"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A count is also mandatory whenever either the scrub nurse or circulating nurse is permanently relieved during a case.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24425,
+    "question": "What safety feature must ALL surgical sponges (raytecs, laparotomy pads) used inside an open body cavity possess?",
+    "options": [
+      "A radiopaque X-ray-detectable filament/strip woven into the sponge",
+      "Bright green dye",
+      "Cotton wool filling",
+      "Adhesive backing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Radiopaque markers allow rapid identification via intraoperative radiography if a count discrepancy occurs; non-radiopaque dressing gauze must never be opened onto the sterile field before skin closure.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24426,
+    "question": "If a surgical sponge or needle count is INCORRECT at the start of wound closure, what is the immediate mandatory sequence of actions?",
+    "options": [
+      "Close the skin quickly and document \"count incorrect\"",
+      "Notify the surgeon immediately → Pause closure → Recount all items → Search the sterile field, drapes, kick buckets, and floor → If still unresolved, obtain an intraoperative X-ray before the patient leaves the OR",
+      "Discard the kick bucket bags outside the OR",
+      "Ignore a single missing 4×4 sponge"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Nothing (trash, linen, or instruments) may leave the OR until the count is reconciled or an intraoperative radiograph rules out a retained surgical item (RSI).",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24427,
+    "question": "How should sharp surgical instruments (such as scalpel blades and suture needles) be passed between the scrub nurse and the surgeon to prevent percutaneous injuries?",
+    "options": [
+      "Hand-to-hand directly across the incision",
+      "Using a \"hands-free\" neutral zone (magnetic mat or kidney basin) with verbal notification (\"Sharp!\") so two hands never touch the sharp simultaneously",
+      "Tossing onto the Mayo stand",
+      "Leaving uncapped needles loose on the drape"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The neutral-zone technique eliminates hand-to-hand passing collisions, the single most common mechanism of intraoperative sharps injuries.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24428,
+    "question": "Which instrument-passing technique involves the scrub nurse placing a clamped hemostat or needle holder firmly into the surgeon's palm in a position ready for immediate use?",
+    "options": [
+      "Slap-and-lock placement into the surgeon's palm with the box lock/tip oriented toward the operative site",
+      "Pointing the sharp tip directly at the surgeon's fingers",
+      "Holding the ring handles while the surgeon grasps the tips",
+      "Placing it behind the surgeon's back"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Firmly placing the curved tip toward the thumb/operative field allows the surgeon to use the instrument without looking away from the wound.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24429,
+    "question": "How must a fresh tissue specimen sent for an intraoperative FROZEN SECTION (rapid histopathological margin diagnosis) be transported to pathology?",
+    "options": [
+      "Immersed in 10% neutral buffered formalin",
+      "Fresh and dry (or on saline-moistened gauze) in a sterile container WITHOUT formalin fixative",
+      "Frozen in liquid nitrogen inside the OR",
+      "Submersed in alcohol"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Formalin fixes proteins and prevents cryostat freezing/sectioning; routine permanent biopsies go in 10% formalin (10:1 fixative-to-tissue volume), whereas microbiology cultures go in sterile saline without formalin.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24430,
+    "question": "Where should the dispersive return electrode (grounding pad) for monopolar electrosurgery (Bovie) be placed on the patient?",
+    "options": [
+      "Over a bony prominence or metal hip prosthesis",
+      "Over a clean, dry, hair-free, well-vascularized large muscle mass (such as the anterior thigh or buttock) as close as practical to the surgical site",
+      "Over thick scar tissue or hairy skin",
+      "Directly over ECG electrodes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Good tissue vascularity and full pad-to-skin contact prevent high current density and alternate-site thermal burns (bipolar cautery does not require a grounding pad).",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24431,
+    "question": "When placing a patient in the LITHOTOMY position for gynecological or urological surgery, how must the legs be raised and lowered?",
+    "options": [
+      "One leg at a time rapidly",
+      "Both legs raised and lowered slowly and simultaneously by two personnel to prevent lumbar spine torsion, hip dislocation, and sudden hypotension (from venous pooling)",
+      "With the lateral knees pressed hard against unpadded metal stirrups",
+      "With arms abducted >120°"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Padding the lateral fibular head prevents common peroneal nerve injury (foot drop), and simultaneous slow lowering prevents sudden preload drop.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24432,
+    "question": "To prevent brachial plexus stretch injury when positioning a patient supine with arms on armboards, the patient's arms must NEVER be abducted beyond:",
+    "options": [
+      "90 degrees (with palms facing upward / supinated)",
+      "30 degrees",
+      "150 degrees",
+      "180 degrees"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abducting arms >90° stretches the brachial plexus over the humeral head and first rib, causing postoperative upper-limb neuropathy.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24433,
+    "question": "What is the maximum safe continuous inflation time and recommended pressure for a pneumatic limb tourniquet on the lower extremity of a healthy adult?",
+    "options": [
+      "Maximum 90–120 minutes (upper extremity: 60–90 minutes) at ~100–150 mmHg above systolic blood pressure (or Limb Occlusion Pressure)",
+      "6 hours at 500 mmHg",
+      "10 minutes at 50 mmHg",
+      "Unlimited duration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prolonged tourniquet ischemia causes nerve palsy, rhabdomyolysis, and metabolic acidosis/hypotension upon deflation; the OT nurse alerts the surgeon at 60 minutes and every 15–30 minutes thereafter. (SBAR) & Sterilization",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24434,
+    "question": "Malignant Hyperthermia (MH) is a life-threatening pharmacogenetic hypermetabolic crisis triggered in susceptible patients (RYR1 mutation) by:",
+    "options": [
+      "Volatile inhaled anesthetics (sevoflurane, desflurane, isoflurane, halothane) and the depolarizing muscle relaxant succinylcholine",
+      "Propofol and midazolam",
+      "Local lidocaine infiltration",
+      "Cefazolin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Uncontrolled Ca2+ release from skeletal muscle sarcoplasmic reticulum causes sustained muscle rigidity, hypercarbia, hyperkalemia, rhabdomyolysis, and fulminant hyperthermia.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24435,
+    "question": "What is typically the EARLIEST reliable clinical sign of an acute Malignant Hyperthermia crisis under general anesthesia?",
+    "options": [
+      "Unexplained, rapid rise in End-Tidal CO2 (ETCO2) despite increased minute ventilation, accompanied by tachycardia and masseter muscle rigidity",
+      "Late temperature spike to 41 °C",
+      "Hypoglycemia",
+      "Bradycardia with low ETCO2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rising ETCO2 and sinus tachycardia precede extreme fever by many minutes; early recognition dramatically improves survival.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24436,
+    "question": "What is the specific life-saving antidote administered immediately during a Malignant Hyperthermia crisis?",
+    "options": [
+      "Intravenous Dantrolene sodium (2.5 mg/kg IV rapid bolus, repeated until signs subside)",
+      "Naloxone",
+      "Flumazenil",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dantrolene binds ryanodine receptors (RyR1) to block sarcoplasmic reticulum Ca2+ release; simultaneously stop all volatile agents, hyperventilate with 100% O2, apply active cooling, and treat hyperkalemia.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24437,
+    "question": "During rapid-sequence induction (RSI) of general anesthesia in a patient at high risk of gastric aspiration, what is the Sellick maneuver?",
+    "options": [
+      "Firm backward pressure applied to the cricoid cartilage to compress the upper esophagus against the cervical vertebrae until endotracheal tube cuff inflation is confirmed",
+      "Pulling the mandible forward",
+      "Elevating the patient's legs",
+      "Compressing the carotid artery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cricoid pressure helps prevent passive regurgitation of gastric contents into the pharynx during induction.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24438,
+    "question": "Local Anesthetic Systemic Toxicity (LAST)—manifesting as circumoral numbness, tinnitus, metallic taste, seizures, and cardiovascular collapse after regional nerve block —is treated specifically with:",
+    "options": [
+      "20% Intravenous Lipid Emulsion (Intralipid) therapy",
+      "Dantrolene",
+      "Protamine sulfate",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "20% lipid emulsion acts as a \"lipid sink\" that sequesters lipophilic local anesthetics (such as bupivacaine) away from myocardial sodium channels.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24439,
+    "question": "Why is maintaining intraoperative normothermia (core temperature ≥36.0 °C) using forced-air warming blankets and warmed IV fluids a core perioperative quality standard?",
+    "options": [
+      "Inadvertent perioperative hypothermia increases surgical site infections (by vasoconstriction/impaired neutrophil killing), coagulopathy/blood loss, cardiac arrhythmias, and delayed drug metabolism",
+      "It prevents spinal headache",
+      "It eliminates the need for anesthesia",
+      "It reduces autoclave cycle time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Even mild hypothermia (34 °C–35.5 °C) triples SSI rates and impairs platelet aggregation.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24440,
+    "question": "During Post-Anesthesia Care Unit (PACU) patient handover from the OR team to the PACU nurse, what does the structured communication tool \"SBAR\" stand for?",
+    "options": [
+      "Situation, Background, Assessment, Recommendation",
+      "Sterile, Clean, Contaminated, Dirty",
+      "Sign In, Break, Assess, Release",
+      "Surgery, Bleeding, Anesthesia, Recovery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "SBAR ensures concise, standardized transfer of procedure details, allergies, airway/anesthesia course, blood loss/fluid balance, drains, and postoperative orders.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24441,
+    "question": "Which clinical scoring system is most widely used in the PACU to evaluate a patient's readiness for discharge from Phase I recovery (assessing activity, respiration, circulation, consciousness, and oxygen saturation)?",
+    "options": [
+      "Modified Aldrete Score (target ≥9 out of 10)",
+      "Apgar Score",
+      "Bishop Score",
+      "Braden Scale"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each of the 5 parameters in the Modified Aldrete Score is graded 0–2 (maximum 10), with ≥9 indicating safe physiological recovery.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24442,
+    "question": "What is the most common immediate airway complication in the PACU following extubation, caused by the relaxed tongue falling back against the posterior pharyngeal wall?",
+    "options": [
+      "Upper airway obstruction (managed initially with head-tilt/chin-lift or jaw-thrust maneuver and supplemental oxygen)",
+      "Pulmonary embolism",
+      "Tension pneumothorax",
+      "Tracheoesophageal fistula"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Residual anesthetic and neuromuscular blockade relax pharyngeal muscles; jaw thrust and lateral recovery positioning rapidly restore airway patency.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24443,
+    "question": "Under Spaulding's Classification of medical devices, surgical instruments that enter sterile body tissues or the vascular system (such as scalpels, forceps, and laparoscopes) are classified as:",
+    "options": [
+      "Critical items (requiring complete sterilization, killing all microbial life including bacterial endospores)",
+      "Semi-critical items (requiring high-level disinfection)",
+      "Non-critical items (requiring low-level disinfection)",
+      "General housekeeping items"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Critical items require sterilization (steam autoclaving, ethylene oxide, or hydrogen peroxide plasma), whereas semi-critical items (endoscopes contacting intact mucous membranes) require at least high-level disinfection.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24444,
+    "question": "What are the standard cycle parameters for steam sterilization of wrapped surgical instrument sets in a prevacuum autoclave?",
+    "options": [
+      "132 °C–135 °C (270 °F–275 °F) for 4 minutes (or 121 °C at 15 psi for 30 minutes in a gravity displacement autoclave)",
+      "100 °C for 5 minutes",
+      "60 °C for 10 minutes",
+      "180 °C for 1 minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Moist heat under pressure coagulates microbial proteins rapidly; a dry cycle must follow to prevent wet-pack contamination.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24445,
+    "question": "Which monitoring method provides the highest level of assurance that an autoclave sterilization cycle actually killed microbial endospores?",
+    "options": [
+      "Biological indicator (spore test containing Geobacillus stearothermophilus spores)",
+      "External autoclave indicator tape alone",
+      "Looking at the temperature gauge only",
+      "Smelling the package"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "External tape (Class 1) only shows heat exposure; internal chemical integrators (Class 5) verify time/temperature/steam, while biological spore indicators directly prove lethality.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24446,
+    "question": "What is the Bowie-Dick test used for in the Central Sterile Supply Department (CSSD)?",
+    "options": [
+      "Daily verification of air removal and steam penetration efficiency in a prevacuum steam sterilizer (run in an empty chamber prior to the first load)",
+      "Testing blood glucose",
+      "Checking surgical glove perforations",
+      "Measuring OR humidity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Residual air pockets inside a prevacuum sterilizer prevent steam contact and cause sterilization failure, which the Bowie-Dick test sheet detects immediately.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24447,
+    "question": "Which low-temperature sterilization method is used for heat- and moisture- sensitive surgical instruments (such as flexible fiberoptic scopes, cameras, and microsurgical electronics) with a rapid ~28–55 minute cycle and non-toxic water/oxygen byproducts?",
+    "options": [
+      "Hydrogen peroxide gas plasma sterilization (STERRAD)",
+      "Dry-heat hot air oven at 170 °C",
+      "Boiling water",
+      "Steam autoclave at 134 °C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hydrogen peroxide gas plasma sterilizes at <50 °C without requiring prolonged aeration (unlike ethylene oxide, which requires 8–12 hours of aeration).",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24448,
+    "question": "Why is \"Immediate-Use Steam Sterilization\" (IUSS, formerly called flash sterilization) strictly restricted to true emergencies (such as dropping a unique, irreplaceable surgical instrument mid-procedure)?",
+    "options": [
+      "Items are sterilized unwrapped without protective packaging or drying time, increasing the risk of recontamination during transfer to the sterile field",
+      "It melts stainless steel",
+      "It takes 24 hours",
+      "It uses toxic radiation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IUSS must never be used for convenience or to compensate for inadequate instrument inventory, and never for implantable devices.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24449,
+    "question": "According to CDC surgical wound classification, an elective inguinal hernia repair or thyroidectomy in which no respiratory, alimentary, genital, or urinary tract is entered and no break in sterile technique occurs is classified as:",
+    "options": [
+      "Class I — Clean wound (expected SSI rate <2%)",
+      "Class II — Clean-Contaminated wound",
+      "Class III — Contaminated wound",
+      "Class IV — Dirty / Infected wound"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elective cholecystectomy or bowel resection with controlled entry into viscera is Class II (Clean-Contaminated); acute trauma or major spillage is Class III; perforated viscus/pus is Class IV.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24450,
+    "question": "Why is double-gloving (wearing two pairs of sterile surgical gloves, often with a colored indicator underglove) recommended for surgical procedures?",
+    "options": [
+      "It reduces blood-to-skin exposure from inner-glove perforation by up to 80%–90% and makes outer glove punctures immediately visible via fluid contrast",
+      "It eliminates the need for hand scrubbing",
+      "It keeps hands warm in winter",
+      "It replaces sterile gowns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Micro-perforations occur in 15%–30% of single gloves during surgery without the wearer noticing; indicator undergloves alert the team immediately to change gloves.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24451,
+    "question": "When caring for a patient with confirmed pulmonary tuberculosis (or measles/varicella) who requires urgent surgery, what infection control precautions apply in the OT?",
+    "options": [
+      "Fit-tested N95/PAPR respirators for all staff, bacterial/viral HEPA filter on the anesthesia breathing circuit, scheduling the case at the end of the day if possible, and keeping OR doors closed with adequate air-exchange clearance before terminal cleaning",
+      "Standard surgical masks only",
+      "Leaving OR doors propped wide open",
+      "Canceling all monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "N95 respirators protect OT staff from infectious aerosols generated during intubation/extubation, and HEPA breathing filters prevent anesthesia machine contamination.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24452,
+    "question": "Why should preoperative hair removal at the surgical site be avoided unless hair interferes with the incision, and if required, how must it be performed?",
+    "options": [
+      "Using electric surgical clippers immediately before surgery (never razors, which cause microscopic skin nicks that harbor bacteria and double SSI rates)",
+      "Shaving with a straight razor the night before surgery",
+      "Plucking with tweezers",
+      "Scraping with a scalpel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Razor shaving creates epidermal micro-abrasions that become colonized overnight; clipping immediately prior to prepping preserves skin integrity.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24453,
+    "question": "During point-of-use care at the end of surgery, how should the scrub nurse prepare soiled surgical instruments before sending them to the CSSD decontamination area?",
+    "options": [
+      "Wipe gross blood/tissue with sterile water-moistened gauze (never saline, which corrodes stainless steel), open box locks/ratchets, keep instruments moist with enzymatic spray/foam, and separate sharps",
+      "Soak instruments in normal saline overnight",
+      "Lock all hemostats tightly shut",
+      "Leave scalpel blades attached to handles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Normal saline (0.9% NaCl) causes chloride-induced pitting corrosion of surgical steel, and dried blood forms hard biofilms inside box locks.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24454,
+    "question": "How should a peel-packed sterile item (such as a suture packet or laparoscopic trocar) be opened and delivered onto the sterile field by the circulating nurse?",
+    "options": [
+      "Peel the flaps apart smoothly and project/flip the sterile item onto the middle of the sterile field without allowing the package edges to touch the sterile drape or the nurse's hands",
+      "Rip through the paper backing",
+      "Hand the item directly into the scrub nurse's gloved palm while touching the pouch",
+      "Drop it onto the unsterile 1-inch table edge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Never push an item through the paper wrapper, as paper fibers tear and contaminate the item.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  },
+  {
+    "id": 24455,
+    "question": "What does \"event-related sterility\" mean regarding stored sterile surgical packs on CSSD/OT shelves?",
+    "options": [
+      "A sterile package remains sterile indefinitely until a specific contaminating event occurs (such as tearing, puncture, moisture/wetness, compression, or dropped on the floor), rather than expiring solely on an arbitrary calendar date",
+      "Every sterile pack expires automatically after 24 hours regardless of packaging",
+      "Wet packs can be dried and used safely",
+      "Sterility depends on room color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Always inspect package integrity, seal intactness, chemical indicator color change, and dryness before opening any sterile item onto the field.",
+    "tags": [
+      "subject_nedu_ot_nursing"
+    ]
+  }
+]

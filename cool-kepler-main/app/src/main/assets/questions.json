@@ -1,0 +1,1346 @@
+[
+  {
+    "id": 1,
+    "examTags": [
+      "NORCET",
+      "SGPGI",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the normal serum potassium (K+) range in a healthy adult?",
+    "options": [
+      "1.5 – 2.5 mEq/L",
+      "3.5 – 5.0 mEq/L",
+      "5.5 – 7.0 mEq/L",
+      "135 – 145 mEq/L"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"3.5 – 5.0 mEq/L\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 2,
+    "examTags": [
+      "PROMETRIC",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "Which intramuscular (IM) injection site is preferred for a 6-month-old infant?",
+    "options": [
+      "Dorsogluteal",
+      "Deltoid",
+      "Vastus lateralis",
+      "Ventrogluteal"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Vastus lateralis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 3,
+    "examTags": [
+      "RRB_NS",
+      "JKSSB_NS",
+      "ALL_NO"
+    ],
+    "subject": "OBG Nursing",
+    "text": "Which medication is the drug of choice for preventing and controlling seizures in severe preeclampsia and eclampsia?",
+    "options": [
+      "Phenytoin",
+      "Diazepam",
+      "Magnesium sulfate",
+      "Labetalol"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Magnesium sulfate\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 4,
+    "examTags": [
+      "SGPGI",
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for acetaminophen (paracetamol) overdose?",
+    "options": [
+      "Naloxone",
+      "Flumazenil",
+      "N-acetylcysteine",
+      "Protamine sulfate"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"N-acetylcysteine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 5,
+    "examTags": [
+      "PGI_CHD",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical finding is most characteristic of acute left-sided heart failure?",
+    "options": [
+      "Jugular venous distension",
+      "Dependent pitting edema",
+      "Pulmonary crackles and dyspnea",
+      "Hepatomegaly"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Pulmonary crackles and dyspnea\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 6,
+    "examTags": [
+      "PGI_SANGRUR",
+      "RRB_NS",
+      "ALL_NO"
+    ],
+    "subject": "Pediatric Nursing",
+    "text": "Which vaccine is administered intradermally at birth under India's Universal Immunization Programme (UIP)?",
+    "options": [
+      "Hepatitis B",
+      "OPV-0",
+      "BCG",
+      "Pentavalent"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"BCG\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 7,
+    "examTags": [
+      "JKSSB_NS",
+      "PGI_CHD",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Immunization against communicable diseases is an example of which level of prevention?",
+    "options": [
+      "Primordial prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Primary prevention\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 8,
+    "examTags": [
+      "NORCET",
+      "PROMETRIC",
+      "PGI_SANGRUR",
+      "ALL_NO"
+    ],
+    "subject": "Fundamentals of Nursing",
+    "text": "What is the standard chest compression-to-ventilation ratio for single-rescuer adult CPR?",
+    "options": [
+      "15:2",
+      "30:2",
+      "5:1",
+      "15:1"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"30:2\". Standard Fundamentals of Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 101,
+    "examTags": [
+      "NORCET",
+      "RRB_NS",
+      "JKSSB_NS",
+      "ALL_NO"
+    ],
+    "subject": "OBG Nursing",
+    "text": "Which hormone is primarily responsible for the milk ejection (let-down) reflex?",
+    "options": [
+      "Prolactin",
+      "Oxytocin",
+      "Estrogen",
+      "Progesterone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Oxytocin\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 6123,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient with sever varicose veins of the left leg presents to the clinic. The patient states that three days ago the right leg became very swollen and the skin on the right half area was very darkly colored. The capillary refill in the fingers is three seconds and on the right toes is four seconds.",
+    "options": [
+      "Teach the patient self blood monitoring",
+      "Assess the patient to sided heart failure",
+      "Encourage the patient to joint an exercise class",
+      "Teach the patient how to apply thigh high anti embolic stocking"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Teach the patient how to apply thigh high anti embolic stocking\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6124,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A nurse need to take the temperature of an adult comatose patient his rectum. How far into the rectum should the thermometer be inserted reliable temperature?",
+    "options": [
+      "1.5 cm",
+      "2.5 cm",
+      "3.5 cm",
+      "4.5 cm"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"3.5 cm\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6125,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 60 year old man is recovering in a hospital ward three days after hip arthroplasty. He has not had a bowel movement since the operation and complains of feeling bloated up on examination reveals abdominal distension and hypoactive bowel the patient rate his pain at a level 7 at rest and 9 with movement pain scale of 1-10. He is taking opioid analgesics. The nurse care plan based on diagnosis altered bowel elimination surgical intervention as evidence by lack of bowel movement. Which of the following is the most appropriate intervention?",
+    "options": [
+      "Request an increased opioid dosage",
+      "Perform passive range of motion exercise",
+      "Encourage increase fluid intake",
+      "Provide soft foods based on bland diet"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Encourage increase fluid intake\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6126,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The physician writes the following order. Vancomycine 500mg intravenous injection. The infusion is to be mixed with 200 ml of 0.9% normal saline and administered through a central. The nurse order the medication from the pharmacy. Which reviewing the chart, the nurse notes the patient has a penicillin allergy.",
+    "options": [
+      "Withhold the medication and notify the physician",
+      "Suggest an additional order for antihistamine",
+      "Dilute in 500 ml prior to administration",
+      "Administer the medication as ordered"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Administer the medication as ordered\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 6127,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 55 year old underwent total hip replacement. Two hours post. post-operative an orthopedic unit nurse notes the patient was lethargic and dizzy Hb9.8 normal 13-17 What nursing intervention is the most appropriate?",
+    "options": [
+      "Start I V fluids",
+      "Administer paracetamol 1gm iv",
+      "Call blood bank and request one unit of packed RBS",
+      "Encourage ambulation to reduce enhance recovery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Start I V fluids\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6128,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 75 year old man is pale and lethargic . he weights 105kg and is bedridden with urine and stool incontinence. Which of the following is the appropriate nursing diagnosis?",
+    "options": [
+      "Risk for falls",
+      "Risk for infection",
+      "Risk for fluid imbalance",
+      "Risk for impaired skin integrity"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Risk for impaired skin integrity\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6129,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient was admitted to the emergency room due to abdominal pain, upon assessment, positive psoas signs was noted. The patient was rushed to the operating Room for stat appendectomy. Before a naso gastric tube postoperatively?",
+    "options": [
+      "Patient feels hungry",
+      "Upon patient request",
+      "Flatus repotted by patient",
+      "Patient consciousness is regained"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Flatus repotted by patient\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6130,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient is brought to the emergency department suffering from inhalation up on assessment, a nurse observe that the patient aggressive and confused Which of the following is the most likely explanation?",
+    "options": [
+      "Pain",
+      "Mania",
+      "Anxiety",
+      "Hypoxia"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Hypoxia\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6131,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 56 year old present to the emergency department experiencing left sides eye discomfort for the past 3 hours, left eye was blurred while vision in the right eye remained examination showed increased intra-ocular pressure in the left eye pupil of the left also reacted slowly to light. which is the most likely health problem?",
+    "options": [
+      "Detached retina",
+      "Macular hole",
+      "Glaucoma",
+      "Cataract"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Glaucoma\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6132,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "During nursing assessment, the nurse document the presence of skin breaks, abrasion, blister, or sallow cater, edema , and infection. According to recognized staging system , what is the classification of this pressure ulcer?",
+    "options": [
+      "Stage 1",
+      "Stage II",
+      "Stage III",
+      "Stave IV"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Stage II\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 6133,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The nurse has attempted to administer a breath to a patient who was found unconscious on the floor. There was resistance to air entering the patient air way. Which of the following action should the nurse take next?",
+    "options": [
+      "Feel for air movement from the patient nose",
+      "Perform finger sweep in then patient mouth",
+      "Hyperextended the patient neck",
+      "Administer abdominal thrusts"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Perform finger sweep in then patient mouth\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6134,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following contraceptive method offers protection against sexually transmitted infection?",
+    "options": [
+      "Coitus interrupt",
+      "Intra uterine device",
+      "Latex condom",
+      "Oral contraceptive"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Latex condom\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 6135,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 28years old patient in the medical ward was admitted to rule out her recurrent headache for the last year. On the second day of her admission she complain of sever generalized headache . after identify the intensity duration and severity the nurse informed physician and administered paracetamol and recorded the details in the nursing notes after half hour when the nurse asked the patient replied that the pain was relieved and she felt better what the nursing process step?",
+    "options": [
+      "Nursing problem",
+      "Implementation",
+      "Assessment",
+      "Evaluationِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Evaluationِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6136,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 60 year old with gout visited the Medical Clinic and advice to increase fluid intake. Which of following is the benefit of increase fluid?",
+    "options": [
+      "Decrease inflammation",
+      "Increase calcium absorption",
+      "Promote the execration of uric acid",
+      "Provide a cushion for weakened bones"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Promote the execration of uric acid\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 6137,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following pain assessment scale is the most is the most appropriate for seven year-old boy who twisted his ankle while playing football at school?",
+    "options": [
+      "Numeric",
+      "Behavioral",
+      "Wrong- baker faces",
+      "Simple decretiveِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Wrong- baker faces\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6138,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 29-year-old woman is receiving an intravenous infusion of 5% dextrose in 0.45% sodium chloride. the intravenous line had been started one day prior and now the patient complains of tenderness at the site. On examination, the site is pink colored, swollen and tender to the touch. Which side effect of intravenous infusion problem is most likely?",
+    "options": [
+      "Infiltration",
+      "Phlebitis",
+      "Catheter sepsis",
+      "Air embolism"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Phlebitis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 6139,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Patient receiving potassium sparing diuretics should be monitoring. Which of the following?",
+    "options": [
+      "Hypokalemia",
+      "Hyperkalemia ￼ِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "Hypocalcemia",
+      "Hypercalcemia."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Hyperkalemia ￼ِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 6140,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following is the study of interactions are relationship between living organism and their environment ?",
+    "options": [
+      "Ecology.",
+      "Pathology",
+      "Microbiology",
+      "Parasitology"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ecology.\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6141,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 29 modifiable risk factors are those aspects of persons health risk over which she or he ahs no control . which of the following is considers anon modifiable factors?",
+    "options": [
+      "Genetic",
+      "Smoking",
+      "Eating",
+      "Activity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Genetic\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6142,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The nurse is care for a patient who has not had bowel movement in the past few days and is suspected of having a fecal impaction. Which of the following intervention confirm fecal impaction.",
+    "options": [
+      "Hemoccult blood test.",
+      "Digital examination",
+      "Valsalva",
+      "Squat test"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Digital examination\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6143,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "At the Diabetic Clinic, a doctor wanted to known glucose level patient as a part of diabetes management. Which of the following tests reflects the average blood glucose period of two to three months?",
+    "options": [
+      "Fasting blood sugar",
+      "Random blood sugar",
+      "Glucose tolerance test",
+      "Glycosylated hemoglobin."
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Glycosylated hemoglobin.\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 6144,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A newly hired was instructed that international guidelines followed in order to properly document the nursing notes. What is expected from the nurse?",
+    "options": [
+      "Use red ink",
+      "Write the notes in time sequence and sign each entry",
+      "Sign the documentation only at the end of the shift",
+      "Spelling is not important since notes are not in the native"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Write the notes in time sequence and sign each entry\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6145,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following statement refers to decision making?",
+    "options": [
+      "Make a choice among alternatives",
+      "Provide feedback about deficiency in care",
+      "Increase interpersonal relation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Make a choice among alternatives\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6146,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A nurse is providing educational workshop on infection control in the health center. Which of the following is the body first line of defense against microorganisms ?",
+    "options": [
+      "Cellular response",
+      "Vascular response",
+      "Antibody mediated defenses",
+      "Intact skin and mucous membranes"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Intact skin and mucous membranes\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 6147,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 57 year old man is admitted to the cardiac unit with palpations, headache, and chest tightness, on auscultation S3 gallop and a diagnostic murmur can be heard, a doctor orders 2.5mg of verapamil slow IV push. However, the ventricular rate does not slow down BP 95/62 HR 170 RR 25 TEMP. 36.9 what next action should the nurse expect?",
+    "options": [
+      "Vagal maneuver",
+      "Sedation and intubation",
+      "Another dose of verapamil",
+      "Synchronized cardio version"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Synchronized cardio version\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6148,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "This ECG is showed ?",
+    "options": [
+      "Normal rhythm",
+      "Supraventricular tachycardia",
+      "Atrial fibrillation",
+      "Ventricular fibrillation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Normal rhythm\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 6149,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A urinalysis is best evaluated for accurate results if the specimen is analyzed within which of the following?",
+    "options": [
+      "1 hour of collection or refrigerated until analyzed ￼ِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "1 hour of collection or left at room temperature",
+      "2 hours of collection",
+      "4 hours of collection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1 hour of collection or refrigerated until analyzed ￼ِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6150,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Toddler is admitted to the hospital with acute laryngitis (group) 50 Respiration 38.7 C Temperature Which of the following in the is the priority nursing intervention when child carrying for?",
+    "options": [
+      "Decrease stimulation to promotes rest",
+      "Monitor the toddler's temperature",
+      "Frequently assess respiratory status",
+      "Clean the nares with a bulb syringe"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Clean the nares with a bulb syringe\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6151,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 19 year girl was scheduled for the extraction of her wisdorn teeth under general anesthesia. Her preoperative anesthesia consultation was done and the consent was signed by her, but she refused to remove her nail polish and trim her long nails, which was a necessary requirement. Why is it necessary to have unpolished and trimmed nails as one of the requirements before the general anesthesia?",
+    "options": [
+      "Avoid puncturing the inner side oxygen probe.",
+      "Prevent chipping or scratches from long",
+      "Assess for nail color during anesthesia",
+      "Follow the pre anesthesia protocol"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Assess for nail color during anesthesia\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6152,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The nurse is placing a nasogastric tube in a patient for enteral nutrition. Which of the following actions must the nurse consider prior to give feeding to verify placement?",
+    "options": [
+      "Palpating the abdomen",
+      "Aspirating and testing the contents",
+      "Placing and tube in saline to see if bubbles appear",
+      "Injecting air into the tube and waiting for the patient to burp"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Aspirating and testing the contents\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6153,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 30 year-old woman suffered an automobile accident and was brought to the hospital by emergency services. She has no known medical history but exhibits signs of .neurological damage. An assessment shows a Glasgow Coma Score of 6 Which of the following would be expected ?",
+    "options": [
+      "Decerebrate posturing",
+      "Withdrawal to pain stimuli",
+      "Confused verbal response",
+      "Spontaneous eye openin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decerebrate posturing\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6154,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 25 year old female patient is admitted to the surgical ward for the repair of her umbilical hernia. Her initial assessment revealed that she belonged to the lower socioeconomic group and she had four sisters and one brother, all of them were uneducated. She was living in a small house of two bed rooms and one bathroom. The main source of her family income was through farming and the only bread earner in the family was her father. What type of information can this be categorized as?",
+    "options": [
+      "Patient's family status",
+      "Personal information",
+      "Economic background",
+      "Demographic information"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Demographic information\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6155,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 63 year old man patient is admitted to the emergency department with complaints of severe chest pain. The apical pulse is the most appropriate site to obtain the accurate heart beats. Where should the nurse place the stethoscope to obtain the apical pulse?ِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+    "options": [
+      "In the middle of the chest between the nipples",
+      "Over the apex of the heart between 4th and 5th rib",
+      "Between 5th and 6th rib slightly above the nipples",
+      "Between 5th and 6th rib the mid clavicle line below the nipple"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Between 5th and 6th rib the mid clavicle line below the nipple\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6156,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Staff reports to a charge nurse that they suspect temperature are being incorrectly measured by a certain machine. Which of the following actions is the best for the charge nurse to take?",
+    "options": [
+      "As those taking vital signs to compare result two different machines",
+      "Tell staff to obtain a machine another unit and use to take temperature",
+      "Spend time at shift change to personally assess the accuracy of machines",
+      "Call maintenance department and as them to pick up machine for repair"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"As those taking vital signs to compare result two different machines\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6157,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Site of iilestomy :",
+    "options": [
+      "Left lower",
+      "Right lower",
+      "Left upper",
+      "Right upper"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Right lower\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6158,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following is the main role of the charge nurse?",
+    "options": [
+      "Patient are reassessed at appropriate intervals",
+      "Provide enough equipment and supplies",
+      "Assess patient regularly for pain",
+      "Coordinate patient care."
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Coordinate patient care.\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6159,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following patients is most appropriate to care for first?",
+    "options": [
+      "Patient with a central venous catheter inserted 4 hours ago",
+      "Paralyzed patient who has had continued tube feeding",
+      "Adolescent patient who had appendectomy 1 day ago",
+      "Gastrectomy patient who came from postoperative care unit 1 hour ago"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Gastrectomy patient who came from postoperative care unit 1 hour ago\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6160,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient was admitted to burns unit 12 hours ago with deep partial-thickness burns. Which of the following would be expected to be seen?",
+    "options": [
+      "Increased body temperature",
+      "Increase hematocrit levels",
+      "Increase blood pressure",
+      "Increase urine output"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Increase hematocrit levels\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6161,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "patient changed his mind after informed research onset. What principle is linked to this patient right?",
+    "options": [
+      "Justiceِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "Competence",
+      "Autonomy",
+      "Beneficence"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Autonomy\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6162,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 53-year-old was referred to the Emergency Department by the primary healthcare center for hyperglycemia. The nurse interviews him and finds out that he has been recently diagnosed with diabetes. He says that he does not understand why he needs insulin (see lab result) Test Glucose, fasting Result 12.2 Normal Values 3.5-6.5 mmol/L Which of the following learning needs is indicated for this patient?",
+    "options": [
+      "Insulin Alternatives",
+      "Complications of diabetes",
+      "Disease process of diabetes",
+      "Lifestyle and dietary changes"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Disease process of diabetes\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6163,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient is scheduled for surgical placement of a fecal ostomy. The nurse instructs the patient what the usual consistency of the feces at this is a fluid. Based on the illustration. Which of the following areas is the most likely surgical placement of this fecal ostomy ?",
+    "options": [
+      "Two ( right lower)",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Two ( right lower)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 6164,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The primary nurse in the Cardiac Care Unit provided care for a patient with myocardial infraction with chest pain. Which activity is related to nursing planning?",
+    "options": [
+      "Administer morphine as prescribed",
+      "Assess the level of pain management",
+      "Clearly state the nursing diagnosis as pain",
+      "Determine a set of nursing intervention outcomes for pain."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer morphine as prescribed\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 6165,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 21-year-old woman patient was admitted in the Psychiatric Ward for her panic anxiety attacks. She was mostly quiet and unsocial, but her assigned nurse gradually developed a trusted relationship with her. In one of the interactions with the nurse, she asked about how she could improve her behaviour with her mother as regardless of anyone's fault, she yells and even hits her mother. What should be the main emphasis for health education of this patient?",
+    "options": [
+      "Social interaction",
+      "Family's counselling",
+      "Role and relationship",
+      "Coping-stress tolerance"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Coping-stress tolerance\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 6166,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "While undergoing a soapsuds enema, the client complains of abdominal cramping. The nurse should:",
+    "options": [
+      "Immediately stop the infusion",
+      "Lower the height of the enema container",
+      "Advance the enema tubing 2 to 3 inchesِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "Clamp the tubing"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Lower the height of the enema container\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6167,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient diagnosed with hypothyroidism. Which of the following periods will the patient need to take thyroid hormone replacement therapy before reassessment by his physician?",
+    "options": [
+      "About two months",
+      "One year",
+      "His entire life",
+      "Unit his laboratory result normal"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"His entire life\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6168,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A community health nurse was evaluating DOT program for a pulmonary tuberculosis patient. What is the aim of DOT program?",
+    "options": [
+      "Assess family support",
+      "Evaluate nutritional status",
+      "Monitor home environmentِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "Prevent antibiotic resistance \""
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Prevent antibiotic resistance \"\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 6169,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The nurse is performing a physical examination to client with hearing difficulties . the nurse activated the tuning fork and placed it on top of the client head what test did the nurse perform? A. Whisper test B. Rinne test C. Audiometer test D. Weber test site of weber test is ?",
+    "options": [
+      "Occipital bone",
+      "Bilateral bone",
+      "Mastoid bone",
+      "Middle of forehead"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Middle of forehead\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6170,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A nurse caring for a patient with liver cirrhosis observes the following laboratory result NA 130 134-146 K 3.0 3.5-5.1 chloride 98 97-108 Ammonia 32.1 9-33 Which of the following is the most likely plan based on ammonia level?",
+    "options": [
+      "Encourage high protein intake",
+      "Restrict high vitamin C foods",
+      "Restrict high protein intake",
+      "Encourage high vitamin C food"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Restrict high protein intake\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 6171,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following is not considered as an obstetrical emergency ?",
+    "options": [
+      "Ectopic pregnancy",
+      "Placenta previa",
+      "Placenta anterior",
+      "Eclampsia"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Placenta anterior\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6172,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Doctor order to give 1000ml over four hour. What is the rate ?",
+    "options": [
+      "25drop/min",
+      "50 drop/min",
+      "250ml/hour",
+      "500ml/hour"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"250ml/hour\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6173,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which patient the nurse should see first?",
+    "options": [
+      "Patient with potassium level 7.5",
+      "Anemia client with pain level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Patient with potassium level 7.5\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6174,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A nurse obtain a urine dipstick analysis sample from a 35 year-old woman who reports having burning sensation with urination and a sense of urgency and frequency. She had been diagnosed with the condition six months previously and was prescribed a course of antibiotics. Urinalysis Result Normal Range Colour Dark yellow Straw coloured Odour Abnormal Almost nothing Appearance Turbid Clear Leukocyte esterase Positive Negative Nitrities Positive Negative Which type of pharmacological is most likely?",
+    "options": [
+      "Anti-viral",
+      "Anti-fungal",
+      "Anti-bacterial",
+      "Anti-parasitic"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Anti-bacterial\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6175,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A female patient diagnosed with cancer she intended to spend a part of her money for the poor people in case of her cure. this action by the patient is considered?",
+    "options": [
+      "Denial B.Acceptance",
+      "Bargaining",
+      "Anger"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Bargaining\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6176,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which is consider as normal blood pressure?",
+    "options": [
+      "90/60",
+      "111/72",
+      "136/82"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"111/72\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6177,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "When caring for a 3-day-old neonate who is receiving phototherapy to treat jaundice, the nurse in charge would expect to do which of the following:",
+    "options": [
+      "Turn the neonate every 6 hours",
+      "Encourage the mother to discontinue breast-feeding",
+      "Notify the physician if the skin becomes bronze in colour",
+      "Check the vital signs every 2 to 4 hours"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Check the vital signs every 2 to 4 hours\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6178,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 68-years-old woman diagnosed with thrombocytopenia due to acute lymphocytic leukemia is admitted to the hospital. The nurse should assign the patient to a:",
+    "options": [
+      "To a private room so she will not infect other patients and health care workers. ￼ ￼ِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "To a private room so she will not be infected by other patients and health care workers",
+      "To a semiprivate room so she will have stimulation during her hospitalization.",
+      "To a semiprivate room so she will have the opportunity to express her feelings about her illness."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"To a private room so she will not be infected by other patients and health care workers\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6179,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A patient complains of severe pain which he stated to be 9/10, the physician ordered morphine 50 mg IV every 4 hours, the last dose was given 2 hours ago, what is the best action his caring nurse would take:",
+    "options": [
+      "Give another dose of morphine",
+      "Inform the doctor to change the order",
+      "Distract the patient by TV, radio or games for 2 hours",
+      "Ignore the patient completely"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Inform the doctor to change the order\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 6180,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Which of the following is the best method Report an issue Report an issue to decrease confusion and irritability for asthmatic patient:",
+    "options": [
+      "Give antibiotic",
+      "Give sedative",
+      "Give vasodilator",
+      "Give oxygen"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Give oxygen\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6181,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "On arrival, she had a severely decreased level of consciousness. Her breathing is shallow and irregular. The skin is cool, dry and pale. There is generalized non- pitting edema of all extremities and face. Blood pressure 70/40 mmhg Heart rate 60/min Respiratory rate 12/ min Body temperature 35.5 C tympanic What is the most appropriate method to rewarm this patient?",
+    "options": [
+      "Warmed intravenous isotonic fluids",
+      "Place the patient is a warm bath",
+      "Apply heat packs to the head and neck",
+      "Cover the patient with hospital blankets"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Cover the patient with hospital blankets\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6182,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The district nurse visits a 30 year-old woman at home following the delivery of her second child, a full term girl. Following the delivery of her first child, she had Report an issue Report an issue developed a breast infection and stopped breastfeeding because of the pain. She asks the nurse how she can best prevent it with this infant. What is the most appropriate response?",
+    "options": [
+      "Provide feedings on demand",
+      "Apply vitamin E cream to the nipples",
+      "Request a prophylactic antibiotic",
+      "Apply heat to the breasts after feeding"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Apply heat to the breasts after feeding\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 6183,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Dr order to give 1000 IU of heparin and the available is 5000 IU per 5 ml how many ml the nurse will give?",
+    "options": [
+      "1ml",
+      "2ml",
+      "3ml",
+      "4ml"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1ml\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 6184,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Rheumatic fever test is",
+    "options": [
+      "Blood culture",
+      "Antisreptolysin test"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Antisreptolysin test\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6185,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The hospice nurse visits a client who is dying of ovarian cancer. During the visit, the client says, \"If I can just live long enough to attend my daughter's graduation, I'll be ready to die.\" Which of the following phases of coping is this client experiencing?",
+    "options": [
+      "Anger",
+      "Denial",
+      "Bargaining",
+      "Depression"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Bargaining\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6186,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The said that the head staff gave all of them the LOW evaluation because she did not have time to review their of work? What is the behaviour of the head nurse in this situation?",
+    "options": [
+      "Halo Effect",
+      "Horn Effect"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Horn Effect\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6187,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "ER witnessing a victim escaping from a house fire, a passing nurses es to aid the individual. He has sustained burn to face and neck, oke inhalation, and is having slight difficulty in breathing. Which of the following is most appropriate to perform while waiting for emergency medical personnel?",
+    "options": [
+      "Place in supine position and give rescue breathing",
+      "Place in a comfortable position and monitor for patency of the airway",
+      "Keep the patient in standing position and support while leaning on the wall",
+      "Place a wet towel over the face of the patient and placed in supine position"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Place in a comfortable position and monitor for patency of the airway\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6188,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "Pap smear test should every ?",
+    "options": [
+      "1 year",
+      "3 years",
+      "5 years",
+      "6 years"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"3 years\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6189,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "20. An older adult client with a history of blood clots is in the emergency room with suspected deep vein thrombosis (DVT) of the left leg. The nurse starts IV heparin as ordered. Which of the following is LEAST likely to be included in the care plan?",
+    "options": [
+      "Ambulation as tolerated",
+      "Warm, moist soaks applied to the affected area",
+      "Analgesics as ordered",
+      "Anti-embolism stockings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ambulation as tolerated\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 6190,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "The nurse caring for a client with a vocal tic disorder document that he has palilalia what is the definition of palilalia?",
+    "options": [
+      "Repeating ones own sound or words",
+      "Repeating what others says",
+      "Repeating certain words or phrases out of context"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Repeating ones own sound or words\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 6191,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "perform peritoneal dialysis at home . The nurs instructs the client to warm the dialyzing solution to 37 degrees celsius so that it will",
+    "options": [
+      "relax the abdominal musclesِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ",
+      "dilate the peritoneal blood vessels",
+      "maintain a constant body temperature",
+      "remove toxins from the body's cells dilate helps solution warm the that is solution dialysis peritoneal the warming for reason main heT Rational by comfort client to contributes also solution dialyzing Warmed clearance. urea increases which vessels, peritoneal not does solution warmed The solution. the warming for reason secondary a is this but sensations, chilly preventing .tion relaxa muscle abdominal promote or cells the into potassium force"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"dilate the peritoneal blood vessels\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 6192,
+    "examTags": [
+      "PROMETRIC",
+      "ALL_NO"
+    ],
+    "subject": "Nursing",
+    "text": "A 30 years old man is brought to the ER room. He is diagnosed as having adrenal crisis. Which is the primary sign of acute adrenal insufficient?",
+    "options": [
+      "Hypotension",
+      "Hyperpigmentation",
+      "Unexplained hypercalcemia",
+      "Hypernatremiaِباحسان ِ الا مُحسنٌِ أوليسِيُجزىِ Developmental Dysplasia of the Hip Causes : breech presentation, multiple fetus, oligohydramnios and large infant size Most common DDH. Subluxation DDH Diagnosis : . ultra sound and x-ray ,Ortolani's maneuver, Barlow test, noticeable shortening of affected Sings and Symptoms :  hip click  limited movement  different leg lengths  waddle  positive Barlow and Ortalani tests  excessive lordosis Treatment : Pavlik harness question of DDH"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Hyperpigmentation\". Standard Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

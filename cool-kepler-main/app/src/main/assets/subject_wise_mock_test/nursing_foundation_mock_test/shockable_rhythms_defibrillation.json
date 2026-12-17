@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18738,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A telemetry patient suddenly loses consciousness and has no palpable pulse. The cardiac monitor shows chaotic, irregular waveforms of varying amplitude and frequency with no identifiable P waves, QRS complexes, or T waves. Which rhythm is this?",
+    "options": [
+      "Ventricular fibrillation (VF) — a shockable cardiac arrest rhythm",
+      "Normal sinus rhythm",
+      "First-degree AV block",
+      "Sinus bradycardia with pulse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventricular fibrillation (VF) — a shockable cardiac arrest rhythm\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18739,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in the emergency department has no pulse, is unresponsive, and shows a rapid, wide-complex ventricular tachycardia rhythm on the monitor. Is this rhythm shockable?",
+    "options": [
+      "Yes—pulseless ventricular tachycardia (pVT) is a shockable cardiac arrest rhythm",
+      "No—only asystole is shockable",
+      "No—only sinus rhythm is shockable",
+      "Only if the patient is wide awake eating lunch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Yes—pulseless ventricular tachycardia (pVT) is a shockable cardiac arrest rhythm\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18740,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in cardiac arrest has a flatline/near-flatline rhythm on the monitor (asystole) and no pulse. What is the immediate treatment approach?",
+    "options": [
+      "Asystole is non-shockable—deliver immediate high-quality CPR, epinephrine per protocol, and evaluate/treat reversible causes (do NOT shock asystole)",
+      "Deliver an immediate unsynchronized shock first without CPR",
+      "Give a large meal",
+      "Stop compressions for 5 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Asystole is non-shockable—deliver immediate high-quality CPR, epinephrine per protocol, and evaluate/treat reversible causes (do NOT shock asystole)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18741,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has organized QRS complexes on the ECG monitor (such as sinus or junctional rhythm) but no palpable pulse. What is this rhythm called?",
+    "options": [
+      "Pulseless Electrical Activity (PEA) — a non-shockable cardiac arrest rhythm",
+      "Ventricular fibrillation",
+      "Stable atrial fibrillation with normal BP",
+      "Ventricular bigeminy with strong pulse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pulseless Electrical Activity (PEA) — a non-shockable cardiac arrest rhythm\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 18742,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During a resuscitation attempt for refractory VF/pulseless VT, after shocks and CPR/epinephrine, which antiarrhythmic medications are commonly used per ACLS protocols?",
+    "options": [
+      "Amiodarone or lidocaine (per ordered ACLS protocol)",
+      "Insulin and dextrose only",
+      "Oral aspirin only",
+      "Atropine for VF"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Amiodarone or lidocaine (per ordered ACLS protocol)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18743,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the key difference between unsynchronized defibrillation and synchronized cardioversion?",
+    "options": [
+      "Defibrillation delivers an immediate shock without syncing to an R wave (used for VF and pulseless VT); synchronized cardioversion times the shock to the R wave (used for certain unstable/symptomatic tachyarrhythmias with a pulse) to avoid shocking on the T wave (R-on-T phenomenon)",
+      "They are identical in every rhythm",
+      "Cardioversion is used for asystole",
+      "Defibrillation requires a strong pulse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Defibrillation delivers an immediate shock without syncing to an R wave (used for VF and pulseless VT); synchronized cardioversion times the shock to the R wave (used for certain unstable/symptomatic tachyarrhythmias with a pulse) to avoid shocking on the T wave (R-on-T phenomenon)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18744,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a pulse and is on the monitor showing ventricular tachycardia with hypotension, chest pain, and altered mental status (unstable VT with pulse). What must be ensured before delivering a synchronized cardioversion shock?",
+    "options": [
+      "Verify that the \"SYNC\" mode is engaged on the defibrillator (and markers appear on R waves), ensure safety/clear contact, and follow urgent sedation/resuscitation readiness per clinical protocol",
+      "Turn SYNC mode off so it shocks randomly on the T wave",
+      "Leave oxygen mask right over the chest pads",
+      "Skip checking pulse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Verify that the \"SYNC\" mode is engaged on the defibrillator (and markers appear on R waves), ensure safety/clear contact, and follow urgent sedation/resuscitation readiness per clinical protocol\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18745,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Immediately after a shock is delivered for VF or pulseless VT, what should the resuscitation team do?",
+    "options": [
+      "Resume chest compressions immediately for ~2 minutes before pausing for the next rhythm check",
+      "Pause compressions for 1 minute to admire the monitor",
+      "Turn off the defibrillator",
+      "Remove chest pads"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Resume chest compressions immediately for ~2 minutes before pausing for the next rhythm check\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18746,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is \"pre-charging\" the defibrillator while chest compressions are still in progress recommended on modern manual defibrillators?",
+    "options": [
+      "Reduces the pause in chest compressions right before shock delivery so compressions continue until the moment everyone clears and the shock is given",
+      "Makes the battery drain faster",
+      "Replaces rhythm analysis",
+      "Delays shock by 5 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduces the pause in chest compressions right before shock delivery so compressions continue until the moment everyone clears and the shock is given\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18747,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Before delivering a defibrillator shock, why is moving free-flowing oxygen sources (such as an oxygen mask/tubing) away from the chest/pad area important?",
+    "options": [
+      "High oxygen concentration combined with an electrical spark/arcing can cause a fire or burn",
+      "Oxygen makes the shock weaker",
+      "Oxygen turns into water",
+      "No fire risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High oxygen concentration combined with an electrical spark/arcing can cause a fire or burn\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18748,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When applying self-adhesive defibrillator pads to an adult chest, where are standard anterolateral pads placed?",
+    "options": [
+      "One pad below the right clavicle (right infraclavicular/sternal border) and the other pad on the left lateral chest (mid-axillary line, below/left of nipple/breast tissue)",
+      "Both pads touching in the center of the forehead",
+      "Both pads on the left wrist",
+      "One pad on the tongue and one on the toe"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"One pad below the right clavicle (right infraclavicular/sternal border) and the other pad on the left lateral chest (mid-axillary line, below/left of nipple/breast tissue)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18749,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should defibrillator pads be pressed firmly onto clean, dry skin with good contact?",
+    "options": [
+      "Poor contact or air pockets increase transthoracic impedance, reducing shock effectiveness and increasing risk of skin burns/arcing",
+      "Loose pads work better",
+      "Wet skin improves safety",
+      "Pressure does not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Poor contact or air pockets increase transthoracic impedance, reducing shock effectiveness and increasing risk of skin burns/arcing\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18750,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in cardiac arrest has coarse VF on the monitor. How does \"coarse\" versus \"fine\" VF generally relate to resuscitation?",
+    "options": [
+      "Coarse VF has higher-amplitude waves (often more recent onset and more responsive to defibrillation), whereas fine VF has low-amplitude waves (often more prolonged arrest/hypoxia— high-quality CPR and prompt defibrillation remain essential)",
+      "Fine VF is a normal resting rhythm",
+      "Coarse VF has a normal blood pressure of 120/80",
+      "Neither rhythm is related to cardiac arrest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Coarse VF has higher-amplitude waves (often more recent onset and more responsive to defibrillation), whereas fine VF has low-amplitude waves (often more prolonged arrest/hypoxia— high-quality CPR and prompt defibrillation remain essential)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18751,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During a rhythm check at the end of a 2-minute CPR cycle, the monitor shows a sinus rhythm and the patient has a strong palpable carotid pulse and begins breathing/moving. What is this called?",
+    "options": [
+      "Return of Spontaneous Circulation (ROSC)",
+      "Asystole",
+      "Fine VF",
+      "Pulseless electrical activity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Return of Spontaneous Circulation (ROSC)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18752,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has polymorphic ventricular tachycardia (such as \"Torsades de Pointes\" associated with prolonged QT interval). Which medication is specifically considered alongside standard resuscitation/cardioversion principles per clinical orders?",
+    "options": [
+      "Magnesium sulfate (per clinical order/protocol), while defibrillating if pulseless or cardioverting if unstable with pulse",
+      "Oral glucose",
+      "Potassium chloride bolus push",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Magnesium sulfate (per clinical order/protocol), while defibrillating if pulseless or cardioverting if unstable with pulse\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18753,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse NEVER rely solely on a monitor lead display without checking the patient and pulse when evaluating a potential shockable rhythm?",
+    "options": [
+      "Loose leads, artifact (such as shivering, patient movement, or CPR motion), or disconnected cables can mimic or obscure rhythms; always correlate with the patient and pulse check",
+      "Monitors never show artifact",
+      "Pulses never matter",
+      "Leads cannot detach"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loose leads, artifact (such as shivering, patient movement, or CPR motion), or disconnected cables can mimic or obscure rhythms; always correlate with the patient and pulse check\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18754,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in cardiac arrest has VF and receives a shock, followed by 2 minutes of CPR. At the next check, VF persists. What is the sequence?",
+    "options": [
+      "Deliver the next shock after clearing safely, resume high-quality CPR immediately, and administer resuscitation medications (such as epinephrine and antiarrhythmics like amiodarone/lidocaine) per ACLS timing/protocol",
+      "Stop CPR and wait 10 minutes",
+      "Give oral water",
+      "Switch to non-shockable protocol while VF is still present"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deliver the next shock after clearing safely, resume high-quality CPR immediately, and administer resuscitation medications (such as epinephrine and antiarrhythmics like amiodarone/lidocaine) per ACLS timing/protocol\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18755,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How often is epinephrine typically administered during cardiac arrest resuscitation per ACLS guidelines?",
+    "options": [
+      "Every 3 to 5 minutes (per ACLS protocol) alongside continuous high-quality CPR",
+      "Every 30 seconds",
+      "Once every 2 hours",
+      "Only after discharge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Every 3 to 5 minutes (per ACLS protocol) alongside continuous high-quality CPR\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18756,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a critical safety step right before pressing the \"SHOCK\" button on a manual defibrillator?",
+    "options": [
+      "Visually scan the patient, bed, and surrounding team to confirm nobody is touching the patient or conductive equipment and announce \"clear\"",
+      "Keep hands on the patient's chest",
+      "Hold the oxygen mask directly on the chest",
+      "Look away from the patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Visually scan the patient, bed, and surrounding team to confirm nobody is touching the patient or conductive equipment and announce \"clear\"\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18757,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is high-quality chest compression immediately before defibrillation helpful when an arrest was not immediately witnessed or when a shock is delayed?",
+    "options": [
+      "Brief chest compressions deliver oxygen/blood to the myocardium and increase the likelihood of successful defibrillation",
+      "Compressions stop VF by themselves always",
+      "It delays shock forever",
+      "No benefit exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Brief chest compressions deliver oxygen/blood to the myocardium and increase the likelihood of successful defibrillation\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18758,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a stable, regular monomorphic ventricular tachycardia with normal blood pressure and no chest pain or dyspnea. How does management differ from pulseless VT?",
+    "options": [
+      "A perfusing stable VT with a pulse is NOT treated with unsynchronized cardiac-arrest defibrillation —it requires immediate medical/cardiology evaluation, oxygen/monitoring, and rhythm-specific therapy/cardioversion per protocol",
+      "Treat stable VT identically to cardiac arrest with immediate chest compressions",
+      "Ignore it and leave",
+      "Give a large meal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A perfusing stable VT with a pulse is NOT treated with unsynchronized cardiac-arrest defibrillation —it requires immediate medical/cardiology evaluation, oxygen/monitoring, and rhythm-specific therapy/cardioversion per protocol\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 18759,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During CPR for a shockable rhythm, why should pauses before and after shock delivery be kept as brief as possible (ideally < 10 seconds)?",
+    "options": [
+      "Shorter pre-shock and post-shock pauses preserve coronary perfusion pressure and improve shock success and survival",
+      "Longer pauses recharge the heart",
+      "Pauses do not affect blood flow",
+      "Compressions are optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Shorter pre-shock and post-shock pauses preserve coronary perfusion pressure and improve shock success and survival\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18760,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which reversible causes (\"H's and T's\") should the team consider during resuscitation of any cardiac arrest rhythm?",
+    "options": [
+      "Hypoxia, hypovolemia, hydrogen ion (acidosis), hypo-/hyperkalemia, hypothermia, tension pneumothorax, cardiac tamponade, toxins, and thrombosis (coronary or pulmonary)",
+      "High vitamin C, mild headache, dry skin, and normal sleep",
+      "Normal blood pressure and clear lungs",
+      "Mild hunger"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypoxia, hypovolemia, hydrogen ion (acidosis), hypo-/hyperkalemia, hypothermia, tension pneumothorax, cardiac tamponade, toxins, and thrombosis (coronary or pulmonary)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18761,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in cardiac arrest has thick chest hair directly under where the AED pad needs to stick. What should the nurse do?",
+    "options": [
+      "Clip/shave excess hair quickly per protocol (or apply firm pad contact if shaving is unavailable/would delay shock excessively) so pads adhere well",
+      "Spend 10 minutes carefully styling hair",
+      "Skip AED pads",
+      "Pour glue on chest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clip/shave excess hair quickly per protocol (or apply firm pad contact if shaving is unavailable/would delay shock excessively) so pads adhere well\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18762,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When using biphasic defibrillators versus older monophasic units, what is a general characteristic?",
+    "options": [
+      "Biphasic defibrillators deliver current in two directions and typically use lower energy settings with high efficacy per manufacturer/protocol",
+      "Biphasic units never shock",
+      "Monophasic units use zero energy",
+      "Energy settings are never ordered/labeled"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Biphasic defibrillators deliver current in two directions and typically use lower energy settings with high efficacy per manufacturer/protocol\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18763,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is daily/shift inspection of the crash cart and defibrillator/AED important in clinical units?",
+    "options": [
+      "Ensures battery is charged, cables/pads are present and unexpired, suction/airway gear is ready, and self-test passes before an emergency occurs",
+      "To keep the cart locked with missing parts",
+      "To check paint color",
+      "No safety purpose exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ensures battery is charged, cables/pads are present and unexpired, suction/airway gear is ready, and self-test passes before an emergency occurs\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18764,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient is in VF and the defibrillator is charging, what should the compressor do?",
+    "options": [
+      "Continue high-quality chest compressions while the defibrillator charges, then pause only when all clear to deliver the shock",
+      "Stop compressions and sit down while charging",
+      "Remove oxygen tubing from wall",
+      "Walk away"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continue high-quality chest compressions while the defibrillator charges, then pause only when all clear to deliver the shock\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18765,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should happen immediately after the shock button is pressed on a shockable rhythm?",
+    "options": [
+      "Resume chest compressions right away (do not stop to check pulse immediately after shock— perform ~2 minutes of CPR first)",
+      "Wait 3 minutes before touching the patient",
+      "Disconnect the ECG",
+      "Turn off the monitor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Resume chest compressions right away (do not stop to check pulse immediately after shock— perform ~2 minutes of CPR first)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18766,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a pacemaker/ICD and develops VF cardiac arrest. What should the nurse remember?",
+    "options": [
+      "Place AED/defibrillator pads away from the implanted generator, perform high-quality CPR, and deliver defibrillator shocks promptly as indicated",
+      "Never shock a patient who has an implanted device",
+      "Turn off the hospital power grid",
+      "Skip CPR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place AED/defibrillator pads away from the implanted generator, perform high-quality CPR, and deliver defibrillator shocks promptly as indicated\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18767,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why does a patient in ventricular fibrillation have no cardiac output or palpable pulse?",
+    "options": [
+      "The ventricles quiver chaotically and asynchronously rather than contracting effectively to pump blood into the circulation",
+      "The heart beats too slowly at 30 bpm",
+      "The blood vessels constrict too tightly",
+      "The lungs stop moving air"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The ventricles quiver chaotically and asynchronously rather than contracting effectively to pump blood into the circulation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18768,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During a code blue, who typically coordinates team roles, monitors CPR quality/pauses, and directs resuscitation steps?",
+    "options": [
+      "The designated resuscitation team leader",
+      "A visitor in the hallway",
+      "Nobody",
+      "The person cleaning the floor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The designated resuscitation team leader\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18769,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is it important to check that the monitor lead selection (e.g., pads vs. limb leads) is set properly when viewing a cardiac arrest rhythm?",
+    "options": [
+      "Viewing the wrong source or having a loose lead can show a flatline or unclear signal; verifying lead/pad connection avoids misreading rhythms",
+      "Lead selection never changes the screen",
+      "Pads cannot show rhythms",
+      "No check is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Viewing the wrong source or having a loose lead can show a flatline or unclear signal; verifying lead/pad connection avoids misreading rhythms\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18770,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in cardiac arrest has pulseless VT. How is pulseless VT treated compared with ventricular fibrillation?",
+    "options": [
+      "Both pulseless VT and VF are shockable cardiac arrest rhythms managed with immediate high- quality CPR, defibrillation, epinephrine, and antiarrhythmics per protocol",
+      "Pulseless VT is treated with oral tablets",
+      "VF is never shocked",
+      "Pulseless VT requires no CPR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Both pulseless VT and VF are shockable cardiac arrest rhythms managed with immediate high- quality CPR, defibrillation, epinephrine, and antiarrhythmics per protocol\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18771,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is an important step when administering IV medications during CPR?",
+    "options": [
+      "Administer promptly as ordered, follow with a saline flush, and (when using a peripheral IV) elevate the extremity briefly if per protocol to help medication reach central circulation while keeping chest compressions going",
+      "Stop chest compressions for 2 minutes every time a drug is pushed",
+      "Inject drugs into the blood bag",
+      "Skip flushing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer promptly as ordered, follow with a saline flush, and (when using a peripheral IV) elevate the extremity briefly if per protocol to help medication reach central circulation while keeping chest compressions going\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18772,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is avoiding prolonged interruptions during airway placement (such as endotracheal intubation) important during a shockable arrest?",
+    "options": [
+      "Stopping compressions for long intubation attempts starves the heart and brain of perfusion; keep attempts brief and resume compressions promptly",
+      "Airway placement cures VF by itself",
+      "Compressions are not needed once oxygen is in the room",
+      "Long pauses help the heart rest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stopping compressions for long intubation attempts starves the heart and brain of perfusion; keep attempts brief and resume compressions promptly\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18773,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient achieves ROSC after defibrillation for VF. Which nursing assessments are priorities immediately after ROSC?",
+    "options": [
+      "Airway/breathing/SpO2 and ETCO2, blood pressure and heart rate/rhythm, 12-lead ECG, neurological status/pupils, and ongoing monitoring for recurrent arrest",
+      "Only check hair color",
+      "Turn off telemetry",
+      "Leave patient alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airway/breathing/SpO2 and ETCO2, blood pressure and heart rate/rhythm, 12-lead ECG, neurological status/pupils, and ongoing monitoring for recurrent arrest\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18774,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why can severe hyperkalemia or severe hypothermia contribute to refractory or recurrent arrhythmias during cardiac arrest?",
+    "options": [
+      "Electrolyte imbalances and extreme body temperature alter myocardial electrical excitability and conduction—identifying and treating reversible causes is essential",
+      "Potassium has no effect on heart muscle",
+      "Hypothermia improves electrical conduction",
+      "Reversible causes never matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Electrolyte imbalances and extreme body temperature alter myocardial electrical excitability and conduction—identifying and treating reversible causes is essential\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 18775,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When an AED is used by a rescuer on a patient in cardiac arrest, what does the AED do?",
+    "options": [
+      "Analyzes the heart rhythm via chest pads and prompts/delivers a shock if a shockable rhythm (VF or pulseless VT) is detected, guiding CPR cycles",
+      "Takes a blood pressure reading and diagnoses diabetes",
+      "Inserts a urinary catheter",
+      "Draws blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Analyzes the heart rhythm via chest pads and prompts/delivers a shock if a shockable rhythm (VF or pulseless VT) is detected, guiding CPR cycles\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18776,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is standing clear of the bed as well as the patient important during defibrillation?",
+    "options": [
+      "Metal bed frames or conductive surfaces can carry current if someone is in contact during shock delivery",
+      "Beds absorb all electricity safely",
+      "Standing near the bed speeds up the shock",
+      "No electrical safety rule applies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Metal bed frames or conductive surfaces can carry current if someone is in contact during shock delivery\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18777,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has an order for \"synchronized cardioversion\" for unstable atrial fibrillation/flutter with rapid ventricular response and hypotension. Why must the nurse verify that SYNC is turned on?",
+    "options": [
+      "To ensure the shock discharges on the R wave and does not land on the vulnerable T wave, which could induce ventricular fibrillation",
+      "To shock during systole/T wave intentionally",
+      "Because SYNC turns off the defibrillator",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To ensure the shock discharges on the R wave and does not land on the vulnerable T wave, which could induce ventricular fibrillation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18778,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should the nurse do if a patient in cardiac arrest has an oxygen mask resting on the chest and a defibrillator shock is about to be delivered?",
+    "options": [
+      "Remove/move the oxygen mask away from the chest/pad zone before shocking and ensure everyone is clear",
+      "Leave the oxygen mask pressed against the pad",
+      "Turn oxygen up to maximum flow right over the pad",
+      "Ignore oxygen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remove/move the oxygen mask away from the chest/pad zone before shocking and ensure everyone is clear\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18779,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is switching compressors roughly every 2 minutes important during prolonged shockable arrest?",
+    "options": [
+      "Rescuer fatigue degrades compression depth and recoil even if the compressor feels fine—regular rotation preserves CPR quality",
+      "Compressors never get tired",
+      "Switching takes 5 minutes",
+      "It stops the AED"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rescuer fatigue degrades compression depth and recoil even if the compressor feels fine—regular rotation preserves CPR quality\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18780,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient is in VF and the defibrillator fails to deliver a shock when the shock button is pressed, what should be checked quickly?",
+    "options": [
+      "Ensure the device is charged, pads/connections are properly attached, safety/clear status is met, and resume high-quality CPR while troubleshooting/using backup equipment",
+      "Stop all CPR and give up",
+      "Leave the room",
+      "Give oral water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ensure the device is charged, pads/connections are properly attached, safety/clear status is met, and resume high-quality CPR while troubleshooting/using backup equipment\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18781,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which post-resuscitation intervention helps evaluate potential acute coronary ischemia after ROSC?",
+    "options": [
+      "Obtaining a 12-lead ECG and monitoring cardiac rhythm, vital signs, and oxygenation/perfusion per protocol",
+      "Checking nail polish",
+      "Measuring height",
+      "Giving a snack"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Obtaining a 12-lead ECG and monitoring cardiac rhythm, vital signs, and oxygenation/perfusion per protocol\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18782,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is avoiding leaning on the chest between compressions essential?",
+    "options": [
+      "Leaning prevents full chest wall recoil, reducing negative intrathoracic pressure and venous return to the right heart",
+      "Leaning makes compressions deeper",
+      "Leaning increases coronary flow",
+      "Leaning is required"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Leaning prevents full chest wall recoil, reducing negative intrathoracic pressure and venous return to the right heart\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18783,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in cardiac arrest has a rhythm that looks like VF on a single lead, but the patient is awake, talking, and has a strong radial pulse. What is happening?",
+    "options": [
+      "Monitor artifact/interference (such as loose electrode, cable motion, or tremor)—assess the patient and check leads/connections rather than shocking a conscious perfusing patient",
+      "Shock the talking patient immediately",
+      "Start chest compressions on a talking patient",
+      "Ignore the patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor artifact/interference (such as loose electrode, cable motion, or tremor)—assess the patient and check leads/connections rather than shocking a conscious perfusing patient\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18784,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which two cardiac arrest rhythms are shockable?",
+    "options": [
+      "Ventricular fibrillation (VF) and pulseless ventricular tachycardia (pVT)",
+      "Asystole and sinus bradycardia",
+      "PEA and first-degree block",
+      "Normal sinus rhythm and sinus arrhythmia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventricular fibrillation (VF) and pulseless ventricular tachycardia (pVT)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18785,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When documenting a resuscitation event involving shockable rhythms, what key information is recorded?",
+    "options": [
+      "Time of arrest recognition and CPR start, rhythms observed, times and energy/shock deliveries, medications given and times, airway/ventilation details, ROSC time (if achieved), and post-ROSC status",
+      "Only \"code called\"",
+      "Visitor names",
+      "Room paint color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Time of arrest recognition and CPR start, rhythms observed, times and energy/shock deliveries, medications given and times, airway/ventilation details, ROSC time (if achieved), and post-ROSC status\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18786,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is high-quality CPR still essential even when a shockable rhythm (VF/pVT) is present?",
+    "options": [
+      "CPR maintains vital organ perfusion before shock delivery, between rhythm checks, and immediately after each shock until spontaneous circulation returns",
+      "Shocks work without ever needing CPR",
+      "CPR stops the AED from working",
+      "CPR is only for asystole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CPR maintains vital organ perfusion before shock delivery, between rhythm checks, and immediately after each shock until spontaneous circulation returns\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18787,
+    "examTags": [
+      "NF_SHOCKABLE_RHYTHMS_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the key takeaway for NORCET questions on shockable rhythms?",
+    "options": [
+      "Recognize VF and pulseless VT as shockable rhythms requiring immediate high-quality CPR and prompt defibrillation (with safe clearing and immediate post-shock CPR), while asystole and PEA are non-shockable",
+      "Shock asystole and PEA repeatedly",
+      "Delay CPR for 3 minutes before shocking VF",
+      "Keep touching the patient during shock delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recognize VF and pulseless VT as shockable rhythms requiring immediate high-quality CPR and prompt defibrillation (with safe clearing and immediate post-shock CPR), while asystole and PEA are non-shockable\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

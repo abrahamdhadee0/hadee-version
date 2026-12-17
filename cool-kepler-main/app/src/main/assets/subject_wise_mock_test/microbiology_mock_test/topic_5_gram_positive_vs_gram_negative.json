@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23801,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Who developed the differential Gram staining technique in 1884 while examining lung tissue from pneumonia patients?",
+    "options": [
+      "Robert Koch",
+      "Hans Christian Gram",
+      "Paul Ehrlich",
+      "Franz Ziehl"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Danish bacteriologist Hans Christian Gram devised the method in 1884, dividing nearly all walled bacteria into two major taxonomic and structural groups."
+  },
+  {
+    "id": 23802,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "What is the correct sequential order of reagents applied during standard Gram staining of a heat-fixed smear?",
+    "options": [
+      "Safranin → Gram's iodine → Acetone-alcohol → Crystal violet",
+      "Crystal violet → Gram's iodine → Acetone-alcohol → Safranin",
+      "Crystal violet → Acetone-alcohol → Gram's iodine → Carbol fuchsin",
+      "Methylene blue → Sulfuric acid → Gram's iodine → Malachite green"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Primary stain (crystal violet, 1 min) → Mordant (Gram's iodine, 1 min) → Decolorizer (acetone-alcohol, 10–30 sec) → Counterstain (safranin or dilute carbol fuchsin, 30–60 sec)."
+  },
+  {
+    "id": 23803,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "What is the specific function of Gram's iodine in the Gram stain procedure?",
+    "options": [
+      "It dissolves the Gram-negative outer membrane",
+      "It acts as a mordant that forms an insoluble crystal violet–iodine (CV-I) complex inside the cell",
+      "It counterstains Gram-negative rods pink",
+      "It fixes bacteria to the glass slide"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gram's iodine complexes with cationic crystal violet to create large, water-insoluble CV-I aggregates trapped within the thick Gram-positive peptidoglycan mesh."
+  },
+  {
+    "id": 23804,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Why do Gram-negative bacteria lose the crystal violet–iodine complex during the acetone-alcohol decolorization step?",
+    "options": [
+      "Acetone-alcohol dissolves their lipid-rich outer membrane and creates large pores in their thin (1–3 layer) peptidoglycan",
+      "Gram-negative bacteria lack ribosomes",
+      "Gram-negative DNA repels crystal violet",
+      "Gram-negative bacteria contain mycolic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Organic solvents extract outer membrane lipids and fail to dehydrate/shrink the thin peptidoglycan enough to retain CV-I complexes, allowing subsequent uptake of pink safranin."
+  },
+  {
+    "id": 23805,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Conversely, why do Gram-positive bacteria retain the purple crystal violet–iodine complex upon alcohol treatment?",
+    "options": [
+      "They possess a thick outer lipid bilayer",
+      "Alcohol dehydrates their thick, heavily cross-linked multilayered peptidoglycan (20–80 nm), shrinking pores and trapping CV-I",
+      "They lack cytoplasmic membranes",
+      "Safranin cannot bind Gram-positive proteins"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Dehydration of the dense, 20–40 layer peptidoglycan shrinks pore diameter, locking the large CV-I precipitate inside the cell wall."
+  },
+  {
+    "id": 23806,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which error during Gram staining causes true Gram-positive bacteria to appear falsely pink (Gram-negative)?",
+    "options": [
+      "Under-decolorization with alcohol",
+      "Over-decolorization with acetone-alcohol or examining old, autolyzed cultures (>24–48 hours old)",
+      "Leaving Gram's iodine on too long",
+      "Omitting the safranin counterstain"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Over-decolorization or age-induced autolysin damage to the peptidoglycan wall leaks CV-I complexes, rendering Gram-positive cells Gram-variable or falsely Gram-negative."
+  },
+  {
+    "id": 23807,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which group of bacteria stains poorly or not at all with the standard Gram stain due to a waxy mycolic acid-rich cell wall?",
+    "options": [
+      "Staphylococcus species",
+      "Mycobacterium species (e.g., M. tuberculosis)",
+      "Enterococcus species",
+      "Klebsiella species"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "High concentrations of hydrophobic mycolic acids prevent penetration of aqueous Gram reagents, requiring Ziehl-Neelsen acid-fast staining."
+  },
+  {
+    "id": 23808,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "In the rapid non-staining KOH (3% potassium hydroxide) string test, which bacterial group forms a viscous, mucoid string when lifted with an inoculating loop?",
+    "options": [
+      "Gram-positive bacteria",
+      "Gram-negative bacteria",
+      "Acid-fast bacilli",
+      "Yeast cells"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "3% KOH lyses the thin-walled Gram-negative envelope within seconds, releasing viscous chromosomal DNA that strings up on a loop, whereas thick Gram-positive walls resist lysis."
+  },
+  {
+    "id": 23809,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Approximately what percentage of the dry weight of a Gram-positive bacterial cell wall is composed of peptidoglycan?",
+    "options": [
+      "5% – 10%",
+      "50% – 80% (forming a thick 20–80 nm sheath)",
+      "Less than 1%",
+      "0%"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gram-positive cell walls consist predominantly of a massive multilayered peptidoglycan sheet (50%–80% of wall dry weight), whereas Gram-negative peptidoglycan is a thin 2–7 nm monolayer/bilayer (5%–10%)."
+  },
+  {
+    "id": 23810,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which polymers of glycerol phosphate or ribitol phosphate are found EXCLUSIVELY in Gram-positive cell walls and are completely absent in Gram-negative bacteria?",
+    "options": [
+      "Lipopolysaccharide (LPS)",
+      "Teichoic acids and lipoteichoic acids (LTA)",
+      "Porin trimers",
+      "Braun's lipoprotein"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Wall teichoic acids (covalently linked to NAM) and lipoteichoic acids (anchored in the cytoplasmic membrane) provide negative surface charge, bind Mg2+ , and act as major Gram-positive surface antigens."
+  },
+  {
+    "id": 23811,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which structural component is unique to Gram-negative bacteria and lies external to the thin peptidoglycan layer?",
+    "options": [
+      "Lipoteichoic acid",
+      "Asymmetric outer membrane containing lipopolysaccharide (LPS)",
+      "Pentaglycine interpeptide bridge",
+      "Endospore coat"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gram-negative bacteria possess a dual-membrane envelope: an inner cytoplasmic membrane and an outer membrane whose outer leaflet is composed of LPS."
+  },
+  {
+    "id": 23812,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "What are the three structural domains of Gram-negative Lipopolysaccharide (LPS) moving from innermost (membrane-anchored) to outermost?",
+    "options": [
+      "O-antigen → Core polysaccharide → Lipid A",
+      "Lipid A → Core polysaccharide → O-specific polysaccharide side chain",
+      "Core polysaccharide → Lipid A → Teichoic acid",
+      "Peptidoglycan → Porin → Lipid A"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Lipid A anchors LPS in the outer membrane and mediates endotoxic shock; the core polysaccharide is conserved; the hypervariable O-antigen determines serotype specificity (e.g., E. coli O157)."
+  },
+  {
+    "id": 23813,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which specific portion of Lipopolysaccharide (LPS) is responsible for the toxic biological effects of endotoxin (fever, hypotension, septic shock, DIC)?",
+    "options": [
+      "O-specific polysaccharide",
+      "Lipid A (disaccharide diphosphate with fatty acid chains)",
+      "Core ketodeoxyoctonate (KDO)",
+      "Porin protein OmpF"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Lipid A binds host CD14/TLR4 on macrophages, triggering massive release of TNF-α, IL-1β, IL-6, nitric oxide, and complement/coagulation cascades."
+  },
+  {
+    "id": 23814,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Lipooligosaccharide (LOS), which lacks long repeating O-antigen side chains and undergoes high-frequency antigenic variation, is a key virulence factor of:",
+    "options": [
+      "Staphylococcus aureus",
+      "Neisseria meningitidis, Neisseria gonorrhoeae, and Haemophilus influenzae",
+      "Bacillus cereus",
+      "Enterococcus faecalis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mucosal Gram-negative pathogens such as Neisseria produce LOS instead of full-length smooth LPS, contributing to rapid fulminant meningococcemia."
+  },
+  {
+    "id": 23815,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "What is the primary function of water-filled transmembrane trimeric channels called PORINS in the Gram-negative outer membrane?",
+    "options": [
+      "Synthesize ATP",
+      "Allow passive diffusion of small hydrophilic nutrients (and hydrophilic antibiotics <600–700 Da) across the outer membrane",
+      "Anchor flagella to the chromosome",
+      "Cleave host IgG antibodies"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Porins (e.g., OmpF, OmpC) act as molecular sieves; large hydrophobic or bulky glycopeptide molecules like vancomycin (~1,450 Da) cannot pass through Gram-negative porins."
+  },
+  {
+    "id": 23816,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "The gel-like compartment situated between the inner cytoplasmic membrane and the outer membrane of Gram-negative bacteria is the:",
+    "options": [
+      "Nucleoid",
+      "Periplasmic space (periplasm)",
+      "Glycocalyx",
+      "Mesosome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The periplasmic space houses peptidoglycan, nutrient-binding proteins, osmoregulated periplasmic glucans, and concentrated β-lactamase enzymes."
+  },
+  {
+    "id": 23817,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which abundant outer-membrane protein covalently links the Gram-negative outer membrane to the underlying peptidoglycan layer?",
+    "options": [
+      "Braun's lipoprotein (murein lipoprotein / Lpp)",
+      "Flagellin",
+      "Protein A",
+      "M protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Braun's lipoprotein embeds its lipid tail in the outer membrane while its C-terminal lysine binds covalently to diaminopimelic acid in peptidoglycan."
+  },
+  {
+    "id": 23818,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "In Staphylococcus aureus, adjacent peptidoglycan tetrapeptide chains are cross- linked via a characteristic:",
+    "options": [
+      "Direct peptide bond between meso-DAP and D-Alanine",
+      "Pentaglycine (five-glycine) interpeptide bridge",
+      "Disulfide bond",
+      "Phosphodiester bond"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gram-positive cocci typically use interpeptide bridges (pentaglycine in S. aureus, lysed by lysostaphin), whereas Gram-negative rods use direct DAP–D-Ala cross-links."
+  },
+  {
+    "id": 23819,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "How does the basal body ring structure of a Gram-negative bacterial flagellum differ from that of a Gram-positive bacterium?",
+    "options": [
+      "Gram-negative flagella have 4 rings (L, P, S, M), whereas Gram-positive flagella have only 2 basal rings (S, M)",
+      "Gram-positive flagella have 6 rings while Gram-negative have 1",
+      "Gram-negative bacteria never possess flagella",
+      "Only Gram-positive flagella rotate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gram-negative flagella require two additional outer rings—the L ring (LPS outer membrane) and P ring (peptidoglycan)—beyond the inner MS ring."
+  },
+  {
+    "id": 23820,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which specialized secretion system found exclusively in Gram-negative bacteria functions as a \"molecular syringe\" (injectisome) to inject virulence effector proteins directly into host cell cytoplasm?",
+    "options": [
+      "General Sec pathway",
+      "Type III Secretion System (T3SS)",
+      "Sortase A pathway",
+      "Twin-arginine translocation (Tat)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "T3SS spans both Gram-negative membranes and the host plasma membrane (used by Salmonella, Shigella, Yersinia, Pseudomonas, and EPEC)."
+  },
+  {
+    "id": 23821,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Why are Gram-positive bacteria markedly more susceptible to digestion by human tear/salivary lysozyme than intact Gram-negative bacteria?",
+    "options": [
+      "Gram-negative bacteria lack NAM and NAG",
+      "Gram-positive peptidoglycan is directly exposed on the cell surface, whereas the Gram-negative outer membrane shields peptidoglycan from lysozyme",
+      "Lysozyme only works at acidic pH",
+      "Gram-negative bacteria secrete anti-lysozyme antibodies"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The Gram-negative outer membrane excludes large proteins like lysozyme (14.4 kDa) unless disrupted first by EDTA, lactoferrin, or complement MAC."
+  },
+  {
+    "id": 23822,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Why is vancomycin clinically effective against serious Gram-positive infections (such as MRSA) but completely inactive against Gram-negative bacilli?",
+    "options": [
+      "Gram-negative bacteria lack D-Ala-D-Ala",
+      "Vancomycin is a large glycopeptide (~1,450 Da) unable to cross the narrow porin channels of the Gram-negative outer membrane",
+      "Gram-negative bacteria degrade vancomycin with β-lactamase",
+      "Vancomycin binds only teichoic acid"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Intrinsic resistance of Gram-negative rods to vancomycin, daptomycin, and clindamycin is due to outer membrane impermeability."
+  },
+  {
+    "id": 23823,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Narrow-spectrum natural penicillin G is highly active against many Gram-positive bacteria but poorly active against most Gram-negative bacilli because:",
+    "options": [
+      "Gram-negative bacteria lack penicillin-binding proteins",
+      "Penicillin G penetrates Gram-negative outer membrane porins poorly compared to broader- spectrum aminopenicillins (ampicillin/amoxicillin)",
+      "Gram-positive bacteria lack cell walls",
+      "Penicillin G is inactivated by LPS"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Adding an amino group (ampicillin) increases hydrophilicity, enabling passage through Gram-negative OmpF/OmpC porins."
+  },
+  {
+    "id": 23824,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Polymyxins (colistin / polymyxin B) are cationic polypeptide antibiotics selectively active against multidrug-resistant Gram-negative bacilli because they:",
+    "options": [
+      "Bind negatively charged Lipid A of LPS in the outer membrane, displacing Mg2+/Ca2+ and disrupting membrane integrity",
+      "Inhibit peptidoglycan transpeptidation",
+      "Bind 30S ribosomes",
+      "Cross-link teichoic acids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Polymyxins act as cationic detergents specific for Gram-negative LPS outer membranes and have no activity against Gram-positive organisms."
+  },
+  {
+    "id": 23825,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which lipopeptide antibiotic inserts into the cytoplasmic membrane of Gram- positive bacteria (including MRSA and VRE) in a calcium-dependent manner, causing rapid depolarization, but is blocked by the Gram-negative outer membrane?",
+    "options": [
+      "Aztreonam",
+      "Daptomycin",
+      "Colistin",
+      "Ceftazidime"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Daptomycin is strictly anti-Gram-positive (and is inactivated by pulmonary surfactant, so it is never used for pneumonia)."
+  },
+  {
+    "id": 23826,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Aztreonam (a monobactam) exhibits a unique spectrum of activity restricted exclusively to:",
+    "options": [
+      "Aerobic Gram-negative bacilli (such as Enterobacteriaceae and Pseudomonas aeruginosa)",
+      "Gram-positive cocci",
+      "Obligate anaerobes",
+      "Mycobacteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aztreonam binds PBP3 of aerobic Gram-negative rods with high affinity while having zero affinity for Gram-positive or anaerobic PBPs."
+  },
+  {
+    "id": 23827,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "How do Gram-negative bacteria typically resist β-lactam antibiotics via β- lactamase enzymes compared to Gram-positive bacteria?",
+    "options": [
+      "Gram-negative bacteria retain β-lactamases concentrated within the periplasmic space, whereas Gram-positive bacteria secrete exo- β-lactamases into the extracellular milieu",
+      "Only Gram-positive bacteria produce β-lactamases",
+      "Gram-negative β-lactamases are stored in endospores",
+      "Gram-positive β-lactamases are bound to LPS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Confining β-lactamases inside the narrow periplasm alongside restricted porin entry gives Gram-negative bacteria a potent two-step defense."
+  },
+  {
+    "id": 23828,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Why are bile salts and crystal violet incorporated into MacConkey agar and Eosin Methylene Blue (EMB) agar?",
+    "options": [
+      "To promote growth of Staphylococcus",
+      "To selectively inhibit Gram-positive bacteria while permitting growth of enteric Gram-negative bacilli",
+      "To stain bacterial spores",
+      "To neutralize endotoxin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gram-positive bacteria lack an outer membrane to exclude amphipathic bile salts and basic triphenylmethane dyes (crystal violet), whereas enteric Gram-negative rods resist bile salts."
+  },
+  {
+    "id": 23829,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Compared to Gram-negative bacteria, Gram-positive bacteria generally exhibit higher resistance to:",
+    "options": [
+      "Lysozyme and penicillin G",
+      "Physical drying (desiccation), mechanical disruption, and basic dyes",
+      "Bile salts",
+      "Vancomycin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The thick, rigid peptidoglycan wall confers superior tolerance to desiccation and mechanical stress on dry hospital surfaces (e.g., MRSA and VRE persisting for weeks)."
+  },
+  {
+    "id": 23830,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Complete removal of the cell wall by lysozyme in an isotonic sucrose medium yields a spherical osmotically fragile body termed a ________ from a Gram-positive cell, and a ________ (retaining outer membrane remnants) from a Gram-negative cell:",
+    "options": [
+      "Spheroplast; Protoplast",
+      "Protoplast; Spheroplast",
+      "Endospore; Capsule",
+      "L-form; Prion"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Protoplasts lack all wall layers (derived from Gram-positives), while spheroplasts retain parts of the Gram-negative outer membrane."
+  },
+  {
+    "id": 23831,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which of the following is the ONLY major medically important genus of Gram- POSITIVE diplococci?",
+    "options": [
+      "Neisseria",
+      "Streptococcus pneumoniae (lancet-shaped diplococci)",
+      "Moraxella catarrhalis",
+      "Acinetobacter"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Almost all clinically relevant diplococci are Gram-negative (Neisseria, Moraxella), with the prominent exception of Gram-positive Streptococcus pneumoniae."
+  },
+  {
+    "id": 23832,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which of the following is a classic Gram-NEGATIVE diplococcus causing meningitis and urethritis?",
+    "options": [
+      "Staphylococcus epidermidis",
+      "Neisseria meningitidis and Neisseria gonorrhoeae",
+      "Enterococcus faecium",
+      "Streptococcus pyogenes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Neisseria species are oxidase-positive, kidney-bean-shaped Gram-negative diplococci often seen inside polymorphonuclear neutrophils."
+  },
+  {
+    "id": 23833,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which group of organisms represents the primary medically important Gram- POSITIVE bacilli?",
+    "options": [
+      "Escherichia, Klebsiella, Pseudomonas, Vibrio",
+      "Bacillus, Clostridium, Corynebacterium, Listeria",
+      "Salmonella, Shigella, Proteus, Yersinia",
+      "Haemophilus, Bordetella, Brucella, Legionella"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The four classic Gram-positive rod genera are spore-forming Bacillus and Clostridium and non-spore-forming Corynebacterium and Listeria (mnemonic: \"ABCD/L\")."
+  },
+  {
+    "id": 23834,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which Gram-positive rod exhibits characteristic \"tumbling motility\" at 25 °C and can grow at refrigeration temperatures (4 °C) in unpasteurized dairy and deli meats?",
+    "options": [
+      "Corynebacterium diphtheriae",
+      "Listeria monocytogenes",
+      "Bacillus anthracis",
+      "Clostridium perfringens"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Listeria monocytogenes is a facultative intracellular Gram-positive rod causing neonatal meningitis, septicemia, and miscarriage in pregnant women."
+  },
+  {
+    "id": 23835,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "How does Staphylococcus aureus protein A (a Gram-positive cell wall surface protein) contribute to immune evasion?",
+    "options": [
+      "It cleaves C3 convertase",
+      "It binds the Fc region of human IgG, orienting antibodies upside down and preventing opsonophagocytosis and complement fixation",
+      "It hydrolyzes hyaluronic acid",
+      "It acts as a porin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Protein A is covalently anchored to S. aureus peptidoglycan via sortase and binds IgG Fcγ domains."
+  },
+  {
+    "id": 23836,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "M protein is the principal antiphagocytic cell wall virulence factor of which β- hemolytic Gram-positive coccus?",
+    "options": [
+      "Streptococcus pyogenes (Group A Streptococcus)",
+      "Staphylococcus saprophyticus",
+      "Neisseria gonorrhoeae",
+      "Pseudomonas aeruginosa"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "M protein binds Factor H to degrade C3b and prevent phagocytosis; molecular mimicry between M protein and cardiac myosin underlies acute rheumatic fever."
+  },
+  {
+    "id": 23837,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Why does Gram-negative bacteremia (sepsis) progress so rapidly to refractory endotoxic shock compared to uncomplicated localized infection?",
+    "options": [
+      "Lysis of Gram-negative rods releases outer-membrane Lipid A (endotoxin), triggering systemic cytokine storm, vasodilation, and disseminated intravascular coagulation (DIC)",
+      "Gram-negative bacteria lack cell membranes",
+      "Gram-negative bacteria secrete insulin",
+      "Endotoxin directly dissolves red blood cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unlike exotoxins secreted by living cells, endotoxin is an integral structural component of the Gram-negative outer membrane shed during growth and cell lysis."
+  },
+  {
+    "id": 23838,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which Gram-negative coccobacillus requires both Factor X (hemin) and Factor V (NAD+) supplied by chocolate agar for growth?",
+    "options": [
+      "Haemophilus influenzae",
+      "Bordetella pertussis",
+      "Escherichia coli",
+      "Staphylococcus aureus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heating blood agar to make chocolate agar lyses erythrocytes, releasing intracellular NAD+ (Factor V) and hemin (Factor X) required by H. influenzae."
+  },
+  {
+    "id": 23839,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Acinetobacter baumannii is a notorious hospital-acquired multidrug-resistant pathogen whose Gram stain appearance is classically described as:",
+    "options": [
+      "Long chains of Gram-positive cocci",
+      "Plump Gram-negative coccobacilli (often appearing diplococcoid and resisting decolorization)",
+      "Helical spirochetes",
+      "Boxcar-shaped Gram-positive spore-forming rods"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Acinetobacter is a non-fermenting, oxidase-negative Gram-negative coccobacillus that frequently causes ventilator-associated pneumonia in ICUs."
+  },
+  {
+    "id": 23840,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which non-fermenting Gram-negative rod produces blue-green pyocyanin and fluorescent pyoverdine pigments with a characteristic fruity/grape-like odor?",
+    "options": [
+      "Klebsiella pneumoniae",
+      "Pseudomonas aeruginosa",
+      "Proteus mirabilis",
+      "Serratia marcescens"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "P. aeruginosa is an obligate aerobic, oxidase-positive Gram-negative rod notorious for burn wound infections, cystic fibrosis pneumonia, and hot-tub folliculitis."
+  },
+  {
+    "id": 23841,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacteroides fragilis is the most abundant Gram-negative organism in the human colon and differs from typical Enterobacteriaceae because:",
+    "options": [
+      "It is an obligate anaerobe whose modified LPS lacks classic endotoxic Lipid A potency, relying instead on a polysaccharide capsule to form intra-abdominal abscesses",
+      "It is an obligate aerobe",
+      "It is a Gram-positive coccus",
+      "It is sensitive to aminoglycosides"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "B. fragilis possesses an atypical monophosphorylated LPS with weak endotoxicity, causing abscess formation via its zwitterionic polysaccharide capsule."
+  },
+  {
+    "id": 23842,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which Gram-positive branching filamentous bacterium resembles fungal hyphae, is partially acid-fast, and causes pulmonary and brain abscesses in immunocompromised hosts?",
+    "options": [
+      "Nocardia asteroides",
+      "Actinomyces israelii",
+      "Streptococcus mutans",
+      "Legionella pneumophila"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nocardia is an aerobic, weakly acid-fast (1% H2SO4) Gram-positive beaded filamentous rod, whereas Actinomyces is anaerobic and non-acid-fast."
+  },
+  {
+    "id": 23843,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which table comparison between Gram-positive and Gram-negative bacteria is ACCURATE?",
+    "options": [
+      "Gram-positive: Outer membrane present; Gram-negative: Outer membrane absent",
+      "Gram-positive: Teichoic acid present, LPS absent; Gram-negative: Teichoic acid absent, LPS present",
+      "Gram-positive: Periplasmic space prominent; Gram-negative: Thick 50-layer peptidoglycan",
+      "Gram-positive: Stains pink; Gram-negative: Stains purple"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Teichoic/lipoteichoic acids are exclusively Gram-positive, whereas outer membrane LPS and porins are exclusively Gram-negative."
+  },
+  {
+    "id": 23844,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which bacterial genus is classified structurally with Gram-negative bacteria (possessing a thin peptidoglycan and outer membrane) yet stains poorly by Gram stain due to its intracellular lifestyle, requiring Giemsa or Gimenez stain?",
+    "options": [
+      "Rickettsia and Chlamydia",
+      "Staphylococcus and Enterococcus",
+      "Bacillus and Clostridium",
+      "Corynebacterium and Listeria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rickettsia (thin Gram-negative wall) and Chlamydia (lacks muramic acid in its outer- membrane-bound envelope) are obligate intracellular bacteria poorly visualized by routine Gram staining."
+  },
+  {
+    "id": 23845,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "In Legionella pneumophila, routine Gram staining of sputum typically shows numerous neutrophils with NO visible organisms because:",
+    "options": [
+      "Legionella is a virus",
+      "Legionella is a faintly staining intracellular Gram-negative rod best visualized with Dieterle silver stain or buffered charcoal yeast extract (BCYE) culture",
+      "Legionella is a large yeast",
+      "Legionella dissolves in crystal violet"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Legionella has branched-chain fatty acids in its outer membrane and stains very faintly with safranin unless basic fuchsin counterstain or silver stain is used."
+  },
+  {
+    "id": 23846,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which biochemical test differentiates coagulase-positive Staphylococcus aureus from coagulase-negative staphylococci (such as S. epidermidis)?",
+    "options": [
+      "Slide and tube coagulase test (converting fibrinogen to fibrin clot)",
+      "Optochin sensitivity",
+      "Oxidase test",
+      "Urease test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bound coagulase (clumping factor) is detected by the slide test, while free extracellular coagulase reacting with coagulase-reacting factor (CRF) is confirmed by the tube test."
+  },
+  {
+    "id": 23847,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "How are α-hemolytic Streptococcus pneumoniae and Viridans streptococci differentiated in the clinical microbiology laboratory?",
+    "options": [
+      "S. pneumoniae is optochin-sensitive and bile-soluble, whereas Viridans streptococci are optochin-resistant and bile-insoluble",
+      "S. pneumoniae is catalase-positive",
+      "Viridans streptococci are Gram-negative",
+      "S. pneumoniae grows in 6.5% NaCl"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pneumococci lyse in sodium deoxycholate (bile-soluble) and show an inhibition zone ≥14 mm around an optochin (ethylhydrocupreine) disk."
+  },
+  {
+    "id": 23848,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Which Gram-negative enteric bacillus exhibits \"swarming motility\" on non- selective blood agar and produces potent urease leading to alkaline urine and struvite (magnesium ammonium phosphate) kidney stones?",
+    "options": [
+      "Shigella sonnei",
+      "Proteus mirabilis",
+      "Salmonella Typhi",
+      "Enterobacter cloacae"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Proteus urease hydrolyzes urea into ammonia and CO2, raising urinary pH and precipitating struvite staghorn calculi."
+  },
+  {
+    "id": 23849,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Enterococci (e.g., Enterococcus faecalis, E. faecium) are hardy Gram-positive cocci distinguished from other streptococci by their ability to hydrolyze esculin in the presence of 40% bile and grow in:",
+    "options": [
+      "6.5% NaCl broth and at 45 °C",
+      "Distilled water",
+      "Strictly anaerobic jars only",
+      "Presence of optochin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Salt tolerance (6.5% NaCl), bile-esculin positivity, and PYR positivity characterize Enterococcus species."
+  },
+  {
+    "id": 23850,
+    "examTags": [
+      "subject_micro_gram_pos_neg",
+      "topic_5_gram_positive_vs_gram_negative"
+    ],
+    "subject": "Microbiology",
+    "text": "Why does empirical therapy for severe hospital-acquired sepsis include broad coverage against BOTH Gram-positive and Gram-negative pathogens until blood cultures return?",
+    "options": [
+      "Because structural differences (thick peptidoglycan vs. impermeable LPS outer membrane) render single narrow-spectrum agents ineffective against one entire class",
+      "Because Gram-positive bacteria transform into Gram-negative bacteria overnight",
+      "Because antibiotics only work in pairs",
+      "Because Gram staining takes 14 days to perform"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fundamental cell envelope differences dictate antibiotic permeability and target access, requiring combined or broad-spectrum empirical regimens until culture and susceptibility results guide de- escalation."
+  }
+]

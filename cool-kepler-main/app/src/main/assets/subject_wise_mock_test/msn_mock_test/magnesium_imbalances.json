@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8565,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which classic clinical sign occurs early as serum magnesium rises into toxic/elevated levels (hypermagnesemia)?",
+    "options": [
+      "Diminished or absent deep tendon reflexes (DTRs, such as patellar/biceps reflexes), followed with higher levels by muscle weakness, lethargy, respiratory depression, hypotension, and bradycardia/heart block",
+      "Hyperactive deep tendon reflexes with carpopedal spasm in all cases",
+      "Fruity breath with Kussmaul breathing",
+      "Exophthalmos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diminished or absent deep tendon reflexes (DTRs, such as patellar/biceps reflexes), followed with higher levels by muscle weakness, lethargy, respiratory depression, hypotension, and bradycardia/heart block\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8566,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving intravenous magnesium sulfate has absent deep tendon reflexes, respiratory rate 8 breaths/min, drowsiness, and BP 86/52 mmHg. What should the nurse do FIRST?",
+    "options": [
+      "Stop/discontinue the magnesium sulfate infusion immediately, assess airway/breathing/oxygenation and BP/ECG, notify the provider immediately, and have emergency calcium (such as calcium gluconate per protocol) and airway/resuscitation support ready",
+      "Increase the magnesium sulfate infusion rate",
+      "Leave the patient alone to sleep",
+      "Give potassium chloride"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop/discontinue the magnesium sulfate infusion immediately, assess airway/breathing/oxygenation and BP/ECG, notify the provider immediately, and have emergency calcium (such as calcium gluconate per protocol) and airway/resuscitation support ready\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8567,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which medication is commonly used as an antagonist/countermeasure in severe magnesium toxicity per protocol?",
+    "options": [
+      "Intravenous calcium (such as calcium gluconate)",
+      "Magnesium sulfate",
+      "Furosemide alone",
+      "Insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous calcium (such as calcium gluconate)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8568,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical signs and arrhythmia risk are associated with hypomagnesemia?",
+    "options": [
+      "Tremors, neuromuscular irritability, hyperreflexia, muscle cramps/tetany/seizures, and ventricular arrhythmias including torsades de pointes",
+      "Absent deep tendon reflexes and respiratory depression",
+      "Kidney stones with shortened QT only",
+      "Fruity breath with Kussmaul breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tremors, neuromuscular irritability, hyperreflexia, muscle cramps/tetany/seizures, and ventricular arrhythmias including torsades de pointes\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 8569,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with chronic alcohol use disorder, poor nutrition, or prolonged diarrhea/malabsorption presents with tremors, hyperreflexia, and a serum magnesium of 1.0 mg/dL. Why does hypomagnesemia occur in these conditions?",
+    "options": [
+      "Poor dietary intake, gastrointestinal malabsorption/losses, or increased renal wasting (such as with alcohol or diuretics) depletes magnesium stores",
+      "Alcohol increases magnesium storage in bone",
+      "Diarrhea never depletes magnesium",
+      "Magnesium is produced by the stomach"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Poor dietary intake, gastrointestinal malabsorption/losses, or increased renal wasting (such as with alcohol or diuretics) depletes magnesium stores\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8570,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which organ is primarily responsible for excreting excess magnesium?",
+    "options": [
+      "The kidneys",
+      "The thyroid gland",
+      "The pancreas",
+      "The gall bladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The kidneys\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8571,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with renal insufficiency/kidney failure is given magnesium-containing antacids or laxatives and develops lethargy, weakness, and hypotension. What should the nurse suspect?",
+    "options": [
+      "Hypermagnesemia due to impaired renal magnesium excretion combined with exogenous magnesium intake",
+      "Hypoglycemia only",
+      "Normal aging",
+      "Hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypermagnesemia due to impaired renal magnesium excretion combined with exogenous magnesium intake\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8572,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the approximate normal reference range for serum magnesium in adults?",
+    "options": [
+      "Approximately 1.5 to 2.5 mg/dL (slight lab variation exists, so always check lab reference ranges)",
+      "Approximately 3.5 to 5.0 mg/dL",
+      "Approximately 8.5 to 10.5 mg/dL",
+      "Approximately 135 to 145 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 1.5 to 2.5 mg/dL (slight lab variation exists, so always check lab reference ranges)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8573,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is monitoring a patient receiving IV magnesium sulfate. Which three bedside parameters are classically checked before and during infusion?",
+    "options": [
+      "Deep tendon reflexes (DTRs), respiratory rate/effort (typically watching for ≥ 12/min per protocol), and blood pressure/heart rate (plus urine output and neurological status)",
+      "Pupil size, hair color, and shoe size",
+      "Blood glucose, bowel sounds, and weight only",
+      "Visual acuity, hearing, and taste only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deep tendon reflexes (DTRs), respiratory rate/effort (typically watching for ≥ 12/min per protocol), and blood pressure/heart rate (plus urine output and neurological status)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8574,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which arrhythmia is classically treated or prevented with magnesium in appropriate clinical settings?",
+    "options": [
+      "Torsades de pointes (a polymorphic ventricular tachycardia associated with prolonged QT interval)",
+      "Atrial fibrillation with rapid rate in all cases",
+      "Sinus bradycardia",
+      "First-degree AV block"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Torsades de pointes (a polymorphic ventricular tachycardia associated with prolonged QT interval)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8575,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with hypomagnesemia also has persistent hypokalemia despite potassium supplementation. What should the nurse expect?",
+    "options": [
+      "Correcting hypomagnesemia is often necessary to allow potassium levels to normalize and remain stable",
+      "Magnesium raises potassium to dangerous toxic levels immediately",
+      "Potassium never responds to magnesium correction",
+      "Magnesium is contraindicated in hypokalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Correcting hypomagnesemia is often necessary to allow potassium levels to normalize and remain stable\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8576,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neuromuscular finding suggests hypomagnesemia rather than hypermagnesemia?",
+    "options": [
+      "Hyperreflexia, tremors, muscle twitching/cramps, or tetany",
+      "Absent deep tendon reflexes",
+      "Flaccid paralysis from magnesium excess",
+      "Respiratory depression from high magnesium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperreflexia, tremors, muscle twitching/cramps, or tetany\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8577,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV magnesium sulfate has a urine output of 15 mL/hr over the past 2 hours. Why is low urine output significant during magnesium infusion?",
+    "options": [
+      "Because magnesium is excreted primarily by the kidneys, reduced urine output/renal clearance increases risk of magnesium accumulation and toxicity",
+      "Low urine output means magnesium is not working at all",
+      "Urine output does not affect magnesium levels",
+      "Magnesium increases urine output to 500 mL/hr in everyone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because magnesium is excreted primarily by the kidneys, reduced urine output/renal clearance increases risk of magnesium accumulation and toxicity\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8578,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which foods are good dietary sources of magnesium when a patient is advised to increase dietary magnesium?",
+    "options": [
+      "Dark leafy green vegetables (such as spinach), nuts and seeds (such as almonds, pumpkin seeds), whole grains, and legumes/beans",
+      "White sugar and candy",
+      "Pure butter only",
+      "Distilled water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dark leafy green vegetables (such as spinach), nuts and seeds (such as almonds, pumpkin seeds), whole grains, and legumes/beans\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8579,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with hypomagnesemia has a serum magnesium of 1.2 mg/dL and is ordered IV magnesium sulfate. Why is infusing IV magnesium sulfate slowly at the ordered rate important?",
+    "options": [
+      "Rapid IV magnesium infusion can cause flushing, warmth, hypotension, bradycardia, or respiratory/neuromuscular depression",
+      "Rapid infusion cures all deficiencies in 1 second",
+      "Rate has no effect on blood pressure or heart rate",
+      "Magnesium is given as a 3-second push"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid IV magnesium infusion can cause flushing, warmth, hypotension, bradycardia, or respiratory/neuromuscular depression\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8580,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which gastrointestinal condition can cause significant magnesium malabsorption or loss?",
+    "options": [
+      "Chronic diarrhea, malabsorption syndromes, short bowel/intestinal resection, or prolonged GI drainage/fistulas",
+      "Mild seasonal allergies",
+      "Normal digestion",
+      "Ingrown toenail"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic diarrhea, malabsorption syndromes, short bowel/intestinal resection, or prolonged GI drainage/fistulas\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8581,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has hypomagnesemia and hypocalcemia together. Which electrolyte should be addressed to help restore normal parathyroid hormone function and calcium response?",
+    "options": [
+      "Magnesium (correcting hypomagnesemia alongside ordered calcium replacement)",
+      "Sodium chloride alone",
+      "Glucose alone",
+      "Vitamin B12 alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Magnesium (correcting hypomagnesemia alongside ordered calcium replacement)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8582,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cardiovascular sign can occur in severe hypermagnesemia?",
+    "options": [
+      "Hypotension, bradycardia, PR/QRS/QT conduction delays, or cardiac arrest at very high levels",
+      "Hypertensive crisis of 240/130 mmHg in all cases",
+      "Prominent U waves with hypokalemia",
+      "Shortened QT interval only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypotension, bradycardia, PR/QRS/QT conduction delays, or cardiac arrest at very high levels\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8583,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient taking long-term loop or thiazide diuretics has muscle cramps, tremors, and a serum magnesium of 1.1 mg/dL. Why do diuretics contribute to hypomagnesemia?",
+    "options": [
+      "Loop and thiazide diuretics increase urinary magnesium excretion",
+      "Diuretics convert magnesium into calcium",
+      "Diuretics stop magnesium absorption in the kidneys completely",
+      "Diuretics never affect magnesium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loop and thiazide diuretics increase urinary magnesium excretion\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8584,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which central nervous system sign can occur in hypomagnesemia?",
+    "options": [
+      "Irritability, agitation/confusion, tremors, hyperreflexia, or seizures",
+      "Coma from excess magnesium",
+      "Loss of all reflexes",
+      "Fruity breath"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Irritability, agitation/confusion, tremors, hyperreflexia, or seizures\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8585,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving magnesium sulfate is being assessed for deep tendon reflexes. What does a loss/absence of patellar reflexes indicate?",
+    "options": [
+      "An important early warning sign of neuromuscular depression/magnesium toxicity that requires immediate attention and holding/evaluating the infusion per protocol",
+      "Normal high magnesium of 1.8 mg/dL",
+      "Low blood sugar",
+      "Dehydration only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An important early warning sign of neuromuscular depression/magnesium toxicity that requires immediate attention and holding/evaluating the infusion per protocol\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8586,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing action is essential if a patient develops respiratory depression during magnesium sulfate therapy?",
+    "options": [
+      "Stop the magnesium sulfate infusion immediately, support airway and oxygenation/ventilation, notify the provider immediately, and prepare ordered calcium gluconate per protocol",
+      "Give an extra dose of magnesium sulfate",
+      "Leave the patient alone",
+      "Give oral water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop the magnesium sulfate infusion immediately, support airway and oxygenation/ventilation, notify the provider immediately, and prepare ordered calcium gluconate per protocol\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8587,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe hypomagnesemia is having fine hand tremors and hyperactive reflexes. Which safety measures should the nurse include?",
+    "options": [
+      "Seizure and fall precautions, cardiac/ECG monitoring, neurological/neuromuscular checks, and safe administration of ordered magnesium replacement",
+      "No safety measures needed",
+      "Restraining the patient tightly",
+      "Discharging home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Seizure and fall precautions, cardiac/ECG monitoring, neurological/neuromuscular checks, and safe administration of ordered magnesium replacement\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8588,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should patients with kidney disease avoid self-medicating with magnesium-containing laxatives or antacids?",
+    "options": [
+      "Impaired renal excretion can lead to dangerous hypermagnesemia with neuromuscular, respiratory, and cardiac depression",
+      "Magnesium antacids cause instant cure of kidney disease",
+      "Magnesium has no effect on the heart",
+      "Kidneys excrete magnesium faster in renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impaired renal excretion can lead to dangerous hypermagnesemia with neuromuscular, respiratory, and cardiac depression\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8589,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with hypomagnesemia is taking a proton pump inhibitor (PPI) long-term and has low magnesium. What should the nurse know about long-term PPI use?",
+    "options": [
+      "Prolonged PPI therapy can sometimes reduce intestinal magnesium absorption and contribute to hypomagnesemia (and related hypokalemia/hypocalcemia)",
+      "PPIs always raise serum magnesium to 10 mg/dL",
+      "PPIs have no effect on electrolytes",
+      "PPIs cure all arrhythmias"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prolonged PPI therapy can sometimes reduce intestinal magnesium absorption and contribute to hypomagnesemia (and related hypokalemia/hypocalcemia)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8590,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physiological role does magnesium play in cells?",
+    "options": [
+      "Cofactor for hundreds of enzymatic reactions (including ATP-dependent processes), neuromuscular transmission, and ion channel/electrolyte regulation",
+      "Primary oxygen carrier in red blood cells",
+      "Digestive enzyme in saliva only",
+      "Thyroid hormone precursor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cofactor for hundreds of enzymatic reactions (including ATP-dependent processes), neuromuscular transmission, and ion channel/electrolyte regulation\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8591,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV magnesium sulfate has a normal respiratory rate (16/min), intact patellar reflexes, and BP 118/74 mmHg. What does this bedside assessment indicate?",
+    "options": [
+      "Absence of clinical signs of neuromuscular or respiratory magnesium toxicity at this assessment; continue scheduled monitoring per protocol",
+      "Severe respiratory arrest",
+      "Complete absence of reflexes",
+      "Immediate need for calcium antidote"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Absence of clinical signs of neuromuscular or respiratory magnesium toxicity at this assessment; continue scheduled monitoring per protocol\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8592,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which pairing correctly contrasts hypomagnesemia and hypermagnesemia?",
+    "options": [
+      "Hypomagnesemia causes neuromuscular excitability (tremors, hyperreflexia, tetany/seizures, torsades risk); hypermagnesemia causes depression (loss of DTRs, weakness, drowsiness, respiratory depression, hypotension)",
+      "Hypomagnesemia causes absent DTRs and hypermagnesemia causes tetany in all cases",
+      "Both cause identical signs",
+      "Neither affects reflexes or breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypomagnesemia causes neuromuscular excitability (tremors, hyperreflexia, tetany/seizures, torsades risk); hypermagnesemia causes depression (loss of DTRs, weakness, drowsiness, respiratory depression, hypotension)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8593,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with hypomagnesemia has serum magnesium 1.1 mg/dL and is ordered oral magnesium supplements. What common side effect should the nurse educate the patient about?",
+    "options": [
+      "Loose stools or diarrhea (as unabsorbed magnesium salts draw water into the bowel), so follow dosing instructions and report persistent diarrhea",
+      "Severe constipation only",
+      "Hair growth on the palms",
+      "Fruity breath"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loose stools or diarrhea (as unabsorbed magnesium salts draw water into the bowel), so follow dosing instructions and report persistent diarrhea\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8594,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition or clinical setting increases risk for hypomagnesemia?",
+    "options": [
+      "Malnutrition/refeeding, chronic alcohol use, chronic diarrhea/malabsorption, diuretic therapy, or uncontrolled diabetes/osmotic diuresis",
+      "Healthy normal hydration",
+      "Excessive magnesium intake",
+      "Normal renal function with balanced diet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Malnutrition/refeeding, chronic alcohol use, chronic diarrhea/malabsorption, diuretic therapy, or uncontrolled diabetes/osmotic diuresis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8595,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with renal failure has a serum magnesium of 4.2 mg/dL and is lethargic with diminished deep tendon reflexes. Which medical/nursing steps are important?",
+    "options": [
+      "Notify the provider urgently, stop any magnesium sources, monitor airway/breathing/ECG/BP/DTRs closely, prepare ordered calcium per protocol for severe/symptomatic toxicity, and anticipate dialysis/renal management if indicated",
+      "Give oral magnesium tablets",
+      "Ignore lethargy and diminished reflexes",
+      "Leave the patient unattended"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the provider urgently, stop any magnesium sources, monitor airway/breathing/ECG/BP/DTRs closely, prepare ordered calcium per protocol for severe/symptomatic toxicity, and anticipate dialysis/renal management if indicated\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8596,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does magnesium deficiency sometimes cause refractory hypokalemia?",
+    "options": [
+      "Low intracellular magnesium promotes potassium secretion/loss in the distal nephron and impairs cellular potassium retention",
+      "Magnesium turns into potassium",
+      "Potassium is stored inside magnesium atoms",
+      "Magnesium blocks the kidneys from making urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low intracellular magnesium promotes potassium secretion/loss in the distal nephron and impairs cellular potassium retention\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8597,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with hypomagnesemia has a prolonged QT interval and runs of polymorphic ventricular tachycardia (torsades de pointes). What is a key therapeutic measure ordered for torsades de pointes?",
+    "options": [
+      "Intravenous magnesium sulfate (alongside continuous ECG monitoring and addressing underlying electrolyte/QT causes per orders)",
+      "Oral sugar water",
+      "Discontinuing ECG monitoring",
+      "Giving extra magnesium-wasting diuretics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous magnesium sulfate (alongside continuous ECG monitoring and addressing underlying electrolyte/QT causes per orders)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8598,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which vital sign change can occur in severe hypermagnesemia due to vasodilation and myocardial depression?",
+    "options": [
+      "Hypotension (low blood pressure)",
+      "Severe hypertension of 230/120 mmHg in all cases",
+      "Bounding tachycardia of 180/min",
+      "No change in blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypotension (low blood pressure)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 8599,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is checking deep tendon reflexes on a patient receiving IV magnesium sulfate. Which reflex is commonly tested?",
+    "options": [
+      "Patellar (knee-jerk) reflex (or biceps/brachioradialis reflex)",
+      "Corneal reflex only",
+      "Gag reflex only",
+      "Pupillary light reflex only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Patellar (knee-jerk) reflex (or biceps/brachioradialis reflex)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8600,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which statement about serum magnesium versus intracellular magnesium is accurate?",
+    "options": [
+      "Most magnesium is intracellular or in bone, with only a small fraction (~1%) in extracellular fluid/serum, so normal serum levels can occasionally mask intracellular depletion",
+      "100% of magnesium is in serum",
+      "Magnesium is not found in bone",
+      "Serum magnesium never changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Most magnesium is intracellular or in bone, with only a small fraction (~1%) in extracellular fluid/serum, so normal serum levels can occasionally mask intracellular depletion\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8601,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe hypermagnesemia is given IV calcium gluconate per protocol. Why is continuous ECG and vital sign monitoring essential during and after calcium administration?",
+    "options": [
+      "To evaluate reversal of cardiac/neuromuscular depression and watch for arrhythmias, hypotension, or IV site issues",
+      "Calcium has no cardiac effects",
+      "Monitoring is only needed next week",
+      "ECG cannot detect rhythm changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To evaluate reversal of cardiac/neuromuscular depression and watch for arrhythmias, hypotension, or IV site issues\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8602,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom can appear in hypomagnesemia due to increased neuromuscular excitability?",
+    "options": [
+      "Muscle cramps, spasms, tremors, or twitching",
+      "Loss of patellar reflex",
+      "Respiratory depression from excess Mg2+",
+      "Hypotension from excess Mg2+"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Muscle cramps, spasms, tremors, or twitching\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8603,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient has chronic diarrhea and is admitted with hypomagnesemia and hypokalemia. Why is checking both magnesium and potassium important?",
+    "options": [
+      "Combined deficiencies are common in GI losses and diuretic use, and low magnesium can hinder potassium correction",
+      "Potassium and magnesium never occur together",
+      "Magnesium replaces potassium in the blood",
+      "Only sodium matters in diarrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Combined deficiencies are common in GI losses and diuretic use, and low magnesium can hinder potassium correction\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8604,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which respiratory complication can occur in severe hypermagnesemia?",
+    "options": [
+      "Respiratory depression / hypoventilation due to neuromuscular blockade and CNS depression",
+      "Kussmaul hyperventilation from diabetic ketoacidosis",
+      "Wheezing from pollen allergy alone",
+      "Pneumothorax from sneezing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Respiratory depression / hypoventilation due to neuromuscular blockade and CNS depression\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8605,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV magnesium sulfate becomes increasingly drowsy and slurs speech. What should the nurse do first?",
+    "options": [
+      "Check deep tendon reflexes, respiratory rate, blood pressure, and SpO2 immediately; stop/hold the magnesium infusion if toxicity is suspected per protocol; and notify the provider urgently",
+      "Give more magnesium sulfate",
+      "Ignore slurred speech and drowsiness",
+      "Leave the room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check deep tendon reflexes, respiratory rate, blood pressure, and SpO2 immediately; stop/hold the magnesium infusion if toxicity is suspected per protocol; and notify the provider urgently\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8606,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte imbalance is associated with hyporeflexia/areflexia and respiratory depression?",
+    "options": [
+      "Hypermagnesemia",
+      "Hypomagnesemia",
+      "Mild hypokalemia alone",
+      "Mild hyponatremia alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypermagnesemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8607,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with hypomagnesemia has a serum magnesium of 1.1 mg/dL and is ordered IV magnesium sulfate. Why is using an infusion pump with accurate rate verification important?",
+    "options": [
+      "To ensure controlled, safe delivery and prevent accidental rapid infusion causing hypotension or toxicity",
+      "Pumps are not needed for IV electrolytes",
+      "Rate never affects safety",
+      "Fast infusion prevents side effects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To ensure controlled, safe delivery and prevent accidental rapid infusion causing hypotension or toxicity\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8608,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which dietary choice supports healthy magnesium intake in a patient without kidney restrictions?",
+    "options": [
+      "Spinach, almonds, pumpkin seeds, whole-grain bread/oats, or black beans",
+      "White table sugar",
+      "Corn syrup",
+      "Plain gelatin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Spinach, almonds, pumpkin seeds, whole-grain bread/oats, or black beans\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8609,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with renal failure has a high serum magnesium level. Why does renal dysfunction cause magnesium retention?",
+    "options": [
+      "Reduced glomerular filtration and impaired renal excretion prevent the kidneys from clearing excess magnesium",
+      "Kidneys absorb extra magnesium from air",
+      "Renal failure increases magnesium excretion 10-fold",
+      "Kidneys do not filter magnesium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced glomerular filtration and impaired renal excretion prevent the kidneys from clearing excess magnesium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8610,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which sign suggests neuromuscular hyperexcitability in hypomagnesemia?",
+    "options": [
+      "Hyperactive deep tendon reflexes, tremors, or tetany",
+      "Absent deep tendon reflexes",
+      "Bradycardia from excess Mg2+",
+      "Respiratory depression from excess Mg2+"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperactive deep tendon reflexes, tremors, or tetany\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8611,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient receiving IV magnesium sulfate and notes a respiratory rate of 10 breaths/min. What should the nurse do?",
+    "options": [
+      "Hold/stop the magnesium sulfate infusion immediately per protocol, assess airway/breathing/oxygenation/DTRs/BP, notify the provider immediately, and keep calcium gluconate and airway/resuscitation equipment ready",
+      "Continue infusion at full speed",
+      "Ignore respiratory rate of 10/min",
+      "Give oral potassium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold/stop the magnesium sulfate infusion immediately per protocol, assess airway/breathing/oxygenation/DTRs/BP, notify the provider immediately, and keep calcium gluconate and airway/resuscitation equipment ready\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8612,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte imbalance often coexists with hypomagnesemia and hypocalcemia due to impaired PTH secretion/action?",
+    "options": [
+      "Hypocalcemia (alongside hypomagnesemia, and often hypokalemia)",
+      "Hypercalcemia of 16 mg/dL in all cases",
+      "Hyperkalemia of 8.0 mEq/L in all cases",
+      "Normal calcium and potassium always"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypocalcemia (alongside hypomagnesemia, and often hypokalemia)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8613,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with alcohol withdrawal and malnutrition has a serum magnesium of 1.0 mg/dL and is at risk for arrhythmias and seizures. Which nursing priorities apply?",
+    "options": [
+      "Monitor ECG/rhythm, neurological/neuromuscular status, and vital signs; maintain seizure/fall safety; assess coexisting electrolytes (K+, Ca2+, glucose); and administer ordered magnesium replacement safely",
+      "Ignore magnesium of 1.0 mg/dL",
+      "Skip ECG and seizure precautions",
+      "Give extra alcohol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor ECG/rhythm, neurological/neuromuscular status, and vital signs; maintain seizure/fall safety; assess coexisting electrolytes (K+, Ca2+, glucose); and administer ordered magnesium replacement safely\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8614,
+    "examTags": [
+      "MSN_MAGNESIUM_IMBALANCE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing summary best captures safe care for magnesium imbalances?",
+    "options": [
+      "Monitor deep tendon reflexes, respiratory rate, blood pressure, urine output, ECG, and serum magnesium/electrolytes; treat hypomagnesemia with controlled replacement and check K+/Ca2+; and stop magnesium immediately with airway/respiratory/BP support and calcium per protocol if toxicity occurs",
+      "Give rapid magnesium boluses in renal failure without checking reflexes or breathing",
+      "Ignore absent deep tendon reflexes during magnesium infusion",
+      "Never check potassium or calcium when magnesium is low"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor deep tendon reflexes, respiratory rate, blood pressure, urine output, ECG, and serum magnesium/electrolytes; treat hypomagnesemia with controlled replacement and check K+/Ca2+; and stop magnesium immediately with airway/respiratory/BP support and calcium per protocol if toxicity occurs\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  }
+]

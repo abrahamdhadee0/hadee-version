@@ -1,0 +1,937 @@
+[
+  {
+    "id": 24807,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Modern management theories evolved beyond purely classical mechanistic views by recognizing organizations as:",
+    "options": [
+      "Complex, dynamic, socio-technical systems interacting continuously with changing external environments",
+      "Closed machines unaffected by society or people",
+      "Static pyramids that never adapt",
+      "Purely financial ledgers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Complex, dynamic, socio-technical systems interacting continuously with changing external environments"
+  },
+  {
+    "id": 24808,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "2. \"General Systems Theory\" (Ludwig von Bertalanffy, applied to management by Katz & Kahn) views an organization as an open system consisting of:",
+    "options": [
+      "Inputs, transformation/throughput processes, outputs, feedback loops, and ongoing exchange with the external environment",
+      "Isolated boxes with zero interaction",
+      "Outputs without inputs",
+      "Static walls"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Inputs, transformation/throughput processes, outputs, feedback loops, and ongoing exchange with the external environment"
+  },
+  {
+    "id": 24809,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "In Systems Theory, \"synergy\" means that:",
+    "options": [
+      "Coordinated interaction among interdependent parts produces greater total value and capability than the sum of isolated parts acting alone",
+      "Departments compete to block each other",
+      "Working alone always beats collaboration",
+      "Whole equals less than parts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Coordinated interaction among interdependent parts produces greater total value and capability than the sum of isolated parts acting alone"
+  },
+  {
+    "id": 24810,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "4. \"Equifinality\" in open systems theory implies that:",
+    "options": [
+      "An organization can reach a similar desired end state or outcome through multiple different valid paths, structures, or resource combinations",
+      "Only one rigid sequence can ever succeed",
+      "Outcomes are fixed at birth",
+      "Feedback has no effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: An organization can reach a similar desired end state or outcome through multiple different valid paths, structures, or resource combinations"
+  },
+  {
+    "id": 24811,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "5. \"Entropy\" in open systems refers to the natural tendency of any system toward:",
+    "options": [
+      "Disorder, decline, or stagnation unless replenished with energy, information, learning, and adaptive feedback (negative entropy)",
+      "Automatic perfection without maintenance",
+      "Infinite growth without effort",
+      "Zero change"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Disorder, decline, or stagnation unless replenished with energy, information, learning, and adaptive feedback (negative entropy)"
+  },
+  {
+    "id": 24812,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "6. \"Contingency Theory\" (Fiedler, Lawrence & Lorsch, Woodward) argues that effective organizational structure and leadership depend on:",
+    "options": [
+      "The fit between internal practices and situational contingencies such as environmental uncertainty, task complexity, technology, and team maturity",
+      "Applying one universal blueprint blindly everywhere",
+      "Ignoring external volatility",
+      "Pure luck"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The fit between internal practices and situational contingencies such as environmental uncertainty, task complexity, technology, and team maturity"
+  },
+  {
+    "id": 24813,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Burns and Stalker distinguished between \"mechanistic\" and \"organic\" organizational designs, noting that organic structures (flexible roles, lateral communication, decentralized decisions) fit best in:",
+    "options": [
+      "Rapidly changing, uncertain, innovation-intensive environments",
+      "Completely static, unchanging assembly lines",
+      "Zero-communication settings",
+      "Purely routine clerical stamping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Rapidly changing, uncertain, innovation-intensive environments"
+  },
+  {
+    "id": 24814,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "8. \"Quantitative / Management Science Theory\" (Operations Research) applies mathematical and statistical tools—such as queuing models, linear programming, forecasting, and simulation—to:",
+    "options": [
+      "Optimize scheduling, bed/capacity allocation, inventory, supply chains, and complex operational decisions",
+      "Replace human empathy and ethics",
+      "Eliminate clinical judgment",
+      "Guess without data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Optimize scheduling, bed/capacity allocation, inventory, supply chains, and complex operational decisions"
+  },
+  {
+    "id": 24815,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "9. \"Queuing theory\" in operations management helps healthcare and service administrators analyze:",
+    "options": [
+      "Arrival rates, service times, waiting lines, and capacity bottlenecks in emergency departments, clinics, or surgical suites",
+      "Paint colors",
+      "Employee birthdays",
+      "Historical poetry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Arrival rates, service times, waiting lines, and capacity bottlenecks in emergency departments, clinics, or surgical suites"
+  },
+  {
+    "id": 24816,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "10. \"Total Quality Management\" (TQM), associated with W. Edwards Deming, Joseph Juran, and Philip Crosby, emphasizes:",
+    "options": [
+      "Organization-wide commitment to continuous improvement, customer/patient focus, process standardization, data-driven decision-making, and employee involvement",
+      "Inspecting quality only at the very end while blaming workers",
+      "Accepting high defect rates as normal",
+      "Isolating quality in one tiny office"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Organization-wide commitment to continuous improvement, customer/patient focus, process standardization, data-driven decision-making, and employee involvement"
+  },
+  {
+    "id": 24817,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "W. Edwards Deming famously emphasized that the vast majority of quality and performance problems arise from:",
+    "options": [
+      "Flawed systems and processes designed by management rather than lack of effort by frontline workers",
+      "Lazy frontline staff alone",
+      "Having too many safety checks",
+      "Listening to workers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Flawed systems and processes designed by management rather than lack of effort by frontline workers"
+  },
+  {
+    "id": 24818,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Joseph Juran's \"Quality Trilogy\" comprises Quality Planning, Quality Control, and:",
+    "options": [
+      "Quality Improvement",
+      "Quality Avoidance",
+      "Quality Secrecy",
+      "Quality Delay"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Quality Improvement"
+  },
+  {
+    "id": 24819,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "13. \"Lean Management\" (originating from the Toyota Production System) centers on two core pillars: continuous improvement (Kaizen) and:",
+    "options": [
+      "Respect for people, combined with systematically eliminating waste (Muda) to maximize value delivered to the patient or client",
+      "Cutting staff recklessly while worsening workloads",
+      "Adding redundant paperwork",
+      "Ignoring frontline staff"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Respect for people, combined with systematically eliminating waste (Muda) to maximize value delivered to the patient or client"
+  },
+  {
+    "id": 24820,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "In Lean healthcare and operations, examples of \"waste\" (Muda) include waiting/delays, unnecessary motion, excess inventory, overprocessing, transport, unused talent, and:",
+    "options": [
+      "Defects/rework (such as medication errors, repeat lab draws, or misdirected referrals)",
+      "Bedside patient teaching",
+      "Safety verification checks",
+      "Hand hygiene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Defects/rework (such as medication errors, repeat lab draws, or misdirected referrals)"
+  },
+  {
+    "id": 24821,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "15. \"Value Stream Mapping\" in Lean management visually traces:",
+    "options": [
+      "Every step, handoff, wait time, and information flow from patient/client arrival to outcome to distinguish value-adding steps from bottlenecks and waste",
+      "Org chart salary grades",
+      "Building electrical wiring",
+      "Vacation schedules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Every step, handoff, wait time, and information flow from patient/client arrival to outcome to distinguish value-adding steps from bottlenecks and waste"
+  },
+  {
+    "id": 24822,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "16. \"Six Sigma\" methodology focuses primarily on:",
+    "options": [
+      "Reducing process variation and defects using statistical rigor and the DMAIC framework (Define, Measure, Analyze, Improve, Control)",
+      "Increasing variation",
+      "Guessing without measurement",
+      "Eliminating control phases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reducing process variation and defects using statistical rigor and the DMAIC framework (Define, Measure, Analyze, Improve, Control)"
+  },
+  {
+    "id": 24823,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Peter Senge's \"The Fifth Discipline\" characterizes a \"Learning Organization\" through five disciplines: Personal Mastery, Mental Models, Shared Vision, Team Learning, and:",
+    "options": [
+      "Systems Thinking (seeing wholes, interconnections, and feedback patterns rather than isolated snapshots)",
+      "Siloed Blame",
+      "Rigid Dogma",
+      "Short-Term Panic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Systems Thinking (seeing wholes, interconnections, and feedback patterns rather than isolated snapshots)"
+  },
+  {
+    "id": 24824,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "In Senge's framework, examining \"Mental Models\" requires leaders and teams to:",
+    "options": [
+      "Surface, test, and update deeply ingrained assumptions and habits that shape how we interpret problems and act",
+      "Protect unexamined biases forever",
+      "Build plastic scale models",
+      "Silence differing views"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Surface, test, and update deeply ingrained assumptions and habits that shape how we interpret problems and act"
+  },
+  {
+    "id": 24825,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "19. \"Socio-Technical Systems (STS) Theory\" emphasizes that optimal organizational performance requires joint optimization of both:",
+    "options": [
+      "The technical subsystem (tools, workflows, IT, equipment) and the social subsystem (people, roles, relationships, autonomy, culture)",
+      "Software alone while ignoring human workflow",
+      "Social events with zero clinical tools",
+      "Hardware purchases only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The technical subsystem (tools, workflows, IT, equipment) and the social subsystem (people, roles, relationships, autonomy, culture)"
+  },
+  {
+    "id": 24826,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "20. \"Complexity Science / Complex Adaptive Systems (CAS)\" theory views healthcare and modern organizations as networks of diverse agents whose interactions produce:",
+    "options": [
+      "Emergent patterns, non-linear feedback, self-organization, and adaptation that cannot be controlled solely by rigid top-down blueprints",
+      "Simple clockwork predictability",
+      "Zero interaction",
+      "Linear one-way chains only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Emergent patterns, non-linear feedback, self-organization, and adaptation that cannot be controlled solely by rigid top-down blueprints"
+  },
+  {
+    "id": 24827,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "In Complex Adaptive Systems, leaders guide emergence effectively by setting:",
+    "options": [
+      "Clear shared purpose, simple minimum specifications/guardrails, rich feedback loops, and safe space for local experimentation",
+      "Thousand-page rigid rules for every minor move",
+      "Zero direction or safety boundaries",
+      "Isolated silos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear shared purpose, simple minimum specifications/guardrails, rich feedback loops, and safe space for local experimentation"
+  },
+  {
+    "id": 24828,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "22. \"High-Reliability Organization (HRO) Theory\" (Weick & Sutcliffe) studies organizations operating in complex, high-hazard environments (such as aviation and healthcare) that maintain exceptional safety through:",
+    "options": [
+      "Preoccupation with failure, reluctance to simplify, sensitivity to operations, commitment to resilience, and deference to expertise",
+      "Complacency after a quiet month",
+      "Blaming junior staff for system traps",
+      "Deferring solely to rank during emergencies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Preoccupation with failure, reluctance to simplify, sensitivity to operations, commitment to resilience, and deference to expertise"
+  },
+  {
+    "id": 24829,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "The HRO principle of \"deference to expertise\" means that during a critical safety situation, decision-making migrates to:",
+    "options": [
+      "The person with the most relevant frontline knowledge and situational expertise—regardless of formal hierarchical rank",
+      "The highest-paid administrator furthest from the scene",
+      "Whoever shouts loudest",
+      "Nobody"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The person with the most relevant frontline knowledge and situational expertise—regardless of formal hierarchical rank"
+  },
+  {
+    "id": 24830,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "24. \"Evidence-Based Management\" (Pfeffer & Sutton) parallels evidence-based medicine by urging managers to make decisions informed by four sources: scientific research findings, organizational data/metrics, stakeholder values/concerns, and:",
+    "options": [
+      "Critical professional judgment and practitioner expertise",
+      "Unverified fads and hype",
+      "Superstition",
+      "Gut prejudice alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Critical professional judgment and practitioner expertise"
+  },
+  {
+    "id": 24831,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "25. \"Agile Management\" principles emphasize:",
+    "options": [
+      "Iterative short cycles, rapid feedback from end-users, cross-functional self-organizing teams, and adaptive response to change",
+      "Multi-year rigid plans never reviewed until finished",
+      "Working in isolated functional silos",
+      "Avoiding user feedback"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Iterative short cycles, rapid feedback from end-users, cross-functional self-organizing teams, and adaptive response to change"
+  },
+  {
+    "id": 24832,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "26. \"Knowledge Management\" in modern organizations focuses on capturing, organizing, sharing, and applying both explicit knowledge (protocols, data) and:",
+    "options": [
+      "Tacit knowledge (practical know-how, clinical intuition, and lessons learned held by experienced practitioners)",
+      "Rumors",
+      "Outdated passwords",
+      "Secret personal notes kept hidden"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Tacit knowledge (practical know-how, clinical intuition, and lessons learned held by experienced practitioners)"
+  },
+  {
+    "id": 24833,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "27. \"Stakeholder Theory\" (R. Edward Freeman) broadens management accountability beyond narrow financial owners to consider:",
+    "options": [
+      "All groups affected by or able to affect the organization—patients/clients, staff, families, community, suppliers, regulators, and funders",
+      "Only one executive",
+      "Nobody outside the building",
+      "Competitors alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: All groups affected by or able to affect the organization—patients/clients, staff, families, community, suppliers, regulators, and funders"
+  },
+  {
+    "id": 24834,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "28. \"Resource-Based View (RBV)\" in strategic management emphasizes building sustainable capability through internal resources that are:",
+    "options": [
+      "Valuable, rare, difficult to imitate, and supported by the organization (such as cohesive clinical culture, skilled teams, and trust)",
+      "Cheap disposable commodities",
+      "Easily copied overnight",
+      "Neglected assets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Valuable, rare, difficult to imitate, and supported by the organization (such as cohesive clinical culture, skilled teams, and trust)"
+  },
+  {
+    "id": 24835,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "29. \"Balanced Scorecard\" (Kaplan & Norton) translates strategy into balanced performance metrics across four perspectives: Financial/Stewardship, Customer/Patient, Internal Processes, and:",
+    "options": [
+      "Learning and Growth (staff capability, culture, information systems)",
+      "Parking Lot Landscaping",
+      "Historical Trivia",
+      "Cafeteria Decor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Learning and Growth (staff capability, culture, information systems)"
+  },
+  {
+    "id": 24836,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "30. \"Theory of Constraints\" (Eliyahu Goldratt) teaches that improving flow in any system requires:",
+    "options": [
+      "Identifying the primary bottleneck constraint, optimizing/subordinating workflow around it, and elevating its capacity rather than optimizing non-bottlenecks in vain",
+      "Speeding up steps that only pile work into a jammed bottleneck",
+      "Ignoring bottlenecks",
+      "Blaming staff"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Identifying the primary bottleneck constraint, optimizing/subordinating workflow around it, and elevating its capacity rather than optimizing non-bottlenecks in vain"
+  },
+  {
+    "id": 24837,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "31. \"Human Factors / Ergonomics Engineering\" in modern healthcare management designs equipment, interfaces, alarms, and workspaces to:",
+    "options": [
+      "Fit human cognitive and physical capabilities and limitations—making the safe action easy and errors hard",
+      "Force humans to compensate endlessly for confusing, error-prone designs",
+      "Create dozens of identical alarm tones",
+      "Ignore fatigue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Fit human cognitive and physical capabilities and limitations—making the safe action easy and errors hard"
+  },
+  {
+    "id": 24838,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "32. \"Just Culture\" (David Marx / James Reason) balances system accountability and individual accountability by distinguishing among:",
+    "options": [
+      "Honest human error (console and fix systems), at-risk behavioral drift (coach and redesign incentives), and reckless disregard (remedial/disciplinary action)",
+      "Punishing every honest slip identically to intentional sabotage",
+      "Never holding anyone accountable for reckless harm",
+      "Hiding all errors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Honest human error (console and fix systems), at-risk behavioral drift (coach and redesign incentives), and reckless disregard (remedial/disciplinary action)"
+  },
+  {
+    "id": 24839,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "James Reason's \"Swiss Cheese Model\" of accident causation illustrates that severe adverse events usually occur when:",
+    "options": [
+      "Latent organizational/system weaknesses and active frontline slips align simultaneously across multiple defensive layers",
+      "One single nurse is inherently bad",
+      "Defensive barriers are completely solid",
+      "Protocols never fail"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Latent organizational/system weaknesses and active frontline slips align simultaneously across multiple defensive layers"
+  },
+  {
+    "id": 24840,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "34. \"Appreciative Inquiry\" (David Cooperrider) in organizational development shifts change management from purely deficit-hunting to:",
+    "options": [
+      "Discovering and amplifying what works best when the organization is at its strongest (Discovery, Dream, Design, Destiny)",
+      "Ignoring safety hazards",
+      "Focusing solely on complaints",
+      "Avoiding action"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Discovering and amplifying what works best when the organization is at its strongest (Discovery, Dream, Design, Destiny)"
+  },
+  {
+    "id": 24841,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "35. \"Design Thinking\" in service and healthcare management centers on:",
+    "options": [
+      "Deep empathy with end-users (patients, families, frontline staff), problem reframing, rapid prototyping, and iterative testing",
+      "Designing clinics without ever talking to patients or nurses",
+      "Aesthetic logos alone",
+      "Rigid waterfall specs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Deep empathy with end-users (patients, families, frontline staff), problem reframing, rapid prototyping, and iterative testing"
+  },
+  {
+    "id": 24842,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "36. \"Double-loop learning\" (Chris Argyris) differs from \"single-loop learning\" because double-loop learning:",
+    "options": [
+      "Questions and modifies underlying goals, policies, norms, and root assumptions rather than merely adjusting surface tactics within existing rules",
+      "Repeats the same rule harder",
+      "Ignores outcomes",
+      "Avoids reflection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Questions and modifies underlying goals, policies, norms, and root assumptions rather than merely adjusting surface tactics within existing rules"
+  },
+  {
+    "id": 24843,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "37. \"Network / Virtual Organization\" models coordinate care or operations across:",
+    "options": [
+      "Interconnected partner organizations, digital platforms, and specialist hubs rather than housing every function inside one rigid hierarchy",
+      "Single isolated buildings with zero external links",
+      "Paper letters only",
+      "Uncoordinated silos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Interconnected partner organizations, digital platforms, and specialist hubs rather than housing every function inside one rigid hierarchy"
+  },
+  {
+    "id": 24844,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "38. \"Change Fatigue\" in modern organizations occurs when:",
+    "options": [
+      "Continuous, overlapping, poorly prioritized initiatives overwhelm staff capacity without adequate consolidation, resources, or visible benefit",
+      "Changes are thoughtfully paced and co-designed",
+      "Workflows improve smoothly",
+      "Staff feel supported"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Continuous, overlapping, poorly prioritized initiatives overwhelm staff capacity without adequate consolidation, resources, or visible benefit"
+  },
+  {
+    "id": 24845,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "39. \"Psychological Capital (PsyCap)\" in positive organizational behavior comprises four state-like strengths (HERO): Hope, Efficacy, Resilience, and:",
+    "options": [
+      "Optimism",
+      "Obedience",
+      "Obsession",
+      "Obstruction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Optimism"
+  },
+  {
+    "id": 24846,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "40. \"Data-driven / Analytics-enabled Management\" requires pairing real-time dashboards and predictive models with:",
+    "options": [
+      "Clinical domain wisdom, data governance/privacy, bias checks, and human ethical oversight",
+      "Blind algorithmic automation without human review",
+      "Ignoring data quality",
+      "Surveilling staff punitively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clinical domain wisdom, data governance/privacy, bias checks, and human ethical oversight"
+  },
+  {
+    "id": 24847,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "41. \"Co-production\" in modern public and health service management recognizes that outcomes are created jointly through:",
+    "options": [
+      "Active partnership between professionals and patients, families, and communities rather than passive service consumption",
+      "Professionals dictating everything unilaterally",
+      "Patients having zero voice",
+      "Ignoring lived experience"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Active partnership between professionals and patients, families, and communities rather than passive service consumption"
+  },
+  {
+    "id": 24848,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "42. \"Triple / Quadruple / Quintuple Aim\" frameworks in modern healthcare management align improvement around population health, patient experience, per- capita cost stewardship, clinician well-being, and:",
+    "options": [
+      "Health equity",
+      "Luxury branding",
+      "Administrative paperwork volume",
+      "Bed vacancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Health equity"
+  },
+  {
+    "id": 24849,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "43. \"Gemba walks\" in Lean modern management involve leaders:",
+    "options": [
+      "Going directly to the actual place where frontline work happens (wards, clinics, homes) to observe respectfully, listen, and learn—not to inspect punitively",
+      "Managing exclusively from distant boardrooms",
+      "Conducting surprise punitive ambushes",
+      "Reading spreadsheets alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Going directly to the actual place where frontline work happens (wards, clinics, homes) to observe respectfully, listen, and learn—not to inspect punitively"
+  },
+  {
+    "id": 24850,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "44. \"Poka-yoke\" (mistake-proofing) in Lean and human factors management designs processes so that:",
+    "options": [
+      "Inadvertent errors (such as incompatible tubing connectors) are physically prevented or immediately flagged before harm occurs",
+      "Staff are simply told \"be more careful\"",
+      "Connectors are identical",
+      "Warnings are hidden"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Inadvertent errors (such as incompatible tubing connectors) are physically prevented or immediately flagged before harm occurs"
+  },
+  {
+    "id": 24851,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "45. \"Organizational Resilience\" in modern management refers to an organization's capacity to:",
+    "options": [
+      "Anticipate, absorb, adapt to, and recover stronger from disruptions, surges, or crises while sustaining core purpose",
+      "Shatter under minor stress",
+      "Pretend crises never happen",
+      "Hoard resources selfishly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Anticipate, absorb, adapt to, and recover stronger from disruptions, surges, or crises while sustaining core purpose"
+  },
+  {
+    "id": 24852,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "46. \"Ambidextrous Organization\" theory suggests thriving organizations balance:",
+    "options": [
+      "Exploitation (refining efficiency, reliability, and safety in current operations) with Exploration (innovating and adapting for future needs)",
+      "Abandoning daily safety to chase shiny fads",
+      "Refusing all innovation forever",
+      "Chaos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Exploitation (refining efficiency, reliability, and safety in current operations) with Exploration (innovating and adapting for future needs)"
+  },
+  {
+    "id": 24853,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "47. \"Servant and Shared Governance\" trends in modern management reflect a shift away from pure command-and-control toward:",
+    "options": [
+      "Stewardship, distributed decision-making, transparency, and collaborative accountability",
+      "Unchecked autocracy",
+      "Zero standards",
+      "Secrecy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Stewardship, distributed decision-making, transparency, and collaborative accountability"
+  },
+  {
+    "id": 24854,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "48. \"Sustainability and Social Responsibility (ESG / Planetary Health)\" in modern healthcare management addresses:",
+    "options": [
+      "Responsible resource/energy use, safe waste reduction, resilient supply chains, and community/environmental health stewardship",
+      "Single-use waste maximization",
+      "Ignoring community health",
+      "Short-termism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Responsible resource/energy use, safe waste reduction, resilient supply chains, and community/environmental health stewardship"
+  },
+  {
+    "id": 24855,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "49. \"Boundary spanning\" in modern organizational theory refers to roles and practices that:",
+    "options": [
+      "Connect internal teams with external partners, communities, and disciplines to coordinate resources and information across boundaries",
+      "Build higher walls between departments",
+      "Block external collaboration",
+      "Isolate units"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Connect internal teams with external partners, communities, and disciplines to coordinate resources and information across boundaries"
+  },
+  {
+    "id": 24856,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "A common pitfall when adopting modern management buzzwords (like \"Lean\" or \"Agile\") superficially is:",
+    "options": [
+      "Copying surface tools/boards without embracing underlying respect for frontline workers, psychological safety, and systems thinking",
+      "Empowering frontline problem-solving",
+      "Aligning metrics with patient safety",
+      "Investing in coaching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Copying surface tools/boards without embracing underlying respect for frontline workers, psychological safety, and systems thinking"
+  },
+  {
+    "id": 24857,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "51. \"Feedback loops\" in Systems Thinking can be either balancing (stabilizing toward a goal) or reinforcing (amplifying growth or decline), making it vital for managers to:",
+    "options": [
+      "Recognize unintended side effects and delays rather than assuming every quick fix produces only linear immediate results",
+      "Ignore downstream consequences",
+      "Expect instant magic",
+      "Stop measuring after day one"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Recognize unintended side effects and delays rather than assuming every quick fix produces only linear immediate results"
+  },
+  {
+    "id": 24858,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "52. \"Diversity, Equity, and Inclusion (DEI)\" in modern organizational theory strengthens performance and care quality because:",
+    "options": [
+      "Diverse teams with inclusive psychological safety bring broader perspectives, reduce blind spots, and better reflect and serve diverse communities",
+      "Homogeneity eliminates all blind spots",
+      "Exclusion improves creativity",
+      "Equity is unrelated to care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Diverse teams with inclusive psychological safety bring broader perspectives, reduce blind spots, and better reflect and serve diverse communities"
+  },
+  {
+    "id": 24859,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "53. \"Behavioral Economics / Nudge Theory\" (Thaler & Sunstein) informs modern management by showing how:",
+    "options": [
+      "Thoughtful choice architecture—such as smart defaults, timely reminders, and clear visual cues— supports safe, evidence-based decisions while preserving autonomy",
+      "Coercion is the only tool",
+      "Defaults never influence behavior",
+      "Confusing forms improve compliance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Thoughtful choice architecture—such as smart defaults, timely reminders, and clear visual cues— supports safe, evidence-based decisions while preserving autonomy"
+  },
+  {
+    "id": 24860,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "How do classical, behavioral, and modern management theories relate in contemporary practice?",
+    "options": [
+      "They complement each other: classical clarity of structure, behavioral insight into people, and modern systems, quality, and adaptive lenses work together",
+      "Modern theory completely abolishes role clarity and planning",
+      "Only one theorist from 1911 is needed",
+      "Theories have no practical use"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: They complement each other: classical clarity of structure, behavioral insight into people, and modern systems, quality, and adaptive lenses work together"
+  },
+  {
+    "id": 24861,
+    "examTags": [
+      "subject_nml_modern_management_theories",
+      "modern_management_theories"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Ultimately, modern management theories equip leaders to navigate complexity by combining:",
+    "options": [
+      "Systems thinking, evidence-based continuous improvement, human-centered empowerment, and adaptive resilience",
+      "Rigid isolation from reality",
+      "Blame-focused bureaucracy",
+      "Unchecked guesswork"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Systems thinking, evidence-based continuous improvement, human-centered empowerment, and adaptive resilience"
+  }
+]

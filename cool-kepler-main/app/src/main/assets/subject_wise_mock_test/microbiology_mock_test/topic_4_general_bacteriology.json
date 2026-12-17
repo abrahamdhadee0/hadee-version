@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23751,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Spherical bacteria that divide along multiple planes to form irregular grape-like clusters are characteristic of which genus?",
+    "options": [
+      "Streptococcus",
+      "Staphylococcus",
+      "Neisseria",
+      "Sarcina"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Staphylococcus divides randomly in multiple planes (clusters); Streptococcus divides in one plane (chains), and Neisseria forms kidney-bean diplococci."
+  },
+  {
+    "id": 23752,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Comma-shaped (curved rod) morphology exhibiting rapid \"darting\" motility is a classic feature of:",
+    "options": [
+      "Bacillus anthracis",
+      "Vibrio cholerae",
+      "Corynebacterium diphtheriae",
+      "Clostridium tetani"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vibrio cholerae is a curved Gram-negative bacillus propelled by a single polar flagellum."
+  },
+  {
+    "id": 23753,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which bacterial genus naturally lacks a peptidoglycan cell wall, exhibits pleomorphism (\"fried-egg\" colonies), and is inherently resistant to β-lactam antibiotics?",
+    "options": [
+      "Mycoplasma",
+      "Mycobacterium",
+      "Listeria",
+      "Brucella"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mycoplasma species lack a cell wall and instead stabilize their plasma membrane with sterols acquired from the host."
+  },
+  {
+    "id": 23754,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Cell-wall-deficient bacterial variants induced artificially by penicillin or lysozyme in hypertonic media that retain the capacity to revert to parent walled forms are called:",
+    "options": [
+      "Endospores",
+      "L-forms (Lister forms)",
+      "Inclusion bodies",
+      "Plasmids"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "L-forms (named after the Lister Institute) can survive in hypertonic environments such as the renal medulla and revert when antibiotic therapy stops."
+  },
+  {
+    "id": 23755,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The glycan backbone of bacterial peptidoglycan (murein) consists of alternating residues of:",
+    "options": [
+      "Glucose and galactose",
+      "N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM)",
+      "Mannose and fucose",
+      "Ribose and deoxyribose"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Alternating NAG and NAM sugars linked by β-1,4 bonds carry tetrapeptide side chains attached exclusively to NAM."
+  },
+  {
+    "id": 23756,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which amino acid is uniquely found in bacterial peptidoglycan tetrapeptide chains and NEVER in eukaryotic proteins?",
+    "options": [
+      "L-Alanine",
+      "L-Leucine",
+      "L-Tryptophan",
+      "D-Alanine and D-Glutamic acid (plus meso-diaminopimelic acid)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "D-isomer amino acids (D-Ala, D-Glu) protect bacterial cell walls from mammalian L- peptidases."
+  },
+  {
+    "id": 23757,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which cytoplasmic membrane invagination in bacteria is involved in DNA segregation during cell division and increases membrane surface area for respiration?",
+    "options": [
+      "Ribosome",
+      "Mesosome",
+      "Nucleoid",
+      "Capsule"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mesosomes (chondroids) are convoluted plasma membrane infoldings associated with septum formation and respiratory enzymes."
+  },
+  {
+    "id": 23758,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "All bacterial capsules are composed of polysaccharide EXCEPT that of Bacillus anthracis, which is composed of:",
+    "options": [
+      "Hyaluronic acid",
+      "Poly-D-glutamic acid (polypeptide)",
+      "Mycolic acid",
+      "Lipopolysaccharide"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bacillus anthracis possesses a unique plasmid-encoded poly- γ-D-glutamic acid capsule that inhibits phagocytosis."
+  },
+  {
+    "id": 23759,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The Quellung reaction (capsular swelling test) is a rapid serological method used to identify capsular serotypes of:",
+    "options": [
+      "Streptococcus pneumoniae",
+      "Mycobacterium tuberculosis",
+      "Treponema pallidum",
+      "Clostridium difficile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Binding of homologous type-specific antiserum increases the refractive index of the pneumococcal capsule, making it appear sharply demarcated and swollen under the microscope."
+  },
+  {
+    "id": 23760,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which term describes a loose, unorganized extracellular polysaccharide network (glycocalyx) that mediates adherence to prosthetic heart valves and catheters?",
+    "options": [
+      "Peptidoglycan",
+      "Slime layer / Biofilm matrix",
+      "Periplasm",
+      "Endospore cortex"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Slime layers and biofilms (e.g., in Staphylococcus epidermidis and Pseudomonas aeruginosa) shield embedded bacteria from antibiotics and phagocytes."
+  },
+  {
+    "id": 23761,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacteria possessing a single flagellum at one pole (such as Vibrio cholerae or Pseudomonas aeruginosa) are termed:",
+    "options": [
+      "Peritrichous",
+      "Monotrichous",
+      "Lophotrichous",
+      "Amphitrichous"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Monotrichous = single polar flagellum; lophotrichous = tuft at one/both poles; amphitrichous = single flagellum at both poles; peritrichous = flagella all around (e.g., E. coli, Proteus)."
+  },
+  {
+    "id": 23762,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacterial flagella are composed of the protein flagellin (H antigen) and are powered directly by:",
+    "options": [
+      "Direct ATP hydrolysis by dynein arms",
+      "Proton motive force (H+ gradient across the cytoplasmic membrane)",
+      "GTP hydrolysis",
+      "Actin polymerization"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Unlike eukaryotic 9+2 microtubule flagella powered by ATP, prokaryotic flagella rotate like a propeller driven by proton (or Na+) influx through MotA/MotB stator complexes."
+  },
+  {
+    "id": 23763,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Spirochetes (such as Treponema, Borrelia, and Leptospira) achieve corkscrew motility by means of:",
+    "options": [
+      "External peritrichous flagella",
+      "Endoflagella (axial filaments) located within the periplasmic space",
+      "Type IV twitching pili",
+      "Gliding mucus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Endoflagella wrap around the protoplasmic cylinder beneath the outer sheath, rotating the entire helical cell body."
+  },
+  {
+    "id": 23764,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which bacterial surface appendages are shorter and thinner than flagella, composed of pilin, and mediate adherence to host mucosal epithelium?",
+    "options": [
+      "Common pili (fimbriae)",
+      "Mesosomes",
+      "Volutin granules",
+      "Porins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fimbriae act as key adhesins (e.g., Type 1 and P fimbriae in uropathogenic E. coli, pili in Neisseria gonorrhoeae)."
+  },
+  {
+    "id": 23765,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which two clinically important bacterial genera are capable of forming dormant, heat-resistant endospores?",
+    "options": [
+      "Staphylococcus and Streptococcus",
+      "Bacillus and Clostridium (including Clostridioides)",
+      "Mycobacterium and Corynebacterium",
+      "Escherichia and Salmonella"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Endospores are produced exclusively by Gram-positive rods of the genera Bacillus (aerobic) and Clostridium/Clostridioides (anaerobic)."
+  },
+  {
+    "id": 23766,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The extraordinary heat resistance of bacterial endospores is largely attributed to dehydration of the spore core and high concentrations of:",
+    "options": [
+      "Calcium dipicolinate (dipicolinic acid chelated with Ca2+) and small acid-soluble spore proteins (SASPs)",
+      "Lipopolysaccharide",
+      "Hyaluronic acid",
+      "Cholesterol esters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Calcium dipicolinate comprises ~10%–15% of spore dry weight, stabilizing DNA and lowering core water content."
+  },
+  {
+    "id": 23767,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "A spherical, terminal bulging endospore giving a classic \"drumstick\" appearance is characteristic of:",
+    "options": [
+      "Bacillus anthracis",
+      "Clostridium tetani",
+      "Clostridium perfringens",
+      "Bacillus cereus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "C. tetani has terminal spherical bulging spores (\"drumstick\"), whereas C. botulinum has subterminal bulging spores and B. anthracis has central non-bulging spores."
+  },
+  {
+    "id": 23768,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacterial sporulation is a mode of:",
+    "options": [
+      "Sexual reproduction increasing cell numbers",
+      "Survival under nutrient starvation (one vegetative cell produces one endospore)",
+      "Binary fission",
+      "Plasmid conjugation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Unlike fungal spores used for reproduction, one bacterium forms one endospore, which later germinates into one vegetative bacterium."
+  },
+  {
+    "id": 23769,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Iron-chelating low-molecular-weight compounds secreted by pathogenic bacteria to scavenge ferric iron (Fe3+) from host transferrin and lactoferrin are called:",
+    "options": [
+      "Bacteriocins",
+      "Siderophores (e.g., enterobactin, mycobactin)",
+      "Porins",
+      "Opsonins"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Free iron in human tissues is tightly sequestered; siderophores bind Fe3+ with extreme affinity and transport it into the bacterial cell."
+  },
+  {
+    "id": 23770,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacteria that obtain energy from chemical oxidation of organic compounds and require organic carbon sources (including all human pathogens) are classified as:",
+    "options": [
+      "Photoautotrophs",
+      "Chemoheterotrophs",
+      "Chemolithoautotrophs",
+      "Photoheterotrophs"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Medically important bacteria are chemoheterotrophs that metabolize organic substrates for both ATP and carbon skeletons."
+  },
+  {
+    "id": 23771,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The typical bacterial chromosome consists of:",
+    "options": [
+      "Multiple linear chromosomes wrapped around histone octamers",
+      "A single, haploid, circular double-stranded DNA molecule located in the nucleoid without a nuclear membrane",
+      "Single-stranded RNA",
+      "Diploid linear chromosomes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bacteria are haploid with a single circular dsDNA chromosome supercoiled by DNA gyrase (topoisomerase II) and histone-like nucleoid-associated proteins."
+  },
+  {
+    "id": 23772,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Extrachromosomal, self-replicating circular double-stranded DNA elements that frequently carry antibiotic resistance (R) genes and toxin genes are called:",
+    "options": [
+      "Ribosomes",
+      "Plasmids",
+      "Volutin granules",
+      "Mesosomes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Plasmids replicate autonomously and spread resistance determinants rapidly across bacterial species."
+  },
+  {
+    "id": 23773,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which mechanism of horizontal gene transfer involves uptake of naked, free DNA fragments from the surrounding environment by a competent bacterium?",
+    "options": [
+      "Conjugation",
+      "Transformation",
+      "Generalized transduction",
+      "Lysogenic conversion"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Transformation (discovered by Frederick Griffith in Streptococcus pneumoniae) occurs when competent cells bind and integrate exogenous DNA."
+  },
+  {
+    "id": 23774,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Conjugation between a donor (F+) and recipient (F−) bacterium requires direct cell-to-cell contact mediated by a:",
+    "options": [
+      "Bacteriophage tail",
+      "Sex pilus (conjugation pilus) encoded by the F (fertility) plasmid",
+      "Capsule",
+      "Flagellum"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The sex pilus brings F+ and F− cells together, transferring a single-stranded copy of the F plasmid via rolling-circle replication."
+  },
+  {
+    "id": 23775,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "When an F plasmid integrates into the bacterial chromosome, the donor cell becomes an:",
+    "options": [
+      "Hfr (High-frequency recombination) strain",
+      "L-form",
+      "Prophage",
+      "Auxotroph"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hfr strains transfer chromosomal genes adjacent to the integrated F factor at high frequency during conjugation."
+  },
+  {
+    "id": 23776,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Transfer of bacterial DNA from one bacterium to another via a bacteriophage vector is called:",
+    "options": [
+      "Transformation",
+      "Conjugation",
+      "Transduction",
+      "Transposition"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Generalized transduction occurs during the lytic cycle (packaging random host DNA), while specialized transduction occurs during excision of a temperate prophage."
+  },
+  {
+    "id": 23777,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which set of bacterial toxins is encoded by temperate bacteriophages through lysogenic conversion?",
+    "options": [
+      "Tetanus toxin and anthrax toxin",
+      "Diphtheria toxin, cholera toxin, botulinum toxin (types C/D), Shiga toxin, and erythrogenic toxin",
+      "Endotoxin lipid A",
+      "Toxic shock syndrome toxin-1"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Non-toxigenic strains of C. diphtheriae, V. cholerae, and S. pyogenes become virulent only when lysogenized by specific toxin-carrying phages."
+  },
+  {
+    "id": 23778,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Mobile genetic elements (\"jumping genes\") that encode transposase and move from one DNA site to another (e.g., from chromosome to plasmid) are called:",
+    "options": [
+      "Operons",
+      "Transposons",
+      "Ribozymes",
+      "Introns"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Transposons facilitate rapid assembly of multidrug-resistant plasmids (such as vancomycin- resistant vanA transposon Tn1546)."
+  },
+  {
+    "id": 23779,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The Ames test uses histidine-requiring auxotrophic mutants of Salmonella Typhimurium to screen chemicals for:",
+    "options": [
+      "Antibiotic potency",
+      "Mutagenicity (as a proxy for carcinogenicity)",
+      "Endotoxin contamination",
+      "Sporicidal activity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mutagens cause reverse mutations restoring histidine synthesis (His− → His+), allowing colony growth on histidine-free agar."
+  },
+  {
+    "id": 23780,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Polymerase Chain Reaction (PCR) amplifies specific bacterial DNA sequences using a thermostable DNA polymerase isolated from:",
+    "options": [
+      "Escherichia coli",
+      "Thermus aquaticus (Taq polymerase)",
+      "Staphylococcus aureus",
+      "Bacillus subtilis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Thermus aquaticus is a thermophilic bacterium from hot springs whose DNA polymerase withstands 95 °C DNA denaturation cycles."
+  },
+  {
+    "id": 23781,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which property distinguishes bacterial EXOTOXINS from ENDOTOXINS?",
+    "options": [
+      "Exotoxins are heat-stable lipopolysaccharides found only in Gram-negative bacteria",
+      "Exotoxins are heat-labile polypeptides actively secreted by both Gram-positive and Gram- negative bacteria and can be converted to toxoids",
+      "Exotoxins never induce neutralizing antibodies",
+      "Exotoxins cause generalized fever and DIC at low potency"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Exotoxins are potent, specific proteins (often A-B subunit toxins) inactivated at 60 °C–80 °C and convertible to immunogenic toxoids."
+  },
+  {
+    "id": 23782,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which bacterial exotoxins inhibit protein synthesis by ADP-ribosylating eukaryotic Elongation Factor-2 (EF-2)?",
+    "options": [
+      "Cholera toxin and E. coli heat-labile toxin",
+      "Diphtheria toxin and Pseudomonas aeruginosa Exotoxin A",
+      "Tetanus toxin and botulinum toxin",
+      "Shiga toxin and ricin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Both diphtheria toxin and P. aeruginosa exotoxin A inactivate EF-2, halting host mRNA translation and causing cell death."
+  },
+  {
+    "id": 23783,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "How do Shiga toxin (Shigella dysenteriae) and Shiga-like toxin (EHEC O157:H7) halt host protein synthesis?",
+    "options": [
+      "By cleaving a specific adenine base in the 28S rRNA of the 60S ribosomal subunit",
+      "By elevating intracellular cAMP",
+      "By cleaving SNARE proteins",
+      "By forming pores in erythrocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Shiga toxin has RNA N-glycosidase activity that inactivates the 60S ribosome, damaging intestinal and glomerular endothelium (causing HUS)."
+  },
+  {
+    "id": 23784,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Cholera toxin (Vibrio cholerae) causes massive watery (\"rice-water\") diarrhea by ADP-ribosylating the Gsα subunit, which leads to:",
+    "options": [
+      "Persistent activation of adenylate cyclase and elevated intracellular cAMP",
+      "Inhibition of guanylate cyclase",
+      "Destruction of intestinal villi",
+      "Blockade of acetylcholine release"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elevated cAMP opens CFTR chloride channels and inhibits NaCl absorption, driving profuse osmotic water efflux into the gut lumen."
+  },
+  {
+    "id": 23785,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Tetanus toxin (tetanospasmin) and botulinum toxin are zinc-dependent metalloproteases that cleave SNARE proteins to block neurotransmitter release, differing because:",
+    "options": [
+      "Tetanus toxin blocks inhibitory glycine/GABA release in the CNS (spastic paralysis), while botulinum toxin blocks peripheral acetylcholine release at the NMJ (flaccid paralysis)",
+      "Tetanus toxin causes flaccid paralysis while botulinum causes lockjaw",
+      "Both act exclusively on sensory neurons",
+      "Botulinum toxin is an endotoxin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tetanospasmin ascends retrogradely to spinal Renshaw interneurons (spastic paralysis), whereas botulinum toxin acts at neuromuscular junctions (descending flaccid paralysis)."
+  },
+  {
+    "id": 23786,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacterial IgA1 protease is an important mucosal virulence factor produced by Streptococcus pneumoniae, Neisseria meningitidis, Neisseria gonorrhoeae, and:",
+    "options": [
+      "Haemophilus influenzae",
+      "Clostridium botulinum",
+      "Bacillus subtilis",
+      "Mycobacterium leprae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "These four respiratory/mucosal pathogens cleave secretory IgA1 at its hinge region to evade mucosal immune clearance."
+  },
+  {
+    "id": 23787,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The Limulus Amebocyte Lysate (LAL) assay, utilizing blood cells from the horseshoe crab (Limulus polyphemus), is used to detect:",
+    "options": [
+      "Bacterial exotoxins",
+      "Gram-negative bacterial endotoxin (pyrogens) in parenteral drugs and medical devices",
+      "Viral reverse transcriptase",
+      "Fungal chitin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Horseshoe crab amebocytes coagulate in the presence of femtogram-to-picogram quantities of LPS endotoxin."
+  },
+  {
+    "id": 23788,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The lowest concentration of an antimicrobial agent that prevents visible growth of a microorganism after overnight incubation is defined as the:",
+    "options": [
+      "Minimum Bactericidal Concentration (MBC)",
+      "Minimum Inhibitory Concentration (MIC)",
+      "Therapeutic Index",
+      "D-value"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "MIC measures growth inhibition (bacteriostatic or bactericidal endpoint), whereas MBC is the lowest concentration achieving ≥99.9% bacterial killing upon subculture."
+  },
+  {
+    "id": 23789,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Beta-lactam antibiotics (penicillins, cephalosporins, carbapenems) exert their bactericidal effect by binding and inhibiting:",
+    "options": [
+      "30S ribosomal subunits",
+      "Penicillin-Binding Proteins (PBPs / transpeptidases) that cross-link peptidoglycan",
+      "DNA gyrase",
+      "Dihydrofolate reductase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Beta-lactams structurally mimic D-Ala-D-Ala, covalently acylating PBP transpeptidases and activating bacterial autolysins."
+  },
+  {
+    "id": 23790,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Vancomycin inhibits bacterial cell wall synthesis by binding directly to the:",
+    "options": [
+      "Active site of transpeptidase",
+      "D-Alanyl-D-Alanine (D-Ala-D-Ala) terminus of nascent peptidoglycan pentapeptides",
+      "50S ribosomal RNA",
+      "Cytoplasmic membrane sterols"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vancomycin sterically blocks transglycosylation and transpeptidation; resistance (VRE) arises when bacteria replace D-Ala-D-Ala with D-Ala-D-Lactate."
+  },
+  {
+    "id": 23791,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which class of protein synthesis inhibitors binds the 30S ribosomal subunit and causes misreading of mRNA codons as well as inhibition of initiation?",
+    "options": [
+      "Macrolides (erythromycin)",
+      "Aminoglycosides (gentamicin, amikacin, streptomycin)",
+      "Chloramphenicol",
+      "Clindamycin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Aminoglycosides are bactericidal 30S inhibitors requiring oxygen-dependent active transport into the cell (hence inactive against strict anaerobes)."
+  },
+  {
+    "id": 23792,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Fluoroquinolones (such as ciprofloxacin and levofloxacin) inhibit bacterial DNA replication by targeting:",
+    "options": [
+      "RNA polymerase",
+      "DNA gyrase (topoisomerase II) and topoisomerase IV",
+      "Peptidyl transferase",
+      "Dihydropteroate synthase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fluoroquinolones trap DNA gyrase/topoisomerase IV cleavage complexes, causing lethal double-stranded DNA breaks."
+  },
+  {
+    "id": 23793,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Rifampin inhibits bacterial transcription by binding specifically to the beta- subunit of bacterial:",
+    "options": [
+      "DNA-dependent RNA polymerase",
+      "Reverse transcriptase",
+      "DNA helicase",
+      "Transpeptidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mutations in the rpoB gene encoding the β-subunit of RNA polymerase confer rifampin resistance in Mycobacterium tuberculosis."
+  },
+  {
+    "id": 23794,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Sulfonamides and trimethoprim act synergistically to block sequential steps in bacterial synthesis of:",
+    "options": [
+      "Peptidoglycan",
+      "Tetrahydrofolic acid (folate pathway)",
+      "Mycolic acid",
+      "Ergosterol"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sulfonamides inhibit dihydropteroate synthase (competing with PABA), while trimethoprim inhibits bacterial dihydrofolate reductase."
+  },
+  {
+    "id": 23795,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Methicillin-resistant Staphylococcus aureus (MRSA) achieves resistance to nearly all β-lactam antibiotics through acquisition of the mecA gene, which encodes:",
+    "options": [
+      "Extended-spectrum β-lactamase (ESBL)",
+      "Altered Penicillin-Binding Protein 2a (PBP2a) with low affinity for β-lactams",
+      "Porin loss",
+      "VanA ligase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "PBP2a continues peptidoglycan cross-linking even in the presence of penicillins and cephalosporins (except anti-MRSA ceftaroline)."
+  },
+  {
+    "id": 23796,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "In the Kirby-Bauer disk diffusion antimicrobial susceptibility test, which agar medium standardized to a depth of 4 mm is used?",
+    "options": [
+      "MacConkey agar",
+      "Mueller-Hinton agar",
+      "Sabouraud dextrose agar",
+      "Mannitol salt agar"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mueller-Hinton agar has low thymidine/thymine content (avoiding sulfonamide/trimethoprim antagonism) and consistent divalent cation levels."
+  },
+  {
+    "id": 23797,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Bacterial cell-to-cell chemical communication that regulates gene expression (such as biofilm formation and toxin production) in response to population density is called:",
+    "options": [
+      "Chemotaxis",
+      "Quorum sensing",
+      "Transduction",
+      "Sporulation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bacteria secrete autoinducers (e.g., acyl-homoserine lactones in Gram-negatives, autoinducing peptides in Gram-positives) to coordinate group behavior at threshold density."
+  },
+  {
+    "id": 23798,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which rapid biochemical test differentiates catalase-positive Staphylococcus species from catalase-negative Streptococcus and Enterococcus species?",
+    "options": [
+      "Oxidase test",
+      "Catalase test (bubbling O2 release upon adding 3% H2O2)",
+      "Urease test",
+      "Indole test"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Catalase converts hydrogen peroxide (2 H2O2) into water and oxygen gas bubbles (avoid picking colonies from blood agar as RBCs contain catalase)."
+  },
+  {
+    "id": 23799,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "The cytochrome oxidase test is positive (deep purple color within 10 seconds) in Pseudomonas, Vibrio, Neisseria, and Campylobacter, whereas which major family is uniformly oxidase-negative?",
+    "options": [
+      "Vibrionaceae",
+      "Enterobacteriaceae (Enterobacterales)",
+      "Neisseriaceae",
+      "Pseudomonadaceae"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "All members of Enterobacteriaceae (E. coli, Klebsiella, Salmonella, Shigella, Proteus) are oxidase-negative, ferment glucose, and reduce nitrates to nitrites."
+  },
+  {
+    "id": 23800,
+    "examTags": [
+      "subject_micro_general_bacteriology",
+      "topic_4_general_bacteriology"
+    ],
+    "subject": "Microbiology",
+    "text": "Which specialized molecular identification technique rapidly identifies clinical bacterial isolates within minutes by analyzing ribosomal protein mass spectra?",
+    "options": [
+      "Southern blotting",
+      "MALDI-TOF Mass Spectrometry",
+      "Widal agglutination",
+      "Dark-field microscopy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Matrix-Assisted Laser Desorption/Ionization Time-of-Flight (MALDI-TOF) MS matches unique microbial protein fingerprints against reference libraries in seconds."
+  }
+]

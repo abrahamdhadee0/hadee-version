@@ -1,0 +1,902 @@
+[
+  {
+    "id": 28862,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 27-year-old woman presents with a thin, homogeneous grayish-white vaginal discharge with a noticeable fishy odor after intercourse. Microscopic wet mount reveals vaginal epithelial cells studded with coccobacilli (“clue cells”), vaginal pH is 5.2, and a positive whiff test is noted. What is the diagnosis and first-line treatment?",
+    "options": [
+      "Vulvovaginal candidiasis; oral fluconazole 150 mg single dose",
+      "Bacterial vaginosis; oral or intravaginal metronidazole",
+      "Trichomoniasis; intramuscular ceftriaxone",
+      "Chlamydial cervicitis; oral doxycycline"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Amsel's criteria (thin gray-white discharge, pH >4.5, positive amine/whiff test with 10% KOH, and >20% clue cells) confirm bacterial vaginosis (Gardnerella vaginalis overgrowth), treated with metronidazole or clindamycin.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28863,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 31-year-old woman complains of copious, frothy, yellowish-green malodorous vaginal discharge and severe vulvar pruritus. Speculum examination reveals punctate hemorrhages on the cervix (“strawberry cervix”). What essential nursing instruction accompanies oral metronidazole therapy?",
+    "options": [
+      "Partner treatment is unnecessary unless the partner is symptomatic",
+      "Concurrent treatment of sexual partners and avoidance of alcohol during and for 48–72 hours after therapy",
+      "Use only topical clotrimazole cream while continuing intercourse",
+      "Stop taking medication as soon as vaginal itching subsides"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Trichomonas vaginalis is a sexually transmitted protozoan requiring simultaneous treatment of sexual partners to prevent reinfection and abstinence from alcohol due to disulfiram-like reactions.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28864,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 24-year-old woman who recently completed a 10-day course of amoxicillin- clavulanate presents with intense vulvovaginal itching, dysuria, and thick white “cottage-cheese” discharge. Vaginal pH is 4.1, and KOH wet mount shows pseudohyphae and budding yeast. Which organism is responsible?",
+    "options": [
+      "Trichomonas vaginalis",
+      "Candida albicans",
+      "Neisseria gonorrhoeae",
+      "Treponema pallidum"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Broad-spectrum antibiotics disrupt protective Lactobacillus flora, permitting overgrowth of Candida albicans while vaginal pH remains normal (4.0–4.5). NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 1 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28865,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which normal vaginal commensal organism maintains an acidic vaginal pH (3.8– 4.5) in reproductive-age women by converting epithelial glycogen into lactic acid?",
+    "options": [
+      "Escherichia coli",
+      "Lactobacillus acidophilus (Döderlein's bacillus)",
+      "Staphylococcus aureus",
+      "Mobiluncus species"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Estrogen stimulates glycogen deposition in vaginal squamous epithelium, which Döderlein's lactobacilli metabolize into lactic acid and hydrogen peroxide to protect against pathogens.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28866,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 22-year-old sexually active woman presents with bilateral lower abdominal pain, fever of 38.6°C, mucopurulent cervical discharge, and marked cervical motion tenderness (“chandelier sign”) on bimanual exam. Which outpatient antibiotic regimen is recommended for acute Pelvic Inflammatory Disease (PID)?",
+    "options": [
+      "Single-dose intramuscular ceftriaxone plus 14 days of oral doxycycline and metronidazole",
+      "Oral fluconazole for 7 days",
+      "Intramuscular benzathine penicillin G single dose",
+      "Oral acyclovir for 5 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PID is polymicrobial (Neisseria gonorrhoeae, Chlamydia trachomatis, anaerobes); CDC guidelines recommend IM ceftriaxone plus 14 days of doxycycline and metronidazole.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28867,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which bed position is recommended for a hospitalized patient with acute Pelvic Inflammatory Disease (PID) to promote pelvic drainage and prevent subdiaphragmatic abscess formation?",
+    "options": [
+      "Trendelenburg position",
+      "Semi-Fowler's position",
+      "Prone position",
+      "Sims' lateral position"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Semi-Fowler's position uses gravity to localize purulent exudate in the dependent pelvic cul-de-sac, reducing upward spread toward the upper abdomen and liver capsule (Fitz-Hugh-Curtis syndrome).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28868,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 29-year-old woman with a history of treated pelvic inflammatory disease presents for infertility evaluation. Hysterosalpingography reveals bilateral hydrosalpinx and tubal occlusion. Why does PID frequently cause infertility and ectopic pregnancy?",
+    "options": [
+      "Destruction of ciliated tubal epithelium and intraluminal scarring",
+      "Premature depletion of ovarian primordial follicles",
+      "Hypothalamic suppression of GnRH",
+      "Cervical stenosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ascending salpingitis damages endosalpingeal cilia and creates peritubal/intraluminal adhesions, impairing ovum transport and increasing tubal factor infertility and ectopic implantation risk. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 2 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28869,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 28-year-old woman from an endemic region presents with primary infertility, chronic dull pelvic pain, and oligomenorrhea. Endometrial biopsy demonstrates caseating granulomas, and hysterosalpingography shows a “beaded” or “lead-pipe” fallopian tube appearance. Which organ is most commonly affected first in female genital tuberculosis?",
+    "options": [
+      "Vagina",
+      "Fallopian tubes (endosalpinx)",
+      "Bartholin glands",
+      "Labia majora"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Female genital tuberculosis spreads primarily hematogenously from a pulmonary focus and affects the fallopian tubes in nearly 90–100% of cases, followed by the endometrium (50–60%).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28870,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 25-year-old woman presents with a painful, erythematous, fluctuant 4 cm swelling at the posterolateral aspect (5 o'clock position) of the lower vaginal vestibule. What is the definitive surgical treatment to prevent recurrence of a Bartholin gland abscess?",
+    "options": [
+      "Simple needle aspiration alone",
+      "Incision and drainage with Word catheter placement or marsupialization",
+      "Total vulvectomy",
+      "Oral antifungal therapy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Simple incision and drainage has a high recurrence rate; creating a permanent epithelialized drainage tract via Word catheter or marsupialization prevents re-accumulation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28871,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 21-year-old woman presents with a single, painless, indurated genital ulcer on the labia majora with a clean base and non-tender inguinal lymphadenopathy. Dark-field microscopy reveals spirochetes. Which stage of syphilis and treatment apply?",
+    "options": [
+      "Secondary syphilis; oral azithromycin",
+      "Primary syphilis (chancre); single intramuscular dose of benzathine penicillin G (2.4 million units)",
+      "Tertiary syphilis; topical acyclovir",
+      "Chancroid; oral fluconazole"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A painless, clean-based chancre characterizes primary syphilis (Treponema pallidum), treated with a single IM injection of 2.4 million units of benzathine penicillin G.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28872,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which characteristic distinguishes a genital ulcer caused by Haemophilus ducreyi (chancroid) from a syphilitic chancre?",
+    "options": [
+      "Painless ulcer with hard indurated edges",
+      "Deep, painful ulcer with ragged undermined edges, purulent base, and painful suppurative inguinal buboes",
+      "Multiple painless pearly umbilicated papules",
+      "Cauliflower-like condylomata acuminata"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Chancroid produces painful, soft, non-indurated ulcers with purulent bases and tender unilateral inguinal lymphadenitis (buboes), in contrast to the painless indurated syphilitic chancre. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 3 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28873,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 23-year-old woman presents with painful grouped vesicles on an erythematous base over the vulva, dysuria, and tender bilateral inguinal lymphadenopathy. Which viral pathogen is the primary cause?",
+    "options": [
+      "Human papillomavirus (HPV) types 6 and 11",
+      "Herpes simplex virus (HSV-2 or HSV-1)",
+      "Molluscum contagiosum virus",
+      "Cytomegalovirus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Painful grouped vesicles that rupture into shallow ulcers represent genital herpes (HSV- 2/HSV-1), managed with oral nucleoside analogs (acyclovir, valacyclovir, or famciclovir).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28874,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which Human Papillomavirus (HPV) serotypes are most commonly responsible for benign anogenital warts (condylomata acuminata) versus high-grade cervical intraepithelial neoplasia and cervical cancer?",
+    "options": [
+      "Types 16 and 18 cause warts; types 6 and 11 cause cancer",
+      "Types 6 and 11 cause ~90% of genital warts; types 16 and 18 cause ~70% of cervical cancers",
+      "Types 1 and 2 cause genital warts; types 3 and 4 cause ovarian cancer",
+      "Types 31 and 33 cause herpes; types 6 and 11 cause syphilis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Low-risk HPV 6 and 11 cause benign condylomata acuminata, while high-risk oncogenic HPV 16 and 18 drive cervical dysplasia and invasive cervical carcinoma.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28875,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 20-year-old woman is admitted with high fever (39.8°C), hypotension (82/48 mmHg), diffuse erythematous macular rash (“sunburn-like”), vomiting, and diarrhea. She left a superabsorbent tampon in place for 36 hours during menstruation. Which toxin-mediated illness is suspected?",
+    "options": [
+      "Toxic shock syndrome (Staphylococcus aureus TSST-1)",
+      "Bacterial vaginosis",
+      "Genital herpes",
+      "Endometriosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Menstrual toxic shock syndrome is caused by Staphylococcus aureus producing TSST-1, requiring immediate tampon removal, aggressive IV fluid resuscitation, vasopressors if needed, and antistaphylococcal antibiotics plus clindamycin.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28876,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which diagnostic test is the gold standard for screening and diagnosing Chlamydia trachomatis and Neisseria gonorrhoeae endocervical or vaginal infections?",
+    "options": [
+      "Nucleic Acid Amplification Test (NAAT)",
+      "Potassium hydroxide (KOH) whiff test",
+      "Pap smear cytology alone",
+      "Serum C-reactive protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NAATs on vaginal swabs, endocervical swabs, or first-catch urine offer the highest sensitivity and specificity for detecting Chlamydia trachomatis and Neisseria gonorrhoeae. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 4 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28877,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which complication of Pelvic Inflammatory Disease is characterized by right upper quadrant pleuritic pain and “violin-string” perihepatic adhesions with normal liver enzymes?",
+    "options": [
+      "Meigs' syndrome",
+      "Fitz-Hugh-Curtis syndrome (perihepatitis)",
+      "Sheehan's syndrome",
+      "HELLP syndrome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fitz-Hugh-Curtis syndrome results from transperitoneal or lymphatic spread of Chlamydia trachomatis or Neisseria gonorrhoeae from the pelvis to Glisson's capsule of the liver.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28878,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 30-year-old woman treated for acute PID fails to improve after 72 hours of inpatient IV antibiotics, developing spiking fevers and a tender 7 cm adnexal mass on ultrasound. What is the most likely complication?",
+    "options": [
+      "Functional follicular cyst",
+      "Tubo-ovarian abscess (TOA)",
+      "Uterine fibroid degeneration",
+      "Ovarian torsion"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Persistent fever and a complex adnexal mass during PID indicate a tubo-ovarian abscess, requiring broad-spectrum anaerobic coverage and image-guided drainage or surgery if unresponsive or ruptured.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28879,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which contraindication applies to inserting an intrauterine device (IUD) in a woman presenting to the family planning clinic?",
+    "options": [
+      "Current purulent cervicitis, active PID, or untreated chlamydial/gonococcal infection",
+      "History of migraine without aura",
+      "Controlled hypertension",
+      "Prior uncomplicated cesarean delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Active pelvic or cervical infection is an absolute contraindication (WHO MEC Category 4) to IUD insertion because instrumentation can introduce pathogens into the upper genital tract.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28880,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 26-year-old woman with confirmed Chlamydia trachomatis infection is prescribed oral doxycycline 100 mg twice daily for 7 days. Which teaching point is essential?",
+    "options": [
+      "Use photosensitivity precautions (sunscreen), take with plenty of water upright, and abstain from sex for 7 days until partner is treated",
+      "Take with calcium-fortified milk to prevent stomach upset",
+      "Doxycycline is safe in all trimesters of pregnancy",
+      "Resume unprotected intercourse after the first dose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Doxycycline causes photosensitivity and pill esophagitis, is contraindicated in pregnancy (azithromycin is used in pregnancy), and requires 7-day abstinence plus partner treatment. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 5 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28881,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which infection during pregnancy is a major cause of neonatal ophthalmia neonatorum manifesting as profuse purulent conjunctivitis within 2–5 days of birth?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Candida albicans",
+      "Gardnerella vaginalis",
+      "Human papillomavirus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gonococcal ophthalmia neonatorum presents hyperacutely at 2–5 days of life with copious purulent exudate and risks corneal perforation if not treated immediately with systemic ceftriaxone.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28882,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 33-year-old woman develops endometritis 48 hours after cesarean delivery, presenting with fever (38.9°C), uterine fundal tenderness, and foul-smelling lochia. Which antibiotic combination is standard first-line inpatient therapy?",
+    "options": [
+      "Intravenous clindamycin plus gentamicin",
+      "Oral nitrofurantoin",
+      "Topical mupirocin",
+      "Oral fluconazole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum endometritis is polymicrobial (aerobes and anaerobes); IV clindamycin plus gentamicin is the gold-standard parenteral regimen until the patient is afebrile for 24–48 hours.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28883,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which clinical sign differentiates bacterial vaginosis from vulvovaginal candidiasis at the bedside?",
+    "options": [
+      "Vaginal pH >4.5 and fishy amine odor with KOH in bacterial vaginosis versus pH ≤4.5 and absence of amine odor in candidiasis",
+      "Severe cervical motion tenderness in bacterial vaginosis",
+      "Visible vesicular ulcers in candidiasis",
+      "High fever in both conditions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vaginal pH >4.5 with a positive amine whiff test characterizes bacterial vaginosis (and trichomoniasis), whereas uncomplicated candidiasis maintains a normal acidic pH (4.0–4.5).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28884,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which organism is the leading cause of acute mastitis in a lactating mother presenting at 3 weeks postpartum with a unilateral, wedge-shaped erythematous, tender breast area and fever?",
+    "options": [
+      "Staphylococcus aureus",
+      "Treponema pallidum",
+      "Trichomonas vaginalis",
+      "Listeria monocytogenes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Staphylococcus aureus entering through cracked nipples is the commonest pathogen in lactational mastitis; continued frequent breastfeeding or pumping alongside antistaphylococcal antibiotics is essential. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 6 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28885,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Why should a woman with Pelvic Inflammatory Disease be tested for HIV and syphilis?",
+    "options": [
+      "Sexually transmitted infections share transmission risk factors and mucosal inflammation facilitates HIV acquisition",
+      "Ceftriaxone causes false-positive HIV results",
+      "Syphilis causes ovarian cysts",
+      "Only pregnant women require STI screening"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Patients diagnosed with one STI have elevated risk for co-infections; comprehensive screening for HIV and syphilis is standard of care.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28886,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 36-year-old woman undergoes laparoscopic evaluation for chronic pelvic pain, revealing “powder-burn” bluish-black lesions on the ovaries and uterosacral ligaments. How does endometriosis differ from an infectious pelvic abscess?",
+    "options": [
+      "Endometriosis is an estrogen-dependent ectopic implantation of endometrial glands/stroma rather than a bacterial infection",
+      "Endometriosis is treated primarily with 6 weeks of IV vancomycin",
+      "Endometriosis occurs exclusively after menopause",
+      "Endometriosis is caused by Chlamydia trachomatis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Endometriosis is non-infectious estrogen-dependent ectopic endometrial tissue causing cyclic dysmenorrhea, dyspareunia, and infertility, often mimicking chronic PID clinically.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28887,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which preventive measure reduces the incidence of postoperative pelvic cuff cellulitis following hysterectomy?",
+    "options": [
+      "Preoperative screening and treatment of bacterial vaginosis/trichomoniasis plus single-dose prophylactic IV antibiotic within 60 minutes before incision",
+      "Routine postoperative vaginal douching for 14 days",
+      "Withholding antibiotics until fever develops",
+      "Placing an indwelling catheter for 10 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preoperative vaginal antisepsis, treating existing vaginitis, and timely IV antibiotic prophylaxis (e.g., cefazolin) significantly lower post-hysterectomy infection rates.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28888,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which symptom is characteristic of acute cervicitis caused by Chlamydia trachomatis or Neisseria gonorrhoeae?",
+    "options": [
+      "Friable cervix that bleeds easily on swabbing and yellow-green mucopurulent endocervical discharge",
+      "Painless uterine prolapse",
+      "Postmenopausal hot flashes",
+      "Galactorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Endocervical friability (induced bleeding on gentle swabbing) and mucopurulent discharge are classic signs of infectious cervicitis. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 7 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28889,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "What advice should the nurse give a woman who practices frequent daily vaginal douching to “stay clean”?",
+    "options": [
+      "Discontinue douching because it disrupts normal Lactobacillus flora and increases risk of bacterial vaginosis and PID",
+      "Use commercial scented douches twice daily",
+      "Douche immediately before every pelvic exam",
+      "Use vinegar douches to cure chlamydia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vaginal douching flushes out protective lactobacilli, alters vaginal pH, and facilitates upward migration of bacteria into the uterus and fallopian tubes. Part B: Pelvic Organ Prolapse (POP) (Q29–Q50)",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28890,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which paired condensations of endopelvic fascia provide the primary apical ligamentous support suspending the cervix and upper vagina to the lateral pelvic walls?",
+    "options": [
+      "Round ligaments",
+      "Cardinal (transverse cervical / Mackenrodt's) ligaments and uterosacral ligaments",
+      "Broad ligaments",
+      "Ovarian ligaments"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "DeLancey Level I apical support is provided by the cardinal and uterosacral ligament complex; weakness of these ligaments leads to uterine prolapse or post-hysterectomy vaginal vault prolapse.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28891,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 62-year-old multipara (G5P5) presents with a sensation of pelvic heaviness, a bulge protruding through the vaginal introitus, and difficulty initiating urination that improves when she manually pushes the anterior vaginal wall upward. Which type of prolapse is most likely?",
+    "options": [
+      "Rectocele",
+      "Cystocele (anterior vaginal wall prolapse)",
+      "Enterocele",
+      "Uterine fibroid"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Weakness of the pubocervical fascia allows the urinary bladder to herniate into the anterior vaginal wall (cystocele), causing a vaginal bulge, urinary frequency/urgency, or incomplete voiding requiring digital reduction.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28892,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 58-year-old woman complains of chronic constipation, incomplete bowel evacuation, and the need to place two fingers against the posterior vaginal wall (splinting) to complete defecation. What anatomical defect is present?",
+    "options": [
+      "Cystocele",
+      "Urethrocele",
+      "Rectocele (posterior vaginal wall prolapse)",
+      "Bartholin cyst"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Defect in the rectovaginal fascia permits anterior herniation of the rectum into the posterior vaginal lumen (rectocele), frequently requiring manual vaginal splinting during defecation. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 8 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28893,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "According to the Pelvic Organ Prolapse Quantification (POP-Q) system, what is the fixed anatomical reference plane (0 cm point) used to measure all prolapse points?",
+    "options": [
+      "Ischial spines",
+      "Plane of the hymen (hymenal ring)",
+      "Symphysis pubis",
+      "Cervical external os"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Unlike fetal station (which uses the ischial spines), the POP-Q system uses the hymenal ring as 0 cm: points proximal (above) the hymen are negative, and points protruding distal (beyond) the hymen are positive.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28894,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "During a Valsalva maneuver on gynecologic examination, the entire uterus and inverted vaginal walls protrude completely outside the hymenal ring. What is the clinical term for this Stage IV complete uterine prolapse?",
+    "options": [
+      "Procidentia (complete uterine procidentia)",
+      "Subinvolution",
+      "Retroversion",
+      "Hematometra"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Complete eversion of the vagina with the entire uterus protruding outside the vaginal introitus is termed procidentia (POP-Q Stage IV).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28895,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which factor is the single strongest obstetric risk factor for developing pelvic organ prolapse later in life?",
+    "options": [
+      "Elective pre-labor cesarean delivery",
+      "Multiparity and vaginal delivery (especially prolonged second stage or forceps-assisted birth)",
+      "Nulliparity",
+      "First-trimester miscarriage"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vaginal childbirth stretches and injures the levator ani muscle complex, pudendal nerve, and endopelvic fascia, making parity and operative vaginal birth primary risk factors for POP.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28896,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 68-year-old woman with complete procidentia presents with a well-demarcated, punched-out ulcer on the exposed dependent portion of the prolapsed cervix. What is this lesion called, and what is its primary cause?",
+    "options": [
+      "Syphilitic chancre caused by spirochetes",
+      "Decubitus (trophic) ulcer caused by mechanical friction and venous congestion",
+      "Herpetic vesicle",
+      "Endometriotic implant"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Friction of exposed prolapsed tissue against undergarments and impaired venous return produce a benign decubitus ulcer, which is treated by reducing the prolapse (packing/pessary) and local estrogen before surgery. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 9 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28897,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which herniation involves the small bowel and peritoneum descending into the rectovaginal septum through the pouch of Douglas?",
+    "options": [
+      "Cystocele",
+      "Enterocele",
+      "Urethrocele",
+      "Vaginal polyp"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "An enterocele is a true peritoneal hernia containing small intestine protruding between the posterior vaginal wall and anterior rectal wall.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28898,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 74-year-old woman with Stage III uterine prolapse and severe cardiopulmonary comorbidities declines surgery and is fitted with a silicone ring vaginal pessary. Which nursing instruction is critical to prevent pessary-related complications?",
+    "options": [
+      "Keep the pessary continuously without removal or follow-up for 5 years",
+      "Schedule regular follow-up visits every 2–3 months (or self-removal/cleaning) to inspect vaginal mucosa for ulceration or erosion",
+      "Discontinue vaginal estrogen cream because it dissolves silicone",
+      "Avoid voiding while the pessary is inserted"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Neglected pessaries can cause pressure necrosis, vaginal ulceration, bleeding, or vesicovaginal/rectovaginal fistulae; regular removal, cleaning, mucosal inspection, and local estrogen (in postmenopausal women) are essential.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28899,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A 45-year-old woman with Stage I symptomatic pelvic floor weakness begins pelvic floor muscle training (Kegel exercises). How should the nurse instruct her to perform these exercises correctly?",
+    "options": [
+      "Contract abdominal, gluteal, and inner thigh muscles forcefully while holding breath",
+      "Contract the levator ani muscles (as if stopping urine flow or holding flatus) for 5–10 seconds, relax for 10 seconds, and repeat 10–15 times three times daily",
+      "Perform exercises only while actively voiding on the toilet",
+      "Bear down forcefully using the Valsalva maneuver"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Isolating the pelvic floor muscles without Valsalva or gluteal/abdominal co-contraction strengthens pubococcygeus tone; practicing during voiding is discouraged as it can cause incomplete emptying.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28900,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which surgical procedure restores apical vaginal vault support in a sexually active woman by suspending the vaginal apex to the anterior longitudinal ligament of the sacral promontory using a synthetic mesh bridge?",
+    "options": [
+      "LeFort partial colpocleisis",
+      "Sacrocolpopexy",
+      "Anterior colporrhaphy alone",
+      "McDonald cerclage"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Abdominal or minimally invasive sacrocolpopexy provides durable apical suspension while preserving vaginal length and sexual function. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 10 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28901,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "An 82-year-old frail woman with severe Stage IV procidentia who is no longer sexually active and wishes never to be sexually active again elects a low-morbidity obliterative procedure. Which surgery closes the vaginal canal by denuding and suturing the anterior and posterior vaginal walls together?",
+    "options": [
+      "LeFort colpocleisis",
+      "Manchester-Fothergill operation",
+      "Burch colposuspension",
+      "Myomectomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LeFort colpocleisis is an obliterative procedure with >95% success and low perioperative morbidity, reserved strictly for women who do not desire future vaginal intercourse.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28902,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which surgical repair specifically plicates the weakened pubocervical fascia to correct an isolated cystocele?",
+    "options": [
+      "Posterior colpoperineorrhaphy",
+      "Anterior colporrhaphy",
+      "Salpingectomy",
+      "Hysteroscopic polypectomy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Anterior colporrhaphy repairs anterior vaginal wall defects (cystocele), whereas posterior colpoperineorrhaphy repairs rectocele and perineal body defects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28903,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Following anterior and posterior colporrhaphy, which postoperative nursing intervention prevents suture-line tension and recurrence of prolapse?",
+    "options": [
+      "Administering stool softeners, encouraging high fiber/fluid intake, and advising avoidance of heavy lifting (>5 kg) for 6–8 weeks",
+      "Encouraging early heavy squats and abdominal crunches on postoperative Day 2",
+      "Restricting fluids to prevent urination",
+      "Inserting tampons daily"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preventing constipation/straining and avoiding sudden increases in intra-abdominal pressure (heavy lifting, chronic coughing) protect fresh fascial plication sutures during healing.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28904,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which symptom is frequently associated with a cystocele due to downward displacement of the bladder neck and urethra?",
+    "options": [
+      "Stress urinary incontinence (urine leakage with coughing, sneezing, or laughing)",
+      "Hematemesis",
+      "Hemoptysis",
+      "Jaundice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Loss of urethrovesical support causes urethral hypermobility and stress urinary incontinence, though severe kinking in advanced prolapse can paradoxically mask incontinence (occult SUI). NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 11 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28905,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which anatomical structure is injured during childbirth when a midline episiotomy extends into a fourth-degree perineal laceration, predisposing to posterior compartment dysfunction?",
+    "options": [
+      "Perineal body, anal sphincter complex, and rectal mucosa",
+      "Round ligament and ovary",
+      "Urethral meatus only",
+      "Cervical internal os"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The perineal body is the central fibromuscular anchor of the pelvic floor (DeLancey Level III support); laceration through the anal sphincter and rectal mucosa defines a fourth-degree tear.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28906,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which non-obstetric factor increases chronic intra-abdominal pressure and accelerates pelvic organ prolapse?",
+    "options": [
+      "Chronic obstructive pulmonary disease (chronic cough), obesity, and chronic constipation",
+      "Low body mass index",
+      "Regular swimming",
+      "High dietary fiber intake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Repetitive elevations in intra-abdominal pressure from chronic coughing, obesity, heavy occupational lifting, and straining at stool progressively stretch pelvic floor supports.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28907,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "A woman who had a total hysterectomy 10 years ago presents with a bulging mass protruding from the vagina. Examination shows the blind vaginal cuff has inverted downward. What is this condition called?",
+    "options": [
+      "Vaginal vault prolapse",
+      "Cervical ectropion",
+      "Uterine subinvolution",
+      "Nabothian cyst"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When the apex of the vagina descends after hysterectomy due to failure of cardinal/uterosacral suspension, it is termed vaginal vault prolapse.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28908,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "During examination for suspected pelvic organ prolapse, why does the examiner ask the patient to perform a Valsalva maneuver or cough in both lithotomy and standing positions?",
+    "options": [
+      "To demonstrate the maximum extent of descent of each vaginal compartment under increased intra-abdominal pressure",
+      "To measure fetal heart rate variability",
+      "To elicit Chvostek's sign",
+      "To assess deep tendon reflexes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prolapse is dynamic and often under-appreciated at rest in the supine position; straining and standing reveal true maximal descent of anterior, apical, and posterior compartments. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 12 of 13",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28909,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which severe upper urinary tract complication can develop in untreated Stage IV uterine procidentia due to kinking of the distal ureters by the descending uterine arteries?",
+    "options": [
+      "Bilateral hydroureter and hydronephrosis",
+      "Nephrolithiasis from hypercalcemia",
+      "Polycystic kidney disease",
+      "Glomerulonephritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Complete procidentia pulls the cardinal ligaments and uterine arteries downward, kinking the ureters where they pass beneath the uterine arteries and causing obstructive hydronephrosis.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28910,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which conservative fertility-sparing surgical operation involves cervical amputation, cardinal ligament plication anterior to the cervix, and anterior/posterior colporrhaphy?",
+    "options": [
+      "Manchester (Fothergill) operation",
+      "Radical Wertheim hysterectomy",
+      "Bilateral salpingo-oophorectomy",
+      "Abdominal myomectomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Manchester-Fothergill procedure preserves the uterine corpus in younger women with cervical elongation and uterovaginal prolapse.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28911,
+    "examTags": [
+      "Subject-OBG-Infections",
+      "subject_obg_infections_prolapse"
+    ],
+    "subject": "Reproductive Infections & Pelvic Prolapse",
+    "text": "Which clinical sign indicates successful fitting of a vaginal ring pessary in the clinic before the patient goes home?",
+    "options": [
+      "The patient can walk, sit, squat, and void comfortably without feeling the pessary or experiencing expulsion",
+      "The pessary causes mild constant pelvic pain",
+      "The patient is unable to pass urine for 6 hours",
+      "The pessary protrudes 2 cm outside the introitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A properly sized pessary sits comfortably above the levator plate behind the symphysis pubis without discomfort, urinary obstruction, or expulsion during ambulation and straining. NORCET OBG Scenario Bank — Set 3: Infections & Pelvic Organ Prolapse Page 13 of 13",
+    "difficulty": "MODERATE"
+  }
+]

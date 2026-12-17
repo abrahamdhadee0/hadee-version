@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15826,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In a child aged 6 to 59 months, which Mid-Upper Arm Circumference (MUAC) reading indicates Severe Acute Malnutrition (SAM)?",
+    "options": [
+      "< 115 mm (< 11.5 cm)",
+      "115 mm to < 125 mm (11.5 cm to 12.4 cm)",
+      "≥ 125 mm (≥ 12.5 cm)",
+      "140 mm to 160 mm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 115 mm (< 11.5 cm)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15827,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which color zone on a standard WHO/UNICEF color-coded MUAC tape corresponds to Moderate Acute Malnutrition (MAM) in a 24-month-old child?",
+    "options": [
+      "Yellow zone (115 mm to < 125 mm)",
+      "Red zone (< 115 mm)",
+      "Green zone (≥ 125 mm)",
+      "Blue zone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Yellow zone (115 mm to < 125 mm)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15828,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which anatomical landmarks define the midpoint of the upper arm where MUAC is measured?",
+    "options": [
+      "Halfway between the tip of the shoulder blade (acromion process) and the tip of the elbow (olecranon process)",
+      "Halfway between the armpit (axilla) and the wrist crease",
+      "Halfway between the collarbone (clavicle) and the nipple",
+      "Directly over the deltoid tuberosity without marking the midpoint"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Halfway between the tip of the shoulder blade (acromion process) and the tip of the elbow (olecranon process)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15829,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which arm is traditionally used for routine MUAC measurement, and what position should the child’s arm be in while taking the reading?",
+    "options": [
+      "Left upper arm, hanging straight and relaxed alongside the body after marking the midpoint with the elbow bent at 90°",
+      "Right upper arm held stiffly overhead at 180°",
+      "Left forearm measured midway between elbow and wrist",
+      "Left leg measured at mid-thigh"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Left upper arm, hanging straight and relaxed alongside the body after marking the midpoint with the elbow bent at 90°\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15830,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is MUAC widely favored for rapid community and emergency screening of children aged 6–59 months?",
+    "options": [
+      "It is inexpensive, portable, easy to teach to frontline workers/parents, less affected by dehydration than weight, and strongly predicts mortality risk in malnourished children",
+      "It measures exact total body bone mineral density",
+      "It eliminates the need to check for bilateral pitting edema",
+      "It replaces height/length measurement for diagnosing stunting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is inexpensive, portable, easy to teach to frontline workers/parents, less affected by dehydration than weight, and strongly predicts mortality risk in malnourished children\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15831,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When wrapping a MUAC tape around the marked midpoint of a child’s upper arm, how should tape tension be applied?",
+    "options": [
+      "Snugly enough to contact skin all around without indenting/compressing soft tissue or sagging loosely away from the skin",
+      "Pulled as tightly as possible until the tape cuts into the skin",
+      "Left hanging in a wide loop 2 cm away from the arm",
+      "Twisted into a figure-eight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Snugly enough to contact skin all around without indenting/compressing soft tissue or sagging loosely away from the skin\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15832,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 2-year-old child has bilateral pitting edema of both feet and lower legs (Grade ++) and a MUAC of 128 mm (green zone). How is this child classified?",
+    "options": [
+      "Severe Acute Malnutrition (SAM) because bilateral nutritional pitting edema alone classifies a child as SAM regardless of MUAC or WHZ",
+      "Normal nutritional status because MUAC is ≥ 125 mm",
+      "Moderate Acute Malnutrition only",
+      "Overweight/obese"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe Acute Malnutrition (SAM) because bilateral nutritional pitting edema alone classifies a child as SAM regardless of MUAC or WHZ\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15833,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is routine MUAC screening generally applied starting at 6 months of age rather than as a standalone diagnostic cutoff in infants under 6 months?",
+    "options": [
+      "Standard WHO MUAC cutoffs (< 115 mm SAM / 115–124 mm MAM) are validated for children aged 6–59 months; infants < 6 months have much smaller baseline arm circumferences and are assessed primarily via weight-for-length, feeding assessment, and edema",
+      "Infants under 6 months have no upper arm muscles",
+      "MUAC tapes melt below 6 months of age",
+      "Infants under 6 months cannot develop malnutrition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Standard WHO MUAC cutoffs (< 115 mm SAM / 115–124 mm MAM) are validated for children aged 6–59 months; infants < 6 months have much smaller baseline arm circumferences and are assessed primarily via weight-for-length, feeding assessment, and edema\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15834,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What tissue components are primarily reflected by Mid-Upper Arm Circumference (MUAC) in a young child?",
+    "options": [
+      "Subcutaneous fat and skeletal muscle mass of the upper arm",
+      "Cerebrospinal fluid volume and skull sutures",
+      "Lung compliance and vital capacity",
+      "Hepatic glycogen alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Subcutaneous fat and skeletal muscle mass of the upper arm\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15835,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why do MUAC (< 115 mm) and Weight-for-Height/Length Z-score (< −3 SD) sometimes identify overlapping yet distinct groups of children with SAM?",
+    "options": [
+      "They capture slightly different aspects of body proportions and age/sex patterns (MUAC is age- independent within 6–59 months and tends to identify younger/stunted children at high mortality risk, whereas WHZ depends on height/length); using both identifies all children needing care",
+      "One of them measures intelligence rather than nutrition",
+      "WHZ is measured with a plastic tape around the neck",
+      "MUAC measures only bone length"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They capture slightly different aspects of body proportions and age/sex patterns (MUAC is age- independent within 6–59 months and tends to identify younger/stunted children at high mortality risk, whereas WHZ depends on height/length); using both identifies all children needing care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15836,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How is a MUAC reading read through the window/arrow indicator on a standard MUAC tape?",
+    "options": [
+      "Read the measurement at the point where the arrow/window aligns along the tape scale, rounded to the nearest millimeter (0.1 cm), while keeping the arm relaxed",
+      "Add 50 mm to every reading",
+      "Read the number upside down from across the room",
+      "Measure twice and divide by 3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Read the measurement at the point where the arrow/window aligns along the tape scale, rounded to the nearest millimeter (0.1 cm), while keeping the arm relaxed\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15837,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A community health worker measures a 3-year-old boy’s MUAC as 112 mm (red zone). What is the immediate next step?",
+    "options": [
+      "Check for bilateral pitting edema, assess appetite and clinical danger signs/medical complications, and refer to the appropriate outpatient therapeutic program or Nutrition Rehabilitation Centre (NRC)",
+      "Tell the mother to come back next year",
+      "Administer high-dose IV furosemide at home",
+      "Classify the child as healthy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check for bilateral pitting edema, assess appetite and clinical danger signs/medical complications, and refer to the appropriate outpatient therapeutic program or Nutrition Rehabilitation Centre (NRC)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15838,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why does a MUAC cutoff of < 115 mm remain fixed across ages 6 to 59 months rather than changing month by month?",
+    "options": [
+      "Between 6 and 59 months, normal MUAC changes relatively modestly compared with weight/length, allowing a single age-independent cutoff to simplify rapid screening and identify high-risk children",
+      "Children’s arms stop growing completely at 6 months",
+      "A 5-year-old’s arm is thinner than a 6-month-old’s arm normally",
+      "Month-by-month cutoffs are mathematically impossible"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Between 6 and 59 months, normal MUAC changes relatively modestly compared with weight/length, allowing a single age-independent cutoff to simplify rapid screening and identify high-risk children\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15839,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In maternal nutrition screening (such as in pregnant or postpartum women), what does a low maternal MUAC (typically < 210 mm to < 230 mm depending on program guidelines) generally signal?",
+    "options": [
+      "Maternal undernutrition and heightened risk of low birth weight, intrauterine growth restriction, or preterm birth",
+      "Maternal gestational diabetes",
+      "Twin pregnancy exclusively",
+      "Immediate need for Cesarean section"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maternal undernutrition and heightened risk of low birth weight, intrauterine growth restriction, or preterm birth\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15840,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "During discharge tracking of a child treated for SAM in an outpatient or inpatient program, what MUAC threshold is commonly used as a recovery discharge criterion when MUAC is used alongside/in place of WHZ?",
+    "options": [
+      "MUAC ≥ 125 mm (green zone) with absence of bilateral pitting edema for at least 2 consecutive weeks and good clinical status",
+      "MUAC < 100 mm with Grade ++ edema",
+      "Any single reading ≥ 115 mm after 1 day",
+      "Discharge regardless of edema or appetite"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"MUAC ≥ 125 mm (green zone) with absence of bilateral pitting edema for at least 2 consecutive weeks and good clinical status\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15841,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which measurement error occurs if the child’s sleeve is pushed up tightly into a rolled band on the upper arm during MUAC measurement?",
+    "options": [
+      "The rolled tight clothing sleeve acts as a tourniquet/constricting band, distorting soft tissue and altering the arm circumference reading",
+      "It improves bone density",
+      "It measures blood pressure automatically",
+      "It prevents skin contact with the tape"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The rolled tight clothing sleeve acts as a tourniquet/constricting band, distorting soft tissue and altering the arm circumference reading\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15842,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A mother is taught \"Family MUAC\" (Mother-led MUAC) screening at home. What is its main community health advantage?",
+    "options": [
+      "Empowers mothers/caregivers to screen their own children regularly at home, enabling earlier detection of acute malnutrition before severe complications develop",
+      "Replaces all physician visits",
+      "Eliminates the need for nutritious complementary foods",
+      "Measures blood hemoglobin without a lab"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Empowers mothers/caregivers to screen their own children regularly at home, enabling earlier detection of acute malnutrition before severe complications develop\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15843,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which type of tape material is preferred for MUAC measurement in field programs?",
+    "options": [
+      "Non-stretchable (non-elastic) washable/durable tape (such as reinforced polyethylene/Tyvek/plasticized tape) rather than a stretchy fabric/tailor tape",
+      "Stretchable elastic rubber band",
+      "Soft paper tissue",
+      "Uncalibrated metal wire"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Non-stretchable (non-elastic) washable/durable tape (such as reinforced polyethylene/Tyvek/plasticized tape) rather than a stretchy fabric/tailor tape\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15844,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should MUAC tapes be cleaned/disinfected between children during community or clinic screening?",
+    "options": [
+      "Direct skin contact across multiple children can transmit skin infections, scabies, impetigo, or fungal pathogens if tapes are not wiped clean",
+      "Cleaning shrinks the millimeter numbers",
+      "Disinfectant turns red tape green",
+      "Tapes become magnetic after wiping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Direct skin contact across multiple children can transmit skin infections, scabies, impetigo, or fungal pathogens if tapes are not wiped clean\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15845,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 14-month-old child has a MUAC of 120 mm (yellow zone) and no edema. What does this indicate?",
+    "options": [
+      "Moderate Acute Malnutrition (MAM) by MUAC (115 to < 125 mm), requiring supplementary nutrition counseling/support, growth monitoring, and medical evaluation for underlying illness",
+      "Severe Acute Malnutrition requiring emergency IV resuscitation",
+      "Macrocephaly",
+      "Normal growth with no follow-up needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Moderate Acute Malnutrition (MAM) by MUAC (115 to < 125 mm), requiring supplementary nutrition counseling/support, growth monitoring, and medical evaluation for underlying illness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15846,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which statement accurately describes how the midpoint is marked on the upper arm before wrapping the MUAC tape?",
+    "options": [
+      "Measure the total distance from the acromion tip to the olecranon tip with the elbow flexed at 90° , divide by 2, and make a small ink/pencil mark at that midpoint",
+      "Mark a spot 10 cm below the wrist",
+      "Guess the middle visually without measuring acromion-to-olecranon distance",
+      "Mark the midpoint on the back of the neck"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Measure the total distance from the acromion tip to the olecranon tip with the elbow flexed at 90° , divide by 2, and make a small ink/pencil mark at that midpoint\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15847,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "If a child is wearing a heavy sweater or jacket during MUAC assessment, what should the nurse do?",
+    "options": [
+      "Ask the caregiver to remove heavy outer garments/sweaters so the bare upper arm is properly exposed and measured",
+      "Measure over the thick wool sweater and subtract 20 mm",
+      "Measure around the wrist instead",
+      "Skip the measurement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ask the caregiver to remove heavy outer garments/sweaters so the bare upper arm is properly exposed and measured\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15848,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical feature must ALWAYS be checked alongside MUAC before deciding on outpatient vs. inpatient management of a child with SAM?",
+    "options": [
+      "Bilateral pitting edema, RUTF appetite test, and medical danger signs/complications (such as hypothermia, hypoglycemia, severe dehydration, pneumonia, lethargy, or convulsions)",
+      "Hair color and eye color",
+      "Shoe size",
+      "Finger nail polish"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bilateral pitting edema, RUTF appetite test, and medical danger signs/complications (such as hypothermia, hypoglycemia, severe dehydration, pneumonia, lethargy, or convulsions)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15849,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In a child with cerebral palsy or contractures where standing/recumbent length measurement is technically difficult, why is MUAC particularly helpful?",
+    "options": [
+      "MUAC can be measured with minimal positioning strain on the upper limb, offering a practical nutritional indicator when standing height or recumbent length is hard to obtain accurately",
+      "MUAC cures muscle spasticity",
+      "MUAC replaces neurological physical therapy",
+      "MUAC measures brain wave activity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"MUAC can be measured with minimal positioning strain on the upper limb, offering a practical nutritional indicator when standing height or recumbent length is hard to obtain accurately\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15850,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A child has a MUAC of 126 mm (green zone). When should routine screening be repeated in a community program?",
+    "options": [
+      "Continue routine periodic growth/nutrition monitoring (e.g., monthly in children under 3 years or per program schedule) and recheck promptly if the child becomes ill or loses weight",
+      "Never check again until adulthood",
+      "Admit the child to the ICU immediately",
+      "Start SAM stabilization F-75 feeds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Continue routine periodic growth/nutrition monitoring (e.g., monthly in children under 3 years or per program schedule) and recheck promptly if the child becomes ill or loses weight\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15851,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which error happens if the MUAC tape is placed too high near the shoulder or too low near the elbow rather than at the midpoint?",
+    "options": [
+      "The reading is inaccurate because the upper arm tapers toward the elbow and bulges near the deltoid/biceps belly",
+      "The reading becomes more accurate",
+      "It measures blood glucose",
+      "It measures oxygen saturation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The reading is inaccurate because the upper arm tapers toward the elbow and bulges near the deltoid/biceps belly\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15852,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which age group is the primary target for standard WHO MUAC cutoffs (< 115 mm SAM; 115 to < 125 mm MAM)?",
+    "options": [
+      "Children aged 6 to 59 months",
+      "Adults aged 60 to 80 years",
+      "Neonates aged 0 to 28 days",
+      "School-age children aged 12 to 15 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Children aged 6 to 59 months\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15853,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why does dehydration affect body weight more dramatically than MUAC in a child with acute gastroenteritis?",
+    "options": [
+      "Acute fluid loss shifts total body water and weight rapidly, whereas MUAC reflects structural soft- tissue (muscle and fat) mass that changes more slowly over days to weeks of negative energy balance",
+      "Dehydration increases arm muscle volume",
+      "MUAC measures only water inside blood vessels",
+      "Weight never changes during diarrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute fluid loss shifts total body water and weight rapidly, whereas MUAC reflects structural soft- tissue (muscle and fat) mass that changes more slowly over days to weeks of negative energy balance\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15854,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "During MUAC measurement, why should the examiner not press their fingers into the child’s arm under the tape?",
+    "options": [
+      "Fingers placed beneath the tape artificially increase the measured circumference",
+      "Fingers reduce the reading by 50 mm",
+      "It stops blood flow to the hand permanently",
+      "It causes immediate fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fingers placed beneath the tape artificially increase the measured circumference\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15855,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What should a nurse do if two consecutive MUAC readings on the same child differ by more than 2–3 mm during assessment?",
+    "options": [
+      "Re-verify the acromion-olecranon midpoint mark, ensure the arm is relaxed and tape tension is proper, and take a repeat measurement",
+      "Record a random average without checking technique",
+      "Throw away the child’s health card",
+      "Tell the parent the child has no arm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Re-verify the acromion-olecranon midpoint mark, ensure the arm is relaxed and tape tension is proper, and take a repeat measurement\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15856,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which public health setting benefits most from using MUAC as a rapid first-line triage tool during emergencies, displacement, or large outreach drives?",
+    "options": [
+      "Community outreach, mobile clinics, and humanitarian/emergency settings where large numbers of children must be screened quickly for urgent referral",
+      "Cardiac catheterization laboratory",
+      "Operating room anesthesia induction",
+      "Radiology MRI suite"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Community outreach, mobile clinics, and humanitarian/emergency settings where large numbers of children must be screened quickly for urgent referral\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15857,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the exact numeric boundary between SAM and MAM by MUAC in a child aged 6–59 months?",
+    "options": [
+      "115 mm (11.5 cm): values strictly < 115 mm are SAM, and values from 115 mm up to < 125 mm are MAM",
+      "150 mm",
+      "80 mm",
+      "200 mm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"115 mm (11.5 cm): values strictly < 115 mm are SAM, and values from 115 mm up to < 125 mm are MAM\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15858,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A child aged 18 months has a MUAC of 110 mm, good appetite, and no edema or medical complications. Where is this child typically managed in a CMAM/NRC program?",
+    "options": [
+      "Uncomplicated SAM can generally be managed in outpatient therapeutic care with Ready-to-Use Therapeutic Food (RUTF) and weekly/biweekly follow-up, whereas complicated SAM or failed appetite test goes to inpatient care",
+      "Sent home with no food or follow-up",
+      "Given adult diet only",
+      "Treated with diuretics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uncomplicated SAM can generally be managed in outpatient therapeutic care with Ready-to-Use Therapeutic Food (RUTF) and weekly/biweekly follow-up, whereas complicated SAM or failed appetite test goes to inpatient care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15859,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should a nurse still check weight-for-height/length and edema even when a child’s MUAC is ≥ 125 mm?",
+    "options": [
+      "A child can have bilateral pitting edema (kwashiorkor) or weight-for-height/length < −3 SD despite a MUAC ≥ 125 mm; comprehensive assessment prevents missing children who need SAM care",
+      "Because MUAC ≥ 125 mm causes edema",
+      "Because weight-for-height is only for adults",
+      "Edema never occurs in children"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A child can have bilateral pitting edema (kwashiorkor) or weight-for-height/length < −3 SD despite a MUAC ≥ 125 mm; comprehensive assessment prevents missing children who need SAM care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15860,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which step comes FIRST when marking the upper arm for MUAC measurement?",
+    "options": [
+      "Bend the child’s elbow to a 90° angle and palpate/identify the tip of the acromion (shoulder) and tip of the olecranon (elbow) to measure and mark the midpoint",
+      "Wrap the tape around the forearm",
+      "Ask the child to jump up and down",
+      "Record the reading before touching the arm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bend the child’s elbow to a 90° angle and palpate/identify the tip of the acromion (shoulder) and tip of the olecranon (elbow) to measure and mark the midpoint\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15861,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Standard MUAC cutoffs for children aged 6–59 months include: (A) < 115 mm (< 11.5 cm) indicates Severe Acute Malnutrition (SAM) (B) 115 mm to < 125 mm (11.5 to < 12.5 cm) indicates Moderate Acute Malnutrition (MAM) (C) ≥ 125 mm (≥ 12.5 cm) is in the green zone (no acute wasting by MUAC) (D) Correspond to Red (< 115 mm), Yellow (115 to < 125 mm), and Green (≥ 125 mm) color bands (E) < 140 mm indicates SAM in a 2-year-old",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15862,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Correct steps in measuring MUAC in a child aged 6–59 months include: (A) Locating and marking the midpoint between the acromion process and olecranon process (B) Allowing the upper arm to hang relaxed at the side when wrapping the tape (C) Applying the non-stretchable tape snugly without pinching/compressing or leaving slack (D) Reading the measurement to the nearest millimeter (0.1 cm) (E) Pulling the tape as tightly as possible to compress subcutaneous fat",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15863,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Advantages of MUAC screening in community and emergency nutrition programs include: (A) Simple, low-cost, and portable equipment (B) Rapid screening suitable for community workers and families (C) Strong association with risk of mortality in severely malnourished children (D) Less affected by acute dehydration than body weight (E) Replaces clinical assessment for bilateral pitting edema",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15864,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Limitations or caveats of MUAC screening include: (A) Bilateral pitting edema can mask low MUAC by adding fluid to the arm (B) Standard 115/125 mm cutoffs apply to ages 6–59 months rather than infants < 6 months (C) MUAC and WHZ do not identify 100% identical children (D) Improper tape tension or wrong midpoint lowers measurement accuracy (E) MUAC diagnoses stunting (chronic linear height deficit)",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15865,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child is found to have a MUAC < 115 mm (red zone), appropriate actions include: (A) Checking for bilateral pitting edema (B) Assessing appetite (RUTF appetite test if ≥ 6 months) (C) Checking for medical complications / danger signs (D) Referring to outpatient therapeutic care or inpatient stabilization (NRC) as indicated (E) Reassuring the family that no nutritional intervention is needed",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15866,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Common measurement errors during MUAC assessment include: (A) Failing to mark the true midpoint between acromion and olecranon (B) Measuring with the arm flexed or tensed rather than relaxed (C) Pulling the tape too tightly or leaving it too loose (D) Measuring over bulky clothing/sleeves or trapping fingers beneath the tape (E) Using a non-stretchable calibrated tape at eye level",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15867,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Roles of MUAC in nutrition program monitoring include: (A) Community outreach screening and early case finding (B) Family/mother-led home monitoring (\"Family MUAC\") (C) Tracking nutritional progress during treatment (D) Supporting discharge decisions alongside clinical recovery and edema resolution (E) Measuring arterial blood pressure",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15868,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Characteristics of a reliable MUAC tape include: (A) Non-elastic / non-stretchable material (B) Clear, legible millimeter/centimeter graduations and color zones (C) Durable and washable/wipeable for hygiene between children (D) Proper insertion end that does not tear easily (E) Made of stretchy rubber that elongates with pulling",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15869,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Anatomical landmarks used for MUAC midpoint determination are: (A) Acromion process (bony tip of the shoulder) (B) Olecranon process (bony tip of the elbow) (C) Halfway point along the posterior/lateral upper arm between these two landmarks (D) Elbow flexed at 90° while locating landmarks (E) Patella and medial malleolus",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15870,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Clinical situations where a child with MUAC ≥ 125 mm still requires SAM evaluation/care include: (A) Presence of bilateral nutritional pitting edema (B) Weight-for-height/length Z-score < −3 SD (C) Acute severe illness or danger signs requiring medical care (D) Coexisting severe anemia or infection (E) No clinical abnormality and normal growth",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15871,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Benefits of \"Family MUAC\" (training mothers/caregivers) include: (A) Earlier detection of wasting at home (B) Increased caregiver confidence and engagement in child nutrition (C) Timely care-seeking before complications worsen (D) Scalable community coverage during outbreaks or shortages (E) Eliminating the need to check for edema or illness",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15872,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is MUAC often less misleading than weight alone during an acute diarrheal illness? (A) Diarrhea causes rapid acute water/weight loss (B) MUAC reflects underlying upper-arm muscle and subcutaneous fat stores (C) Short-term fluid shifts do not immediately strip muscle/fat mass (D) Rehydration rapidly restores body weight once fluids are replaced (E) Dehydration increases arm muscle thickness",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15873,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child has a MUAC between 115 mm and < 125 mm (yellow zone): (A) Classifies as Moderate Acute Malnutrition (MAM) by MUAC (B) Warrants dietary counseling and nutrient-dense food supplementation/support (C) Requires follow-up monitoring to prevent progression to SAM (D) Should be checked for edema and underlying infections (E) Is automatically classified as normal with no follow-up",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15874,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Infection-control and quality-assurance practices during MUAC screening include: (A) Wiping/disinfecting tapes between children (B) Inspecting tapes periodically for wear, tears, or faded markings (C) Standardizing examiner technique and landmark identification (D) Recording readings clearly with date and child’s age (E) Using torn, stretched, or unreadable tapes",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15875,
+    "examTags": [
+      "chn_muac_for_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Comprehensive pediatric nutritional screening combines MUAC with: (A) Assessment for bilateral pitting edema (B) Weight and length/height measurements (WHZ, WAZ, HAZ) (C) Appetite and infant/young child feeding history (D) Screening for acute illnesses/infections and immunization status (E) Guessing weight without scales",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

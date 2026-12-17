@@ -1,0 +1,902 @@
+[
+  {
+    "id": 29334,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "A nurse studies all adult type 2 diabetes patients in India (target population), recruits those attending the outpatient clinic of one tertiary hospital during a 3-month window (accessible population), and selects 120 patients for data collection (sample). What is the “Sampling Frame”?",
+    "options": [
+      "The complete list or registry of eligible individuals in the accessible population from which the sample is drawn",
+      "The entire global population",
+      "The final statistical bar chart",
+      "The consent form"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Target population = broad group to which findings ideally generalize; accessible population = eligible group reachable by the researcher; sampling frame = actual list/roster used to draw subjects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29335,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is the defining feature of “Probability Sampling”?",
+    "options": [
+      "Every element in the sampling frame has a known, non-zero probability of being selected (often equal probability), allowing unbiased estimation and sampling error calculation",
+      "Selection is based purely on researcher convenience or judgment",
+      "Only volunteers who walk in are chosen",
+      "Zero randomization is used"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Probability sampling reduces selection bias and supports statistical generalization to the population.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29336,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "A researcher divides a nursing cohort into strata by qualification (GNM, B.Sc. Nursing, M.Sc. Nursing) and randomly selects participants proportionally from each stratum. Which sampling method is this?",
+    "options": [
+      "Stratified random sampling",
+      "Convenience sampling",
+      "Snowball sampling",
+      "Quota sampling without randomization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stratified random sampling divides heterogeneous populations into homogeneous strata and randomly samples within each stratum to ensure representation across subgroups. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 1 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29337,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "In a sampling frame of 400 registered nurses, a researcher needs a sample of 40 (sampling interval k = 400 / 40 = 10), picks a random starting point between 1 and 10 (say 4), and then selects every 10th nurse (4, 14, 24, 34, …). Which method is this?",
+    "options": [
+      "Systematic random sampling",
+      "Purposive sampling",
+      "Snowball sampling",
+      "Convenience sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systematic sampling selects every k-th unit after a random start; beware of periodicity (repeating cycles in the list) if list order is cyclic.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29338,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: How does “Cluster Sampling” differ from “Stratified Sampling”?",
+    "options": [
+      "Cluster sampling randomly selects intact natural groups/clusters (e.g., villages, schools, hospitals) and samples all or a subset within chosen clusters; stratified sampling divides the population into homogeneous strata and samples from EVERY stratum",
+      "Stratified sampling never uses randomness",
+      "Cluster sampling uses only one person",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stratified sampling samples across all strata for precision; cluster sampling improves geographic/logistical efficiency across dispersed clusters.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29339,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "A nurse studies mothers living with postpartum depression—a hard-to-reach stigma- sensitive group—by asking initial consenting participants to refer other eligible mothers they know. Which non-probability method is this?",
+    "options": [
+      "Snowball sampling (network/chain-referral sampling)",
+      "Simple random sampling",
+      "Stratified random sampling",
+      "Systematic random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Snowball sampling helps reach hidden or hard-to-identify populations, though network connections can introduce referral bias.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29340,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which non-probability sampling selects participants who possess specific characteristics, experiences, or expertise judged most informative for the study purpose?",
+    "options": [
+      "Purposive (judgmental) sampling",
+      "Simple random sampling",
+      "Lottery sampling",
+      "Table of random numbers sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Purposive sampling is widely used in qualitative studies and specific clinical studies requiring defined inclusion criteria/experiences. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 2 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29341,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "A student nurse surveys the first 30 patients sitting in the OPD waiting room at 9:00 AM because they are immediately available. Which sampling method is this?",
+    "options": [
+      "Convenience (accidental) sampling",
+      "Stratified random sampling",
+      "Cluster random sampling",
+      "Systematic random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Convenience sampling is practical and inexpensive but carries high risk of selection bias and limited generalizability.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29342,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Quota Sampling”?",
+    "options": [
+      "A non-probability method that sets predetermined numbers/quotas for specific subgroups (e.g., 20 males, 20 females) and fills those quotas non-randomly/conveniently",
+      "A lottery draw of names from a hat",
+      "A random number generator",
+      "A blood test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quota sampling resembles stratification in targeting subgroup proportions, but lacks random selection within quotas.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29343,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which statement about “Sample Size” in quantitative research is most accurate?",
+    "options": [
+      "Larger, appropriately powered sample sizes reduce sampling error and increase precision and statistical power to detect true effects, though quality of sampling and measurement also matter",
+      "A sample of 2 subjects always proves national prevalence",
+      "Bigger samples always fix selection bias from convenience sampling",
+      "Sample size never affects power"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sample size is determined before data collection based on expected effect size, variability, significance level (α), desired power (1 − β), and anticipated attrition.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29344,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Sampling Error”?",
+    "options": [
+      "The natural difference between a sample statistic (e.g., sample mean) and the true population parameter due to observing a subset rather than the entire population",
+      "A spelling mistake on a consent form",
+      "Dropping a syringe",
+      "Equipment breakdown"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sampling error decreases as sample size increases in probability samples.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29345,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which pair accurately distinguishes “Inclusion Criteria” from “Exclusion Criteria”?",
+    "options": [
+      "Inclusion criteria define eligibility characteristics required for entry into the study; exclusion criteria define characteristics of otherwise eligible subjects who are excluded (e.g., for safety or confounding control)",
+      "Exclusion criteria are people who refuse consent",
+      "Inclusion criteria are written after data analysis",
+      "They are exact opposites of each other in every case"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear eligibility criteria define the study population reproducibly and protect participant safety. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 3 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29346,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which probability method uses a lottery draw or computer/random- number table so every member of the sampling frame has an equal, independent chance of selection?",
+    "options": [
+      "Simple random sampling",
+      "Convenience sampling",
+      "Snowball sampling",
+      "Quota sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Simple random sampling is the foundational probability method when a complete sampling frame is available.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29347,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why is “Consecutive Sampling” (enrolling every eligible subject meeting criteria over a defined time period until sample size is reached) often stronger than convenience sampling?",
+    "options": [
+      "It samples all eligible individuals sequentially across a defined period rather than cherry-picking convenient individuals",
+      "It uses random number tables",
+      "It never has missing data",
+      "It requires zero consent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Consecutive sampling reduces cherry-picking bias within a clinical setting.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29348,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is a “Population Parameter” vs. a “Sample Statistic”?",
+    "options": [
+      "A parameter describes a numerical characteristic of an entire population (often denoted by Greek letters like μ or σ); a statistic is calculated from a sample (often denoted by Latin letters like x̄ or s)",
+      "They are identical",
+      "Parameters come only from small samples",
+      "Statistics never use numbers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inferential statistics use sample statistics to estimate population parameters.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29349,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which non-probability sampling method is most vulnerable to “volunteer/self- selection bias”?",
+    "options": [
+      "Convenience or voluntary self-selected sampling (where people who volunteer may differ systematically from non-volunteers in health awareness, symptoms, or motivation)",
+      "Simple random sampling with high response rate",
+      "Stratified probability sampling",
+      "Cluster random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Volunteers may differ systematically from the broader population, affecting generalizability.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29350,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which sampling method is commonly used in multi-stage community surveys across a large state or country?",
+    "options": [
+      "Multistage cluster sampling (e.g., districts → blocks/clusters → households → individuals)",
+      "Single-subject case report",
+      "Snowball sampling only",
+      "Convenience sampling only NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 4 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Multistage sampling makes large geographic surveys feasible when a complete individual list is unavailable.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29351,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "If a population is very homogeneous with respect to the main variable of interest, what happens to the required sample size compared with a highly heterogeneous population?",
+    "options": [
+      "A smaller sample size is generally needed when the population is homogeneous; greater variability (heterogeneity) requires a larger sample for equal precision",
+      "Heterogeneity lowers required sample size to 1",
+      "Homogeneity always requires 10,000 subjects",
+      "Variability has no effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Higher population variance increases sampling variability and requires a larger sample to achieve the same precision/power.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29352,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Stratified Sampling” best used for?",
+    "options": [
+      "Ensuring adequate representation of key subgroups/strata (such as age groups, severity levels, or experience tiers) in a heterogeneous population",
+      "Finding hidden illicit drug users via referrals",
+      "Observing one single patient",
+      "Skipping randomization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stratification improves subgroup representation and precision when strata differ on the outcome.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29353,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which statement about “Non-Probability Sampling” is accurate?",
+    "options": [
+      "Selection probabilities are unknown or non-random, making it practical and useful in qualitative or exploratory settings but limiting statistical generalizability",
+      "It guarantees zero selection bias",
+      "It always uses random number tables",
+      "It is identical to simple random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-probability methods (convenience, purposive, quota, snowball) do not assign known non-zero probabilities to all elements.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29354,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is the difference between “Target Population” and “Accessible Population”?",
+    "options": [
+      "Target population is the entire group meeting clinical/research criteria to which findings are intended to generalize; accessible population is the subset available to the researcher in practice/time/location",
+      "Target population is smaller than the sample",
+      "Accessible population includes every person on Earth",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clearly defining both helps readers assess external validity/generalizability. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 5 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29355,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why should a researcher account for expected “dropout / attrition” when calculating target recruitment numbers?",
+    "options": [
+      "So that even after some participants withdraw or are lost to follow-up, enough evaluable participants remain to preserve statistical power",
+      "To encourage people to quit early",
+      "To avoid ethics committee review",
+      "To inflate p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Planning for anticipated attrition protects study power at outcome assessment.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29356,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which sampling method is a “Probability Sampling” method?",
+    "options": [
+      "Systematic random sampling",
+      "Convenience sampling",
+      "Purposive sampling",
+      "Snowball sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Simple random, stratified random, cluster random, and systematic random sampling are probability methods.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29357,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which sampling method is a “Non-Probability Sampling” method?",
+    "options": [
+      "Snowball sampling",
+      "Simple random sampling",
+      "Stratified random sampling",
+      "Cluster random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Convenience, purposive, quota, and snowball sampling are non-probability methods.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29358,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "When selecting a random starting number between 1 and k in systematic sampling, how should it be chosen?",
+    "options": [
+      "At random (e.g., via random number generator, lottery, or random table) rather than picking a biased number intentionally",
+      "Always picking the last person on the list",
+      "Always picking the sickest patient",
+      "Skipping random selection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A random start among the first k units preserves probability sampling structure.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29359,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Non-Response Bias”?",
+    "options": [
+      "Bias occurring when individuals who do not respond or decline participation differ systematically from respondents on key characteristics or outcomes",
+      "Bias from using a good questionnaire",
+      "Bias from large sample size",
+      "Bias from clean data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High non-response can skew prevalence or mean estimates if non-respondents differ from respondents. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 6 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29360,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "In qualitative phenomenology, why is sample size typically smaller than in a large quantitative survey?",
+    "options": [
+      "Qualitative inquiry prioritizes rich, in-depth contextual narratives and data saturation across information-rich participants rather than statistical estimation of population parameters",
+      "Qualitative researchers cannot talk to more than 3 people",
+      "Qualitative research uses t-tests requiring 5,000 people",
+      "Phenomenology has no participants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Depth and saturation guide qualitative sampling rather than power calculations.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29361,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What does “Sample” mean in research?",
+    "options": [
+      "A subset of individuals, elements, or units selected from a population to participate in a study and represent the population",
+      "The entire population of a country",
+      "A single laboratory reagent",
+      "A hospital discharge slip"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Studying a well-chosen sample allows timely, feasible investigation of population questions.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29362,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why is an incomplete or outdated sampling frame a threat to sample representativeness?",
+    "options": [
+      "Omitted eligible individuals have zero chance of selection in that frame, potentially skewing the sample away from the true population",
+      "Outdated lists always have 100% accuracy",
+      "Sampling frames never matter",
+      "Omission increases power"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Frame coverage affects how well the drawn sample reflects the intended population.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29363,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Proportional Stratified Sampling”?",
+    "options": [
+      "Drawing samples from each stratum in proportion to each stratum's relative size in the population",
+      "Sampling only one stratum",
+      "Using convenience walk-ins only",
+      "Randomly deleting strata"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proportional allocation mirrors population subgroup proportions in the sample.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29364,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which statement best explains why “Simple Random Sampling” requires a list of all members of the sampling frame?",
+    "options": [
+      "To assign each member an identifier/number so every unit has a known, equal chance of being drawn randomly",
+      "To send birthday cards",
+      "To calculate blood pressure",
+      "To avoid ethics review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Simple random sampling depends on an enumerated sampling frame. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 7 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29365,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Extreme/Deviant Case Sampling” in qualitative research?",
+    "options": [
+      "Purposively selecting unusual, extreme, or outlier cases (such as exceptionally successful or unusually challenging cases) to learn from distinctive experiences",
+      "Drawing numbers from a hat",
+      "Surveying every citizen",
+      "Measuring blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Purposive sub-strategies tailor qualitative participant selection to the phenomenon under study.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29366,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "If a researcher conducts a survey on a sensitive topic (such as workplace bullying or stigma) using convenience sampling only on one shift, what limitation should be noted?",
+    "options": [
+      "Potential selection bias and limited generalizability to other shifts, units, or non-participants",
+      "Zero limitations exist",
+      "Guaranteed causal proof",
+      "100% national representativeness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Noting sampling constraints shows sound methodological awareness.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29367,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What does “Sampling Interval (k)” equal in systematic sampling when N = 600 and n = 60?",
+    "options": [
+      "k = N / n = 600 / 60 = 10 (select every 10th element)",
+      "k = 600 × 60 = 36,000",
+      "k = 600 − 60 = 540",
+      "k = 1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dividing population size (N) by desired sample size (n) gives the sampling interval k.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29368,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why is “Ethics Committee Approval” still required even when using convenience or purposive sampling?",
+    "options": [
+      "Sampling method does not exempt a study from protecting human participants' rights, privacy, consent, and risk-benefit balance",
+      "Ethics approval applies only to lottery sampling",
+      "Non-probability studies have no human subjects",
+      "Consent is optional in purposive sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethical standards apply across all research involving human subjects or their data.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29369,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which factor makes “Cluster Sampling” particularly attractive for large field surveys?",
+    "options": [
+      "Lower travel/administrative cost and feasibility when sampling dispersed geographic clusters without a complete individual list",
+      "Higher cost than visiting every house worldwide",
+      "Eliminating the need for statistics",
+      "Guaranteeing zero variance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cluster sampling improves practical efficiency across wide areas (though design effect/intra-cluster correlation is accounted for in analysis/sample size). NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 8 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29370,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "A researcher excludes patients with severe cognitive impairment from a self-report anxiety survey because they cannot reliably complete the written scale. Is this a clinically/methodologically reasonable exclusion criterion?",
+    "options": [
+      "Yes — when clearly justified by measurement validity or safety, though all eligibility criteria should be stated transparently so generalizability is clear",
+      "No — eligibility criteria are never allowed",
+      "Yes — if done secretly without reporting it",
+      "No — written scales work identically without comprehension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent, justified inclusion and exclusion criteria support data quality and ethical conduct.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29371,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Representative Sample”?",
+    "options": [
+      "A sample whose key characteristics and distributions closely mirror those of the population from which it is drawn",
+      "A single person chosen at random",
+      "A sample of only non-eligible subjects",
+      "A bar graph"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Representativeness supports generalizing findings to the population.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29372,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why should a researcher avoid arbitrarily shrinking sample size mid-study just because recruitment is slow without consulting statistical/protocol guidance?",
+    "options": [
+      "Arbitrarily cutting sample size lowers statistical power and increases the risk of Type II error (missing a true effect) or imprecise estimates",
+      "Smaller samples always increase power",
+      "Sample size has no effect on error",
+      "Recruitment speed changes p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preserving planned sample size or making formal protocol amendments protects study integrity.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29373,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Quota Sampling” classified as?",
+    "options": [
+      "A non-probability sampling method",
+      "A probability sampling method",
+      "A statistical test",
+      "A data collection tool"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quota sampling uses preset subgroup counts without random selection within quotas.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29374,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which sampling method is used when a nurse selects every 5th patient discharged from the maternity ward starting from a randomly chosen number between 1 and 5?",
+    "options": [
+      "Systematic random sampling",
+      "Snowball sampling",
+      "Convenience sampling",
+      "Purposive sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A random start plus a fixed interval (k = 5) defines systematic random sampling. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 9 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29375,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which sampling method relies on existing study participants to recruit additional hard-to-reach participants?",
+    "options": [
+      "Snowball sampling",
+      "Simple random sampling",
+      "Stratified random sampling",
+      "Cluster random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Snowball sampling uses social/peer networks to reach hidden or difficult-to-access groups.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29376,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why is “Random Selection (Sampling)” different from “Random Assignment (Allocation)”?",
+    "options": [
+      "Random selection chooses who is drawn from a population into the sample (supporting external generalizability); random assignment allocates study participants into intervention vs. control groups (supporting internal validity)",
+      "They are the exact same process",
+      "Random assignment selects the population",
+      "Random selection is done after data analysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Random sampling aids generalizability; random allocation aids internal comparability between groups.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29377,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What is “Element / Unit of Analysis” in sampling?",
+    "options": [
+      "The basic individual, object, case, or entity about which data are collected and analyzed (e.g., patient, nurse, chart, or hospital unit)",
+      "A p-value",
+      "A consent form",
+      "A budget sheet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Defining the unit of analysis clarifies what constitutes one observation in the sample.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29378,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which statement about “Purposive Sampling” in qualitative research is accurate?",
+    "options": [
+      "Participants are deliberately chosen because they can provide rich, relevant insight into the research phenomenon",
+      "Participants are drawn by flipping a coin",
+      "Only random numbers are used",
+      "No inclusion criteria apply"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Purposeful selection of information-rich cases is standard in qualitative research.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29379,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: What happens to “Sampling Error” as sample size increases in probability sampling?",
+    "options": [
+      "Sampling error tends to decrease (estimates become more precise)",
+      "Sampling error increases infinitely",
+      "Sampling error becomes negative",
+      "Sampling error has no relation to sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Larger probability samples narrow sampling variability around the population parameter. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 10 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29380,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Why should a researcher report the exact sampling method and response/participation rate in the methods and results sections?",
+    "options": [
+      "So readers can judge potential selection/non-response bias and evaluate how well findings generalize",
+      "To fill extra pages",
+      "To hide missing participants",
+      "To replace statistical tests"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent reporting of sampling and participation rates supports rigorous interpretation. the moment?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29381,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "One-liner: Which non-probability method chooses whoever is easiest to reach at",
+    "options": [
+      "Convenience sampling",
+      "Stratified sampling",
+      "Systematic sampling",
+      "Cluster sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Convenience sampling prioritizes ease of access over probability representation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29382,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "When is a “Census” (studying every eligible member of a small accessible population) practical?",
+    "options": [
+      "When the accessible population is small and easily reachable (e.g., all 35 nurses working in a specialized NICU)",
+      "When studying all 1.4 billion people on Earth with a $50 budget",
+      "When no one can be contacted",
+      "When data are never analyzed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Studying all eligible members of a small unit eliminates sampling error for that specific unit.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29383,
+    "examTags": [
+      "Subject-NR-Sampling",
+      "subject_nr_sample_sampling"
+    ],
+    "subject": "Sample & Sampling Techniques",
+    "text": "Which summary rule best guides NORCET/PGI questions on Sample and Sampling Techniques?",
+    "options": [
+      "Probability methods (simple random, stratified, cluster, systematic) give known selection chances and support statistical generalization; non-probability methods (convenience, purposive, quota, snowball) are practical/qualitative but carry higher selection bias risk",
+      "Confuse quota sampling with stratified random sampling",
+      "Treat convenience samples as fully generalizable without caution",
+      "Ignore sampling frame and eligibility criteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Knowing probability vs. non-probability methods and their strengths/limitations solves core sampling questions directly. NORCET & PGI Topic Bank — Sample and Sampling Techniques Page 11 of 11",
+    "difficulty": "MODERATE"
+  }
+]

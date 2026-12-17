@@ -1,0 +1,992 @@
+[
+  {
+    "id": 28972,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A newborn delivered at 39 weeks takes its first vigorous breaths, causing pulmonary vascular resistance to drop sharply and left atrial pressure to exceed right atrial pressure. Which fetal shunt closes functionally within minutes to hours of birth due to this pressure reversal?",
+    "options": [
+      "Ductus venosus",
+      "Foramen ovale",
+      "Umbilical arteries",
+      "Urachus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Increased pulmonary venous return raises left atrial pressure above right atrial pressure, pushing the septum primum against the septum secundum to functionally close the foramen ovale (anatomically becoming the fossa ovalis).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28973,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which fetal vascular shunt bypasses the hepatic sinusoids by carrying highly oxygenated blood directly from the umbilical vein into the inferior vena cava?",
+    "options": [
+      "Ductus arteriosus",
+      "Foramen ovale",
+      "Ductus venosus",
+      "Ligamentum teres"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The ductus venosus shunts ~50% of oxygenated umbilical venous blood directly into the inferior vena cava, bypassing the liver; after birth it obliterates into the ligamentum venosum.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28974,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "In a preterm neonate with persistent patent ductus arteriosus (PDA), which pharmacological agent is administered to promote functional closure of the ductus arteriosus?",
+    "options": [
+      "Prostaglandin E1 (alprostadil)",
+      "Indomethacin or ibuprofen (cyclooxygenase inhibitors)",
+      "Terbutaline",
+      "Magnesium sulfate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Prostaglandin E2 keeps the ductus arteriosus patent in utero; rising arterial PaO2 and falling PGE2 after birth trigger constriction, and COX inhibitors (indomethacin/ibuprofen) block prostaglandin synthesis to close a PDA. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 1 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28975,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which fetal blood vessel carries blood with the highest oxygen saturation (approximately 80%) in the entire fetal circulatory system?",
+    "options": [
+      "Umbilical artery",
+      "Umbilical vein",
+      "Descending thoracic aorta",
+      "Pulmonary artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The single umbilical vein transports freshly oxygenated blood directly from the placental intervillous space to the fetus (SaO2 ~80%, PaO2 ~30–35 mmHg).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28976,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Why does fetal hemoglobin (HbF, α2γ2) bind oxygen more avidly than maternal adult hemoglobin (HbA, α2β2) at the same partial pressure of oxygen?",
+    "options": [
+      "HbF has a higher affinity for 2,3-bisphosphoglycerate (2,3-BPG)",
+      "HbF has a lower affinity for 2,3-BPG, shifting the oxyhemoglobin dissociation curve to the left",
+      "HbF contains four iron atoms per heme group",
+      "HbF operates at a higher fetal blood pH of 7.65"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gamma chains of HbF bind 2,3-BPG poorly compared with beta chains of HbA, giving HbF higher oxygen affinity (left-shifted curve) and facilitating oxygen transfer from maternal to fetal blood across the placenta.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28977,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman at 29 weeks of gestation is admitted in threatened preterm labor. The obstetrician orders betamethasone 12 mg IM every 24 hours for two doses. Which fetal lung cell type is stimulated by antenatal corticosteroids to synthesize surfactant?",
+    "options": [
+      "Type I alveolar pneumocytes",
+      "Type II alveolar pneumocytes",
+      "Alveolar macrophages",
+      "Goblet cells"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Type II pneumocytes synthesize and secrete pulmonary surfactant (rich in dipalmitoylphosphatidylcholine / lecithin), reducing alveolar surface tension and preventing neonatal respiratory distress syndrome (RDS).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28978,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which amniotic fluid biochemical test ratio of ≥2.0 indicates mature fetal pulmonary surfactant production?",
+    "options": [
+      "Lecithin-to-Sphingomyelin (L/S) ratio",
+      "AST-to-ALT ratio",
+      "BUN-to-Creatinine ratio",
+      "LH-to-FSH ratio"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sphingomyelin remains constant throughout gestation while lecithin rises sharply after 34–35 weeks; an L/S ratio ≥2.0 (along with presence of phosphatidylglycerol) signifies fetal lung maturity. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 2 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28979,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "During a third-trimester obstetric ultrasound at 32 weeks, the amniotic fluid index (AFI) measures 3.5 cm (single deepest vertical pocket 1.4 cm). Which fetal renal anomaly is classically associated with severe oligohydramnios?",
+    "options": [
+      "Esophageal atresia",
+      "Bilateral renal agenesis (Potter sequence) or posterior urethral valves",
+      "Anencephaly",
+      "Twin-to-twin transfusion recipient twin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In the second and third trimesters, fetal urine is the primary source of amniotic fluid; bilateral renal agenesis or urinary tract obstruction causes severe oligohydramnios (AFI <5 cm) and pulmonary hypoplasia.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28980,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A 30-year-old G2P1 at 30 weeks presents with rapid uterine fundal enlargement out of proportion to gestational age (fundal height 38 cm), maternal dyspnea, and an AFI of 28 cm. Which fetal anomaly impairs fetal swallowing and causes polyhydramnios?",
+    "options": [
+      "Esophageal or duodenal atresia and anencephaly",
+      "Bilateral multicystic dysplastic kidneys",
+      "Urethral atresia",
+      "Placental insufficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Polyhydramnios (AFI >24–25 cm or SDP ≥8 cm) results from impaired fetal swallowing (GI atresia, CNS defects like anencephaly) or increased fetal urine output (maternal uncontrolled diabetes).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28981,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which site is the primary location of fetal hematopoiesis during the second trimester (from approximately 6 weeks to 24 weeks of gestation)?",
+    "options": [
+      "Yolk sac",
+      "Fetal liver and spleen",
+      "Bone marrow exclusively",
+      "Thymus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hematopoiesis occurs sequentially in the yolk sac (Weeks 3–8), fetal liver and spleen (Weeks 6–24), and bone marrow (from ~Week 18–24 onward into adult life).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28982,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "At what gestational age does the fetal thyroid gland begin concentrating iodine and synthesizing thyroxine (T4), making maternal radioactive iodine (131I) strictly contraindicated?",
+    "options": [
+      "4 weeks",
+      "10 to 12 weeks",
+      "28 weeks",
+      "38 weeks"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fetal thyroid follicular function begins around 10–12 weeks; maternal 131I crosses the placenta and ablates the fetal thyroid, causing permanent congenital hypothyroidism. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 3 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28983,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which ultrasound biometric measurement obtained between 7 and 13+6 weeks of gestation is the single most accurate predictor of gestational age (within ±5–7 days)?",
+    "options": [
+      "Femur length (FL)",
+      "Crown-rump length (CRL)",
+      "Abdominal circumference (AC)",
+      "Biparietal diameter (BPD)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "First-trimester crown-rump length (CRL) has the least biological growth variation and is the gold standard for establishing or confirming estimated due date.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28984,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "When evaluating asymmetric intrauterine growth restriction (IUGR) caused by uteroplacental insufficiency, which ultrasound biometric parameter is disproportionately reduced due to glycogen depletion and “brain-sparing” redistribution?",
+    "options": [
+      "Head circumference (HC)",
+      "Abdominal circumference (AC)",
+      "Interorbital diameter",
+      "Clavicular length"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In asymmetric (late-onset) IUGR, fetal blood flow is preferentially shunted to the brain, heart, and adrenals at the expense of the liver, causing markedly reduced abdominal circumference with an elevated HC/AC ratio.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28985,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "During umbilical artery Doppler velocimetry in a growth-restricted fetus at 33 weeks, which waveform finding indicates severe placental vascular resistance and impending fetal decompensation?",
+    "options": [
+      "Low systolic-to-diastolic (S/D) ratio with continuous forward diastolic flow",
+      "Absent or reversed end-diastolic velocity (AEDV / REDV)",
+      "Normal pulsatility index",
+      "Presence of venous pulsations only during maternal inspiration"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Obliteration of tertiary placental villous arterioles elevates umbilical artery resistance, progressing from elevated S/D ratio to absent and finally reversed end-diastolic flow, which mandates intensive surveillance or delivery.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28986,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which substance present in fetal skin secretions and sebaceous glands forms the white, cheesy protective coating (vernix caseosa) that peaks around 36 weeks and diminishes post-term?",
+    "options": [
+      "Desquamated epidermal cells and sebaceous lipids",
+      "Meconium bile pigments",
+      "Amniotic bilirubin",
+      "Pulmonary surfactant proteins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vernix caseosa protects fetal skin from maceration in amniotic fluid, provides antimicrobial and thermal insulation, and decreases as gestation advances past 40 weeks. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 4 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28987,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which fetal cranial suture separates the two parietal bones in the midline and is palpated vaginally to determine fetal head position and synclitism?",
+    "options": [
+      "Coronal suture",
+      "Sagittal suture",
+      "Lambdoid suture",
+      "Frontal (metopic) suture"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The sagittal suture runs anteroposteriorly between the anterior (bregma) and posterior (lambda) fontanelles; when it lies equidistant between the symphysis pubis and sacral promontory, the head is synclitic.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28988,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman at 26 weeks undergoes a routine fetal echocardiogram. Which vessel carries blood from the right ventricle primarily into the descending aorta via the ductus arteriosus rather than into the unexpanded fetal lungs?",
+    "options": [
+      "Pulmonary trunk",
+      "Umbilical vein",
+      "Left subclavian artery",
+      "Portal vein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High pulmonary vascular resistance in the fluid-filled fetal lungs diverts ~85–90% of right ventricular output from the pulmonary trunk through the ductus arteriosus into the descending aorta.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28989,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "At what approximate gestational age are external fetal genitalia sufficiently differentiated to be reliably identified on anatomical ultrasound?",
+    "options": [
+      "6 weeks",
+      "10 weeks",
+      "16 to 20 weeks",
+      "34 weeks"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Although phenotypic sexual differentiation begins around 9–12 weeks, clear sonographic visualization of external genitalia is reliably achieved during the mid-trimester anatomy scan at 16–20 weeks.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28990,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which fetal neurological reflex is fully developed by 32–34 weeks of gestation, allowing coordinated oral feeding without aspiration risk?",
+    "options": [
+      "Coordinated sucking and swallowing reflex",
+      "Parachute reflex",
+      "Pincer grasp",
+      "Landau reflex"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Coordination of sucking, swallowing, and breathing matures around 32–34 weeks; infants born prior to 32 weeks typically require nasogastric/orogastric tube feeding.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28991,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which teratogenic drug taken during the first trimester causes “fetal hydantoin syndrome” characterized by craniofacial anomalies, nail/digit hypoplasia, and growth restriction? NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 5 of 14",
+    "options": [
+      "Phenytoin",
+      "Acetaminophen",
+      "Methyldopa",
+      "Penicillin G"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phenytoin is a known anticonvulsant teratogen causing hypoplasia of distal phalanges/nails, cleft lip/palate, microcephaly, and developmental delay.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28992,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman takes isotretinoin (13-cis-retinoic acid) for severe cystic acne during the first month of gestation. Which organ systems are at highest risk of severe retinoic acid embryopathy?",
+    "options": [
+      "Craniofacial (microtia/anotia), central nervous system, and conotruncal cardiac defects",
+      "Isolated syndactyly of toes only",
+      "Congenital cataracts exclusively",
+      "Renal stones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Isotretinoin is a potent human teratogen (FDA Pregnancy Risk Category X) affecting neural crest cell migration, producing ear anomalies, hydrocephalus, cleft palate, and conotruncal heart defects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28993,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which congenital TORCH infection classically presents in the newborn with the triad of sensorineural deafness, congenital cataracts, and patent ductus arteriosus (PDA)?",
+    "options": [
+      "Congenital rubella syndrome",
+      "Congenital toxoplasmosis",
+      "Congenital syphilis",
+      "Parvovirus B19 infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gregg's triad of congenital rubella syndrome (acquired especially in the first 12 weeks) comprises sensorineural hearing loss, cataracts, and congenital heart defects (PDA/pulmonary artery stenosis).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28994,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which congenital infection acquired from raw/undercooked meat or cat feces classically produces the neonatal triad of chorioretinitis, hydrocephalus, and diffuse intracranial calcifications?",
+    "options": [
+      "Congenital toxoplasmosis (Toxoplasma gondii)",
+      "Rubella",
+      "Group B Streptococcus",
+      "Herpes simplex virus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Congenital toxoplasmosis causes diffuse parenchymal brain calcifications, obstructive hydrocephalus, and chorioretinitis (whereas CMV causes periventricular calcifications).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28995,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Maternal infection with Parvovirus B19 (“fifth disease”) during the second trimester can infect fetal erythroid progenitor cells in the liver/bone marrow, leading to which life-threatening fetal complication? NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 6 of 14",
+    "options": [
+      "Severe fetal aplastic anemia and non-immune hydrops fetalis",
+      "Fetal macrosomia",
+      "Post-term pregnancy",
+      "Neural tube closure defects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Parvovirus B19 arrests red blood cell production in fetal erythroid precursors, causing profound anemia, high-output cardiac failure, and non-immune hydrops fetalis treatable via intrauterine blood transfusion.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28996,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "What is the normal baseline fetal heart rate (FHR) range in a term fetus?",
+    "options": [
+      "90 to 120 beats/min",
+      "110 to 160 beats/min",
+      "140 to 180 beats/min",
+      "80 to 110 beats/min"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Normal baseline FHR is 110–160 bpm; rates <110 bpm for ≥10 minutes define fetal bradycardia, and rates >160 bpm for ≥10 minutes define fetal tachycardia.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28997,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which structure connects the apex of the fetal urinary bladder to the umbilicus and normally obliterates before birth to form the median umbilical ligament?",
+    "options": [
+      "Urachus (allantois)",
+      "Ductus arteriosus",
+      "Vitelline (omphalomesenteric) duct",
+      "Foramen ovale"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The urachus connects the bladder dome to the allantois at the umbilicus; failure of obliteration results in a patent urachus discharging urine from the umbilicus.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28998,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "In fetal circulation, which adult remnant is formed by the obliteration of the intra- abdominal portion of the left umbilical vein after birth?",
+    "options": [
+      "Ligamentum teres hepatis (round ligament of the liver)",
+      "Ligamentum venosum",
+      "Ligamentum arteriosum",
+      "Medial umbilical ligaments"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The umbilical vein becomes the ligamentum teres hepatis, the ductus venosus becomes the ligamentum venosum, the ductus arteriosus becomes the ligamentum arteriosum, and the umbilical arteries become the medial umbilical ligaments.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28999,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A term newborn passes dark greenish-black, odorless, viscid stool within 12 hours of birth. What are the primary constituents of normal meconium?",
+    "options": [
+      "Swallowed amniotic fluid, lanugo, desquamated intestinal epithelial cells, bile pigments, and mucus",
+      "Digested breast milk casein curds",
+      "Exclusively maternal red blood cells",
+      "Bacterial fermentation byproducts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sterile meconium accumulates in the fetal colon from ~16 weeks onward and consists of swallowed vernix/lanugo, GI secretions, desquamated mucosal cells, and biliverdin (giving its dark green color). NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 7 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29000,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which fetal hormone surge from the fetal adrenal cortex and hypothalamic- pituitary-adrenal axis plays a central role in triggering the cascade of parturition near term?",
+    "options": [
+      "Fetal cortisol and dehydroepiandrosterone sulfate (DHEA-S)",
+      "Fetal insulin",
+      "Fetal calcitonin",
+      "Fetal melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fetal adrenal cortisol stimulates placental corticotropin-releasing hormone (CRH) and 17α-hydroxylase, converting progesterone to estrogens and increasing uterine prostaglandin production.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29001,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Why is the fetal scalp or caput succedaneum swelling present at birth distinguishable from a cephalohematoma?",
+    "options": [
+      "Caput succedaneum crosses cranial suture lines and is present at birth, whereas cephalohematoma is subperiosteal, does NOT cross suture lines, and appears hours after birth",
+      "Caput succedaneum never crosses suture lines",
+      "Cephalohematoma resolves within 6 hours",
+      "Caput succedaneum requires surgical drainage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Caput succedaneum is subcutaneous edema over the presenting scalp that crosses suture lines and resolves within days; cephalohematoma is subperiosteal hemorrhage limited by periosteal attachments at suture margins. Part B: Basics of Pregnancy & Antenatal Care (Q31–Q55)",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29002,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which hormone is measured in home urine pregnancy tests and serum assays, becoming detectable in maternal blood approximately 8–10 days after fertilization (around implantation)?",
+    "options": [
+      "Beta subunit of human chorionic gonadotropin (β-hCG)",
+      "Human placental lactogen (hPL)",
+      "Estriol",
+      "Prolactin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The beta subunit of hCG is structurally distinct from LH, FSH, and TSH, providing high diagnostic specificity as soon as trophoblasts establish contact with maternal circulation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29003,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A primigravida at 12 weeks reports urinary frequency, breast tenderness, and nausea. How are these subjective symptoms classified in obstetric assessment?",
+    "options": [
+      "Presumptive signs of pregnancy",
+      "Probable signs of pregnancy",
+      "Positive (diagnostic) signs of pregnancy",
+      "Pathological warning signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Presumptive signs are subjective symptoms perceived by the woman (amenorrhea, nausea/vomiting, breast changes, urinary frequency, fatigue, quickening). Positive signs require objective proof of the fetus (fetal heart tones, ultrasound visualization, palpation of fetal movements by examiner). NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 8 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29004,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "During first-trimester combined aneuploidy screening at 11–13+6 weeks of gestation, which ultrasound marker is measured at the back of the fetal neck alongside maternal serum free β-hCG and PAPP-A?",
+    "options": [
+      "Nuchal translucency (NT) thickness",
+      "Placental grade",
+      "Amniotic fluid index",
+      "Cervical funneling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Increased nuchal translucency (≥3.0 mm) combined with low PAPP-A and elevated free β- hCG screens for Trisomy 21 (Down syndrome) and cardiac defects.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29005,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which quadruple screen maternal serum pattern at 15–20 weeks of gestation is characteristic of fetal Trisomy 21 (Down syndrome)?",
+    "options": [
+      "Low AFP, low unconjugated estriol (uE3), high hCG, and high inhibin A",
+      "High AFP, high uE3, low hCG, and low inhibin A",
+      "Low AFP, low uE3, low hCG, and low inhibin A",
+      "Isolated elevated AFP only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In Trisomy 21, maternal serum AFP and unconjugated estriol are decreased while total hCG and dimeric inhibin A are elevated (“HI-UP” for hCG and inhibin).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29006,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman at 17 weeks has a markedly elevated maternal serum alpha- fetoprotein (MSAFP >2.5 MoM) after confirming accurate gestational dating and singleton pregnancy. Which fetal condition must be evaluated by targeted ultrasound?",
+    "options": [
+      "Open neural tube defects (spina bifida, anencephaly) or ventral abdominal wall defects (gastroschisis, omphalocele)",
+      "Trisomy 21",
+      "Fetal hypothyroidism",
+      "Oligohydramnios"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Open neural tube or abdominal wall defects allow fetal AFP to leak directly into amniotic fluid and maternal circulation, elevating MSAFP.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29007,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "What is the recommended total gestational weight gain for a woman entering pregnancy with a normal pre-pregnancy Body Mass Index (BMI 18.5–24.9 kg/m2)?",
+    "options": [
+      "5 to 9 kg (11 to 20 lb)",
+      "11.5 to 16 kg (25 to 35 lb)",
+      "18 to 22 kg (40 to 50 lb)",
+      "0 to 4 kg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "IOM/WHO guidelines recommend 12.5–18 kg for underweight (BMI <18.5), 11.5–16 kg for normal weight (18.5–24.9), 7–11.5 kg for overweight (25–29.9), and 5–9 kg for obese (≥30).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29008,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "How many additional kilocalories per day are recommended during the second and third trimesters of a singleton pregnancy compared with non-pregnant baseline energy needs? NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 9 of 14",
+    "options": [
+      "0 kcal/day in all trimesters",
+      "Approximately +340 kcal/day in the second trimester and +450 kcal/day in the third trimester (average ~300–350 kcal/day)",
+      "+1,200 kcal/day starting at Week 4",
+      "+1,000 kcal/day in the first trimester"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "No extra calories are required in the first trimester; energy needs increase by ~340 kcal/day in the second trimester and ~450 kcal/day in the third trimester.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29009,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which cutaneous hyperpigmentation change commonly appears on the forehead, malar cheeks, and upper lip during pregnancy due to elevated estrogen, progesterone, and melanocyte-stimulating hormone?",
+    "options": [
+      "Chloasma (melasma / “mask of pregnancy”)",
+      "Erythema nodosum",
+      "Psoriasis vulgaris",
+      "Vitiligo"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chloasma (melasma) is blotchy facial hyperpigmentation accentuated by sunlight exposure that typically fades after childbirth; daily broad-spectrum sunscreen minimizes darkening.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29010,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Why are pregnant women in a physiological hypercoagulable state with elevated venous thromboembolism (VTE) risk?",
+    "options": [
+      "Increased clotting factors (fibrinogen, factors VII, VIII, IX, X, von Willebrand factor), decreased protein S, and venous stasis in lower extremities",
+      "Severe thrombocytopenia below 30,000/mm3",
+      "Markedly elevated antithrombin III",
+      "Hyperactive fibrinolysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pregnancy elevates procoagulant factors and decreases natural anticoagulant protein S to protect against hemorrhage at placental separation, increasing DVT/PE risk 4-to-5-fold.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29011,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman at 24 weeks complains of mild bilateral ankle edema at the end of the day without hypertension, proteinuria, headache, or visual changes. What is the best nursing advice?",
+    "options": [
+      "Restrict fluid intake to 500 mL/day",
+      "Elevate legs periodically, rest in the left lateral position, wear supportive footwear, and avoid prolonged standing",
+      "Start oral furosemide immediately",
+      "Admit for urgent cesarean section"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Dependent lower-extremity edema is a common benign finding from femoral venous compression by the gravid uterus; diuretics and fluid restriction are contraindicated.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29012,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which gastrointestinal adaptation during pregnancy predisposes women to gastroesophageal reflux (heartburn) and constipation? NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 10 of 14",
+    "options": [
+      "Progesterone-induced relaxation of lower esophageal sphincter tone and decreased gastrointestinal smooth muscle motility",
+      "Increased gastric acid hypersecretion and rapid intestinal transit",
+      "Hyperactive peristalsis",
+      "Decreased colonic water absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone slows GI transit (increasing colonic water absorption and causing constipation) and lowers lower esophageal sphincter pressure, promoting reflux.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29013,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "At what gestational age does a pregnant woman normally achieve full-term status classified as “Early Term” versus “Full Term” according to ACOG definitions?",
+    "options": [
+      "Early Term: 37+0 to 38+6 weeks; Full Term: 39+0 to 40+6 weeks",
+      "Early Term: 34+0 to 36+6 weeks; Full Term: 37+0 to 42+0 weeks",
+      "Early Term: 35+0 to 37+0 weeks; Full Term: 41+0 to 42+6 weeks",
+      "Early Term: 32+0 to 35+6 weeks; Full Term: 36+0 to 38+0 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Term gestation (37–42 weeks) is subdivided into Early Term (37+0–38+6), Full Term (39+0–40+6), Late Term (41+0–41+6), and Post-Term (≥42+0 weeks).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29014,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which universal screening test is recommended for all pregnant women between 36+0 and 37+6 weeks of gestation to prevent early-onset neonatal sepsis?",
+    "options": [
+      "Vaginal-rectal swab culture for Group B Streptococcus (GBS / Streptococcus agalactiae)",
+      "Lumbar puncture",
+      "24-hour sputum acid-fast bacilli culture",
+      "Serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Universal rectovaginal GBS screening at 36–37+6 weeks identifies colonized mothers who require intrapartum IV penicillin G prophylaxis during labor.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29015,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman at 35 weeks performs daily fetal kick counts (“Count-to-10” method). What finding warrants immediate medical evaluation?",
+    "options": [
+      "Feeling 10 distinct fetal movements within 45 minutes after dinner",
+      "Fewer than 10 fetal movements over a 2-hour period of focused resting observation",
+      "Increased fetal movement after drinking cold water",
+      "Brief rhythmic fetal hiccups lasting 10 minutes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fewer than 10 perceived fetal movements within 2 hours (or a marked acute decrease from baseline) requires prompt NST/BPP assessment to exclude fetal compromise.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29016,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which cardiovascular finding on physical examination is considered a normal physiological variation during pregnancy and does NOT require cardiac intervention?",
+    "options": [
+      "Soft grade 1–2/6 systolic ejection murmur and loud S1 with split S2",
+      "Diastolic murmur with thrills",
+      "Sustained atrial fibrillation",
+      "Pericardial friction rub"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hyperdynamic blood flow across the aortic and pulmonic valves commonly creates a benign grade 1–2/6 systolic flow murmur, whereas diastolic murmurs are always pathological. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 11 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29017,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Why does blood urea nitrogen (BUN) and serum creatinine normally decrease during pregnancy?",
+    "options": [
+      "Renal plasma flow and glomerular filtration rate (GFR) increase by 40–50%",
+      "Protein intake stops completely",
+      "Renal tubular secretion ceases",
+      "Liver urea synthesis stops"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Markedly increased renal blood flow and GFR enhance clearance of urea and creatinine, lowering normal pregnancy serum creatinine to ~0.4–0.7 mg/dL (a value of 1.0 mg/dL in pregnancy indicates renal impairment).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29018,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which dietary pathogen found in unpasteurized soft cheeses, deli meats, and refrigerated smoked seafood poses a high risk of transplacental infection, miscarriage, and neonatal meningitis?",
+    "options": [
+      "Listeria monocytogenes",
+      "Lactobacillus acidophilus",
+      "Bifidobacterium",
+      "Streptococcus thermophilus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Listeria monocytogenes grows at refrigerator temperatures and crosses the placenta, causing listeriosis, preterm birth, stillbirth, or granulomatosis infantiseptica.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29019,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "A pregnant woman at 14 weeks asks if she can continue aerobic exercise. In an uncomplicated pregnancy, what is the standard physical activity recommendation?",
+    "options": [
+      "At least 150 minutes per week of moderate-intensity aerobic activity (e.g., brisk walking, swimming), avoiding contact sports and prolonged supine exercise",
+      "Complete bed rest from Week 12 to delivery",
+      "High-altitude scuba diving",
+      "Exercising to exhaustion with heart rate >190 bpm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Moderate-intensity exercise (150 min/week) reduces gestational diabetes and excessive weight gain; contact/fall-risk sports and scuba diving (decompression sickness risk to fetus) are avoided.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29020,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which vaginal examination finding at 6–8 weeks of gestation represents asymmetric softening and enlargement of one uterine cornu near the site of implantation?",
+    "options": [
+      "Piskacek's sign",
+      "Chadwick's sign",
+      "Ballottement",
+      "Linea nigra"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Piskacek's sign is palpable asymmetric softening/bulging at the cornual implantation site during early pregnancy. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 12 of 14",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29021,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which antenatal danger sign reported by a pregnant woman at 30 weeks requires immediate same-day clinical evaluation?",
+    "options": [
+      "Severe persistent headache with blurred vision, epigastric pain, and sudden facial/hand swelling",
+      "Occasional Braxton Hicks contractions that resolve with rest",
+      "Mild round ligament pain when rolling over in bed",
+      "Increased clear white leukorrhea without itching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cerebral symptoms (severe headache, visual scotomata) and right upper quadrant/epigastric pain (Glisson's capsule distension) are red-flag signs of preeclampsia with severe features or HELLP syndrome.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29022,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which hormone stimulates alveolar breast growth and colostrum synthesis during pregnancy, while high placental estrogen and progesterone inhibit copious milk secretion until after placental delivery?",
+    "options": [
+      "Prolactin",
+      "Relaxin",
+      "Inhibin A",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prolactin rises progressively throughout pregnancy to prepare mammary alveoli, but copious lactogenesis II is held in check until progesterone drops sharply after placental expulsion.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29023,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "What is the average weight of a healthy human placenta at term (40 weeks of gestation)?",
+    "options": [
+      "150 grams",
+      "450 to 550 grams (approximately one-sixth of term fetal weight)",
+      "1,200 grams",
+      "2,000 grams"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A term placenta is discoid, measures ~15–20 cm in diameter and 2–3 cm thick, weighs ~500 g (roughly 1:6 ratio to fetal birth weight), and contains 15–20 maternal cotyledons.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29024,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "Which placental transfer mechanism transports maternal glucose across the syncytiotrophoblast to the fetus?",
+    "options": [
+      "Facilitated diffusion via GLUT1 transporters",
+      "Active ATP-dependent sodium-potassium pump",
+      "Pinocytosis of intact polysaccharides",
+      "Simple diffusion against a concentration gradient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucose crosses the placenta down a maternal-to-fetal concentration gradient via carrier- mediated facilitated diffusion (primarily GLUT1), whereas amino acids, iron, and water-soluble vitamins cross via active transport.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29025,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "How does a nurse calculate the Maternal Mean Arterial Pressure (MAP) for a pregnant woman whose blood pressure is 130/85 mmHg?",
+    "options": [
+      "100 mmHg",
+      "107.5 mmHg",
+      "115 mmHg",
+      "95 mmHg NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 13 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MAP = [Systolic BP + 2(Diastolic BP)] ÷ 3 = [130 + 2(85)] ÷ 3 = 300 ÷ 3 = 100 mmHg.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29026,
+    "examTags": [
+      "Subject-OBG-Fetus-Basics",
+      "subject_obg_fetus_pregnancy_basics"
+    ],
+    "subject": "Fetus & Basics of Pregnancy",
+    "text": "What is the WHO/national recommendation for routine antenatal iron and folic acid supplementation in non-anemic pregnant women starting in the second trimester?",
+    "options": [
+      "60 mg elemental iron and 400–500 mcg folic acid daily",
+      "5 mg elemental iron once weekly",
+      "300 mg elemental iron three times daily",
+      "No iron supplementation unless hemoglobin falls below 7 g/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Daily oral supplementation with 60 mg elemental iron plus 400–500 mcg folic acid prevents maternal iron-deficiency anemia, low birth weight, and preterm birth. NORCET OBG Scenario Bank — Set 5: Fetus & Basics of Pregnancy Page 14 of 14",
+    "difficulty": "MODERATE"
+  }
+]

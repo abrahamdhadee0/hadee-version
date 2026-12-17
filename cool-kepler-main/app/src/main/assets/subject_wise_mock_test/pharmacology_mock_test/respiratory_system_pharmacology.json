@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12207,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which short-acting beta-2 adrenergic agonist (SABA) is the rescue medication of choice for aborting acute bronchospasm in asthma?",
+    "options": [
+      "Salbutamol (Albuterol)",
+      "Salmeterol",
+      "Tiotropium",
+      "Montelukast"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Salbutamol (Albuterol)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12208,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "High-dose nebulized salbutamol commonly induces which electrolyte and metabolic disturbance?",
+    "options": [
+      "Hypokalemia (via beta-2 mediated intracellular K+ shift) and fine skeletal muscle tremors",
+      "Severe hyperkalemia",
+      "Profound hypoglycemia",
+      "Metabolic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia (via beta-2 mediated intracellular K+ shift) and fine skeletal muscle tremors\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12209,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must long-acting beta-2 agonists (LABAs) like salmeterol or formoterol NEVER be used as monotherapy in bronchial asthma?",
+    "options": [
+      "LABA monotherapy without an inhaled corticosteroid increases the risk of severe asthma exacerbations and asthma-related death",
+      "LABAs cause immediate bronchoconstriction",
+      "LABAs cause renal failure",
+      "LABAs have a 5-minute duration of action"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"LABA monotherapy without an inhaled corticosteroid increases the risk of severe asthma exacerbations and asthma-related death\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12210,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which LABA has a rapid onset of action (within 3–5 minutes) and is combined with budesonide as both maintenance and reliever therapy (MART)?",
+    "options": [
+      "Formoterol",
+      "Salmeterol",
+      "Vilanterol",
+      "Indacaterol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Formoterol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12211,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What essential post-administration nursing instruction prevents oropharyngeal candidiasis (oral thrush) and dysphonia in patients using inhaled corticosteroids (budesonide, fluticasone)?",
+    "options": [
+      "Rinse the mouth and gargle with water immediately after inhalation and spit it out (and use a spacer with MDIs)",
+      "Swallow water immediately before inhaling",
+      "Inhale only once a week",
+      "Brush teeth prior to inhalation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rinse the mouth and gargle with water immediately after inhalation and spit it out (and use a spacer with MDIs)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12212,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient is prescribed both a salbutamol (bronchodilator) MDI and a beclomethasone (corticosteroid) MDI. Which inhaler should be used first?",
+    "options": [
+      "Salbutamol first to dilate airways, wait 5 minutes, then administer beclomethasone for deeper pulmonary deposition",
+      "Beclomethasone first, followed immediately by salbutamol",
+      "Both sprayed simultaneously into the mouth",
+      "Order does not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Salbutamol first to dilate airways, wait 5 minutes, then administer beclomethasone for deeper pulmonary deposition\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12213,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ipratropium bromide and tiotropium produce bronchodilation in COPD and acute asthma by blocking which receptor?",
+    "options": [
+      "Muscarinic M3 cholinergic receptors on bronchial smooth muscle",
+      "Beta-2 adrenergic receptors",
+      "Histamine H1 receptors",
+      "Leukotriene CysLT1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Muscarinic M3 cholinergic receptors on bronchial smooth muscle\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12214,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect should a nurse monitor for when administering nebulized ipratropium via a face mask in an elderly patient?",
+    "options": [
+      "Dry mouth, urinary retention, and acute angle-closure glaucoma if mist escapes into the eyes",
+      "Profuse salivation and diarrhea",
+      "Severe bradycardia",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dry mouth, urinary retention, and acute angle-closure glaucoma if mist escapes into the eyes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12215,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the narrow therapeutic serum concentration range for intravenous aminophylline / oral theophylline?",
+    "options": [
+      "10 to 20 mcg/mL (or 5–15 mcg/mL in modern practice)",
+      "50 to 100 mcg/mL",
+      "0.5 to 1.0 ng/mL",
+      "25 to 40 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"10 to 20 mcg/mL (or 5–15 mcg/mL in modern practice)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12216,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which signs indicate early versus severe theophylline toxicity?",
+    "options": [
+      "Early: nausea, vomiting, insomnia, tachycardia; Severe (>30 mcg/mL): refractory seizures and ventricular arrhythmias",
+      "Somnolence and bradycardia",
+      "Hypothermia and constipation",
+      "Miosis and respiratory depression"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Early: nausea, vomiting, insomnia, tachycardia; Severe (>30 mcg/mL): refractory seizures and ventricular arrhythmias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12217,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which factors inhibit CYP1A2 hepatic clearance of theophylline, predisposing the patient to toxicity?",
+    "options": [
+      "Ciprofloxacin, erythromycin, cimetidine, and heart failure",
+      "Cigarette smoking and rifampicin",
+      "Phenytoin and carbamazepine",
+      "High-protein diet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ciprofloxacin, erythromycin, cimetidine, and heart failure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12218,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Montelukast and zafirlukast prevent exercise-induced and aspirin-exacerbated bronchospasm by antagonizing:",
+    "options": [
+      "Cysteinyl leukotriene (CysLT1) receptors",
+      "IgE antibodies",
+      "Phosphodiesterase-4",
+      "Beta-1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cysteinyl leukotriene (CysLT1) receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12219,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which FDA black box warning is associated with montelukast therapy?",
+    "options": [
+      "Serious neuropsychiatric events including agitation, depression, hallucinations, and suicidal ideation",
+      "Fatal hepatotoxicity",
+      "Agranulocytosis",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serious neuropsychiatric events including agitation, depression, hallucinations, and suicidal ideation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12220,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Zileuton is an anti-asthmatic agent that blocks leukotriene synthesis by inhibiting which enzyme?",
+    "options": [
+      "5-Lipoxygenase (requires serial LFT monitoring)",
+      "Cyclooxygenase-2",
+      "Phospholipase A2",
+      "Aromatase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"5-Lipoxygenase (requires serial LFT monitoring)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12221,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Omalizumab is a subcutaneous monoclonal antibody approved for severe allergic asthma that binds selectively to:",
+    "options": [
+      "Free circulating Immunoglobulin E (IgE)",
+      "Interleukin-5",
+      "TNF-alpha",
+      "Complement C5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Free circulating Immunoglobulin E (IgE)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12222,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mepolizumab and benralizumab reduce exacerbations in severe eosinophilic asthma by targeting:",
+    "options": [
+      "Interleukin-5 (IL-5) or IL-5 receptors",
+      "IgE",
+      "Histamine H1",
+      "Beta-2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Interleukin-5 (IL-5) or IL-5 receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12223,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Roflumilast reduces severe COPD exacerbations in patients with chronic bronchitis by selectively inhibiting:",
+    "options": [
+      "Phosphodiesterase-4 (PDE-4)",
+      "Phosphodiesterase-3",
+      "Acetylcholinesterase",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phosphodiesterase-4 (PDE-4)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12224,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cromolyn sodium prevents mast cell degranulation and histamine release. Which statement accurately describes its clinical role?",
+    "options": [
+      "It is strictly prophylactic (given before exercise or allergen exposure) and has NO bronchodilator effect in acute asthma attacks",
+      "It is the drug of choice for status asthmaticus",
+      "It is given intravenously every hour",
+      "It causes severe sedation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is strictly prophylactic (given before exercise or allergen exposure) and has NO bronchodilator effect in acute asthma attacks\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12225,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "N-acetylcysteine acts as a mucolytic agent in cystic fibrosis and chronic bronchitis by:",
+    "options": [
+      "Cleaving disulfide (S–S) bonds in mucoproteins to reduce sputum viscosity",
+      "Suppressing the medullary cough center",
+      "Drying bronchial secretions via muscarinic blockade",
+      "Increasing ciliary beat frequency only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cleaving disulfide (S–S) bonds in mucoproteins to reduce sputum viscosity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12226,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which non-opioid centrally acting antitussive suppresses the cough reflex by antagonizing NMDA receptors and sigma-1 receptors without causing respiratory depression at therapeutic doses?",
+    "options": [
+      "Dextromethorphan",
+      "Codeine",
+      "Ambroxol",
+      "Guaifenesin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dextromethorphan\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12227,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dextromethorphan must not be combined with MAO inhibitors or SSRIs due to the risk of precipitating:",
+    "options": [
+      "Serotonin syndrome",
+      "Malignant hyperthermia",
+      "Cholinergic crisis",
+      "Gray baby syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serotonin syndrome\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12228,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Guaifenesin acts as an expectorant by:",
+    "options": [
+      "Increasing respiratory tract fluid volume and reducing mucus adhesiveness (requires adequate hydration)",
+      "Paralyzing respiratory cilia",
+      "Blocking H1 receptors",
+      "Constricting bronchial vessels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increasing respiratory tract fluid volume and reducing mucus adhesiveness (requires adequate hydration)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12229,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prolonged use (>3–5 days) of topical nasal decongestant sprays like oxymetazoline or xylometazoline leads to:",
+    "options": [
+      "Rhinitis medicamentosa (severe rebound nasal congestion)",
+      "Nasal septal perforation within 24 hours",
+      "Anosmia",
+      "Epistaxis exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rhinitis medicamentosa (severe rebound nasal congestion)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12230,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oral pseudoephedrine relieves nasal congestion via alpha-1 vasoconstriction and should be avoided in patients with:",
+    "options": [
+      "Uncontrolled hypertension and coronary artery disease",
+      "Allergic rhinitis",
+      "Hypotension",
+      "Sinusitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uncontrolled hypertension and coronary artery disease\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12231,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the correct breathing technique when using a pressurized Metered-Dose Inhaler (pMDI)?",
+    "options": [
+      "Exhale fully, actuate canister at the start of a slow, deep inhalation (3–5 seconds), and hold breath for 10 seconds",
+      "Inhale as fast and forcefully as possible",
+      "Exhale forcefully into the mouthpiece",
+      "Hold breath for 1 second"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exhale fully, actuate canister at the start of a slow, deep inhalation (3–5 seconds), and hold breath for 10 seconds\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12232,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does inhalation technique for a Dry Powder Inhaler (DPI, e.g., Diskus/Turbuhaler) differ from a pMDI?",
+    "options": [
+      "DPI requires a rapid, deep, forceful inhalation to disaggregate the powder, and must never be used with a spacer",
+      "DPI requires slow inhalation over 10 seconds",
+      "DPI must be shaken vigorously before use",
+      "DPI requires a valved holding chamber"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DPI requires a rapid, deep, forceful inhalation to disaggregate the powder, and must never be used with a spacer\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12233,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary clinical benefit of attaching a valved holding chamber (spacer) to a pMDI?",
+    "options": [
+      "Eliminates hand-breath coordination errors, reduces oropharyngeal deposition (thrush), and increases lower airway delivery",
+      "Increases systemic absorption",
+      "Heats the aerosol",
+      "Doubles the drug dose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Eliminates hand-breath coordination errors, reduces oropharyngeal deposition (thrush), and increases lower airway delivery\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12234,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dornase alfa (recombinant human DNase) is nebulized in Cystic Fibrosis patients to:",
+    "options": [
+      "Hydrolyze extracellular neutrophil DNA in purulent airway secretions, decreasing sputum viscosity",
+      "Kill Pseudomonas aeruginosa directly",
+      "Replace pancreatic enzymes",
+      "Open CFTR chloride channels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hydrolyze extracellular neutrophil DNA in purulent airway secretions, decreasing sputum viscosity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12235,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ivacaftor and elexacaftor/tezacaftor/ivacaftor improve lung function in Cystic Fibrosis by:",
+    "options": [
+      "Potentiating and correcting defective CFTR chloride channel function at the epithelial cell surface",
+      "Blocking sodium channels",
+      "Neutralizing elastase",
+      "Inhibiting leukotrienes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Potentiating and correcting defective CFTR chloride channel function at the epithelial cell surface\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12236,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pirfenidone and nintedanib are antifibrotic agents used to slow disease progression in:",
+    "options": [
+      "Idiopathic Pulmonary Fibrosis (IPF)",
+      "Acute bacterial pneumonia",
+      "Bronchiectasis",
+      "Status asthmaticus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Idiopathic Pulmonary Fibrosis (IPF)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12237,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Exogenous pulmonary surfactant (beractant, poractant alfa) is instilled endotracheally in premature neonates with Respiratory Distress Syndrome (RDS) to:",
+    "options": [
+      "Lower alveolar surface tension, prevent alveolar collapse (atelectasis), and improve lung compliance",
+      "Stimulate fetal hemoglobin synthesis",
+      "Close a patent ductus arteriosus",
+      "Dilate pulmonary arterioles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lower alveolar surface tension, prevent alveolar collapse (atelectasis), and improve lung compliance\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12238,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Caffeine citrate is the drug of choice for treating apnea of prematurity in preterm neonates because it:",
+    "options": [
+      "Stimulates the medullary respiratory center, has a wide therapeutic index, and is given once daily",
+      "Causes bronchodilation via beta-2 agonism",
+      "Closes the foramen ovale",
+      "Induces surfactant secretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stimulates the medullary respiratory center, has a wide therapeutic index, and is given once daily\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12239,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Benzonatate is a peripherally acting non-narcotic antitussive structurally related to tetracaine. What critical safety teaching must be given to patients?",
+    "options": [
+      "Swallow capsules whole; never chew or dissolve them because local anesthesia of the oropharynx causes choking and laryngospasm",
+      "Chew thoroughly before swallowing",
+      "Dissolve under the tongue",
+      "Crush and mix in applesauce"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Swallow capsules whole; never chew or dissolve them because local anesthesia of the oropharynx causes choking and laryngospasm\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12240,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which inhaled corticosteroid is a prodrug activated by pulmonary esterases, resulting in minimal oral candidiasis?",
+    "options": [
+      "Ciclesonide",
+      "Fluticasone propionate",
+      "Budesonide",
+      "Mometasone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ciclesonide\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12241,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dupilumab is a monoclonal antibody approved for severe uncontrolled asthma that blocks the shared receptor subunit for:",
+    "options": [
+      "Interleukin-4 (IL-4) and Interleukin-13 (IL-13)",
+      "IL-1 and IL-6",
+      "TNF-alpha",
+      "Interferon-gamma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Interleukin-4 (IL-4) and Interleukin-13 (IL-13)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12242,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which class of drugs is strictly contraindicated in acute severe asthma exacerbations due to respiratory depression and histamine release?",
+    "options": [
+      "Sedatives, hypnotics, and opioids (e.g., morphine, benzodiazepines)",
+      "Systemic corticosteroids",
+      "Short-acting beta-2 agonists",
+      "Ipratropium bromide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sedatives, hypnotics, and opioids (e.g., morphine, benzodiazepines)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12243,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In COPD management, triple therapy consists of combining which three inhaled drug classes?",
+    "options": [
+      "LABA + LAMA + Inhaled Corticosteroid (ICS)",
+      "SABA + SAMA + Oral theophylline",
+      "Montelukast + Omalizumab + Cromolyn",
+      "Guaifenesin + Codeine + Oxymetazoline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"LABA + LAMA + Inhaled Corticosteroid (ICS)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12244,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tiotropium is administered via HandiHaler (dry powder capsule). What vital patient safety warning must the nurse emphasize?",
+    "options": [
+      "Never swallow the capsule; place it in the inhaler device to pierce and inhale the powder",
+      "Swallow the capsule with 8 oz of water",
+      "Dissolve the capsule in hot tea",
+      "Store capsules outside the blister pack"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Never swallow the capsule; place it in the inhaler device to pierce and inhale the powder\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12245,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are beta-2 agonists like salbutamol preferred over epinephrine in routine asthma management?",
+    "options": [
+      "Selective beta-2 activation bronchodilates with markedly less beta-1 cardiac stimulation (tachycardia/arrhythmias)",
+      "Epinephrine causes bronchoconstriction",
+      "Salbutamol has a 24-hour half-life",
+      "Epinephrine cannot be inhaled"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Selective beta-2 activation bronchodilates with markedly less beta-1 cardiac stimulation (tachycardia/arrhythmias)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12246,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which mucolytic agent splits mucopolysaccharide fibers and enhances mucociliary clearance in chronic productive cough?",
+    "options": [
+      "Bromhexine / Ambroxol",
+      "Noscapine",
+      "Pholcodine",
+      "Chlorpheniramine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bromhexine / Ambroxol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12247,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Intranasal corticosteroids (fluticasone furoate, mometasone) are the most effective monotherapy for allergic rhinitis. When should the patient expect peak therapeutic benefit?",
+    "options": [
+      "After 1 to 2 weeks of regular daily use (not immediately)",
+      "Within 30 seconds of the first spray",
+      "Only when taken PRN once a month",
+      "After 6 months"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"After 1 to 2 weeks of regular daily use (not immediately)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12248,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering an intranasal corticosteroid spray, the nurse instructs the patient to aim the nozzle:",
+    "options": [
+      "Slightly outward toward the ipsilateral outer eye corner (away from the nasal septum) to prevent septal epistaxis/perforation",
+      "Directly against the nasal septum",
+      "Straight downward",
+      "Toward the posterior pharynx while inhaling sharply"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Slightly outward toward the ipsilateral outer eye corner (away from the nasal septum) to prevent septal epistaxis/perforation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12249,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a mast-cell stabilizer available as an ophthalmic solution and nasal spray for allergic rhinoconjunctivitis?",
+    "options": [
+      "Cromolyn sodium (and Ketotifen)",
+      "Pilocarpine",
+      "Timolol",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cromolyn sodium (and Ketotifen)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12250,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In a patient with acute asthma exacerbation receiving systemic corticosteroids (IV hydrocortisone or oral prednisolone), how soon does clinical anti-inflammatory improvement begin?",
+    "options": [
+      "4 to 6 hours after administration (hence immediate bronchodilators must be given concurrently)",
+      "Within 2 minutes",
+      "After 7 days",
+      "Immediately upon IV push"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"4 to 6 hours after administration (hence immediate bronchodilators must be given concurrently)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12251,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which inhaled antibiotic is specifically formulated for nebulization in Cystic Fibrosis patients colonized with Pseudomonas aeruginosa?",
+    "options": [
+      "Tobramycin (TOBI) or Aztreonam",
+      "Vancomycin",
+      "Metronidazole",
+      "Linezolid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tobramycin (TOBI) or Aztreonam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12252,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tezepelumab is a biologic agent for severe asthma that acts upstream by blocking which epithelial cytokine (alarmin)?",
+    "options": [
+      "Thymic stromal lymphopoietin (TSLP)",
+      "Interleukin-2",
+      "Erythropoietin",
+      "Vasopressin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thymic stromal lymphopoietin (TSLP)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12253,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Codeine is contraindicated as an antitussive in children under 12 years of age primarily because:",
+    "options": [
+      "Ultra-rapid CYP2D6 metabolizers convert codeine into toxic morphine levels, causing fatal respiratory depression",
+      "It causes severe diarrhea",
+      "It induces Reye syndrome",
+      "It causes tooth discoloration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ultra-rapid CYP2D6 metabolizers convert codeine into toxic morphine levels, causing fatal respiratory depression\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12254,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect is characteristic of roflumilast therapy in COPD patients?",
+    "options": [
+      "Weight loss, diarrhea, nausea, and psychiatric symptoms (anxiety/depression)",
+      "Severe weight gain and fluid retention",
+      "Bradycardia",
+      "Hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weight loss, diarrhea, nausea, and psychiatric symptoms (anxiety/depression)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12255,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When using a peak flow meter to guide asthma pharmacotherapy, a reading in the \"Red Zone\" (<50% of personal best) indicates:",
+    "options": [
+      "Medical alert: administer SABA immediately and seek urgent medical care/systemic steroids",
+      "Asthma is well controlled; continue maintenance therapy",
+      "Discontinue all inhalers",
+      "Normal airway function"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medical alert: administer SABA immediately and seek urgent medical care/systemic steroids\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12256,
+    "examTags": [
+      "PHARM_RESPIRATORY_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which inhaled antimuscarinic has a rapid onset (~15 minutes) and is combined with salbutamol in emergency nebulization for severe acute asthma?",
+    "options": [
+      "Ipratropium bromide",
+      "Tiotropium",
+      "Umeclidinium",
+      "Aclidinium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ipratropium bromide\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

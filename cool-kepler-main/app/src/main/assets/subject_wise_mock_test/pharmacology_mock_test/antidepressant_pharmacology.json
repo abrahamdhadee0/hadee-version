@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12307,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which class of antidepressants is considered first-line pharmacotherapy for Major Depressive Disorder, Generalized Anxiety Disorder, OCD, and PTSD due to safety and tolerability?",
+    "options": [
+      "Selective Serotonin Reuptake Inhibitors (SSRIs)",
+      "Monoamine Oxidase Inhibitors (MAOIs)",
+      "Tricyclic Antidepressants (TCAs)",
+      "Barbiturates"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Selective Serotonin Reuptake Inhibitors (SSRIs)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12308,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How long does it typically take for SSRIs and other conventional antidepressants to achieve full therapeutic antidepressant effects?",
+    "options": [
+      "2 to 4 weeks (up to 6–8 weeks)",
+      "24 hours",
+      "2 to 3 days",
+      "6 months"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"2 to 4 weeks (up to 6–8 weeks)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12309,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "During the first few weeks of antidepressant therapy in adolescents and young adults (<25 years), the nurse must closely monitor for which FDA black box warning?",
+    "options": [
+      "Increased risk of suicidal thinking and behavior (as energy improves before mood lifts)",
+      "Agranulocytosis",
+      "Nephrogenic diabetes insipidus",
+      "Acute liver failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased risk of suicidal thinking and behavior (as energy improves before mood lifts)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12310,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which triad of symptoms characterizes Serotonin Syndrome when an SSRI is combined with an MAOI, tramadol, or linezolid?",
+    "options": [
+      "Neuromuscular hyperactivity (hyperreflexia, inducible clonus, tremor), autonomic instability (hyperthermia, diaphoresis), and altered mental status (agitation)",
+      "Lead-pipe rigidity, bradykinesia, and hyporeflexia",
+      "Pinpoint pupils, respiratory depression, and coma",
+      "Dry flushed skin, urinary retention, and mydriasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neuromuscular hyperactivity (hyperreflexia, inducible clonus, tremor), autonomic instability (hyperthermia, diaphoresis), and altered mental status (agitation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12311,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific serotonin 5-HT2A receptor antagonist administered as an antidote for moderate-to-severe Serotonin Syndrome?",
+    "options": [
+      "Cyproheptadine",
+      "Dantrolene",
+      "Naloxone",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cyproheptadine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12312,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How long must a patient wait after discontinuing fluoxetine before initiating a Monoamine Oxidase Inhibitor (MAOI)?",
+    "options": [
+      "At least 5 weeks (due to the long half-life of its active metabolite norfluoxetine)",
+      "24 hours",
+      "3 days",
+      "14 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 5 weeks (due to the long half-life of its active metabolite norfluoxetine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12313,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "For all other SSRIs (e.g., sertraline, citalopram) and when stopping an MAOI before starting an SSRI, what is the mandatory washout period?",
+    "options": [
+      "At least 14 days (2 weeks)",
+      "12 hours",
+      "3 days",
+      "6 months"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 14 days (2 weeks)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12314,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Patients taking Monoamine Oxidase Inhibitors (phenelzine, tranylcypromine) must avoid tyramine-rich foods (aged cheese, cured meats, red wine, fermented soy) to prevent:",
+    "options": [
+      "Hypertensive crisis (severe occipital headache, palpitations, stroke)",
+      "Severe hypoglycemia",
+      "Acute bronchospasm",
+      "Hemolytic anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertensive crisis (severe occipital headache, palpitations, stroke)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12315,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is administered intravenously to rapidly lower blood pressure during an MAOI-tyramine hypertensive crisis?",
+    "options": [
+      "Phentolamine (alpha-adrenergic blocker) or Sodium nitroprusside / Nicardipine",
+      "Epinephrine",
+      "Atropine",
+      "Propranolol alone (avoid unopposed alpha stimulation)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phentolamine (alpha-adrenergic blocker) or Sodium nitroprusside / Nicardipine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12316,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which atypical antidepressant acts as a Norepinephrine-Dopamine Reuptake Inhibitor (NDRI), causes NO sexual dysfunction or weight gain, and is also marketed for smoking cessation?",
+    "options": [
+      "Bupropion",
+      "Paroxetine",
+      "Amitriptyline",
+      "Mirtazapine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bupropion\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12317,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bupropion is strictly contraindicated in patients with:",
+    "options": [
+      "Seizure disorders or eating disorders (bulimia/anorexia nervosa) because it lowers the seizure threshold",
+      "Major depression with fatigue",
+      "Tobacco dependence",
+      "Erectile dysfunction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Seizure disorders or eating disorders (bulimia/anorexia nervosa) because it lowers the seizure threshold\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12318,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mirtazapine is a presynaptic alpha-2 adrenergic antagonist that increases norepinephrine and serotonin release. What are its two hallmark clinical effects that make it useful in elderly/oncology depression?",
+    "options": [
+      "Marked sedation (H1 blockade) and appetite stimulation/weight gain (5-HT2C blockade)",
+      "Severe insomnia and anorexia",
+      "Hypertension and tachycardia",
+      "Diarrhea and tremor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked sedation (H1 blockade) and appetite stimulation/weight gain (5-HT2C blockade)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12319,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Trazodone (a serotonin antagonist and reuptake inhibitor, SARI) is frequently prescribed off-label at low doses for insomnia, but carries a rare risk of which urologic emergency?",
+    "options": [
+      "Priapism (painful, prolonged penile erection mediated by alpha-1 blockade)",
+      "Acute urinary retention",
+      "Nephrolithiasis",
+      "Hematuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Priapism (painful, prolonged penile erection mediated by alpha-1 blockade)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12320,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Duloxetine and venlafaxine belong to which antidepressant class?",
+    "options": [
+      "Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs)",
+      "Tricyclic antidepressants",
+      "MAO inhibitors",
+      "Dopamine agonists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12321,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Besides major depression, duloxetine is FDA-approved for treating:",
+    "options": [
+      "Diabetic peripheral neuropathic pain, fibromyalgia, and chronic musculoskeletal pain",
+      "Bipolar mania",
+      "Schizophrenia",
+      "Absence seizures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetic peripheral neuropathic pain, fibromyalgia, and chronic musculoskeletal pain\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12322,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Venlafaxine at higher doses (>150 mg/day) requires regular monitoring of which vital sign?",
+    "options": [
+      "Blood pressure (dose-dependent sustained diastolic hypertension due to norepinephrine reuptake inhibition)",
+      "Temperature",
+      "Respiratory rate",
+      "Oxygen saturation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood pressure (dose-dependent sustained diastolic hypertension due to norepinephrine reuptake inhibition)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12323,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which classic \"3 C's\" triad characterizes life-threatening Tricyclic Antidepressant (TCA) overdose (e.g., amitriptyline)?",
+    "options": [
+      "Cardiotoxicity (QRS widening >100 ms, ventricular arrhythmias), Convulsions (seizures), and Coma (plus anticholinergic toxicity)",
+      "Cough, coryza, and conjunctivitis",
+      "Constipation, chills, and cyanosis",
+      "Cataracts, caries, and candidiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiotoxicity (QRS widening >100 ms, ventricular arrhythmias), Convulsions (seizures), and Coma (plus anticholinergic toxicity)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12324,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific life-saving intravenous treatment for QRS widening and ventricular arrhythmias in Tricyclic Antidepressant overdose?",
+    "options": [
+      "Intravenous Sodium Bicarbonate",
+      "Physostigmine",
+      "Amiodarone",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Sodium Bicarbonate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12325,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which SSRI has the longest elimination half-life (parent drug 2–4 days; active metabolite norfluoxetine 7–15 days), resulting in minimal discontinuation syndrome?",
+    "options": [
+      "Fluoxetine",
+      "Paroxetine",
+      "Venlafaxine",
+      "Fluvoxamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluoxetine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12326,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Abrupt discontinuation of short-half-life SSRIs/SNRIs (especially paroxetine and venlafaxine) causes \"Antidepressant Discontinuation Syndrome,\" summarized by the mnemonic FINISH:",
+    "options": [
+      "Flu-like symptoms, Insomnia, Nausea, Imbalance, Sensory disturbances (\"brain zaps\"), and Hyperarousal",
+      "Fever, icterus, nephritis, ischemia, shock, hematuria",
+      "Fatigue, infection, neutropenia, ileus, syncope, hypoxia",
+      "Flushing, itching, nodularity, induration, swelling, hives"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Flu-like symptoms, Insomnia, Nausea, Imbalance, Sensory disturbances (\"brain zaps\"), and Hyperarousal\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12327,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which SSRI is preferred in patients with cardiac disease post-myocardial infarction due to proven cardiovascular safety and minimal CYP450 drug interactions?",
+    "options": [
+      "Sertraline (or Escitalopram)",
+      "Citalopram at 60 mg/day",
+      "Amitriptyline",
+      "Imipramine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sertraline (or Escitalopram)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12328,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Citalopram carries a specific FDA dose restriction (maximum 40 mg/day; 20 mg/day in elderly) due to dose-dependent:",
+    "options": [
+      "QTc interval prolongation and risk of Torsades de Pointes",
+      "Hepatotoxicity",
+      "Agranulocytosis",
+      "Hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"QTc interval prolongation and risk of Torsades de Pointes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12329,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which SSRI has the strongest anticholinergic effects and highest risk of teratogenicity (cardiac defects) in pregnancy?",
+    "options": [
+      "Paroxetine",
+      "Sertraline",
+      "Escitalopram",
+      "Fluoxetine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Paroxetine\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12330,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Imipramine, a tricyclic antidepressant, is also used in pediatrics to treat:",
+    "options": [
+      "Nocturnal enuresis (bedwetting) in children ≥ 6 years",
+      "Attention-deficit hyperactivity disorder",
+      "Infantile spasms",
+      "Febrile seizures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nocturnal enuresis (bedwetting) in children ≥ 6 years\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12331,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Clomipramine is the most serotonin-selective TCA and is uniquely effective for treating:",
+    "options": [
+      "Obsessive-Compulsive Disorder (OCD)",
+      "Bipolar mania",
+      "Narcolepsy",
+      "Delirium tremens"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Obsessive-Compulsive Disorder (OCD)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12332,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Elderly patients taking SSRIs should have serum sodium monitored if they develop confusion or lethargy because SSRIs can induce:",
+    "options": [
+      "Syndrome of Inappropriate Antidiuretic Hormone (SIADH) and hyponatremia",
+      "Hypernatremia",
+      "Hyperkalemia",
+      "Hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Syndrome of Inappropriate Antidiuretic Hormone (SIADH) and hyponatremia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12333,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Esketamine nasal spray is FDA-approved for treatment-resistant depression and acute depressive suicidal ideation. It acts as an antagonist at:",
+    "options": [
+      "NMDA glutamate receptors (providing rapid antidepressant effect within hours)",
+      "Serotonin transporters",
+      "Monoamine oxidase",
+      "GABAA receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NMDA glutamate receptors (providing rapid antidepressant effect within hours)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12334,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "After administering esketamine nasal spray in a certified clinic, the patient must be monitored for at least 2 hours for:",
+    "options": [
+      "Dissociation, sedation, and transient blood pressure elevation",
+      "Hypoglycemia",
+      "Agranulocytosis",
+      "Respiratory arrest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dissociation, sedation, and transient blood pressure elevation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12335,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Brexanolone and zuranolone are novel rapid-acting antidepressants approved specifically for:",
+    "options": [
+      "Postpartum depression (acting as positive allosteric modulators of GABAA receptors)",
+      "Seasonal affective disorder",
+      "Bipolar mania",
+      "Vascular dementia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Postpartum depression (acting as positive allosteric modulators of GABAA receptors)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12336,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which common adverse effect occurs in 30%–50% of patients taking SSRIs and is a frequent cause of non-adherence?",
+    "options": [
+      "Sexual dysfunction (decreased libido, anorgasmia, delayed ejaculation)",
+      "Severe hypertension",
+      "Hair loss",
+      "Nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sexual dysfunction (decreased libido, anorgasmia, delayed ejaculation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12337,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Combining an SSRI with aspirin or NSAIDs increases the risk of:",
+    "options": [
+      "Upper gastrointestinal bleeding (platelets rely on serotonin uptake for aggregation)",
+      "Deep vein thrombosis",
+      "Hypercoagulability",
+      "Acute pancreatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Upper gastrointestinal bleeding (platelets rely on serotonin uptake for aggregation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12338,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Selegiline transdermal patch (EMSAM) at its lowest dose (6 mg/24 hr) offers which clinical advantage over oral MAOIs?",
+    "options": [
+      "Selectively inhibits CNS MAO-B without inhibiting intestinal MAO-A, eliminating the need for dietary tyramine restrictions at the 6 mg dose",
+      "Can be combined safely with SSRIs",
+      "Cures depression in 1 day",
+      "Requires weekly blood counts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Selectively inhibits CNS MAO-B without inhibiting intestinal MAO-A, eliminating the need for dietary tyramine restrictions at the 6 mg dose\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12339,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which secondary amine tricyclic antidepressant (nortriptyline or desipramine) is preferred over tertiary amines (amitriptyline) when a TCA is required in older adults?",
+    "options": [
+      "Nortriptyline (causes significantly less orthostatic hypotension, sedation, and anticholinergic effects)",
+      "Amitriptyline",
+      "Doxepin",
+      "Clomipramine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nortriptyline (causes significantly less orthostatic hypotension, sedation, and anticholinergic effects)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12340,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which herbal supplement commonly self-administered for mild depression induces CYP3A4 and can precipitate Serotonin Syndrome when taken with SSRIs?",
+    "options": [
+      "St. John's Wort (Hypericum perforatum)",
+      "Valerian root",
+      "Echinacea",
+      "Saw palmetto"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"St. John's Wort (Hypericum perforatum)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12341,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Vilazodone and vortioxetine are multimodal serotonergic antidepressants. Vortioxetine is noted for improving which specific symptom domain in major depression?",
+    "options": [
+      "Cognitive dysfunction (processing speed, executive function)",
+      "Severe weight loss",
+      "Acute mania",
+      "Neuropathic pain exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cognitive dysfunction (processing speed, executive function)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12342,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which SSRI is a potent inhibitor of CYP2D6 and blocks the metabolic conversion of tamoxifen to its active metabolite endoxifen, reducing breast cancer efficacy?",
+    "options": [
+      "Paroxetine (and Fluoxetine)",
+      "Venlafaxine",
+      "Escitalopram",
+      "Mirtazapine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Paroxetine (and Fluoxetine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12343,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When educating a patient newly prescribed an SSRI, what is the best time of day to take activating agents like fluoxetine or sertraline?",
+    "options": [
+      "In the morning with food to minimize insomnia and nausea",
+      "Immediately before sleep",
+      "Only on an empty stomach at midnight",
+      "Every other day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"In the morning with food to minimize insomnia and nausea\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12344,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidepressant is also FDA-approved for Premenstrual Dysphoric Disorder (PMDD)?",
+    "options": [
+      "Fluoxetine, Sertraline, or Paroxetine",
+      "Amitriptyline",
+      "Phenelzine",
+      "Trazodone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluoxetine, Sertraline, or Paroxetine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12345,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are Tricyclic Antidepressants prescribed in limited 1-week quantities to severely depressed suicidal patients?",
+    "options": [
+      "TCAs have a very narrow therapeutic index; a 1-to-2-week supply ingested at once can cause fatal cardiac arrhythmias",
+      "TCAs expire within 7 days",
+      "TCAs cause addiction within 10 days",
+      "Insurance restricts larger quantities"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"TCAs have a very narrow therapeutic index; a 1-to-2-week supply ingested at once can cause fatal cardiac arrhythmias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12346,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which symptom is characteristic of the anticholinergic blockade produced by amitriptyline?",
+    "options": [
+      "Dry mouth, blurred vision, constipation, urinary retention, and sinus tachycardia",
+      "Diaphoresis, diarrhea, and miosis",
+      "Bradycardia and hypersalivation",
+      "Bronchorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dry mouth, blurred vision, constipation, urinary retention, and sinus tachycardia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12347,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is an SNRI structurally similar to venlafaxine (its active metabolite) that requires minimal CYP450 hepatic metabolism?",
+    "options": [
+      "Desvenlafaxine",
+      "Duloxetine",
+      "Milnacipran",
+      "Atomoxetine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Desvenlafaxine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12348,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Amoxapine is a tetracyclic antidepressant unique for blocking dopamine D2 receptors in addition to norepinephrine reuptake, which risks causing:",
+    "options": [
+      "Extrapyramidal symptoms (EPS), tardive dyskinesia, and hyperprolactinemia",
+      "Hypertensive crisis",
+      "Pulmonary fibrosis",
+      "Nephrogenic DI"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Extrapyramidal symptoms (EPS), tardive dyskinesia, and hyperprolactinemia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12349,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Maprotiline is a tetracyclic antidepressant that carries a high dose-dependent risk of:",
+    "options": [
+      "Seizures and cardiotoxicity",
+      "Agranulocytosis",
+      "Hypothyroidism",
+      "Nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Seizures and cardiotoxicity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12350,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidepressant is used at ultra-low doses (3–6 mg at bedtime) as a selective histamine H1 antagonist for sleep maintenance insomnia?",
+    "options": [
+      "Doxepin",
+      "Bupropion",
+      "Fluoxetine",
+      "Venlafaxine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Doxepin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12351,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary mechanism by which tricyclic antidepressants relieve chronic neuropathic pain (e.g., postherpetic neuralgia)?",
+    "options": [
+      "Enhancing descending inhibitory norepinephrine and serotonin pain pathways in the dorsal horn of the spinal cord",
+      "Blocking peripheral prostaglandin synthesis",
+      "Stimulating mu-opioid receptors",
+      "Blocking neuromuscular transmission"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enhancing descending inhibitory norepinephrine and serotonin pain pathways in the dorsal horn of the spinal cord\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12352,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient taking phenelzine (MAOI) asks if they can take over-the-counter cold medicine containing dextromethorphan or pseudoephedrine. What is the nurse's response?",
+    "options": [
+      "Strictly avoid both: dextromethorphan triggers serotonin syndrome, and pseudoephedrine triggers hypertensive crisis",
+      "Both are completely safe",
+      "Take double the dose of cold medicine",
+      "Only avoid them at night"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strictly avoid both: dextromethorphan triggers serotonin syndrome, and pseudoephedrine triggers hypertensive crisis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12353,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary items are SAFE for a patient taking a Monoamine Oxidase Inhibitor (MAOI)?",
+    "options": [
+      "Fresh pasteurized milk, cream cheese, fresh poultry/fish, and fresh fruits/vegetables",
+      "Aged cheddar cheese and pepperoni",
+      "Draft beer and Chianti wine",
+      "Sauerkraut, miso soup, and fava beans"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fresh pasteurized milk, cream cheese, fresh poultry/fish, and fresh fruits/vegetables\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12354,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How should an SSRI be discontinued after 1 year of successful depression remission?",
+    "options": [
+      "Taper the dose gradually over several weeks to prevent antidepressant discontinuation syndrome",
+      "Stop abruptly on a Monday",
+      "Double the dose for 3 days then stop",
+      "Switch immediately to an MAOI"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Taper the dose gradually over several weeks to prevent antidepressant discontinuation syndrome\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12355,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidepressant combination is FDA-approved for treatment-resistant depression and bipolar I depression?",
+    "options": [
+      "Olanzapine/Fluoxetine combination",
+      "Haloperidol/Amitriptyline",
+      "Phenelzine/Sertraline",
+      "Bupropion/Tranylcypromine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Olanzapine/Fluoxetine combination\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12356,
+    "examTags": [
+      "PHARM_ANTIDEPRESSANTS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dextromethorphan/bupropion (Auvelity) is a rapid-acting oral antidepressant that combines NMDA antagonism with CYP2D6 inhibition to achieve clinical improvement within:",
+    "options": [
+      "1 week",
+      "8 weeks",
+      "6 months",
+      "1 year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1 week\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 9223,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cerebrospinal fluid (CSF) finding is characteristic of acute bacterial meningitis?",
+    "options": [
+      "Low CSF glucose, elevated CSF protein, and marked neutrophilic (PMN) pleocytosis with turbid/cloudy fluid",
+      "High CSF glucose (> 120 mg/dL) with zero WBCs",
+      "Crystal-clear fluid with completely normal protein and normal glucose in all cases",
+      "Low opening pressure of 10 mm H2O with normal cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low CSF glucose, elevated CSF protein, and marked neutrophilic (PMN) pleocytosis with turbid/cloudy fluid\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9224,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which CSF pattern is most typical of uncomplicated viral meningitis?",
+    "options": [
+      "Clear CSF, lymphocytic predominance, normal glucose, and normal or mildly elevated protein",
+      "Purulent CSF with very low glucose (< 20 mg/dL) and thousands of neutrophils",
+      "Grossly bloody CSF from trauma only",
+      "Absence of white blood cells in all cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clear CSF, lymphocytic predominance, normal glucose, and normal or mildly elevated protein\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9225,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 21-year-old college student arrives with high fever, severe headache, neck stiffness, photophobia, and a non-blanching petechial/purpuric rash on the trunk and lower extremities. Which isolation precaution should the nurse initiate immediately?",
+    "options": [
+      "Droplet precautions (in addition to standard precautions) pending evaluation and effective therapy",
+      "No precautions needed until discharge",
+      "Contact precautions only with no mask",
+      "Reverse/protective isolation only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Droplet precautions (in addition to standard precautions) pending evaluation and effective therapy\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9226,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How is Brudzinski's sign elicited during a neurological exam for meningeal irritation?",
+    "options": [
+      "Passive flexion of the patient's neck causes involuntary flexion of the hips and knees",
+      "Tapping the patellar tendon causes ankle dorsiflexion",
+      "Stroking the lateral sole causes great toe extension",
+      "Shining a light in the eye causes pupil constriction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Passive flexion of the patient's neck causes involuntary flexion of the hips and knees\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9227,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How is Kernig's sign elicited during assessment for meningitis?",
+    "options": [
+      "With the hip and knee flexed at 90°, attempted passive knee extension causes pain or resistance/spasm in the hamstrings",
+      "Pressing over the maxillary sinus causes pain",
+      "Elevating the arm above the head causes wrist drop",
+      "Rotating the eyeball causes nystagmus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"With the hip and knee flexed at 90°, attempted passive knee extension causes pain or resistance/spasm in the hamstrings\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9228,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with suspected acute bacterial meningitis has blood cultures drawn and empiric IV antibiotics ordered. Why must antibiotic initiation not be delayed while awaiting non-urgent test results?",
+    "options": [
+      "Prompt antimicrobial therapy reduces mortality and neurological complications in bacterial meningitis",
+      "Antibiotics work better after 48 hours of waiting",
+      "Delaying antibiotics lowers fever automatically",
+      "Bacterial meningitis resolves without treatment in all cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prompt antimicrobial therapy reduces mortality and neurological complications in bacterial meningitis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9229,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which bacterial pathogen is a leading cause of acute bacterial meningitis in adults and older children?",
+    "options": [
+      "Streptococcus pneumoniae (and Neisseria meningitidis)",
+      "Treponema pallidum in routine acute cases",
+      "Giardia lamblia",
+      "Plasmodium falciparum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Streptococcus pneumoniae (and Neisseria meningitidis)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9230,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with meningitis complains of severe photophobia and headache. Which environmental nursing measure is most appropriate?",
+    "options": [
+      "Dim the room lighting, minimize noise and unnecessary stimuli, and keep care calm and unhurried",
+      "Turn on bright halogen spotlights and play loud music",
+      "Tap the bed rail frequently to test alertness",
+      "Keep the television volume high"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dim the room lighting, minimize noise and unnecessary stimuli, and keep care calm and unhurried\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9231,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which triad of signs is classically associated with increased intracranial pressure (ICP) / herniation risk (Cushing's triad)?",
+    "options": [
+      "Hypertension (with widened pulse pressure), bradycardia, and irregular/abnormal respirations",
+      "Hypotension, tachycardia, and tachypnea",
+      "Fever, rash, and diarrhea",
+      "Hypothermia, bradycardia, and polyuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertension (with widened pulse pressure), bradycardia, and irregular/abnormal respirations\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9232,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is preparing a patient for a lumbar puncture (LP) to evaluate suspected meningitis. Which pre-procedure finding requires immediate notification of the physician before LP?",
+    "options": [
+      "New focal neurological deficits, papilledema, or signs of severe increased ICP / impending herniation (or uncorrected coagulopathy)",
+      "Mild anxiety about the procedure",
+      "Normal pupil size of 3 mm and equal reactivity",
+      "Clear breath sounds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"New focal neurological deficits, papilledema, or signs of severe increased ICP / impending herniation (or uncorrected coagulopathy)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9233,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In what position is a patient typically placed during a standard lumbar puncture?",
+    "options": [
+      "Lateral recumbent (fetal position with back curved at the edge of the bed and knees/chin tucked toward chest, without compressing airway) or upright sitting leaning forward",
+      "Prone with legs spread apart",
+      "Trendelenburg head-down position",
+      "Standing upright"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lateral recumbent (fetal position with back curved at the edge of the bed and knees/chin tucked toward chest, without compressing airway) or upright sitting leaning forward\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9234,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute bacterial meningitis has a sudden tonic-clonic seizure at the bedside. What is the nurse's priority action?",
+    "options": [
+      "Protect the patient's airway and safety (turn onto side if safe, loosen tight neck clothing, pad/clear nearby hazards, do not force anything into the mouth), time the seizure, stay with the patient, and call for assistance/provider",
+      "Restrain the patient's limbs forcefully to stop jerking",
+      "Insert a tongue blade or spoon between the teeth",
+      "Leave the room to get paper towels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Protect the patient's airway and safety (turn onto side if safe, loosen tight neck clothing, pad/clear nearby hazards, do not force anything into the mouth), time the seizure, stay with the patient, and call for assistance/provider\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9235,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is CSF glucose compared with simultaneous blood glucose during meningitis evaluation?",
+    "options": [
+      "Normally CSF glucose is roughly two-thirds (around 60–70%) of serum glucose; hyperglycemia can make a \"normal-looking\" CSF glucose inappropriately low",
+      "CSF glucose is always 10 times higher than blood glucose",
+      "Blood glucose is measured in urine",
+      "CSF glucose has no relationship to blood glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Normally CSF glucose is roughly two-thirds (around 60–70%) of serum glucose; hyperglycemia can make a \"normal-looking\" CSF glucose inappropriately low\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 9236,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with meningitis has a Glasgow Coma Scale (GCS) score drop from 14 to 9, unequal pupils (anisocoria), and a heart rate of 50/min. What does this indicate?",
+    "options": [
+      "Acute neurological deterioration / rising ICP requiring immediate physician/critical care evaluation",
+      "Normal recovery from sleep",
+      "Mild dehydration only",
+      "Improved brain perfusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute neurological deterioration / rising ICP requiring immediate physician/critical care evaluation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9237,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which head-of-bed position is commonly used in a patient with meningitis at risk for increased ICP (when not contraindicated by shock/hypotension)?",
+    "options": [
+      "Head elevated (commonly ~30°) with head and neck in neutral alignment to promote venous drainage from the brain",
+      "Flat supine with neck twisted sharply to one side",
+      "Trendelenburg (head lower than feet)",
+      "Prone with head hanging down"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Head elevated (commonly ~30°) with head and neck in neutral alignment to promote venous drainage from the brain\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9238,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Close household/intimate contacts of a patient with meningococcal meningitis (Neisseria meningitidis) ask about preventive medication. What should the nurse advise?",
+    "options": [
+      "Public health/medical providers evaluate close contacts for post-exposure chemoprophylaxis (such as rifampin, ciprofloxacin, or ceftriaxone per guidelines) as soon as possible",
+      "No prophylaxis is ever used for meningococcal contacts",
+      "Take leftover antibiotics from home without medical advice",
+      "Wear a mask for 10 years at home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Public health/medical providers evaluate close contacts for post-exposure chemoprophylaxis (such as rifampin, ciprofloxacin, or ceftriaxone per guidelines) as soon as possible\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9239,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which vaccination helps prevent bacterial meningitis caused by Neisseria meningitidis, Streptococcus pneumoniae, and Haemophilus influenzae type b?",
+    "options": [
+      "Meningococcal, pneumococcal, and Hib conjugate vaccines according to age/risk schedules",
+      "Rabies vaccine only",
+      "Tetanus booster only",
+      "Hepatitis A vaccine only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Meningococcal, pneumococcal, and Hib conjugate vaccines according to age/risk schedules\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9240,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with tuberculous meningitis has a subacute history of low-grade fever, headache, night sweats, cranial nerve VI palsy (diplopia), CSF showing lymphocytic predominance, very low glucose, and markedly high protein. Why is early treatment crucial?",
+    "options": [
+      "Delayed treatment of TB meningitis carries high risk of hydrocephalus, stroke/vasculitis, cranial nerve deficits, disability, and death",
+      "TB meningitis always resolves spontaneously in 24 hours without drugs",
+      "Protein in CSF is harmless in all infections",
+      "Antibiotics are not used for TB"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Delayed treatment of TB meningitis carries high risk of hydrocephalus, stroke/vasculitis, cranial nerve deficits, disability, and death\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 9241,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which complication can develop from exudate obstructing cerebrospinal fluid pathways or arachnoid villi absorption in meningitis?",
+    "options": [
+      "Hydrocephalus (and increased intracranial pressure)",
+      "Gallstones",
+      "Inguinal hernia",
+      "Cataracts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hydrocephalus (and increased intracranial pressure)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9242,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "After a lumbar puncture, a patient complains of a throbbing positional headache that worsens when sitting or standing and improves when lying flat. What is this likely?",
+    "options": [
+      "Post-dural puncture headache (PDPH) from low CSF pressure/leakage",
+      "Acute myocardial infarction",
+      "Thyroid storm",
+      "Normal fingerstick pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Post-dural puncture headache (PDPH) from low CSF pressure/leakage\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9243,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the most common cause of viral meningitis?",
+    "options": [
+      "Enteroviruses (such as coxsackieviruses and echoviruses)",
+      "Mycobacterium tuberculosis",
+      "Cryptococcus neoformans",
+      "Streptococcus pneumoniae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enteroviruses (such as coxsackieviruses and echoviruses)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9244,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A neonate presents with fever/hypothermia, poor feeding, lethargy, irritability, and a bulging anterior fontanelle. Which condition must be ruled out urgently?",
+    "options": [
+      "Neonatal meningitis",
+      "Seasonal hay fever",
+      "Mild constipation",
+      "Dental teething alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neonatal meningitis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9245,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which bacterial organism is a classic cause of meningitis in neonates (< 1 month) and immunocompromised/older adults?",
+    "options": [
+      "Listeria monocytogenes (alongside Group B Streptococcus and enteric Gram-negative bacilli in neonates)",
+      "Vibrio cholerae",
+      "Clostridium tetani",
+      "Borrelia burgdorferi in all acute purulent cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Listeria monocytogenes (alongside Group B Streptococcus and enteric Gram-negative bacilli in neonates)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9246,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with bacterial meningitis is receiving IV ceftriaxone and dexamethasone as ordered. Why is dexamethasone sometimes given around the time of the first antibiotic dose in bacterial meningitis?",
+    "options": [
+      "To help reduce meningeal inflammation and neurological sequelae (such as hearing loss) in selected bacterial meningitis cases per guidelines",
+      "To cure viral infections with antibiotics",
+      "To lower serum potassium to 1.5 mEq/L",
+      "To replace lumbar puncture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To help reduce meningeal inflammation and neurological sequelae (such as hearing loss) in selected bacterial meningitis cases per guidelines\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9247,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing assessment is essential after a lumbar puncture?",
+    "options": [
+      "Neurological status, vital signs, puncture site for bleeding/leakage, lower extremity sensation/movement, and comfort/pain",
+      "Stool guaiac only",
+      "Visual acuity chart only",
+      "Thyroid function panel only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neurological status, vital signs, puncture site for bleeding/leakage, lower extremity sensation/movement, and comfort/pain\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9248,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with suspected meningitis has a petechial rash, BP 82/46 mmHg, HR 132/min, and capillary refill > 4 seconds. What is the nurse's priority?",
+    "options": [
+      "Treat as a medical/septic emergency: support airway/oxygenation, establish/maintain IV access for fluid resuscitation and urgent antimicrobials per protocol, monitor closely, and notify the provider immediately",
+      "Wait 3 hours before notifying anyone",
+      "Encourage oral food and walking",
+      "Apply cold packs to lower blood pressure further"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Treat as a medical/septic emergency: support airway/oxygenation, establish/maintain IV access for fluid resuscitation and urgent antimicrobials per protocol, monitor closely, and notify the provider immediately\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9249,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"nuchal rigidity\"?",
+    "options": [
+      "Stiffness and resistance of the neck to passive flexion due to meningeal inflammation",
+      "Swelling of the ankle joints",
+      "Tremor of the tongue",
+      "Dilated pupils from eye drops"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stiffness and resistance of the neck to passive flexion due to meningeal inflammation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9250,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse enters the room of a patient on droplet precautions for suspected meningitis. Which personal protective equipment (PPE) is required for close care?",
+    "options": [
+      "Medical/surgical mask (and eye protection/gown/gloves as indicated by exposure risk and facility policy)",
+      "No mask or gloves",
+      "Shoe covers only",
+      "Earplugs only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medical/surgical mask (and eye protection/gown/gloves as indicated by exposure risk and facility policy)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9251,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which CSF tube order is standard when collecting multiple tubes during a lumbar puncture?",
+    "options": [
+      "Tube 1 often for chemistry/glucose/protein, Tube 2 for microbiology/Gram stain/culture, and Tube 3/4 for cell count/differential (confirm exact local lab tube numbering)",
+      "All CSF mixed into one unlabelled tube",
+      "CSF placed into a formalin tissue jar",
+      "CSF stored on a sunny windowsill"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tube 1 often for chemistry/glucose/protein, Tube 2 for microbiology/Gram stain/culture, and Tube 3/4 for cell count/differential (confirm exact local lab tube numbering)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9252,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with bacterial meningitis becomes increasingly somnolent, has a blood pressure of 168/72 mmHg, heart rate of 52/min, and irregular breathing. Which nursing action is urgent?",
+    "options": [
+      "Notify the physician/emergency team immediately for signs of severe increased ICP (Cushing's triad) and prepare for airway/neurological emergency intervention",
+      "Give a sedative and dim the lights without alerting anyone",
+      "Place the patient flat with legs elevated",
+      "Document and recheck in 4 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the physician/emergency team immediately for signs of severe increased ICP (Cushing's triad) and prepare for airway/neurological emergency intervention\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9253,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which fungal pathogen causes subacute/chronic meningitis particularly in immunocompromised patients (such as advanced HIV)?",
+    "options": [
+      "Cryptococcus neoformans",
+      "Staphylococcus aureus on intact skin only",
+      "Streptococcus pyogenes pharyngitis",
+      "Helicobacter pylori"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cryptococcus neoformans\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9254,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient recovering from bacterial meningitis reports new hearing loss/difficulty understanding speech. Why is an audiology/hearing check important?",
+    "options": [
+      "Sensorineural hearing loss is a recognized neurological complication of bacterial meningitis, especially pneumococcal meningitis, and early detection supports rehabilitation",
+      "Hearing loss never occurs after meningitis",
+      "It means the patient needs eye glasses",
+      "It proves the patient is cured of all infections"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sensorineural hearing loss is a recognized neurological complication of bacterial meningitis, especially pneumococcal meningitis, and early detection supports rehabilitation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9255,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom means abnormal sensitivity or discomfort in response to light?",
+    "options": [
+      "Photophobia",
+      "Diplopia",
+      "Dysphagia",
+      "Aphasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Photophobia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9256,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with suspected meningitis has a blood glucose of 180 mg/dL and a CSF glucose of 32 mg/dL. How is this CSF glucose interpreted?",
+    "options": [
+      "Low CSF glucose (well below the expected ~60–70% of serum glucose, which would be ~108–126 mg/dL), consistent with bacterial/fungal/TB meningitis",
+      "High CSF glucose",
+      "Normal CSF glucose for a blood sugar of 180 mg/dL",
+      "Indicates hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low CSF glucose (well below the expected ~60–70% of serum glucose, which would be ~108–126 mg/dL), consistent with bacterial/fungal/TB meningitis\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 9257,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the purpose of measuring CSF opening pressure during a lumbar puncture?",
+    "options": [
+      "To assess baseline intracranial/CSF pressure (normal adult supine opening pressure is typically ~6–20 cm H2O / ~50–200 mm H2O)",
+      "To measure blood hemoglobin",
+      "To check serum amylase",
+      "To measure tidal volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To assess baseline intracranial/CSF pressure (normal adult supine opening pressure is typically ~6–20 cm H2O / ~50–200 mm H2O)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9258,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with meningitis has a fever of 39.6°C, chills, and restlessness. Why is fever control and comfort care important?",
+    "options": [
+      "Fever increases metabolic demand and oxygen consumption and can lower the seizure threshold; antipyretics/supportive care improve comfort and reduce metabolic stress",
+      "Fever protects the brain from swelling",
+      "Fever lowers intracranial pressure to zero",
+      "Temperature monitoring is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fever increases metabolic demand and oxygen consumption and can lower the seizure threshold; antipyretics/supportive care improve comfort and reduce metabolic stress\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9259,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which protective membranes cover the brain and spinal cord and become inflamed in meningitis?",
+    "options": [
+      "The meninges (dura mater, arachnoid mater, and pia mater)",
+      "The pleura and pericardium",
+      "The peritoneum",
+      "The synovial membrane"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The meninges (dura mater, arachnoid mater, and pia mater)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9260,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with meningitis is confused and disoriented, attempting to climb out of bed. Which safety nursing action is best?",
+    "options": [
+      "Reorient calmly, keep bed low with appropriate fall precautions, stay observant, and use least-restrictive safety measures per policy rather than escalating agitation",
+      "Yell at the patient to stay still",
+      "Leave the patient unattended with bed rails down in a high bed",
+      "Give oral pills while the patient is disoriented"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reorient calmly, keep bed low with appropriate fall precautions, stay observant, and use least-restrictive safety measures per policy rather than escalating agitation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9261,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical presentation is more typical of viral meningitis than acute bacterial meningitis?",
+    "options": [
+      "Often less fulminant course with fever, headache, and neck stiffness, preserved CSF glucose, and generally favorable recovery with supportive care",
+      "Rapid septic shock with purpura and CSF glucose of 10 mg/dL in every case",
+      "Absence of any headache or fever",
+      "Immediate need for amputation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Often less fulminant course with fever, headache, and neck stiffness, preserved CSF glucose, and generally favorable recovery with supportive care\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9262,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with bacterial meningitis has a history of basilar skull fracture or CSF rhinorrhea/otorrhea. Which organism is a classic concern in post-traumatic meningitis?",
+    "options": [
+      "Streptococcus pneumoniae (and other respiratory/nasopharyngeal organisms)",
+      "Plasmodium vivax",
+      "Taenia solium",
+      "Schistosoma mansoni"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Streptococcus pneumoniae (and other respiratory/nasopharyngeal organisms)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9263,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing intervention helps prevent aspiration in a drowsy or obtunded patient with meningitis?",
+    "options": [
+      "Keep the patient NPO until swallowing/gag reflex and alertness are safely assessed, position appropriately, and keep suction ready",
+      "Give water by mouth to a lethargic patient",
+      "Place the patient flat on their back while vomiting",
+      "Skip airway assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep the patient NPO until swallowing/gag reflex and alertness are safely assessed, position appropriately, and keep suction ready\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9264,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with meningitis is receiving IV fluids. Why should the nurse monitor fluid balance, sodium, and urine output carefully?",
+    "options": [
+      "To maintain cerebral perfusion while avoiding both hypovolemia/hypotension and excessive fluid overload or hyponatremia (such as from SIADH)",
+      "Because meningitis causes hyperkalemia from hair dye",
+      "Fluid balance has no relation to ICP or perfusion",
+      "Urine output is never affected in CNS infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To maintain cerebral perfusion while avoiding both hypovolemia/hypotension and excessive fluid overload or hyponatremia (such as from SIADH)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 9265,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does a \"non-blanching\" rash mean when assessing a febrile patient with suspected meningitis?",
+    "options": [
+      "The red/purple spots (petechiae or purpura) do not fade or turn pale when pressed with a glass/finger, indicating extravasated red blood cells / capillary injury",
+      "The rash disappears completely under light pressure",
+      "The rash is caused by a dry towel",
+      "The rash is always harmless acne"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The red/purple spots (petechiae or purpura) do not fade or turn pale when pressed with a glass/finger, indicating extravasated red blood cells / capillary injury\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9266,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with meningitis has new-onset diplopia (double vision) and difficulty moving the lateral eye muscle. What does this suggest?",
+    "options": [
+      "Cranial nerve involvement (such as CN VI abducens nerve stretch/palsy from elevated ICP or meningeal exudate)",
+      "Normal eye alignment",
+      "Earwax impaction",
+      "Ingrown toenail"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cranial nerve involvement (such as CN VI abducens nerve stretch/palsy from elevated ICP or meningeal exudate)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9267,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is neurological assessment performed frequently in acute meningitis?",
+    "options": [
+      "To detect early changes in consciousness, pupillary size/reactivity, motor strength, cranial nerves, or ICP before irreversible deterioration occurs",
+      "To replace vital signs",
+      "To check hemoglobin level",
+      "To measure urine specific gravity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To detect early changes in consciousness, pupillary size/reactivity, motor strength, cranial nerves, or ICP before irreversible deterioration occurs\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9268,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with viral meningitis is stable, alert, with mild headache and normal CSF glucose. What is the mainstay of care?",
+    "options": [
+      "Supportive care (hydration, analgesics/antipyretics as ordered, rest, quiet/dim environment, and neuro monitoring) unless a specific treatable viral/bacterial etiology is identified",
+      "Emergency craniotomy in every mild case",
+      "Stopping all fluids",
+      "Giving high-dose insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supportive care (hydration, analgesics/antipyretics as ordered, rest, quiet/dim environment, and neuro monitoring) unless a specific treatable viral/bacterial etiology is identified\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 9269,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which test helps confirm the causative organism and antimicrobial susceptibilities in meningitis?",
+    "options": [
+      "CSF Gram stain, culture, and molecular/PCR testing (alongside blood cultures)",
+      "Serum lipase",
+      "Bleeding time",
+      "Urine pregnancy test alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CSF Gram stain, culture, and molecular/PCR testing (alongside blood cultures)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9270,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with bacterial meningitis is on droplet precautions for Neisseria meningitidis. When can droplet precautions typically be discontinued per standard guidelines?",
+    "options": [
+      "After the patient has completed at least 24 hours of effective antibiotic therapy (and per institutional infection-control clearance)",
+      "Immediately upon admission before treatment",
+      "After 1 minute of saline IV",
+      "Never, for the rest of life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"After the patient has completed at least 24 hours of effective antibiotic therapy (and per institutional infection-control clearance)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9271,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical sign is part of the classic presentation of meningitis in older children and adults?",
+    "options": [
+      "Fever, headache, nuchal rigidity, and altered mental status",
+      "Painless clubbing of fingers only",
+      "Hair growth on palms",
+      "Slow growth of fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fever, headache, nuchal rigidity, and altered mental status\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9272,
+    "examTags": [
+      "MSN_MENINGITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is educating a family before discharge after recovery from bacterial meningitis. Which follow-up point is essential?",
+    "options": [
+      "Attend scheduled medical and neurological/hearing follow-ups, complete prescribed medications, and seek prompt care for recurrent fever, severe headache, seizures, or new deficits",
+      "Skip all follow-up appointments once fever stops",
+      "Ignore new hearing problems or behavior/learning changes",
+      "Stop prescribed medications early without asking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Attend scheduled medical and neurological/hearing follow-ups, complete prescribed medications, and seek prompt care for recurrent fever, severe headache, seizures, or new deficits\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

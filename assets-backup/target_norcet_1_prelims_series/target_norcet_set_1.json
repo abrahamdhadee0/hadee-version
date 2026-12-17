@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 26047,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 62-year-old patient with acute decompensated heart failure is receiving an IV furosemide infusion. Which assessment finding requires immediate nursing intervention?",
+    "options": [
+      "Serum potassium of 2.9 mEq/L with flattened T waves on ECG",
+      "Urine output of 95 mL/hr over the past 2 hours",
+      "Weight loss of 1.2 kg over 24 hours",
+      "Mild dizziness upon standing slowly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is Option A.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26048,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A postoperative patient 6 hours after total thyroidectomy reports tingling around the mouth and fingertips. When the nurse inflates a blood pressure cuff on the upper arm, carpal spasm occurs. What is the priority nursing action?",
+    "options": [
+      "Administer IV potassium chloride",
+      "Prepare IV calcium gluconate and notify the physician immediately",
+      "Reassure the patient that this is normal post-anesthesia anxiety",
+      "Place the patient in a supine position with legs elevated"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Loop diuretics (furosemide) cause renal potassium wasting. Hypokalemia (K+ 2.9 mEq/L) with flattened T waves predisposes the patient to lethal ventricular arrhythmias and requires immediate potassium replacement. Circumoral paresthesia and a positive Trousseau's sign (carpal spasm on BP cuff inflation) indicate acute hypocalcemia from accidental parathyroid injury/removal during thyroidectomy; IV calcium gluconate prevents laryngospasm and tetany.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26049,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 48-year-old male admitted with acute pancreatitis has severe epigastric pain radiating to the back, serum amylase of 680 U/L, and grey-blue discoloration around the umbilicus. This physical sign is documented as:",
+    "options": [
+      "Grey Turner's sign",
+      "Cullen's sign",
+      "Murphy's sign",
+      "Rovsing's sign"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Cullen's sign is periumbilical ecchymosis caused by retroperitoneal hemorrhage tracking along fascial planes in severe hemorrhagic pancreatitis (Grey Turner's sign is flank ecchymosis).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26050,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with hepatic cirrhosis and esophageal varices suddenly vomits 400 mL of bright red blood. His BP is 84/50 mmHg and HR is 128 bpm. After ensuring airway patency, which medication should the nurse anticipate administering first to reduce portal venous pressure?",
+    "options": [
+      "Lactulose",
+      "Octreotide",
+      "Spironolactone",
+      "Pantoprazole"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Octreotide (a somatostatin analog) induces splanchnic vasoconstriction, rapidly lowering portal venous pressure and controlling acute esophageal variceal hemorrhage.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26051,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is caring for a patient with a closed chest tube drainage system connected to −20 cm H2O wall suction for a right hemopneumothorax. Continuous, vigorous bubbling is observed in the water-seal chamber. What should the nurse do first?",
+    "options": [
+      "Clamp the chest tube near the insertion site",
+      "Check all tubing connections from the insertion site to the drainage unit for an air leak",
+      "Increase the wall suction pressure to −30 cm H2O",
+      "Document this as normal expected drainage behavior"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Continuous vigorous bubbling in the water-seal chamber indicates an air leak in the system. The nurse should first inspect and tighten all tubing connections; clamping the tube can cause tension pneumothorax.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26052,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 55-year-old patient with diabetic ketoacidosis (DKA) has an initial blood glucose of 540 mg/dL and arterial pH of 7.18. After 3 hours of IV regular insulin and normal saline, blood glucose drops to 210 mg/dL. Which IV fluid modification is indicated at this stage?",
+    "options": [
+      "Switch to 0.45% hypotonic saline alone",
+      "Add 5% dextrose to the IV infusion while continuing insulin until ketoacidosis resolves",
+      "Discontinue the insulin infusion immediately",
+      "Administer 50% dextrose IV push"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "When serum glucose reaches 200–250 mg/dL during DKA management, 5% dextrose is added to IV fluids to prevent hypoglycemia while insulin continues until ketosis and acidosis clear.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26053,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with a T4 spinal cord injury suddenly develops a pounding headache, blurred vision, flushed skin above the lesion, and a blood pressure of 210/118 mmHg. What is the nurse's immediate first action?",
+    "options": [
+      "Administer IV hydralazine",
+      "Place the patient in a high-Fowler's (upright) position",
+      "Perform straight urinary catheterization",
+      "Check for fecal impaction"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Autonomic dysreflexia (above T6) causes life-threatening hypertension. Sitting the patient upright (high-Fowler's) immediately utilizes orthostatic pooling to lower blood pressure before locating triggers (distended bladder/bowel).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26054,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 34-year-old patient admitted with myasthenia gravis presents with severe muscle weakness, ptosis, and shallow respirations. To differentiate between myasthenic crisis and cholinergic crisis, edrophonium (Tensilon) is administered. Immediate improvement in muscle strength confirms:",
+    "options": [
+      "Cholinergic crisis requiring atropine",
+      "Myasthenic crisis requiring anticholinesterase medication",
+      "Guillain-Barré syndrome requiring plasmapheresis",
+      "Botulism toxicity requiring antitoxin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Edrophonium inhibits acetylcholinesterase; temporary muscle strength improvement confirms under-medication (myasthenic crisis), whereas worsening weakness indicates cholinergic crisis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26055,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is reviewing the arterial blood gas (ABG) results of a patient with severe COPD exacerbation: pH 7.28, PaCO2 64 mmHg, HCO3 − 29 mEq/L. How should the nurse interpret this ABG?",
+    "options": [
+      "Uncompensated respiratory acidosis",
+      "Partially compensated respiratory acidosis",
+      "Fully compensated metabolic alkalosis",
+      "Partially compensated metabolic acidosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "pH < 7.35 (acidemia) with elevated PaCO2 (64 mmHg, respiratory cause) and elevated HCO3 − (29 mEq/L, renal compensation underway but pH not yet normalized) indicates partially compensated respiratory acidosis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26056,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient receiving vancomycin IV develops sudden flushing of the face, neck, and upper torso (\"Red Man Syndrome\") along with mild pruritus. Blood pressure remains stable at 118/74 mmHg. What is the most appropriate nursing action?",
+    "options": [
+      "Permanently discontinue vancomycin and report an anaphylactic reaction",
+      "Slow the infusion rate so the dose runs over at least 60–90 minutes and administer diphenhydramine as ordered",
+      "Administer IV epinephrine 0.3 mg immediately",
+      "Flush the IV line rapidly with normal saline"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Red Man Syndrome is a rate-dependent histamine release (not a true IgE allergy). Slowing the vancomycin infusion to ≥60–90 minutes and giving diphenhydramine resolves symptoms safely.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26057,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 70-year-old patient with atrial fibrillation is started on warfarin therapy alongside heparin bridging. Which laboratory value indicates that warfarin has reached a therapeutic level for preventing thromboembolism?",
+    "options": [
+      "INR of 1.0",
+      "INR of 2.5",
+      "aPTT of 32 seconds",
+      "Platelet count of 110,000/mm3"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The standard therapeutic INR target for atrial fibrillation is 2.0–3.0; an INR of 2.5 demonstrates therapeutic anticoagulation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26058,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with severe burns over 45% of total body surface area (TBSA) weighing 70 kg arrives 1 hour post-injury. Using the Parkland formula (4 mL × kg × %TBSA), how much Lactated Ringer's solution should be infused during the first 8 hours post-burn?",
+    "options": [
+      "6,300 mL",
+      "12,600 mL",
+      "3,150 mL",
+      "4,200 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Total 24-hour fluid = 4 mL × 70 kg × 45 = 12,600 mL. Half of the total volume (6,300 mL) is administered in the first 8 hours post-burn.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26059,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with increased intracranial pressure (ICP) following a traumatic brain injury has an external ventricular drain (EVD) in place. Which nursing intervention helps reduce ICP?",
+    "options": [
+      "Maintain head of bed elevated at 30° with neck in neutral midline alignment",
+      "Cluster all nursing care activities together to allow uninterrupted sleep",
+      "Hyperflex the hips to improve venous return",
+      "Suction the endotracheal tube for 25 seconds every hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elevating the head of bed to 30° with neutral midline neck alignment promotes cerebral venous drainage through the jugular veins without compromising cerebral perfusion pressure.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26060,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 59-year-old male presents to the emergency room with crushing substernal chest pain for 40 minutes. His 12-lead ECG reveals ST-segment elevation in leads II, III, and aVF. Which coronary artery is most likely occluded?",
+    "options": [
+      "Left anterior descending artery (LAD)",
+      "Right coronary artery (RCA)",
+      "Left circumflex artery (LCX)",
+      "Left main coronary artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Leads II, III, and aVF view the inferior wall of the left ventricle, which is supplied by the right coronary artery (RCA) in ~85% of individuals.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26061,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is caring for a patient receiving total parenteral nutrition (TPN) via a central venous catheter. When the current TPN bag runs empty and the new bag from the pharmacy is delayed by 30 minutes, what should the nurse hang temporarily?",
+    "options": [
+      "0.9% Normal Saline",
+      "Lactated Ringer's solution",
+      "10% Dextrose in Water (D10W)",
+      "0.45% Sodium Chloride"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Abrupt interruption of hypertonic TPN triggers rebound hypoglycemia due to high endogenous insulin levels; hanging 10% Dextrose in Water (D10W) prevents hypoglycemia until the new TPN arrives.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26062,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient diagnosed with acute bacterial meningitis is admitted to the medical ward. Which isolation precaution must the nurse implement immediately?",
+    "options": [
+      "Airborne precautions",
+      "Droplet precautions",
+      "Contact precautions only",
+      "Protective reverse isolation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bacterial meningitis (e.g., Neisseria meningitidis, S. pneumoniae) spreads via large respiratory droplets, requiring droplet precautions for the first 24 hours of effective antibiotic therapy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26063,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with Syndrome of Inappropriate Antidiuretic Hormone (SIADH) has a serum sodium of 118 mEq/L and lethargy. Which nursing intervention is prioritized?",
+    "options": [
+      "Encourage oral fluid intake up to 3,000 mL/day",
+      "Restrict fluid intake to 800–1,000 mL/day and initiate seizure precautions",
+      "Administer hypotonic 0.45% saline IV",
+      "Administer desmopressin intranasally"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "SIADH causes excess free water retention and dilutional hyponatremia; fluid restriction (800– 1,000 mL/day) and seizure precautions prevent cerebral edema and seizures.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26064,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient undergoing hemodialysis develops headache, nausea, restlessness, and confusion near the end of the session. What complication should the nurse suspect?",
+    "options": [
+      "Air embolism",
+      "Dialysis disequilibrium syndrome",
+      "Hemolytic transfusion reaction",
+      "Hyperkalemic crisis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Dialysis disequilibrium syndrome results from rapid removal of urea from blood faster than from brain tissue, creating an osmotic gradient that causes cerebral edema, headache, and confusion.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26065,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is preparing to administer an intramuscular injection to a cachectic 82-year-old adult using the ventrogluteal site. Which anatomical landmarks are used to locate this site?",
+    "options": [
+      "Greater trochanter, anterior superior iliac spine, and iliac crest",
+      "Acromion process and deltoid tuberosity",
+      "Posterior superior iliac spine and greater trochanter",
+      "Lateral condyle of the femur and greater trochanter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The ventrogluteal site is located by placing the palm on the greater trochanter, index finger on the anterior superior iliac spine, and middle finger spread toward the iliac crest.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26066,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "While instilling ear drops in an adult patient with otitis externa, how should the nurse position the pinna to straighten the external auditory canal?",
+    "options": [
+      "Pull the pinna downward and backward",
+      "Pull the pinna upward and backward",
+      "Pull the pinna downward and forward",
+      "Pull the pinna straight outward"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In adults and children older than 3 years, pulling the pinna upward and backward straightens the curved external auditory canal (downward and backward is used for children under 3).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26067,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is inserting a nasogastric (NG) tube for gastric decompression. As the tube advances into the oropharynx, the patient begins gagging and coughing violently, and SpO2 drops to 88%. What is the immediate nursing action?",
+    "options": [
+      "Ask the patient to swallow sips of water while advancing quickly",
+      "Withdraw the tube into the pharynx/remove it and allow the patient to rest and breathe",
+      "Inflate the cuff to secure placement",
+      "Instill 10 mL of air and auscultate the epigastrium"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Violent coughing, gagging, and oxygen desaturation indicate inadvertent tracheal entry; the tube must be withdrawn immediately to restore airway patency and oxygenation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26068,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A bedridden patient has a localized area of non-blanchable erythema over the sacrum with intact epidermis. According to NPUAP staging, this pressure injury is classified as:",
+    "options": [
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Unstageable"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stage 1 pressure injury presents as intact skin with a localized area of non-blanchable erythema over a bony prominence.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26069,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is preparing to perform tracheostomy suctioning on a mechanically ventilated patient. Which technique adheres to evidence-based infection control and oxygenation standards?",
+    "options": [
+      "Apply suction continuously while inserting and withdrawing the catheter",
+      "Hyperoxygenate with 100% FiO2 before suctioning and apply intermittent suction for no more than 10–15 seconds during withdrawal",
+      "Instill 5 mL of normal saline into the tracheostomy before every suction pass",
+      "Use clean non-sterile gloves for open tracheal suctioning"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hyperoxygenating with 100% FiO2 prevents suction-induced hypoxemia, and limiting intermittent suction to 10–15 seconds during withdrawal minimizes mucosal trauma.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26070,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is administering packed red blood cells (PRBCs). Within what maximum timeframe must a single unit of PRBCs be completely infused once removed from refrigeration?",
+    "options": [
+      "1 hour",
+      "2 hours",
+      "4 hours",
+      "6 hours"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "To prevent bacterial proliferation in blood products kept at room temperature, a unit of PRBCs must be completely infused within 4 hours of removal from refrigeration.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26071,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient requires contact isolation for Clostridioides difficile (C. diff) diarrhea. Which hand hygiene practice is mandatory after removing gloves?",
+    "options": [
+      "Alcohol-based hand rub for 20 seconds",
+      "Handwashing with soap and running water",
+      "Wiping hands with a chlorhexidine cloth",
+      "Applying sterile lotion after hand sanitizer"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Clostridioides difficile forms alcohol-resistant spores; mechanical friction with soap and running water is mandatory to physically remove spores from hands.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26072,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "When administering a Z-track intramuscular injection of iron dextran, why does the nurse displace the skin laterally before needle insertion?",
+    "options": [
+      "To reduce needle insertion pain in the subcutaneous fat",
+      "To seal the medication deep in the muscle and prevent leakage/staining of subcutaneous tissue",
+      "To increase the rate of systemic vascular absorption",
+      "To avoid hitting the sciatic nerve"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The Z-track technique creates a zigzag needle path that locks irritating or staining medications (like iron dextran) deep inside muscle tissue.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26073,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is assessing a patient's radial pulse and notes an irregular rhythm with a rate of 68 bpm. What is the most accurate nursing action to evaluate the pulse?",
+    "options": [
+      "Count the radial pulse for 15 seconds and multiply by 4",
+      "Auscultate the apical pulse for one full minute",
+      "Measure the carotid pulse simultaneously on both sides",
+      "Check the dorsalis pedis pulse for 30 seconds"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Whenever a peripheral pulse is irregular, auscultating the apical pulse for one full minute provides the most accurate rate and detects pulse deficits.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26074,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which needle gauge and insertion angle are most appropriate for administering a Mantoux tuberculin skin test (PPD)?",
+    "options": [
+      "27-gauge needle at a 10°–15° angle into the dermis",
+      "25-gauge needle at a 45° angle into subcutaneous tissue",
+      "22-gauge needle at a 90° angle into muscle",
+      "18-gauge needle at a 30° angle into a superficial vein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intradermal injections (Mantoux test) require a fine 26–27 gauge needle inserted bevel-up at a 10°–15° angle to raise a distinct intradermal wheal (bleb).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26075,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient is prescribed 1,500 mL of IV fluid to infuse over 12 hours using macrodrip tubing (15 gtt/mL). What is the correct flow rate in drops per minute?",
+    "options": [
+      "25 gtt/min",
+      "31 gtt/min",
+      "38 gtt/min",
+      "42 gtt/min"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Flow rate = (1,500 mL × 15 gtt/mL) ÷ (12 × 60 min) = 22,500 ÷ 720 = 31.25, rounded to 31 gtt/min.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26076,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse discovers a small electrical fire in a patient's room near the oxygen outlet. Following the RACE protocol, what is the nurse's first action?",
+    "options": [
+      "Activate the fire alarm pull station",
+      "Rescue/remove the patient from immediate danger",
+      "Close all doors and windows to contain the fire",
+      "Extinguish the fire using a Class C extinguisher Obstetrics & Gynecological Nursing (Q31 – Q42)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In the RACE fire response acronym (Rescue, Alarm, Contain, Extinguish), rescuing patients from immediate danger is always the first priority.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26077,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 29-year-old primigravida at 34 weeks gestation is receiving an IV magnesium sulfate infusion for severe preeclampsia. During hourly assessment, the nurse notes absent patellar deep tendon reflexes, respiratory rate of 10 breaths/min, and urine output of 20 mL/hr. What is the priority nursing action?",
+    "options": [
+      "Slow the magnesium sulfate infusion by half",
+      "Stop the magnesium sulfate infusion immediately and prepare IV calcium gluconate",
+      "Administer IV hydralazine",
+      "Place the patient in Trendelenburg position"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Loss of patellar reflexes, respiratory depression (<12 breaths/min), and oliguria (<30 mL/hr) signify magnesium toxicity; stop the infusion immediately and administer IV calcium gluconate.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26078,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A multiparous woman at 39 weeks gestation presents with sudden-onset, painful, dark- red vaginal bleeding, a rigid \"board-like\" uterus, and fetal bradycardia (95 bpm). Which condition does the nurse suspect?",
+    "options": [
+      "Placenta previa",
+      "Abruptio placentae",
+      "Vasa previa",
+      "Braxton Hicks contractions"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Painful dark-red vaginal bleeding, a rigid board-like uterus, and fetal distress are classic signs of premature placental separation (abruptio placentae), whereas placenta previa causes painless bright-red bleeding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26079,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 26-year-old woman at 8 weeks gestation presents with unilateral lower abdominal pain, shoulder-tip pain, dizziness, and scant vaginal spotting. Her BP is 88/54 mmHg and HR is 124 bpm. What is the most likely diagnosis?",
+    "options": [
+      "Threatened abortion",
+      "Ruptured ectopic pregnancy",
+      "Hydatidiform mole",
+      "Hyperemesis gravidarum"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Unilateral pelvic pain, Kehr's sign (referred shoulder-tip pain from diaphragmatic blood irritation), hypotension, and tachycardia in early pregnancy strongly indicate a ruptured ectopic pregnancy.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26080,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "During active labor, a woman receiving oxytocin augmentation exhibits uterine contractions lasting 110 seconds occurring every 90 seconds, accompanied by late decelerations on the fetal monitor. What is the nurse's first action?",
+    "options": [
+      "Turn off the oxytocin infusion immediately",
+      "Perform a sterile vaginal examination",
+      "Increase the primary IV rate to 250 mL/hr without stopping oxytocin",
+      "Prepare for immediate forceps delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Contractions lasting >90 seconds or occurring more frequently than every 2 minutes indicate uterine tachysystole causing uteroplacental insufficiency (late decelerations); stopping oxytocin immediately is the first action.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26081,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A postpartum woman 2 hours after vaginal delivery has a boggy uterus displaced to the right of the umbilicus and heavy lochia rubra. What is the priority nursing intervention?",
+    "options": [
+      "Administer methylergonovine IM",
+      "Assist the client to void or empty the bladder and massage the uterine fundus",
+      "Apply an ice pack to the perineum",
+      "Obtain a stat hemoglobin and hematocrit"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A boggy uterus deviated to the right indicates bladder distension preventing effective uterine contraction; emptying the bladder and massaging the fundus resolves uterine atony.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26082,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A Rh-negative mother delivers an Rh-positive newborn. The indirect Coombs test is negative. Within how many hours postpartum must Rho(D) immune globulin (RhoGAM) be administered to prevent isoimmunization?",
+    "options": [
+      "Within 12 hours",
+      "Within 24 hours",
+      "Within 72 hours",
+      "Within 7 days"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Rho(D) immune globulin (RhoGAM) must be administered within 72 hours of delivery to bind fetal Rh-positive erythrocytes before maternal antibody sensitization occurs.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26083,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A pregnant woman at 28 weeks gestation undergoes a 1-hour 50 g oral glucose challenge test, resulting in a serum glucose of 158 mg/dL. What is the appropriate next step?",
+    "options": [
+      "Initiate subcutaneous insulin therapy immediately",
+      "Schedule a 3-hour 100 g oral glucose tolerance test (OGTT)",
+      "Reassure the client that the result is completely normal",
+      "Repeat the 50 g test at 36 weeks"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A 1-hour 50 g glucose challenge result ≥140 mg/dL is a positive screen requiring a diagnostic 3- hour 100 g oral glucose tolerance test (OGTT).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26084,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "During Leopold's maneuvers at 36 weeks gestation, the nurse palpates a hard, round, ballotable mass at the uterine fundus and a soft, irregular mass above the symphysis pubis. Which fetal presentation does this indicate?",
+    "options": [
+      "Cephalic presentation",
+      "Breech presentation",
+      "Shoulder presentation",
+      "Transverse lie"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Palpating the hard, round, ballotable fetal head at the uterine fundus and the softer breech above the symphysis pubis confirms a breech presentation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26085,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 32-year-old woman who delivered 4 days ago reports crying spells, irritability, anxiety, and mood swings, though she continues to care appropriately for her newborn. What is the most appropriate nursing interpretation?",
+    "options": [
+      "Postpartum psychosis requiring immediate psychiatric hospitalization",
+      "Postpartum blues, which is transient and self-limiting with emotional support",
+      "Severe postpartum depression requiring immediate ECT",
+      "Bipolar mania triggered by childbirth"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Postpartum blues peak around days 3–5 postpartum, affect up to 70–80% of mothers, do not impair infant care, and resolve spontaneously within 2 weeks with reassurance and support.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26086,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which antihypertensive medication is contraindicated during pregnancy due to the risk of fetal renal dysplasia and oligohydramnios?",
+    "options": [
+      "Methyldopa",
+      "Labetalol",
+      "Nifedipine",
+      "Enalapril (ACE inhibitor)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "ACE inhibitors (enalapril) and ARBs are teratogenic in pregnancy, causing fetal renal tubular dysgenesis, oligohydramnios, and skull hypoplasia.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26087,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 24-year-old woman presents with lower abdominal pain, fever (38.6°C), mucopurulent cervical discharge, and severe cervical motion tenderness on bimanual exam. Which condition is most likely?",
+    "options": [
+      "Endometriosis",
+      "Pelvic inflammatory disease (PID)",
+      "Polycystic ovary syndrome (PCOS)",
+      "Bartholin gland cyst"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fever, mucopurulent discharge, lower abdominal pain, and cervical motion tenderness (\"chandelier sign\") are diagnostic hallmarks of pelvic inflammatory disease (PID).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26088,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is counseling a postpartum woman who is exclusively breastfeeding and wishes to use the Lactational Amenorrhea Method (LAM) for contraception. Which criterion must be met for LAM to remain effective?",
+    "options": [
+      "Infant is under 6 months old, mother remains amenorrheic, and exclusive breastfeeding is practiced day and night",
+      "Infant is under 12 months old and receives formula supplementation once daily",
+      "Mother resumes regular menses but breastfeeds at least 4 times daily",
+      "Infant sleeps through the night for 10 hours without feeding Child Health / Pediatric Nursing (Q43 – Q52)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LAM provides >98% contraceptive efficacy only when all three criteria are met: infant <6 months old, persistent maternal amenorrhea, and exclusive day-and-night breastfeeding.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26089,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 4-month-old infant with Tetralogy of Fallot suddenly becomes acutely cyanotic, tachypneic, and irritable after crying (\"Tet spell\"). What is the immediate priority nursing position?",
+    "options": [
+      "Supine with head flat",
+      "Knee-chest position",
+      "Trendelenburg position",
+      "Prone position"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Placing the infant in the knee-chest position increases systemic vascular resistance, reducing right- to-left shunting across the ventricular septal defect and improving pulmonary blood flow.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26090,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 6-week-old male infant is brought to the clinic with a 1-week history of forceful, non- bilious projectile vomiting immediately after feeds, visible gastric peristaltic waves, and a palpable olive-shaped mass in the right upper quadrant. Which acid-base imbalance is most commonly associated with this condition?",
+    "options": [
+      "Metabolic acidosis",
+      "Hypochloremic metabolic alkalosis",
+      "Respiratory acidosis",
+      "Hyperkalemic metabolic acidosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hypertrophic pyloric stenosis causes persistent loss of gastric hydrochloric acid (H+ and Cl−) via projectile vomiting, leading to hypochloremic, hypokalemic metabolic alkalosis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26091,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 2-year-old child is admitted with suspected acute epiglottitis, presenting with high fever, drooling, dysphagia, and tripod positioning. Which action is strictly contraindicated?",
+    "options": [
+      "Administering humidified oxygen via blow-by",
+      "Attempting to visualize the throat using a tongue depressor",
+      "Keeping emergency intubation and tracheostomy equipment at the bedside",
+      "Allowing the child to remain in the parent's lap"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Inserting a tongue depressor in suspected epiglottitis can trigger sudden, fatal laryngospasm and complete airway obstruction.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26092,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 9-month-old infant is admitted with intermittent, severe colicky abdominal pain (drawing knees up to chest), vomiting, and \"currant jelly\" stools. Which diagnostic and therapeutic procedure is typically performed first?",
+    "options": [
+      "Exploratory laparotomy with bowel resection",
+      "Ultrasound followed by hydrostatic or pneumatic enema reduction",
+      "Upper GI endoscopy",
+      "Rectal biopsy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Intussusception presents with episodic colicky pain and currant-jelly stools; abdominal ultrasound (\"target sign\") followed by hydrostatic saline or pneumatic enema reduction is the standard non- operative first-line intervention.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26093,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 4-year-old child with nephrotic syndrome presents with generalized anasarca, heavy proteinuria (+4), hypoalbuminemia, and hyperlipidemia. Which medication is the cornerstone of initial therapy?",
+    "options": [
+      "IV gentamicin",
+      "Oral prednisolone (corticosteroids)",
+      "Oral aspirin",
+      "IV mannitol"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Oral corticosteroids (prednisolone) induce remission of proteinuria in >85% of children with minimal-change nephrotic syndrome.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26094,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse is assessing a 1-minute-old newborn: heart rate is 116 bpm, respiratory effort is weak and irregular, muscle tone shows some flexion of extremities, grimace is noted on nasal suctioning, and body is pink with blue extremities (acrocyanosis). What is the newborn's APGAR score?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "APGAR scoring: HR >100 (2) + weak irregular cry (1) + some flexion (1) + grimace (1) + acrocyanosis (1) = 6.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26095,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 3-year-old child with acute diarrhea and moderate dehydration is prescribed Oral Rehydration Salts (ORS) under IMNCI Plan B. Over the first 4 hours, how much ORS should be administered based on standard weight-based guidelines?",
+    "options": [
+      "25 mL/kg",
+      "50 mL/kg",
+      "75 mL/kg",
+      "100 mL/kg"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Under IMNCI Plan B for some/moderate dehydration, the recommended ORS volume over the first 4 hours is 75 mL/kg body weight.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26096,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which congenital cardiac anomaly is characterized by higher blood pressure in the upper extremities compared to the lower extremities and weak or absent femoral pulses?",
+    "options": [
+      "Patent ductus arteriosus",
+      "Coarctation of the aorta",
+      "Atrial septal defect",
+      "Transposition of the great arteries"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Narrowing of the aortic arch in coarctation of the aorta increases blood pressure proximal to the constriction (upper limbs) and decreases perfusion distally (weak/absent femoral pulses).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26097,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 7-year-old child with sickle cell disease is admitted in vaso-occlusive crisis complaining of severe bilateral knee and back pain. What are the two highest-priority nursing interventions?",
+    "options": [
+      "Cold compresses and fluid restriction",
+      "Aggressive hydration (oral/IV) and scheduled opioid analgesia",
+      "Immediate platelet transfusion and bed rest",
+      "Iron supplementation and high-protein diet"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vaso-occlusive crisis management prioritizes aggressive hydration to reduce blood viscosity/sickling and scheduled opioid analgesia to control severe ischemic pain.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26098,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A newborn diagnosed with Hirschsprung's disease (congenital aganglionic megacolon) fails to pass meconium within 48 hours of birth and develops abdominal distension and bilious vomiting. What is the pathophysiology of this disorder?",
+    "options": [
+      "Hypertrophy of the pyloric sphincter muscle",
+      "Absence of parasympathetic ganglion cells in a segment of the distal colon",
+      "Telescoping of the ileum into the cecum",
+      "Imperforate anal membrane Community Health Nursing (Q53 – Q62)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hirschsprung's disease is caused by congenital absence of enteric parasympathetic ganglion cells (Auerbach's and Meissner's plexuses) in the distal colon, preventing peristaltic relaxation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26099,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Under India's Universal Immunization Programme (UIP), a 9-month-old infant visits the immunization clinic for scheduled vaccines. Which combination of vaccines is due at 9 completed months?",
+    "options": [
+      "BCG, OPV-0, Hepatitis B birth dose",
+      "MR-1, JE-1 (in endemic districts), PCV booster, and Vitamin A (1 lakh IU)",
+      "DPT booster-1, OPV booster, MR-2",
+      "Pentavalent-3, fIPV-2, Rotavirus-3"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Under India's Universal Immunization Programme (UIP), at 9 completed months the infant receives MR-1, JE-1 (in endemic districts), PCV booster, and Vitamin A (1 lakh IU).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26100,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "An epidemiologist investigates an outbreak of acute gastroenteritis following a wedding banquet. Of 200 guests who ate potato salad, 80 developed illness; of 100 guests who did not eat potato salad, 10 developed illness. What is the relative risk (RR) associated with eating potato salad?",
+    "options": [
+      "2.0",
+      "4.0",
+      "8.0",
+      "0.25"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Incidence in exposed = 80/200 = 0.40 (40%); incidence in unexposed = 10/100 = 0.10 (10%). Relative Risk (RR) = 0.40 ÷ 0.10 = 4.0.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26101,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A rural primary health center implements a mass screening program for breast cancer using clinical breast examination. The test correctly identifies 90 out of 100 women who actually have breast cancer. This statistical property (90%) represents the screening test's:",
+    "options": [
+      "Specificity",
+      "Sensitivity",
+      "Positive predictive value",
+      "Negative predictive value"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sensitivity is the ability of a screening test to correctly identify true positives among those who actually have the disease (90/100 = 90%).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26102,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "In the cold chain system at a Primary Health Centre (PHC), where should heat-sensitive vaccines like OPV and Measles-Rubella (MR) be stored inside an Ice-Lined Refrigerator (ILR)?",
+    "options": [
+      "On the top shelf directly beneath the lid",
+      "At the bottom of the ILR basket",
+      "Inside the door compartments",
+      "In the freezer compartment at −20°C"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Inside an Ice-Lined Refrigerator (ILR), the coldest zone is at the bottom; heat-sensitive vaccines (OPV, Measles/MR, BCG) are stored at the bottom, while freeze-sensitive vaccines (Hep B, Pentavalent, TT/Td) are kept higher up.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26103,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "According to Biomedical Waste Management Rules (India), into which color-coded bin should discarded human anatomical waste, placenta, and soiled dressings contaminated with blood be disposed?",
+    "options": [
+      "Red bag",
+      "Yellow bag",
+      "White translucent puncture-proof container",
+      "Blue cardboard box"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Under Biomedical Waste Management Rules, human anatomical waste, placenta, and blood-soiled dressings go into the Yellow bag for incineration/deep burial.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26104,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A community health nurse conducts a screening camp for hypertension and initiates antihypertensive therapy and lifestyle counseling for newly diagnosed adults to prevent stroke. This intervention exemplifies which level of prevention?",
+    "options": [
+      "Primordial prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Early detection through screening and prompt treatment to halt disease progression represent secondary prevention.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26105,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Under the National Tuberculosis Elimination Programme (NTEP), what is the standard daily regimen duration for a newly diagnosed drug-sensitive pulmonary tuberculosis patient?",
+    "options": [
+      "2 months intensive phase (HRZE) + 4 months continuation phase (HRE)",
+      "3 months intensive phase (HRZ) + 3 months continuation phase (HR)",
+      "2 months intensive phase (HRZ) + 6 months continuation phase (HE)",
+      "4 months intensive phase (HRZE) + 2 months continuation phase (HR)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Under NTEP, newly diagnosed drug-sensitive TB is treated for 6 months: 2 months intensive phase (HRZE) followed by 4 months continuation phase (HRE) daily.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26106,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "In rural health infrastructure norms in India, one Primary Health Centre (PHC) in a plain area is established to serve a population of:",
+    "options": [
+      "3,000",
+      "5,000",
+      "20,000",
+      "30,000"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "In India's rural healthcare norms, one PHC covers 30,000 population in plain areas and 20,000 in hilly/tribal/difficult areas.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26107,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A vaccine vial monitor (VVM) on an OPV vial shows that the inner square has become the exact same color as the outer circle. What action must the vaccinator take?",
+    "options": [
+      "Use the vial immediately before it darkens further",
+      "Discard the vial immediately and do not administer the vaccine",
+      "Place the vial in the freezer for 2 hours to restore potency",
+      "Administer double the dose to compensate for reduced potency"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "When the inner square of a VVM matches or becomes darker than the outer circle, the vaccine has reached its heat-exposure discard point and must not be used.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26108,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which epidemiological denominator is used to calculate the Maternal Mortality Ratio (MMR)?",
+    "options": [
+      "Per 1,000 total births",
+      "Per 10,000 women of reproductive age",
+      "Per 100,000 live births",
+      "Per 1,000 mid-year population Mental Health / Psychiatric Nursing (Q63 – Q70)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Maternal Mortality Ratio (MMR) is expressed as the number of maternal deaths per 100,000 live births during a given time period.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26109,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 30-year-old patient taking haloperidol for acute schizophrenia develops a sudden fever of 40.2°C, severe \"lead-pipe\" muscle rigidity, diaphoresis, fluctuating blood pressure, and altered mental status. Which life-threatening condition should the nurse suspect immediately?",
+    "options": [
+      "Acute dystonia",
+      "Neuroleptic malignant syndrome (NMS)",
+      "Tardive dyskinesia",
+      "Akathisia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Neuroleptic malignant syndrome (NMS) is a rare, fatal reaction to dopamine antagonists characterized by hyperthermia, severe lead-pipe rigidity, autonomic instability, and altered consciousness.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26110,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with bipolar I disorder taking lithium carbonate has a morning serum lithium level of 1.9 mEq/L and complains of coarse hand tremors, nausea, diarrhea, and ataxia. What is the priority nursing action?",
+    "options": [
+      "Administer the morning dose with food to reduce nausea",
+      "Hold the lithium dose, notify the psychiatrist, and prepare for IV hydration",
+      "Encourage strenuous exercise to sweat out excess lithium",
+      "Restrict dietary sodium and water intake"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Therapeutic lithium range is 0.6–1.2 mEq/L. A level of 1.9 mEq/L with coarse tremors, GI distress, and ataxia indicates moderate-to-severe lithium toxicity requiring immediate discontinuation and IV saline hydration.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26111,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient prescribed phenelzine (an MAOI) for treatment-resistant depression asks the nurse which foods must be strictly avoided to prevent a hypertensive crisis. Which food item poses the highest risk?",
+    "options": [
+      "Fresh apples and steamed white rice",
+      "Aged cheddar cheese, cured salami, and red wine",
+      "Freshly boiled chicken breast and carrots",
+      "Pasteurized milk and oatmeal"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Tyramine-rich foods (aged cheeses, cured/smoked meats, fermented foods, red wine) trigger massive norepinephrine release in patients taking MAOIs, causing life-threatening hypertensive crisis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26112,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A hospitalized patient with paranoid schizophrenia tells the nurse, telling me that the nurses are putting poison in my lunch tray. therapeutic nursing response? \"The voices are \" What is the most",
+    "options": [
+      "\"Don't be silly, nobody here is trying to poison your food. \"",
+      "\"I understand the voices feel very real and frightening to you, but I do not hear them, and your food is safe. \"",
+      "",
+      "\"Tell the voices to go away and eat your lunch right now. \" \"Why do you think the nurses would want to harm you?\""
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Therapeutic communication for hallucinations validates the patient's emotional distress without reinforcing the hallucination, gently presenting reality.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26113,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 45-year-old male admitted for trauma surgery develops severe tremors, agitation, visual hallucinations of insects crawling on the walls, tachycardia (132 bpm), and profuse sweating 60 hours after his last alcoholic drink. Which medication is the treatment of choice?",
+    "options": [
+      "Haloperidol IM",
+      "IV benzodiazepines (e.g., lorazepam or diazepam)",
+      "Disulfiram oral",
+      "Naltrexone oral"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Delirium tremens (occurring 48–72 hours after alcohol cessation) is a medical emergency treated with cross-tolerant IV benzodiazepines (lorazepam/diazepam) to prevent seizures and cardiovascular collapse.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26114,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient taking clozapine for refractory schizophrenia reports a sore throat and fever of 38.9°C. Which laboratory test must be reviewed immediately before administering the next dose?",
+    "options": [
+      "Serum creatinine and BUN",
+      "Absolute neutrophil count (ANC) and white blood cell count",
+      "Serum amylase and lipase",
+      "Thyroid-stimulating hormone (TSH)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Clozapine carries a black-box risk of severe agranulocytosis; fever and sore throat require immediate WBC and ANC evaluation before giving further doses.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26115,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A patient with obsessive-compulsive disorder (OCD) spends 3 hours every morning washing his hands until the skin is cracked and bleeding. During the initial phase of hospitalization, what is the most appropriate nursing approach?",
+    "options": [
+      "Physically restrain the patient from entering the bathroom",
+      "Allow time for the ritual initially while gradually setting limits and offering anxiety-reducing alternatives",
+      "Confront the patient about the irrationality of handwashing",
+      "Ignore the behavior completely until it extinguishes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Abruptly blocking compulsive rituals causes panic-level anxiety; nurses initially allow time for the ritual while protecting skin integrity and gradually introducing alternative coping strategies.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26116,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Prior to administering modified Electroconvulsive Therapy (ECT) to a patient with severe major depressive disorder, which pre-procedure medication is given to prevent aspiration of secretions and vagally mediated bradycardia?",
+    "options": [
+      "Succinylcholine",
+      "Atropine or glycopyrrolate",
+      "Methohexital",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Anticholinergics (atropine or glycopyrrolate) are given before ECT to reduce oral/respiratory secretions and block vagal bradycardia induced by electrical stimulation.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26117,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Anatomy & Physiology) Damage to Broca's area in the inferior frontal gyrus of the dominant cerebral hemisphere results in which clinical manifestation?",
+    "options": [
+      "Inability to comprehend spoken or written language (receptive aphasia)",
+      "Intact comprehension with slow, non-fluent, effortful speech (expressive aphasia)",
+      "Loss of visual acuity in the contralateral visual field",
+      "Loss of proprioception and fine touch sensation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Broca's area controls motor speech production; lesions produce expressive (non-fluent) aphasia where comprehension remains intact.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26118,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Anatomy & Physiology) Which cranial nerve is responsible for parasympathetic innervation to the thoracic and abdominal viscera, as well as motor innervation to the larynx and pharynx?",
+    "options": [
+      "Glossopharyngeal nerve (CN IX)",
+      "Vagus nerve (CN X)",
+      "Accessory nerve (CN XI)",
+      "Hypoglossal nerve (CN XII)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The vagus nerve (CN X) provides major parasympathetic supply to the heart, lungs, and GI tract up to the splenic flexure, as well as motor control of the pharynx and larynx.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26119,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Pharmacology & Antidotes) A patient brought to the emergency department after an intentional overdose of acetaminophen (paracetamol) 6 hours ago has toxic serum levels. Which specific antidote should be administered?",
+    "options": [
+      "Flumazenil",
+      "N-acetylcysteine (NAC)",
+      "Naloxone",
+      "Protamine sulfate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "N-acetylcysteine (NAC) replenishes hepatic glutathione stores, detoxifying the hepatotoxic metabolite NAPQI in acetaminophen overdose.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26120,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Pharmacology & Antidotes) A patient on continuous unfractionated heparin infusion develops active bleeding with an aPTT of 115 seconds. Which medication is the specific antidote to reverse unfractionated heparin?",
+    "options": [
+      "Vitamin K (phytonadione)",
+      "Protamine sulfate",
+      "Idarucizumab",
+      "Deferoxamine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Protamine sulfate is a positively charged peptide that binds negatively charged unfractionated heparin to form an inactive complex.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26121,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Nursing Research) A nurse researcher investigates the effect of a new music therapy protocol on postoperative pain scores by randomly assigning 120 surgical patients into either an intervention group or a standard-care control group. This research design is classified as:",
+    "options": [
+      "Quasi-experimental design",
+      "True experimental design (Randomized Controlled Trial)",
+      "Cross-sectional correlational design",
+      "Phenomenological qualitative design"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A design incorporating manipulation (intervention), a control group, and randomization is a true experimental design (RCT).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26122,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Biostatistics) In a positively skewed distribution of hospital length-of-stay data where a few patients had extremely prolonged stays, which measure of central tendency best represents the typical patient?",
+    "options": [
+      "Arithmetic mean",
+      "Median",
+      "Range",
+      "Standard deviation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Because the mean is pulled toward extreme outliers in skewed distributions, the median is the preferred measure of central tendency.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26123,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Biostatistics) A researcher rejects a true null hypothesis (H0), concluding that a new dressing reduces infection rates when in reality it has no effect. This statistical error is termed:",
+    "options": [
+      "Type I error (alpha error)",
+      "Type II error (beta error)",
+      "Sampling bias",
+      "Hawthorne effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rejecting a true null hypothesis (false positive finding) is a Type I (alpha) error; failing to reject a false null hypothesis is a Type II (beta) error.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26124,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Nursing Education) According to Bloom's Taxonomy of Educational Objectives, when a nursing student demonstrates the ability to perform sterile wound dressing independently with precision, which learning domain is primarily evaluated?",
+    "options": [
+      "Cognitive domain",
+      "Affective domain",
+      "Psychomotor domain",
+      "Analytical domain"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The psychomotor domain encompasses physical movement, coordination, and clinical motor skills such as sterile dressing technique.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26125,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Nursing Management) During a mass casualty incident (MCI) following a multi-vehicle highway collision, a victim has an open femur fracture, stable airway, respiratory rate of 22/min, radial pulse present, and obeys commands. According to START triage color coding, which tag is assigned?",
+    "options": [
+      "Red (Immediate)",
+      "Yellow (Delayed)",
+      "Green (Minor)",
+      "Black (Expectant)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Under START triage, a patient who cannot walk (has an open femur fracture) but has normal respirations (<30/min), intact perfusion (radial pulse), and normal mental status is tagged Yellow (Delayed).",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26126,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "(Nursing Management) Which task can a Registered Nurse (RN) safely delegate to an Unlicensed Assistive Personnel (UAP) on a medical-surgical unit?",
+    "options": [
+      "Assessing lung sounds of a patient with acute dyspnea",
+      "Measuring and recording intake and output for a stable postoperative patient",
+      "Teaching a newly diagnosed diabetic patient how to self-administer insulin",
+      "Evaluating the effectiveness of IV morphine 30 minutes after administration"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Routine vital signs and intake/output measurement for stable patients fall within UAP scope; assessment, patient education, and clinical evaluation remain strictly RN responsibilities.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26127,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which flagship health scheme launched by the Government of India provides cashless secondary and tertiary hospitalization cover of ₹5 lakh per family per year?",
+    "options": [
+      "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+      "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+      "Janani Shishu Suraksha Karyakram (JSSK)",
+      "Rashtriya Bal Swasthya Karyakram (RBSK)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Ayushman Bharat – PMJAY provides ₹5 lakh per family per year for secondary and tertiary care hospitalization across empaneled hospitals.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26128,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "World Health Day is observed globally every year on April 7 to commemorate the founding of which international organization?",
+    "options": [
+      "UNICEF",
+      "World Health Organization (WHO)",
+      "International Red Cross",
+      "Médecins Sans Frontières"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The World Health Organization (WHO) constitution came into force on April 7, 1948, celebrated annually as World Health Day.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26129,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which part of the Indian Constitution deals with the Directive Principles of State Policy (DPSP), which includes the state's duty to raise the level of nutrition and improve public health?",
+    "options": [
+      "Part II",
+      "Part III",
+      "Part IV",
+      "Part IVA"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Part IV (Articles 36–51) contains the Directive Principles of State Policy; Article 47 specifically directs the state to improve public health and nutrition.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26130,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Deficiency of which vitamin causes Wernicke-Korsakoff syndrome, commonly seen in patients with chronic alcohol use disorder?",
+    "options": [
+      "Vitamin B1 (Thiamine)",
+      "Vitamin B6 (Pyridoxine)",
+      "Vitamin B12 (Cobalamin)",
+      "Vitamin C (Ascorbic acid)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thiamine (Vitamin B1) deficiency impairs cerebral glucose metabolism, causing Wernicke encephalopathy and Korsakoff psychosis.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26131,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Which Indian state was the first to launch a dedicated 'Right to Health' Act guaranteeing emergency medical treatment without prepayment?",
+    "options": [
+      "Kerala",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Maharashtra"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Rajasthan became the first Indian state to pass the Right to Health Act in 2023.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26132,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Find the next number in the series: 3, 8, 18, 38, 78, ?",
+    "options": [
+      "148",
+      "156",
+      "158",
+      "162"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Pattern: (3 × 2) + 2 = 8; (8 × 2) + 2 = 18; (18 × 2) + 2 = 38; (38 × 2) + 2 = 78; (78 × 2) + 2 = 158.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26133,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "If in a certain code language, NURSE is written as OVTUF, how will MEDIC be written in the same code?",
+    "options": [
+      "NFEJD",
+      "NFDJD",
+      "MFEJD",
+      "NFEIC"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each letter is shifted forward by +1 in the alphabet: M→N, E→F, D→E, I→J, C→D = NFEJD.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26134,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Pointing to a photograph of a man, Ananya said, mother. \" How is the man in the photograph related to Ananya?",
+    "options": [
+      "Father",
+      "Brother",
+      "Maternal Uncle",
+      "Grandfather \"He is the only son of the father of my"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Father of Ananya's mother = Ananya's maternal grandfather; his only son is Ananya's maternal uncle.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26135,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse walks 4 km North from the hospital gate, turns right and walks 3 km East, and then turns right again and walks 4 km South. How far and in which direction is she from the starting point?",
+    "options": [
+      "3 km West",
+      "3 km East",
+      "4 km North",
+      "7 km East"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "4 km North and 4 km South cancel each other vertically, leaving her 3 km East of the starting point.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26136,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Select the word that is different from the other three:",
+    "options": [
+      "Nephron",
+      "Neuron",
+      "Alveolus",
+      "Stethoscope"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Nephron, neuron, and alveolus are microscopic anatomical functional units; stethoscope is a diagnostic medical instrument.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26137,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Statements: All antibiotics are medicines. Some medicines are tablets. Conclusions: I. Some antibiotics are tablets. II. All medicines are antibiotics. Which conclusion logically follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "All antibiotics are inside medicines, and some medicines overlap with tablets, but there is no definite overlap between antibiotics and tablets; neither conclusion necessarily follows.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26138,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "In a row of 45 nursing students, Priya is 18th from the left end. What is her rank from the right end?",
+    "options": [
+      "27th",
+      "28th",
+      "29th",
+      "26th"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Rank from right = (Total students − Rank from left) + 1 = (45 − 18) + 1 = 28th.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26139,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "If '+' means '×' + 4 − 2 × 5?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "20 , '−' means '÷' , '×' means '−' , and '÷' means '+' , what is the value of: 18 ÷ 6"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Substituting signs: 18 + 6 × 4 ÷ 2 − 5. Applying BODMAS: 18 + (6 × 2) − 5 = 18 + 12 − 5 = 25.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26140,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A 250 mL vial of antibiotic contains 500 mg of active drug. If a patient is prescribed 350 mg IV, what volume of solution must the nurse draw up?",
+    "options": [
+      "150 mL",
+      "175 mL",
+      "200 mL",
+      "125 mL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Concentration = 500 mg ÷ 250 mL = 2 mg/mL. Required volume = 350 mg ÷ 2 mg/mL = 175 mL.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26141,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "Two infusion pumps can fill a reservoir tank in 12 hours and 15 hours respectively. If both pumps are opened simultaneously, how long will it take to fill the tank completely?",
+    "options": [
+      "6 hours 20 minutes",
+      "6 hours 40 minutes",
+      "7 hours 15 minutes",
+      "5 hours 30 minutes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Combined work rate = 1/12 + 1/15 = (5 + 4)/60 = 9/60 = 3/20 per hour. Time = 20/3 hours = 6 hours 40 minutes.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26142,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "The ratio of nurses to patients in a general ward is 2 : 9. If there are 14 nurses on duty, how many patients are admitted in the ward?",
+    "options": [
+      "54",
+      "63",
+      "72",
+      "81"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "If 2 parts = 14 nurses, then 1 part = 7. Patients = 9 parts = 9 × 7 = 63 patients.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26143,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A medical store purchases a pulse oximeter for ₹1,200 and sells it at a profit of 25%. What is the selling price of the pulse oximeter?",
+    "options": [
+      "₹1,450",
+      "₹1,500",
+      "₹1,550",
+      "₹1,600"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Selling Price = Cost Price × (1 + 0.25) = 1,200 × 1.25 = ₹1,500.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26144,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "The average weight of 5 patients in a room is 62 kg. When a 6th patient is admitted, the average weight increases to 64 kg. What is the weight of the 6th patient?",
+    "options": [
+      "70 kg",
+      "72 kg",
+      "74 kg",
+      "76 kg"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Total weight of 5 patients = 5 × 62 = 310 kg. Total weight of 6 patients = 6 × 64 = 384 kg. Weight of 6th patient = 384 − 310 = 74 kg.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26145,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "What is the simple interest earned on a principal of ₹15,000 invested at an annual interest rate of 8% for 3 years?",
+    "options": [
+      "₹3,200",
+      "₹3,600",
+      "₹4,000",
+      "₹2,400"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Simple Interest = (P × R × T) ÷ 100 = (15,000 × 8 × 3) ÷ 100 = ₹3,600.",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 26146,
+    "category": "TARGET_NORCET_SET_1",
+    "question": "A nurse travels from home to the hospital at 40 km/hr and returns along the same route at 60 km/hr. What is her average speed for the entire round trip?",
+    "options": [
+      "50 km/hr",
+      "48 km/hr",
+      "45 km/hr",
+      "52 km/hr"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Average speed for equal distances = (2 × v1 × v2) ÷ (v1 + v2) = (2 × 40 × 60) ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/hr.",
+    "difficulty": "Hard"
+  }
+]

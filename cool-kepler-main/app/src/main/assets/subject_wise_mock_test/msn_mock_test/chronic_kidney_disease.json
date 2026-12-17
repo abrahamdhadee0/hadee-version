@@ -1,0 +1,902 @@
+[
+  {
+    "id": 7892,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How is Chronic Kidney Disease (CKD) clinically defined according to KDIGO criteria?",
+    "options": [
+      "Abnormalities of kidney structure or function present for > 3 months with implications for health—including eGFR < 60 mL/min/1.73 m2 and/or markers of kidney damage such as albuminuria (ACR ≥ 30 mg/g), abnormal urine sediment, or structural/histologic abnormalities",
+      "Any single transient rise in serum creatinine lasting 12 hours after mild dehydration",
+      "Simple uncomplicated cystitis cured by 3 days of oral antibiotics",
+      "Normal eGFR of 115 mL/min/1.73 m2 with zero albuminuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abnormalities of kidney structure or function present for > 3 months with implications for health—including eGFR < 60 mL/min/1.73 m2 and/or markers of kidney damage such as albuminuria (ACR ≥ 30 mg/g), abnormal urine sediment, or structural/histologic abnormalities\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7893,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the TWO leading causes of Chronic Kidney Disease and End-Stage Kidney Disease (ESKD) worldwide?",
+    "options": [
+      "Diabetes mellitus (diabetic kidney disease) and Hypertension (hypertensive nephrosclerosis), followed by glomerulonephritis, polycystic kidney disease (PKD), and obstructive/interstitial nephropathies",
+      "Acute viral pharyngitis and ingrown toenails",
+      "Hypothyroidism and myopia",
+      "Mild seasonal allergies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetes mellitus (diabetic kidney disease) and Hypertension (hypertensive nephrosclerosis), followed by glomerulonephritis, polycystic kidney disease (PKD), and obstructive/interstitial nephropathies\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7894,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In KDIGO GFR staging of CKD, which eGFR range defines \"Stage G5 (Kidney Failure / ESKD)\"?",
+    "options": [
+      "eGFR < 15 mL/min/1.73 m2 (or treatment by dialysis)",
+      "eGFR ≥ 90 mL/min/1.73 m2",
+      "eGFR 60–89 mL/min/1.73 m2",
+      "eGFR 45–59 mL/min/1.73 m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"eGFR < 15 mL/min/1.73 m2 (or treatment by dialysis)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7895,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 64-year-old male with Stage 5 CKD who missed his scheduled dialysis sessions presents with nausea, metallic taste in the mouth, generalized pruritus, lethargy, asterixis, and a coarse scratching sound heard at the left sternal border on cardiac auscultation. What serious uremic complication does the friction rub indicate?",
+    "options": [
+      "Uremic Pericarditis—inflammation of the pericardial sac caused by retained uremic toxins, which requires urgent initiation/intensification of hemodialysis (typically heparin-free dialysis to reduce hemorrhagic tamponade risk)",
+      "Simple gastroesophageal reflux cured by milk",
+      "Benign skin mole",
+      "Acute appendicitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uremic Pericarditis—inflammation of the pericardial sac caused by retained uremic toxins, which requires urgent initiation/intensification of hemodialysis (typically heparin-free dialysis to reduce hemorrhagic tamponade risk)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7896,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"uremic frost\" seen rarely in severe untreated end-stage renal failure?",
+    "options": [
+      "White-to-yellowish crystalline urea deposits left on the skin surface after sweat evaporates due to markedly elevated blood urea nitrogen (BUN) levels",
+      "Frostbite from cold weather alone",
+      "Fungal ringworm infection",
+      "Vitiligo patches"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"White-to-yellowish crystalline urea deposits left on the skin surface after sweat evaporates due to markedly elevated blood urea nitrogen (BUN) levels\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7897,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why do patients with advanced uremia/CKD exhibit a \"bleeding tendency\" (ecchymoses, epistaxis, mucosal oozing) even when their platelet count is normal?",
+    "options": [
+      "Uremic toxins impair platelet adhesion and aggregation (qualitative platelet dysfunction), prolonging bleeding time despite a normal platelet count",
+      "Kidneys synthesize Factor VIII and prothrombin",
+      "Uremia destroys all red blood cells in 10 minutes",
+      "Vitamin K is excreted exclusively through sweat"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uremic toxins impair platelet adhesion and aggregation (qualitative platelet dysfunction), prolonging bleeding time despite a normal platelet count\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7898,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"ACE inhibitors (e.g., lisinopril, ramipril) or ARBs (e.g., losartan, telmisartan)\" considered renoprotective in proteinuric CKD?",
+    "options": [
+      "They dilate the efferent glomerular arteriole, lowering intraglomerular capillary pressure and reducing proteinuria/albuminuria, thereby slowing CKD progression",
+      "They constrict the afferent arteriole to raise glomerular pressure",
+      "They dissolve kidney stones directly",
+      "They replace erythropoietin synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They dilate the efferent glomerular arteriole, lowering intraglomerular capillary pressure and reducing proteinuria/albuminuria, thereby slowing CKD progression\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7899,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"nocturia\" often an early symptom of declining renal function in CKD?",
+    "options": [
+      "Damaged nephrons lose their ability to concentrate urine (isosthenuria—fixed urine specific gravity around ~1.010), leading to excretion of larger volumes of dilute urine at night",
+      "The bladder shrinks to 5 mL capacity",
+      "Kidneys stop producing urine completely in Stage 1 CKD",
+      "Nocturia is caused solely by eating carrots"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Damaged nephrons lose their ability to concentrate urine (isosthenuria—fixed urine specific gravity around ~1.010), leading to excretion of larger volumes of dilute urine at night\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7900,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which urinalysis finding is most characteristic of glomerular injury in CKD?",
+    "options": [
+      "Persistent albuminuria/proteinuria (and dysmorphic RBCs or RBC casts if active glomerulonephritis is present)",
+      "Purely clear urine with zero protein and normal sediment",
+      "High urinary bilirubin alone",
+      "Ketonuria without diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistent albuminuria/proteinuria (and dysmorphic RBCs or RBC casts if active glomerulonephritis is present)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7901,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"uremic fetor\"?",
+    "options": [
+      "A characteristic ammonia-like or urine-like odor on the breath caused by breakdown of salivary urea into ammonia by oral urease-producing bacteria",
+      "Sweet fruity acetone breath of diabetic ketoacidosis",
+      "Musty sulfur odor of hepatic encephalopathy",
+      "Garlic breath from food alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A characteristic ammonia-like or urine-like odor on the breath caused by breakdown of salivary urea into ammonia by oral urease-producing bacteria\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7902,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are bilateral kidneys typically \"small and echogenic (contracted)\" on renal ultrasound in long-standing CKD?",
+    "options": [
+      "Chronic nephron loss, glomerulosclerosis, tubular atrophy, and interstitial fibrosis cause parenchymal thinning and shrinkage (exceptions with normal/large kidneys in CKD include diabetic nephropathy, polycystic kidney disease, amyloidosis, and HIV-associated nephropathy)",
+      "Healthy kidneys shrink to 3 cm after age 30",
+      "Ultrasound waves shrink normal organs",
+      "Small kidneys mean acute dehydration lasting 2 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic nephron loss, glomerulosclerosis, tubular atrophy, and interstitial fibrosis cause parenchymal thinning and shrinkage (exceptions with normal/large kidneys in CKD include diabetic nephropathy, polycystic kidney disease, amyloidosis, and HIV-associated nephropathy)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7903,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the leading cause of death in patients with Chronic Kidney Disease?",
+    "options": [
+      "Cardiovascular disease (accelerated atherosclerosis, left ventricular hypertrophy, heart failure, arrhythmias, and sudden cardiac death)",
+      "Uncomplicated upper respiratory viral colds",
+      "Osteoarthritis of the finger joints",
+      "Simple cataract surgery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiovascular disease (accelerated atherosclerosis, left ventricular hypertrophy, heart failure, arrhythmias, and sudden cardiac death)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7904,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 59-year-old female with Stage 5 CKD arrives at the emergency department with muscle weakness and palpitations. Serum potassium is 6.9 mEq/L, and the 12-lead ECG shows tall, peaked (tented) T waves and widened QRS complexes. What is the FIRST immediate medication the nurse should anticipate administering to stabilize the myocardium?",
+    "options": [
+      "Intravenous Calcium Gluconate (or Calcium Chloride)—which rapidly antagonizes potassium-induced cardiac membrane excitability within minutes (without lowering serum K+), followed by potassium-shifting agents (IV regular insulin + dextrose, nebulized albuterol, sodium bicarbonate if acidemic) and potassium-elimination therapies (loop diuretics if making urine, potassium binders, or emergent hemodialysis)",
+      "Intravenous potassium chloride bolus",
+      "Oral spironolactone tablet",
+      "Subcutaneous heparin alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Calcium Gluconate (or Calcium Chloride)—which rapidly antagonizes potassium-induced cardiac membrane excitability within minutes (without lowering serum K+), followed by potassium-shifting agents (IV regular insulin + dextrose, nebulized albuterol, sodium bicarbonate if acidemic) and potassium-elimination therapies (loop diuretics if making urine, potassium binders, or emergent hemodialysis)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7905,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the classic progression of ECG changes as serum potassium rises in severe hyperkalemia?",
+    "options": [
+      "Tall, narrow, symmetrically peaked T waves → PR interval prolongation and flattening/loss of P waves → QRS complex widening → sine-wave pattern → ventricular fibrillation or asystole",
+      "Prominent U waves and flattened T waves (which occur in hypokalemia!)",
+      "ST-segment elevation limited to V1–V2 alone",
+      "Hyperkalemia never alters the ECG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tall, narrow, symmetrically peaked T waves → PR interval prolongation and flattening/loss of P waves → QRS complex widening → sine-wave pattern → ventricular fibrillation or asystole\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7906,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"high-anion-gap / normal-anion-gap metabolic acidosis\" develop in CKD?",
+    "options": [
+      "Failing kidneys have reduced capacity to excrete daily metabolic hydrogen ions (H+), synthesize ammonia/ammonium for acid excretion, and regenerate/reabsorb bicarbonate (HCO3−)",
+      "Kidneys excrete excess hydrochloric acid into the bloodstream",
+      "Chronic hyperventilation causes metabolic acidosis",
+      "Bicarbonate is produced solely by the spleen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Failing kidneys have reduced capacity to excrete daily metabolic hydrogen ions (H+), synthesize ammonia/ammonium for acid excretion, and regenerate/reabsorb bicarbonate (HCO3−)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 7907,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should \"magnesium-containing antacids and laxatives\" (such as milk of magnesia or magnesium citrate) and \"phosphate-containing enemas\" be avoided in patients with advanced CKD?",
+    "options": [
+      "Magnesium and phosphate are excreted primarily by the kidneys; impaired renal clearance leads to toxic hypermagnesemia (hypotension, bradycardia, respiratory depression, loss of deep tendon reflexes) and severe hyperphosphatemia/hypocalcemia",
+      "Magnesium cures kidney failure in 10 minutes",
+      "Enemas are absorbed through the lungs",
+      "Advanced CKD causes severe magnesium wasting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Magnesium and phosphate are excreted primarily by the kidneys; impaired renal clearance leads to toxic hypermagnesemia (hypotension, bradycardia, respiratory depression, loss of deep tendon reflexes) and severe hyperphosphatemia/hypocalcemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7908,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Stage 4 CKD on lisinopril and spironolactone complains of leg cramps and uses a commercial \"salt substitute\" at home to lower sodium intake. Which electrolyte disturbance is most likely to result?",
+    "options": [
+      "Severe Hyperkalemia—most salt substitutes replace sodium chloride with potassium chloride (KCl), which combines with impaired renal K+ excretion and RAAS/aldosterone blockade to raise serum potassium dangerously",
+      "Severe Hypercalcemia",
+      "Profound Hypokalemia",
+      "Hypernatremia of 175 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe Hyperkalemia—most salt substitutes replace sodium chloride with potassium chloride (KCl), which combines with impaired renal K+ excretion and RAAS/aldosterone blockade to raise serum potassium dangerously\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7909,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does \"IV regular insulin + dextrose\" lower serum potassium during acute hyperkalemia?",
+    "options": [
+      "Insulin stimulates Na+/K+-ATPase pumps on skeletal muscle and liver cell membranes, driving extracellular potassium temporarily into cells (onset ~15–30 minutes); dextrose is co-administered to prevent insulin-induced hypoglycemia (and blood glucose must be monitored closely in CKD because impaired renal insulin clearance prolongs insulin action)",
+      "Insulin causes immediate potassium excretion in sweat",
+      "Dextrose binds potassium in the stomach",
+      "Insulin permanently removes potassium from the body"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin stimulates Na+/K+-ATPase pumps on skeletal muscle and liver cell membranes, driving extracellular potassium temporarily into cells (onset ~15–30 minutes); dextrose is co-administered to prevent insulin-induced hypoglycemia (and blood glucose must be monitored closely in CKD because impaired renal insulin clearance prolongs insulin action)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7910,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does \"volume overload\" (peripheral pitting edema, pulmonary congestion, hypertension, JVD) occur in advanced CKD?",
+    "options": [
+      "Reduced GFR and impaired sodium and water excretion cause extracellular fluid expansion, elevated hydrostatic pressure, and systemic hypertension",
+      "Kidneys excrete 10 liters of urine per hour in Stage 5 CKD",
+      "Low albumin increases intravascular oncotic pressure",
+      "Volume overload is caused by high serum calcium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced GFR and impaired sodium and water excretion cause extracellular fluid expansion, elevated hydrostatic pressure, and systemic hypertension\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7911,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"loop diuretics\" (such as furosemide, bumetanide, or torsemide) preferred over thiazide diuretics when eGFR falls below ~30 mL/min/1.73 m2?",
+    "options": [
+      "Loop diuretics act on the thick ascending limb of the loop of Henle and retain natriuretic efficacy even at low GFRs (though higher doses may be required), whereas standard thiazides become largely ineffective at very low GFR",
+      "Thiazide diuretics cause immediate kidney regeneration",
+      "Loop diuretics block potassium excretion completely",
+      "Diuretics are never used in fluid-overloaded CKD patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loop diuretics act on the thick ascending limb of the loop of Henle and retain natriuretic efficacy even at low GFRs (though higher doses may be required), whereas standard thiazides become largely ineffective at very low GFR\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7912,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the PRIMARY mechanism of normocytic, normochromic anemia in Chronic Kidney Disease?",
+    "options": [
+      "Decreased production of endogenous \"Erythropoietin (EPO)\" by damaged peritubular interstitial cells of the renal cortex—compounded by functional/absolute iron deficiency, shortened RBC survival from uremia, and chronic inflammation/hepcidin elevation",
+      "Excess production of erythropoietin by the pancreas",
+      "Vitamin C toxicity",
+      "Overproduction of hemoglobin in the spleen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreased production of endogenous \"Erythropoietin (EPO)\" by damaged peritubular interstitial cells of the renal cortex—compounded by functional/absolute iron deficiency, shortened RBC survival from uremia, and chronic inflammation/hepcidin elevation\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7913,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Stage 5 CKD on hemodialysis is prescribed Epoetin alfa (an Erythropoiesis-Stimulating Agent [ESA]). Before and during ESA therapy, which baseline parameter must be adequate for the drug to work effectively, and what major adverse effects must the nurse monitor?",
+    "options": [
+      "Adequate iron stores (serum ferritin and transferrin saturation—since EPO cannot build RBCs without iron); monitor for hypertension/worsening BP, thromboembolic events/vascular access thrombosis, and avoid targeting normal/high hemoglobin (> 11–11.5 g/dL) which increases cardiovascular/stroke risk",
+      "Low serum potassium < 2.0 mEq/L; monitor for severe hypotension of 60/30 mmHg",
+      "High serum amylase; monitor for hypoglycemia",
+      "Iron stores do not affect erythropoietin response"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adequate iron stores (serum ferritin and transferrin saturation—since EPO cannot build RBCs without iron); monitor for hypertension/worsening BP, thromboembolic events/vascular access thrombosis, and avoid targeting normal/high hemoglobin (> 11–11.5 g/dL) which increases cardiovascular/stroke risk\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7914,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Describe the classic biochemical cascade of \"CKD-Mineral and Bone Disorder (CKD-MBD / Renal Osteodystrophy)\".",
+    "options": [
+      "Reduced renal phosphate excretion → Hyperphosphatemia + reduced renal 1α-hydroxylase activation of Vitamin D (low Calcitriol [1,25-(OH)2D3]) → decreased intestinal calcium absorption → Hypocalcemia → persistent stimulation of parathyroid glands → Secondary Hyperparathyroidism (elevated PTH) → high-turnover bone resorption (osteitis fibrosa cystica) and vascular/soft-tissue calcification",
+      "Low phosphate, high calcitriol, severe hypercalcemia, and zero PTH",
+      "Excess vitamin D activation by failing kidneys causing osteopetrosis",
+      "Primary thyroid hormone deficiency alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced renal phosphate excretion → Hyperphosphatemia + reduced renal 1α-hydroxylase activation of Vitamin D (low Calcitriol [1,25-(OH)2D3]) → decreased intestinal calcium absorption → Hypocalcemia → persistent stimulation of parathyroid glands → Secondary Hyperparathyroidism (elevated PTH) → high-turnover bone resorption (osteitis fibrosa cystica) and vascular/soft-tissue calcification\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7915,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Stage 5 CKD is prescribed oral \"Sevelamer\" (or Calcium Acetate) as a phosphate binder. When MUST the nurse instruct the patient to take this medication?",
+    "options": [
+      "Immediately WITH meals and snacks (within ~10–15 minutes of eating) so it binds dietary phosphorus in the gastrointestinal tract and prevents phosphate absorption into the blood",
+      "On an empty stomach at 3:00 AM, 6 hours away from all food",
+      "Only on days when the patient fasts completely",
+      "Intravenously before dialysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediately WITH meals and snacks (within ~10–15 minutes of eating) so it binds dietary phosphorus in the gastrointestinal tract and prevents phosphate absorption into the blood\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7916,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"Calcitriol\" (active 1,25-dihydroxyvitamin D3) prescribed in CKD rather than plain cholecalciferol alone when active vitamin D deficiency/secondary hyperparathyroidism is present?",
+    "options": [
+      "Failing kidneys lack functional 1α-hydroxylase enzyme needed to convert 25-hydroxyvitamin D into active 1,25-dihydroxyvitamin D (calcitriol); calcitriol bypasses this renal step to enhance intestinal calcium absorption and suppress excessive PTH secretion",
+      "Calcitriol increases renal phosphate retention",
+      "Calcitriol is converted into insulin by the liver",
+      "Healthy kidneys destroy calcitriol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Failing kidneys lack functional 1α-hydroxylase enzyme needed to convert 25-hydroxyvitamin D into active 1,25-dihydroxyvitamin D (calcitriol); calcitriol bypasses this renal step to enhance intestinal calcium absorption and suppress excessive PTH secretion\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7917,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Calciphylaxis\" (calcific uremic arteriolopathy) in patients with ESKD?",
+    "options": [
+      "A rare, life-threatening syndrome of medial calcification and thrombosis of small dermal/subcutaneous arterioles causing exquisitely painful, violaceous/mottled skin plaques that progress to necrotic eschars/non-healing ulcers with high sepsis mortality",
+      "A harmless mosquito bite",
+      "Mild dry skin cured by plain water",
+      "Benign callus on the heel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A rare, life-threatening syndrome of medial calcification and thrombosis of small dermal/subcutaneous arterioles causing exquisitely painful, violaceous/mottled skin plaques that progress to necrotic eschars/non-healing ulcers with high sepsis mortality\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7918,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which type of permanent vascular access for chronic hemodialysis has the longest patency and lowest risk of infection and thrombosis?",
+    "options": [
+      "Native Arteriovenous (AV) Fistula (surgical anastomosis of an artery to a vein, typically radial-cephalic or brachial-cephalic, allowed ~6–12 weeks to mature/arterialize), followed by synthetic AV graft, with tunneled central venous catheters having the highest infection/thrombosis risk",
+      "Non-tunneled femoral venous catheter kept for 5 years",
+      "Peripheral dorsal hand IV cannula",
+      "Subcutaneous PICC line"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Native Arteriovenous (AV) Fistula (surgical anastomosis of an artery to a vein, typically radial-cephalic or brachial-cephalic, allowed ~6–12 weeks to mature/arterialize), followed by synthetic AV graft, with tunneled central venous catheters having the highest infection/thrombosis risk\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7919,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a hemodialysis patient with a mature left forearm Arteriovenous (AV) Fistula. Which assessment finding confirms patency of the fistula, and what strict limb precautions must be enforced?",
+    "options": [
+      "Palpating a continuous vibrating \"thrill\" and auscultating a loud low-pitched \"bruit\" over the fistula confirm patency; strictly avoid blood pressure measurements, venipunctures/IV catheters, tight watches/jewelry/clothing, or sleeping on the left arm (if thrill/bruit are absent, notify the vascular/nephrology team immediately as an emergency)",
+      "Take manual blood pressures on the left arm every hour and draw routine labs from the fistula",
+      "Silence and absence of vibration over the fistula indicate healthy clotting",
+      "Apply a tight elastic tourniquet above the fistula at night"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Palpating a continuous vibrating \"thrill\" and auscultating a loud low-pitched \"bruit\" over the fistula confirm patency; strictly avoid blood pressure measurements, venipunctures/IV catheters, tight watches/jewelry/clothing, or sleeping on the left arm (if thrill/bruit are absent, notify the vascular/nephrology team immediately as an emergency)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7920,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Steal Syndrome\" (dialysis access-associated steal syndrome) distal to an AV fistula or graft?",
+    "options": [
+      "Excessive shunting of arterial blood through the low-resistance AV access causing distal arterial ischemia in the hand/fingers—manifesting as a cold, pale/cyanotic hand, pain/numbness/tingling (especially during dialysis), and weak/absent distal radial pulse",
+      "Theft of dialysis tubing from the clinic",
+      "Warm flushed fingers with bounding pulses",
+      "Localized skin allergy to tape"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive shunting of arterial blood through the low-resistance AV access causing distal arterial ischemia in the hand/fingers—manifesting as a cold, pale/cyanotic hand, pain/numbness/tingling (especially during dialysis), and weak/absent distal radial pulse\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7921,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During the final hour of a hemodialysis session, a patient suddenly becomes dizzy, diaphoretic, nauseated, and hypotensive (BP drops from 136/80 to 82/46 mmHg). What is the FIRST immediate nursing action?",
+    "options": [
+      "Lower the head of the bed / place the patient flat or in Trendelenburg position (as tolerated), reduce or stop ultrafiltration (fluid removal rate) on the dialysis machine, administer a small isotonic normal saline bolus per dialysis protocol, assess vital signs and symptoms, and notify the nephrologist",
+      "Increase the fluid removal (ultrafiltration) rate to maximum",
+      "Give sublingual nitroglycerin and oral furosemide",
+      "Sit the patient upright at 90 degrees and leave the unit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lower the head of the bed / place the patient flat or in Trendelenburg position (as tolerated), reduce or stop ultrafiltration (fluid removal rate) on the dialysis machine, administer a small isotonic normal saline bolus per dialysis protocol, assess vital signs and symptoms, and notify the nephrologist\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7922,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Dialysis Disequilibrium Syndrome (DDS)\", and when is a patient at highest risk?",
+    "options": [
+      "Neurological symptoms (headache, nausea/vomiting, restlessness, blurred vision, confusion, muscle twitching, or seizures) occurring during or shortly after initial/aggressive hemodialysis in patients with very high baseline BUN—caused by rapid removal of urea from blood faster than from brain cells, creating an osmotic gradient that draws water into the brain (cerebral edema)",
+      "Dehydration caused by drinking too much water",
+      "Allergic rash to the dialyzer membrane",
+      "Hypoglycemia after eating candy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neurological symptoms (headache, nausea/vomiting, restlessness, blurred vision, confusion, muscle twitching, or seizures) occurring during or shortly after initial/aggressive hemodialysis in patients with very high baseline BUN—caused by rapid removal of urea from blood faster than from brain cells, creating an osmotic gradient that draws water into the brain (cerebral edema)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7923,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient performing Continuous Ambulatory Peritoneal Dialysis (CAPD) at home calls the renal clinic reporting abdominal pain, mild fever, and \"cloudy\" drained dialysate effluent. What complication is suspected, and what is the priority nursing instruction?",
+    "options": [
+      "Peritonitis (the most serious/common infectious complication of peritoneal dialysis, typically caused by touch contamination with skin flora such as Staphylococcus)—instruct the patient to come in promptly and bring the cloudy effluent bag for cell count (> 100 WBC/mm3 with > 50% neutrophils), Gram stain, and culture before initiating empiric intraperitoneal/systemic antibiotics",
+      "Normal healthy drainage—tell the patient to discard the bag and ignore abdominal pain",
+      "Kidney stone passing through the catheter",
+      "Simple gas pain cured by carbonated soda"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Peritonitis (the most serious/common infectious complication of peritoneal dialysis, typically caused by touch contamination with skin flora such as Staphylococcus)—instruct the patient to come in promptly and bring the cloudy effluent bag for cell count (> 100 WBC/mm3 with > 50% neutrophils), Gram stain, and culture before initiating empiric intraperitoneal/systemic antibiotics\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7924,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "If peritoneal dialysate outflow is sluggish or incomplete during drainage, which simple mechanical nursing interventions should be tried first?",
+    "options": [
+      "Check the tubing for kinks or closed clamps, have the patient change position (turn side-to-side, sit up, or ambulate gently), and assess/relieve constipation (a full bowel can compress/displace the catheter tip)",
+      "Force air into the peritoneal cavity with a 60 mL syringe",
+      "Pull the Tenckhoff catheter out of the abdomen",
+      "Raise the drainage bag above the patient's head"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check the tubing for kinks or closed clamps, have the patient change position (turn side-to-side, sit up, or ambulate gently), and assess/relieve constipation (a full bowel can compress/displace the catheter tip)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7925,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which classic mnemonic summarizes the urgent life-threatening indications for emergent dialysis (\"AEIOU\")?",
+    "options": [
+      "Acidosis (severe refractory metabolic acidosis), Electrolytes (severe refractory hyperkalemia), Intoxications/Ingestions (dialyzable toxins like lithium, salicylates, methanol, ethylene glycol), Overload (refractory pulmonary edema/volume overload), and Uremia (uremic pericarditis, uremic encephalopathy, or uremic bleeding)",
+      "Asthma, Eczema, Insomnia, Obesity, and Ulcers",
+      "Anemia, Epistaxis, Indigestion, Otitis, and Urticaria",
+      "Angina, Emphysema, Iritis, Osteoporosis, and Vertigo"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acidosis (severe refractory metabolic acidosis), Electrolytes (severe refractory hyperkalemia), Intoxications/Ingestions (dialyzable toxins like lithium, salicylates, methanol, ethylene glycol), Overload (refractory pulmonary edema/volume overload), and Uremia (uremic pericarditis, uremic encephalopathy, or uremic bleeding)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7926,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does dietary protein guidance differ between a non-dialysis Stage 4 CKD patient and a patient receiving maintenance Hemodialysis or Peritoneal Dialysis?",
+    "options": [
+      "Non-dialysis CKD patients typically follow moderate controlled protein intake (~0.6–0.8 g/kg/day of high-biologic-value protein) to reduce nitrogenous waste/hyperfiltration, whereas dialysis patients require HIGHER protein intake (~1.0–1.2+ g/kg/day) to replace amino acid/protein losses across the dialyzer or peritoneum",
+      "Dialysis patients must eat zero protein for life",
+      "Non-dialysis CKD patients should eat 300 grams of protein daily",
+      "Protein intake is identical in all stages regardless of dialysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Non-dialysis CKD patients typically follow moderate controlled protein intake (~0.6–0.8 g/kg/day of high-biologic-value protein) to reduce nitrogenous waste/hyperfiltration, whereas dialysis patients require HIGHER protein intake (~1.0–1.2+ g/kg/day) to replace amino acid/protein losses across the dialyzer or peritoneum\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7927,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which foods are especially high in \"potassium\" and \"phosphorus\" and typically require limitation in advanced CKD with hyperkalemia/hyperphosphatemia?",
+    "options": [
+      "High-potassium foods: bananas, oranges/orange juice, potatoes, tomatoes, spinach, avocados, dried fruits, coconut water, and salt substitutes; High-phosphorus foods: dairy products, cola/dark sodas, processed meats/additives, nuts, seeds, whole bran, and chocolate",
+      "Plain white rice, apples, berries, and green beans are the highest potassium foods",
+      "Water and ice cubes contain 5,000 mg of phosphorus",
+      "Bananas and colas are completely free of potassium and phosphorus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-potassium foods: bananas, oranges/orange juice, potatoes, tomatoes, spinach, avocados, dried fruits, coconut water, and salt substitutes; High-phosphorus foods: dairy products, cola/dark sodas, processed meats/additives, nuts, seeds, whole bran, and chocolate\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7928,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"water-soluble vitamins\" (such as B-complex vitamins, folate, and moderate vitamin C) supplemented after hemodialysis sessions, whereas fat-soluble vitamins (especially Vitamin A) are generally avoided?",
+    "options": [
+      "Water-soluble vitamins are dialyzed/cleared out of the blood during hemodialysis (and restricted in low-potassium diets), whereas Vitamin A accumulates in renal failure and can cause toxicity",
+      "Fat-soluble vitamins pass through dialyzer pores rapidly",
+      "Vitamin A cures glomerulonephritis",
+      "Dialysis adds B vitamins into the patient's blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Water-soluble vitamins are dialyzed/cleared out of the blood during hemodialysis (and restricted in low-potassium diets), whereas Vitamin A accumulates in renal failure and can cause toxicity\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7929,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must \"medication dosages\" of many drugs (such as antibiotics like vancomycin/aminoglycosides/fluoroquinolones, enoxaparin, gabapentin, digoxin, and morphine) be adjusted in CKD?",
+    "options": [
+      "Reduced glomerular filtration and tubular secretion prolong drug half-lives and cause accumulation of parent drugs or active/toxic metabolites (for example, morphine-6-glucuronide causing prolonged sedation/respiratory depression, or gabapentin causing neurotoxicity)",
+      "CKD speeds up kidney drug clearance tenfold",
+      "All drugs are metabolized 100% by the lungs",
+      "Drug toxicity never occurs in renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced glomerular filtration and tubular secretion prolong drug half-lives and cause accumulation of parent drugs or active/toxic metabolites (for example, morphine-6-glucuronide causing prolonged sedation/respiratory depression, or gabapentin causing neurotoxicity)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7930,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why should \"NSAIDs (such as ibuprofen, naproxen, ketorolac, diclofenac)\" be avoided in patients with CKD?",
+    "options": [
+      "NSAIDs inhibit renal prostaglandin synthesis, causing afferent arteriolar vasoconstriction that reduces GFR, precipitates acute-on-chronic kidney injury, worsens sodium/water retention and hypertension, and increases GI bleeding risk",
+      "NSAIDs increase renal blood flow and heal damaged nephrons",
+      "NSAIDs lower serum potassium safely",
+      "NSAIDs are the safest pain relievers in Stage 4 CKD"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NSAIDs inhibit renal prostaglandin synthesis, causing afferent arteriolar vasoconstriction that reduces GFR, precipitates acute-on-chronic kidney injury, worsens sodium/water retention and hypertension, and increases GI bleeding risk\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7931,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"Hepatitis B vaccination\" (often with higher/double antigen dose or reinforced schedule per nephrology guidelines) strongly recommended early in CKD prior to starting hemodialysis?",
+    "options": [
+      "Hemodialysis patients have increased blood-borne exposure risk and reduced seroconversion rates once uremia/ESKD advances—so vaccinating earlier in CKD yields stronger, more durable immunity",
+      "Hepatitis B vaccine cures glomerulonephritis",
+      "Hemodialysis units never screen for viral hepatitis",
+      "Uremia enhances vaccine antibody responses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hemodialysis patients have increased blood-borne exposure risk and reduced seroconversion rates once uremia/ESKD advances—so vaccinating earlier in CKD yields stronger, more durable immunity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7932,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 42-year-old female who received a deceased-donor kidney transplant 5 days ago suddenly develops fever (38.4 °C), tenderness/swelling over the transplanted kidney in the right iliac fossa, decreased urine output, and a rising serum creatinine. What complication is suspected?",
+    "options": [
+      "Acute Transplant Rejection—immune-mediated attack against the renal allograft requiring prompt biopsy/evaluation and intensification of immunosuppressive therapy (such as pulse IV corticosteroids or antithymocyte globulin)",
+      "Normal healing of the surgical incision",
+      "Simple urinary tract stone from dehydration",
+      "Complete tolerance requiring stopping all immunosuppressants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute Transplant Rejection—immune-mediated attack against the renal allograft requiring prompt biopsy/evaluation and intensification of immunosuppressive therapy (such as pulse IV corticosteroids or antithymocyte globulin)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7933,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"interdialytic weight gain (IDWG)\" closely monitored between hemodialysis sessions, and what is a typical safe target limit?",
+    "options": [
+      "Excessive fluid gain between sessions (typically keeping IDWG < 1.5–2 kg or < 3%–4% of dry weight) forces aggressive ultrafiltration during dialysis, causing intradialytic hypotension, muscle cramps, myocardial stunning, and pulmonary edema",
+      "Gaining 8 kg of fluid every 2 days improves heart function",
+      "Dry weight means body weight after drinking 4 liters of water",
+      "Weight gain between sessions reflects pure muscle growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive fluid gain between sessions (typically keeping IDWG < 1.5–2 kg or < 3%–4% of dry weight) forces aggressive ultrafiltration during dialysis, causing intradialytic hypotension, muscle cramps, myocardial stunning, and pulmonary edema\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7934,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"dry weight\" mean in a chronic hemodialysis patient?",
+    "options": [
+      "The target post-dialysis body weight at which the patient is clinically euvolemic—free of peripheral edema, pulmonary congestion, or orthostatic hypotension",
+      "Body weight measured while standing in a swimming pool",
+      "Weight recorded immediately after eating a large meal",
+      "Dehydrated shock weight with BP 60/30 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The target post-dialysis body weight at which the patient is clinically euvolemic—free of peripheral edema, pulmonary congestion, or orthostatic hypotension\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7935,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing intervention helps relieve severe \"uremic pruritus\" (itching) in CKD?",
+    "options": [
+      "Keep skin well hydrated with fragrance-free emollients/lotions, use cool/lukewarm baths with mild non-alkaline cleansers, keep fingernails trimmed short, optimize dialysis adequacy and phosphorus/PTH control, and administer prescribed antipruritics/gabapentinoids when ordered",
+      "Take long boiling-hot bubble baths with harsh scented soaps",
+      "Scratch skin vigorously with sharp objects",
+      "Eat high-phosphorus colas and dairy every hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep skin well hydrated with fragrance-free emollients/lotions, use cool/lukewarm baths with mild non-alkaline cleansers, keep fingernails trimmed short, optimize dialysis adequacy and phosphorus/PTH control, and administer prescribed antipruritics/gabapentinoids when ordered\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7936,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are \"SGLT2 inhibitors\" (such as empagliflozin or dapagliflozin) increasingly prescribed in patients with CKD (both diabetic and non-diabetic proteinuric CKD)?",
+    "options": [
+      "They restore tubuloglomerular feedback (constricting dilated afferent arterioles to reduce intraglomerular hyperfiltration and albuminuria), slowing CKD progression and reducing heart failure hospitalizations and cardiovascular death",
+      "They cause acute kidney failure in every patient",
+      "They raise blood glucose to 400 mg/dL",
+      "They are used only as potassium supplements"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They restore tubuloglomerular feedback (constricting dilated afferent arterioles to reduce intraglomerular hyperfiltration and albuminuria), slowing CKD progression and reducing heart failure hospitalizations and cardiovascular death\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7937,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"serum creatinine\" alone sometimes misleading when estimating kidney function in an elderly or malnourished patient with low muscle mass?",
+    "options": [
+      "Creatinine is generated from skeletal muscle breakdown; an older or sarcopenic patient with very low muscle mass can have a \"normal-appearing\" serum creatinine (e.g., 1.0 mg/dL) despite significantly reduced true GFR",
+      "Serum creatinine comes exclusively from dietary sugar",
+      "Low muscle mass raises serum creatinine to 15 mg/dL",
+      "Creatinine is excreted by the lungs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Creatinine is generated from skeletal muscle breakdown; an older or sarcopenic patient with very low muscle mass can have a \"normal-appearing\" serum creatinine (e.g., 1.0 mg/dL) despite significantly reduced true GFR\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7938,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is \"Restless Legs Syndrome (RLS)\" in patients with uremia / ESKD?",
+    "options": [
+      "An irresistible urge to move the legs accompanied by uncomfortable crawling/aching sensations, worse at rest and in the evening/night and temporarily relieved by movement—associated with uremia and iron deficiency in CKD",
+      "Spastic paralysis from spinal cord transection",
+      "Deep vein thrombosis in every patient",
+      "Normal reflex twitch during sleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An irresistible urge to move the legs accompanied by uncomfortable crawling/aching sensations, worse at rest and in the evening/night and temporarily relieved by movement—associated with uremia and iron deficiency in CKD\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7939,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is \"metformin\" contraindicated when eGFR falls below 30 mL/min/1.73 m2?",
+    "options": [
+      "Metformin is eliminated unchanged by the kidneys; severe renal impairment causes drug accumulation and increases the risk of rare but life-threatening \"metformin-associated lactic acidosis (MALA)\"",
+      "Metformin causes severe hyperkalemia of 9.0 mEq/L",
+      "Metformin destroys red blood cells",
+      "Metformin is metabolized entirely by the skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Metformin is eliminated unchanged by the kidneys; severe renal impairment causes drug accumulation and increases the risk of rare but life-threatening \"metformin-associated lactic acidosis (MALA)\"\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7940,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which precaution is essential before administering \"gadolinium-based MRI contrast\" or \"iodinated CT contrast\" to a patient with advanced CKD?",
+    "options": [
+      "Evaluate eGFR and risk-benefit with radiology/nephrology: iodinated contrast risks contrast-associated AKI in residual kidney function, while older linear gadolinium agents carried risk of \"Nephrogenic Systemic Fibrosis (NSF)\" in severe kidney failure (Group II macrocyclic agents are used cautiously only when essential)",
+      "Give double-dose contrast dye with zero hydration in every CKD patient",
+      "Contrast media improves eGFR permanently",
+      "Gadolinium is excreted only through hair"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Evaluate eGFR and risk-benefit with radiology/nephrology: iodinated contrast risks contrast-associated AKI in residual kidney function, while older linear gadolinium agents carried risk of \"Nephrogenic Systemic Fibrosis (NSF)\" in severe kidney failure (Group II macrocyclic agents are used cautiously only when essential)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 7941,
+    "examTags": [
+      "MSN_CKD_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is preparing discharge education for a patient with Stage 5 CKD undergoing thrice-weekly outpatient hemodialysis via a left AV fistula. Which summary represents comprehensive, safe nursing care?",
+    "options": [
+      "Palpate/check the left AV fistula thrill daily and protect the left arm from blood pressures, needle sticks, or constriction; follow prescribed fluid, sodium, potassium, and phosphorus limits with adequate dialysis protein; take phosphate binders WITH meals; avoid OTC NSAIDs and magnesium/phosphorus laxatives; monitor daily weights; and report absent fistula thrill, fever, chest pain, or shortness of breath immediately",
+      "Take blood pressures on the fistula arm daily, take phosphate binders at bedtime without food, and use potassium salt substitutes freely",
+      "Skip dialysis sessions whenever feeling energetic",
+      "Use ibuprofen daily for joint aches"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Palpate/check the left AV fistula thrill daily and protect the left arm from blood pressures, needle sticks, or constriction; follow prescribed fluid, sodium, potassium, and phosphorus limits with adequate dialysis protein; take phosphate binders WITH meals; avoid OTC NSAIDs and magnesium/phosphorus laxatives; monitor daily weights; and report absent fistula thrill, fever, chest pain, or shortness of breath immediately\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  }
+]

@@ -1,0 +1,752 @@
+[
+  {
+    "id": 28602,
+    "question": "What is the standard clinical definition of “Infertility” in a couple attempting conception through regular unprotected intercourse?",
+    "options": [
+      "Inability to achieve a clinical pregnancy after 12 months or more of regular unprotected sexual intercourse (or after 6 months if the female partner is ≥35 years of age)",
+      "Inability to conceive after 2 months of trying",
+      "Having only one child",
+      "Absence of menstruation for 3 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because fertility declines with maternal age (especially ≥35 years), earlier evaluation after 6 months is recommended in women ≥35 years (and promptly if oligomenorrhea/amenorrhea, known tubal/uterine disease, or severe male factor is suspected).",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28603,
+    "question": "How is “Primary Infertility” distinguished from “Secondary Infertility”?",
+    "options": [
+      "Primary infertility means a woman has never achieved a clinical pregnancy; secondary infertility means she has previously conceived at least once (regardless of whether the prior pregnancy ended in live birth, miscarriage, or ectopic pregnancy)",
+      "Primary infertility occurs only in men",
+      "Secondary infertility means infertility after age 50",
+      "There is no distinction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prior miscarriage or ectopic pregnancy counts as a previous conception when classifying secondary infertility.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28604,
+    "question": "During the initial workup of an infertile couple, why is semen analysis typically ordered early and non-invasively for the male partner?",
+    "options": [
+      "Male factor contributes to roughly 30–50% of infertility cases (alone or combined), and semen analysis is simple, non-invasive, and cost-effective compared with female surgical/invasive procedures",
+      "Female fertility is never evaluated",
+      "Semen analysis cures blocked fallopian tubes",
+      "Male factors never occur if the man has normal libido"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Evaluating semen parameters early avoids unnecessary invasive female testing when severe male factor is present. NORCET OBG Topic Bank — Infertility Page 1 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28605,
+    "question": "Which hormone level drawn on Day 2–4 (early follicular phase) of the menstrual cycle provides a reliable endocrine indicator of recent ovulation when measured ~7 days prior to expected menstruation (e.g., Day 21 of a 28-day cycle)?",
+    "options": [
+      "Mid-luteal serum progesterone (typically >3 ng/mL confirms ovulation; >10 ng/mL indicates robust luteal function)",
+      "Serum amylase",
+      "Serum uric acid",
+      "Serum calcium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone rises after luteinization of the ruptured follicle in the luteal phase; in irregular cycles, testing is timed 7 days after ovulation or 7 days before the next expected period.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28606,
+    "question": "Which test uses radiopaque contrast injected transcervically under fluoroscopy to evaluate uterine cavity contour and fallopian tube patency?",
+    "options": [
+      "Hysterosalpingography (HSG) (or hysterosalpingo-contrast sonography [HyCoSy] / laparoscopy with chromopertubation)",
+      "Mammography",
+      "Colonoscopy",
+      "Electroencephalography"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "HSG is classically performed in the follicular phase (after menstruation stops and before ovulation, typically Days 6–11) to avoid disrupting an early pregnancy.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28607,
+    "question": "Which first-line oral ovulation induction agent is an aromatase inhibitor widely used in women with Polycystic Ovary Syndrome (PCOS) because it lowers estrogen synthesis without depleting central estrogen receptors and has favorable ovulation/live-birth rates?",
+    "options": [
+      "Letrozole",
+      "Warfarin",
+      "Methotrexate",
+      "Isotretinoin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Letrozole inhibits aromatase, reducing estrogen negative feedback on the pituitary and increasing endogenous FSH secretion to stimulate monofollicular development.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28608,
+    "question": "How does Clomiphene Citrate (a selective estrogen receptor modulator [SERM]) stimulate ovulation?",
+    "options": [
+      "By blocking estrogen receptors in the hypothalamus, tricking the brain into perceiving low estrogen and increasing GnRH/FSH/LH pulsatile release to drive follicular growth",
+      "By directly dissolving tubal adhesions",
+      "By suppressing FSH permanently",
+      "By inducing premature menopause"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clomiphene is typically taken for 5 days starting early in the cycle (e.g., Cycle Days 2–5 or 3–7); multiple gestation risk is ~5–8%. NORCET OBG Topic Bank — Infertility Page 2 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28609,
+    "question": "A patient undergoing controlled ovarian stimulation with gonadotropins for IVF develops rapid weight gain, severe abdominal distension/ascites, nausea/vomiting, oliguria, hemoconcentration (elevated hematocrit), and enlarged multicystic ovaries. What syndrome has occurred?",
+    "options": [
+      "Ovarian Hyperstimulation Syndrome (OHSS)",
+      "Pelvic inflammatory disease",
+      "Ectopic pregnancy",
+      "Uterine fibroid torsion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "OHSS results from vasoactive substances (especially VEGF) triggered by hCG after ovarian stimulation, increasing capillary permeability and shifting fluid into the peritoneal cavity.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28610,
+    "question": "Which ovarian reserve test measures hormone secreted by small antral and pre- antral follicles and remains relatively stable across the menstrual cycle?",
+    "options": [
+      "Anti-Müllerian Hormone (AMH) (alongside early-follicular FSH/estradiol and Antral Follicle Count [AFC] on ultrasound)",
+      "Serum lipase",
+      "C-reactive protein",
+      "Glycated hemoglobin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "AMH reflects the pool of growing follicles and helps estimate ovarian response to stimulation (though it predicts egg quantity/response rather than spontaneous natural conception alone).",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28611,
+    "question": "Which infectious etiology is a major cause of tubal factor infertility and ectopic pregnancy due to post-inflammatory scarring and ciliary damage in the fallopian tubes?",
+    "options": [
+      "Prior Pelvic Inflammatory Disease (PID), commonly caused by Chlamydia trachomatis or Neisseria gonorrhoeae",
+      "Lactobacillus colonization",
+      "Mild iron deficiency",
+      "Benign functional ovarian cyst"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tubal occlusion or hydrosalpinx from salpingitis impairs ovum pickup and sperm-egg transport.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28612,
+    "question": "What is “In Vitro Fertilization (IVF)”?",
+    "options": [
+      "Controlled ovarian stimulation, retrieval of mature oocytes (typically via transvaginal ultrasound- guided aspiration), fertilization with sperm in the laboratory, embryo culture, and transfer of an embryo into the uterine cavity",
+      "Surgical removal of both ovaries",
+      "Insemination of donor sperm into the vagina at home",
+      "Tubal ligation reversal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "IVF bypasses tubal blockage and is used for severe tubal disease, moderate-to-severe endometriosis, unexplained infertility, or failed first-line treatments. NORCET OBG Topic Bank — Infertility Page 3 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28613,
+    "question": "Which assisted reproductive technique injects a single selected spermatozoon directly into the cytoplasm of a mature oocyte and is specifically indicated for severe male factor infertility (such as severe oligozoospermia/asthenozoospermia)?",
+    "options": [
+      "Intracytoplasmic Sperm Injection (ICSI)",
+      "Intrauterine Insemination (IUI)",
+      "Hysterosalpingography (HSG)",
+      "Tubal clipping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ICSI overcomes severe sperm count, motility, or fertilization barriers during IVF.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28614,
+    "question": "When is “Intrauterine Insemination (IUI)” commonly offered as a less invasive fertility treatment?",
+    "options": [
+      "For mild male factor subfertility, cervical factor, donor sperm insemination, or unexplained/anovulatory infertility when at least one fallopian tube is patent",
+      "When both fallopian tubes are completely blocked",
+      "When the uterus is absent",
+      "During active acute PID"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prepared motile sperm are placed directly into the uterine cavity timed around ovulation.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28615,
+    "question": "Which diagnostic criterion is required to confirm “Azoospermia” on semen analysis?",
+    "options": [
+      "Complete absence of spermatozoa in centrifuged seminal fluid (confirmed on repeat analysis)",
+      "Sperm count of 10 million/mL",
+      "Sperm motility of 30%",
+      "Semen volume of 2.0 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Azoospermia may be obstructive (normal spermatogenesis with ductal blockage, e.g., CBAVD) or non-obstructive (testicular failure).",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28616,
+    "question": "Which lifestyle factor in BOTH partners significantly impairs fertility and increases miscarriage and ART failure rates?",
+    "options": [
+      "Tobacco smoking (and heavy alcohol/substance use or extreme BMI)",
+      "Eating vegetables",
+      "Regular moderate sleep",
+      "Folic acid intake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Smoking accelerates follicular depletion in women and reduces sperm count, motility, and DNA integrity in men.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28617,
+    "question": "Which endocrine disorders should be checked in a woman presenting with oligomenorrhea/amenorrhea and infertility?",
+    "options": [
+      "Thyroid dysfunction (TSH) and hyperprolactinemia (prolactin), alongside PCOS evaluation",
+      "Serum bilirubin only",
+      "Amylase and lipase only",
+      "Troponin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hypothyroidism and hyperprolactinemia disrupt GnRH pulsatility and cause anovulatory infertility that is often reversible with targeted medical treatment (e.g., levothyroxine or cabergoline/bromocriptine). NORCET OBG Topic Bank — Infertility Page 4 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28618,
+    "question": "What is “Endometriosis” and how can it contribute to infertility?",
+    "options": [
+      "Presence of endometrial-like glands and stroma outside the uterine cavity (commonly ovaries/endometriomas, peritoneum, uterosacral ligaments), causing pelvic inflammation, adhesions, altered folliculogenesis/tubal motility, and pain",
+      "Infection of the outer ear",
+      "Normal monthly menstruation",
+      "Cervical polyp"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Endometriosis causes dysmenorrhea, dyspareunia, chronic pelvic pain, and reduced fecundity.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28619,
+    "question": "Why is a “trigger injection” (such as hCG or GnRH agonist in an antagonist protocol) timed carefully during ovulation induction or IVF?",
+    "options": [
+      "To mimic the natural mid-cycle LH surge, completing final oocyte meiotic maturation and scheduling ovulation or oocyte retrieval ~34–36 hours later",
+      "To prevent pregnancy permanently",
+      "To shrink the uterus to 1 cm",
+      "To lower blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Precise timing (~34–36 hours post-trigger) is critical for oocyte retrieval before spontaneous follicular rupture.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28620,
+    "question": "What is “Premature Ovarian Insufficiency (POI)”?",
+    "options": [
+      "Loss of normal ovarian function before age 40, characterized by oligo/amenorrhea for ≥4 months and elevated menopausal-range FSH (>25 IU/L on two occasions ≥4 weeks apart) with low estradiol",
+      "Early ovulation at Day 10 in a 28-year-old with regular cycles",
+      "Pregnancy before age 20",
+      "Polycystic ovaries at age 45"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unlike natural menopause (average ~50 years), ovarian function in POI can occasionally fluctuate intermittently, and hormone therapy is generally recommended until typical menopausal age to protect bone, cardiovascular, and neurological health.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28621,
+    "question": "Which physical finding in a male partner during infertility examination is a common, potentially correctable cause of impaired spermatogenesis due to elevated scrotal temperature/venous stasis?",
+    "options": [
+      "Varicocele (dilated pampiniform plexus veins in the scrotum, typically on the left)",
+      "Normal descended testes",
+      "Normal scrotal skin",
+      "Normal inguinal canal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clinical varicocele can impair sperm count, motility, and morphology. NORCET OBG Topic Bank — Infertility Page 5 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28622,
+    "question": "Why is a semen sample typically collected after 2 to 7 days of sexual abstinence and analyzed promptly (usually within 1 hour of collection at body temperature)?",
+    "options": [
+      "Abstinence interval standardizes sperm concentration/volume, and prompt analysis preserves sperm motility and prevents dehydration/temperature shock",
+      "To allow bacteria to multiply for 3 days",
+      "To freeze the sample in tap water",
+      "Because sperm die in 2 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standardizing abstinence and transport conditions ensures accurate semen analysis interpretation.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28623,
+    "question": "Which term describes reduced sperm concentration (<15–16 million/mL per WHO reference criteria), whereas “asthenozoospermia” refers to reduced sperm motility?",
+    "options": [
+      "Oligozoospermia",
+      "Teratozoospermia",
+      "Normozoospermia",
+      "Aspermia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oligozoospermia = low sperm concentration; asthenozoospermia = reduced motility; teratozoospermia = reduced normal morphology; aspermia = absence of ejaculate.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28624,
+    "question": "Why do fertility specialists increasingly favor Single Embryo Transfer (SET) over transferring multiple embryos in IVF?",
+    "options": [
+      "To reduce high-order multiple pregnancy and twin risks (preterm birth, low birth weight, preeclampsia, NICU admission) while maintaining high cumulative live-birth rates",
+      "Because single embryos never implant",
+      "To increase triplet rates",
+      "To avoid freezing embryos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elective single embryo transfer is the safest approach to minimize multiple-gestation morbidity.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28625,
+    "question": "Which complication can occur if a patient with hydrosalpinx (fluid-filled blocked fallopian tube) undergoes IVF without prior salpingectomy or tubal occlusion?",
+    "options": [
+      "Hydrosalpinx fluid can leak back into the uterine cavity, exerting an embryotoxic/mechanical effect that lowers implantation and live-birth rates",
+      "It cures endometriosis permanently",
+      "It increases egg count",
+      "It prevents ectopic pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Treating hydrosalpinx prior to IVF improves embryo implantation outcomes.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28626,
+    "question": "Which condition is characterized by hyperandrogenism, ovulatory dysfunction (oligo/anovulation), and polycystic ovarian morphology on ultrasound (Rotterdam criteria after excluding mimics)?",
+    "options": [
+      "Polycystic Ovary Syndrome (PCOS)",
+      "Sheehan's syndrome",
+      "Asherman's syndrome",
+      "Mayer-Rokitansky-Küster-Hauser syndrome NORCET OBG Topic Bank — Infertility Page 6 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PCOS is the leading cause of anovulatory infertility and is also associated with insulin resistance, metabolic syndrome, and endometrial hyperplasia risk from unopposed estrogen.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28627,
+    "question": "What is “Asherman's syndrome”?",
+    "options": [
+      "Intrauterine synechiae (scarring/adhesions) of the endometrial cavity, often following vigorous curettage (D&C) or endometritis, causing hypomenorrhea/amenorrhea and infertility or recurrent miscarriage",
+      "Ovarian torsion",
+      "Cervical cancer",
+      "Bartholin cyst"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hysteroscopic adhesiolysis is used to restore uterine cavity patency in Asherman's syndrome.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28628,
+    "question": "Why is luteal phase progesterone support commonly prescribed after controlled ovarian stimulation and IVF embryo transfer?",
+    "options": [
+      "To support secretory endometrial receptivity and early implantation until endogenous/placental progesterone is established",
+      "To induce menstruation",
+      "To block ovulation",
+      "To lower hemoglobin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vaginal, intramuscular, or oral progesterone supports the luteal phase in ART cycles.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28629,
+    "question": "Which condition describes congenital absence of the uterus and upper two-thirds of the vagina (Müllerian agenesis) in a phenotypically female patient with normal 46,XX karyotype and normal ovaries?",
+    "options": [
+      "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome",
+      "Turner syndrome (45,X)",
+      "Klinefelter syndrome (47,XXY)",
+      "PCOS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MRKH presents with primary amenorrhea and normal secondary sexual characteristics; biological parenthood is possible via oocyte retrieval and gestational surrogacy.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28630,
+    "question": "What is the purpose of “Preimplantation Genetic Testing (PGT)” during IVF?",
+    "options": [
+      "Screening embryos (via trophectoderm biopsy) for chromosomal aneuploidy (PGT-A) or specific monogenic/structural genetic disorders (PGT-M / PGT-SR) prior to embryo transfer",
+      "Determining maternal blood group",
+      "Measuring cervical length",
+      "Treating mastitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PGT helps select chromosomally normal or unaffected embryos in appropriate clinical indications. NORCET OBG Topic Bank — Infertility Page 7 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28631,
+    "question": "Which nursing/clinical priority applies to a patient diagnosed with moderate-to- severe OHSS?",
+    "options": [
+      "Daily weight and abdominal girth tracking, strict intake/output monitoring, hematocrit/electrolyte/renal surveillance, thromboembolism prevention, and avoiding strenuous abdominal pressure/ovarian torsion triggers",
+      "Discharging home without follow-up",
+      "Restricting all fluids to 100 mL/day",
+      "Vigorous abdominal massage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe OHSS carries risks of hemoconcentration, acute kidney injury, thromboembolism, and ovarian torsion/rupture.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28632,
+    "question": "Which preconceptional supplement is recommended for ALL women planning pregnancy or capable of becoming pregnant to reduce neural tube defects?",
+    "options": [
+      "Folic acid (400–800 mcg/day starting at least 1 month before conception and continuing through the first trimester; 4 mg/day if prior NTD)",
+      "High-dose isotretinoin",
+      "Warfarin",
+      "Streptomycin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neural tube closure occurs within the first 28 days after conception—often before a missed period—making preconception folate vital.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28633,
+    "question": "What does a “post-coital / cervical mucus” assessment or ovulation predictor kit (LH surge urine test) help identify?",
+    "options": [
+      "Timing of impending ovulation (typically occurring ~24–36 hours after onset of the urinary LH surge)",
+      "Tubal blockage",
+      "Uterine fibroids",
+      "Cervical cancer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Timed intercourse or IUI around the LH surge optimizes sperm availability when the oocyte is released.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28634,
+    "question": "Which fertility preservation option is offered to reproductive-age women or men prior to gonadotoxic chemotherapy or pelvic radiation?",
+    "options": [
+      "Oocyte cryopreservation (egg freezing), embryo cryopreservation, or sperm cryopreservation",
+      "Hysterectomy",
+      "Tubal ligation",
+      "No options exist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oncofertility counseling and gamete/embryo cryopreservation preserve future reproductive options before cancer therapy. NORCET OBG Topic Bank — Infertility Page 8 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28635,
+    "question": "Which factor most strongly influences natural and assisted female fertility potential with advancing age?",
+    "options": [
+      "Age-related decline in oocyte quantity and especially oocyte quality (higher chromosomal aneuploidy rates)",
+      "Increase in uterine size to 50 cm",
+      "Disappearance of the cervix",
+      "Excessive calcium absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Female fecundity declines progressively after age 30 and more steeply after age 35 due to oocyte meiotic errors and diminished ovarian reserve.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28636,
+    "question": "Which surgical procedure evaluates the peritoneal cavity, ovaries, and fallopian tubes directly and allows simultaneous chromopertubation (dye test) and adhesiolysis/endometriosis treatment?",
+    "options": [
+      "Diagnostic and operative laparoscopy",
+      "Colposcopy",
+      "Urodynamic study",
+      "Sigmoidoscopy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Laparoscopy with chromopertubation (instilling methylene blue through the cervix to observe fimbrial spill) is both diagnostic and therapeutic for pelvic pathology.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28637,
+    "question": "Which uterine cavity evaluation visualizes submucosal fibroids, endometrial polyps, or intrauterine adhesions directly?",
+    "options": [
+      "Hysteroscopy (or saline infusion sonohysterography [SIS])",
+      "Electrocardiogram",
+      "Chest X-ray",
+      "Lumbar puncture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hysteroscopy allows direct visualization and hysteroscopic resection of cavity-distorting lesions.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28638,
+    "question": "Why is weight reduction (~5–10% body weight loss) in overweight/obese women with PCOS helpful for fertility?",
+    "options": [
+      "Improves insulin sensitivity, lowers hyperinsulinemia and ovarian androgen production, and can restore spontaneous ovulation and response to ovulation induction",
+      "Increases serum testosterone",
+      "Blocks fallopian tubes",
+      "Causes permanent amenorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Modest weight loss and metabolic optimization improve ovulatory regularity and pregnancy outcomes in insulin-resistant PCOS.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28639,
+    "question": "Which risk increases when gonadotropins or oral ovulation induction agents stimulate multiple mature ovarian follicles?",
+    "options": [
+      "Multiple gestation (twins/triplets) and OHSS",
+      "Complete absence of ovulation",
+      "Hypokalemia",
+      "Dextrocardia NORCET OBG Topic Bank — Infertility Page 9 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ultrasound follicular monitoring helps cancel or adjust cycles when too many follicles develop.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28640,
+    "question": "What is “unexplained infertility”?",
+    "options": [
+      "Infertility after standard evaluation (ovulation, tubal patency, uterine cavity, and semen analysis) reveals no clear identifiable cause",
+      "Infertility caused by bilateral tubal ligation",
+      "Infertility due to azoospermia",
+      "Absence of a uterus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unexplained infertility is a diagnosis of exclusion after basic testing is normal.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28641,
+    "question": "Which hormone is elevated in hyperprolactinemia and suppresses GnRH pulsatility, leading to galactorrhea, oligomenorrhea/amenorrhea, and infertility?",
+    "options": [
+      "Prolactin",
+      "Insulin",
+      "Calcitonin",
+      "Aldosterone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dopamine agonists (e.g., cabergoline or bromocriptine) lower prolactin and often restore ovulatory cycles.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28642,
+    "question": "Which infectious screening tests are routinely performed before starting assisted reproductive treatments?",
+    "options": [
+      "HIV, Hepatitis B surface antigen (HBsAg), Hepatitis C antibody (anti-HCV), and syphilis serology (plus rubella/varicella immunity check as indicated)",
+      "Serum amylase only",
+      "Stool occult blood only",
+      "Serum uric acid only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-ART infectious screening protects both partners and prevents vertical/laboratory transmission.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28643,
+    "question": "What does “tubal factor infertility” mean?",
+    "options": [
+      "Infertility caused by structural damage, blockage, or impaired motility of one or both fallopian tubes",
+      "Infertility caused by low hemoglobin",
+      "Infertility due to high calcium",
+      "Normal patent tubes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proximal or distal tubal occlusion prevents sperm-oocyte union or embryo transport.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28644,
+    "question": "Why is emotional/psychological support important for couples undergoing infertility evaluation and treatment?",
+    "options": [
+      "Infertility and prolonged treatment cycles carry significant psychological stress, grief, anxiety, and relationship strain",
+      "Stress directly blocks fallopian tubes with scar tissue",
+      "Counseling replaces all medical tests",
+      "Stress is never present in infertility NORCET OBG Topic Bank — Infertility Page 10 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Compassionate counseling helps couples cope with uncertainty, treatment demands, and emotional impact.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28645,
+    "question": "Which test evaluates cervical/uterine anatomy and tubal spill using ultrasound with agitated saline or echogenic contrast rather than ionizing radiation?",
+    "options": [
+      "Sonohysterography / Hysterosalpingo-contrast sonography (HyCoSy)",
+      "Chest radiograph",
+      "Bone scan",
+      "Electroencephalogram"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ultrasound-based contrast tubal testing avoids radiation exposure while assessing uterine cavity and tubal patency.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28646,
+    "question": "Which condition involves a single large ovarian follicle or corpus luteum cyst that typically resolves spontaneously over 1–2 cycles and is distinct from PCOS?",
+    "options": [
+      "Functional ovarian cyst (follicular or corpus luteum cyst)",
+      "Endometrial carcinoma",
+      "Cervical intraepithelial neoplasia",
+      "Uterine prolapse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Functional cysts are common physiological variations of the ovarian cycle.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28647,
+    "question": "When should a patient undergoing ovarian stimulation report abdominal pain, nausea, or rapid weight gain immediately?",
+    "options": [
+      "Promptly, to evaluate for Ovarian Hyperstimulation Syndrome (OHSS), ovarian torsion, or ectopic pregnancy",
+      "Wait 6 months",
+      "Ignore until next year",
+      "Take extra trigger shots"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early reporting enables timely clinical assessment and intervention.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28648,
+    "question": "What is “donor oocyte (egg donation) IVF” commonly used for?",
+    "options": [
+      "Premature ovarian insufficiency, diminished ovarian reserve/advanced maternal age with poor oocyte quality, or known severe genetic disorders transmitted via oocytes",
+      "Normal ovulation in a 22-year-old with blocked tubes only",
+      "Male azoospermia with normal female eggs",
+      "Preventing breastfeeding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Donor oocytes allow women without viable eggs of their own to carry a pregnancy when uterine receptivity is intact.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28649,
+    "question": "Which hormone surge triggers rupture of the dominant Graafian follicle and release of the secondary oocyte?",
+    "options": [
+      "Luteinizing hormone (LH) surge",
+      "Oxytocin surge",
+      "Prolactin surge",
+      "Calcitonin surge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sustained high mid-cycle estradiol triggers the LH surge that initiates resumption of meiosis and follicular rupture. NORCET OBG Topic Bank — Infertility Page 11 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28650,
+    "question": "Which medication is commonly used in PCOS alongside lifestyle modification to improve insulin sensitivity and menstrual cyclicity (though letrozole is superior first- line for ovulation induction)?",
+    "options": [
+      "Metformin",
+      "Warfarin",
+      "Phenytoin",
+      "Streptomycin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Metformin improves insulin sensitivity in PCOS and is used for metabolic/cycle support under clinical guidance.",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28651,
+    "question": "Which principle guides safe infertility evaluation and care?",
+    "options": [
+      "Evaluating both partners systematically, starting with the least invasive/most informative tests, tailoring treatment to diagnosis and age, and minimizing multiple pregnancy and OHSS risks",
+      "Performing surgery before checking semen analysis or ovulation",
+      "Ignoring age-related fertility timelines",
+      "Encouraging high-order triplets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Structured, evidence-based infertility care balances efficacy with maternal and neonatal safety. NORCET OBG Topic Bank — Infertility Page 12 of 12",
+    "subject": "Infertility & Assisted Reproduction",
+    "examTag": "Subject-OBG-Infertility",
+    "difficulty": "MODERATE"
+  }
+]

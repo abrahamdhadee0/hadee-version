@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18288,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "One-liner: Which six links complete the chain of infection?",
+    "options": [
+      "Infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host",
+      "Thermometer, stethoscope, IV pole, bedrail, chart, and monitor",
+      "Sodium, potassium, calcium, chloride, bicarbonate, and glucose",
+      "Inspection, palpation, percussion, auscultation, history, and lab test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18289,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which hand-hygiene agent is preferred for routine decontamination of visibly clean hands in clinical care when hands are not soiled with blood/body fluids or spore-forming organisms like Clostridioides difficile?",
+    "options": [
+      "Alcohol-based hand rub (ABHR)",
+      "Dry cloth towel alone",
+      "Unmedicated lotion without rubbing",
+      "Cold water rinse for 2 seconds without soap or rub"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alcohol-based hand rub (ABHR)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18290,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When must a nurse wash hands with SOAP AND WATER rather than relying on alcohol-based hand rub alone?",
+    "options": [
+      "When hands are visibly soiled with dirt, blood, or body fluids, or after caring for patients with spore-forming pathogens such as Clostridioides difficile",
+      "Before touching a sterile catheter kit with clean hands",
+      "Whenever walking past a clean nursing station",
+      "Only once at the end of a 12-hour shift"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"When hands are visibly soiled with dirt, blood, or body fluids, or after caring for patients with spore-forming pathogens such as Clostridioides difficile\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18291,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the \"incubation period\" in the stages of an infectious disease?",
+    "options": [
+      "The interval between entry of the pathogen into the host and the appearance of the first clinical signs or symptoms",
+      "The period of full recovery and return to baseline health",
+      "The stage when a patient is completely cured after antibiotics",
+      "The time required to sterilize a surgical instrument"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The interval between entry of the pathogen into the host and the appearance of the first clinical signs or symptoms\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18292,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which stage of infection is characterized by vague, nonspecific early symptoms such as mild fever, fatigue, or malaise?",
+    "options": [
+      "Prodromal stage",
+      "Convalescent stage",
+      "Sterilization stage",
+      "Terminal stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prodromal stage\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18293,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which stage of infection features specific, localized or systemic signs and symptoms characteristic of the disease?",
+    "options": [
+      "Illness (acute) stage",
+      "Incubation stage",
+      "Convalescent stage",
+      "Latent stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Illness (acute) stage\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18294,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During which stage of infection do acute symptoms subside and the patient returns toward normal health?",
+    "options": [
+      "Convalescent stage",
+      "Incubation stage",
+      "Prodromal stage",
+      "Exposure stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Convalescent stage\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18295,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the difference between \"medical asepsis\" (clean technique) and \"surgical asepsis\" (sterile technique)?",
+    "options": [
+      "Medical asepsis reduces the number and spread of microorganisms; surgical asepsis eliminates ALL microorganisms, including spores, from a designated field or object",
+      "Medical asepsis requires sterile gloves for taking blood pressure",
+      "Surgical asepsis applies only to wiping a bedrail",
+      "Both terms mean leaving instruments unwashed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medical asepsis reduces the number and spread of microorganisms; surgical asepsis eliminates ALL microorganisms, including spores, from a designated field or object\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18296,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which five moments define the WHO \"My 5 Moments for Hand Hygiene\" in patient care?",
+    "options": [
+      "Before touching a patient, before a clean/aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings",
+      "Before breakfast, after lunch, before dinner, at midnight, and at 6 AM",
+      "Only before entering the hospital building and only after leaving",
+      "Only when wearing double gloves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Before touching a patient, before a clean/aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18297,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the difference between \"colonization\" and \"infection\"?",
+    "options": [
+      "Colonization means microorganisms are present and multiplying on/in a host without causing tissue invasion or clinical illness; infection occurs when invading microbes cause cellular/tissue injury and clinical response",
+      "Colonization always causes septic shock within minutes",
+      "Infection never involves microorganisms",
+      "Both words mean identical clinical disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Colonization means microorganisms are present and multiplying on/in a host without causing tissue invasion or clinical illness; infection occurs when invading microbes cause cellular/tissue injury and clinical response\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18298,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "One-liner: What is a Healthcare-Associated Infection (HAI / nosocomial infection)?",
+    "options": [
+      "An infection acquired by a patient while receiving healthcare in a hospital or other care setting that was not present or incubating at admission",
+      "Any genetic trait inherited from parents",
+      "A seasonal sunburn from outdoor hiking",
+      "A normal physiological heartbeat"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An infection acquired by a patient while receiving healthcare in a hospital or other care setting that was not present or incubating at admission\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18299,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a \"fomite\" in infection transmission?",
+    "options": [
+      "An inanimate object or surface (such as bedrails, stethoscopes, doorknobs, or equipment) that can harbor and transmit infectious agents indirectly",
+      "A type of white blood cell",
+      "A sterile surgical drape",
+      "A normal saline bag"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An inanimate object or surface (such as bedrails, stethoscopes, doorknobs, or equipment) that can harbor and transmit infectious agents indirectly\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18300,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "One-liner: What is a \"vector\" in disease transmission?",
+    "options": [
+      "A living organism (such as a mosquito, tick, or flea) that transmits an infectious agent from a reservoir to a host",
+      "A wooden tongue depressor",
+      "A disposable glove",
+      "A handwashing sink"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A living organism (such as a mosquito, tick, or flea) that transmits an infectious agent from a reservoir to a host\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18301,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is wearing gloves NOT a substitute for hand hygiene?",
+    "options": [
+      "Gloves can have microscopic defects or tear, and hands can become contaminated during glove removal—so hand hygiene is required before putting gloves on and immediately after removing them",
+      "Gloves sterilize the skin underneath",
+      "Bacteria cannot exist on gloved hands",
+      "Hand hygiene damages latex or nitrile permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gloves can have microscopic defects or tear, and hands can become contaminated during glove removal—so hand hygiene is required before putting gloves on and immediately after removing them\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18302,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How long should handwashing with soap and water be performed to effectively remove transient microbes and soil?",
+    "options": [
+      "Perform thorough friction/lathering across all hand surfaces (palms, backs of hands, between fingers, thumbs, fingertips/nails, and wrists per policy) for at least ~20 seconds (or total wash time per protocol), then rinse and dry with a clean towel",
+      "Splash water for 1 second and shake hands dry",
+      "Rub only one thumb for 2 seconds",
+      "Dry hands on a dirty gown"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform thorough friction/lathering across all hand surfaces (palms, backs of hands, between fingers, thumbs, fingertips/nails, and wrists per policy) for at least ~20 seconds (or total wash time per protocol), then rinse and dry with a clean towel\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18303,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the difference between \"disinfection\" and \"sterilization\"?",
+    "options": [
+      "Disinfection eliminates most pathogenic microorganisms (usually excluding high levels of bacterial spores) on inanimate surfaces; sterilization destroys ALL microbial life, including bacterial spores",
+      "Disinfection destroys 100% of bacterial spores on surgical implants; sterilization only dusts a table",
+      "Both terms mean rinsing with tap water",
+      "Sterilization applies only to bedsheets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Disinfection eliminates most pathogenic microorganisms (usually excluding high levels of bacterial spores) on inanimate surfaces; sterilization destroys ALL microbial life, including bacterial spores\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18304,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which portal of entry is bypassed when a patient has an indwelling urinary catheter or central venous line?",
+    "options": [
+      "Intact skin/mucosal barriers are breached or bypassed, giving pathogens direct access to sterile tissues or the bloodstream",
+      "No barriers are ever bypassed by invasive lines",
+      "Invasive catheters increase natural skin thickness",
+      "Catheters prevent all bacterial growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intact skin/mucosal barriers are breached or bypassed, giving pathogens direct access to sterile tissues or the bloodstream\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 18305,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which host factor increases susceptibility to infection?",
+    "options": [
+      "Immunosuppression, malnutrition, chronic illness, extreme age (infants/older adults), open wounds, or invasive devices",
+      "Intact skin and normal immune function",
+      "Adequate sleep and balanced nutrition",
+      "Up-to-date immunizations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immunosuppression, malnutrition, chronic illness, extreme age (infants/older adults), open wounds, or invasive devices\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18306,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is \"surgical hand antisepsis\" (surgical scrub) intended to achieve before an invasive surgical procedure?",
+    "options": [
+      "Remove transient microbes and substantially reduce resident skin flora on hands and forearms prior to donning sterile gown and gloves",
+      "Replace sterile surgical gloves",
+      "Dry hands on a reusable cloth towel",
+      "Sterilize the operating room air"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remove transient microbes and substantially reduce resident skin flora on hands and forearms prior to donning sterile gown and gloves\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18307,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should artificial fingernails, nail enhancements, or chipped nail polish be avoided in direct patient care/surgical areas per infection-control policy?",
+    "options": [
+      "They can harbor pathogens underneath/along nails, resist effective cleaning/hand hygiene, and increase glove puncture risk",
+      "Artificial nails kill bacteria on contact",
+      "Fingernails never trap microorganisms",
+      "Nail length has no effect on glove integrity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They can harbor pathogens underneath/along nails, resist effective cleaning/hand hygiene, and increase glove puncture risk\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18308,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a \"carrier\" in epidemiology/infection control?",
+    "options": [
+      "A person or animal who harbors a specific infectious agent without discernible clinical symptoms and can potentially transmit it to others",
+      "A plastic specimen bag",
+      "A blood pressure cuff",
+      "A hospital billing code"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A person or animal who harbors a specific infectious agent without discernible clinical symptoms and can potentially transmit it to others\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18309,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What does \"antisepsis\" mean?",
+    "options": [
+      "Application of an antimicrobial agent/antiseptic to living tissue (such as skin or mucous membranes) to inhibit or destroy microorganisms",
+      "Sterilizing a metal surgical instrument in an autoclave",
+      "Sweeping a hallway floor",
+      "Measuring body temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Application of an antimicrobial agent/antiseptic to living tissue (such as skin or mucous membranes) to inhibit or destroy microorganisms\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18310,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When using alcohol-based hand rub (ABHR), how should it be applied?",
+    "options": [
+      "Apply enough product to cover all surfaces of both hands and rub hands together until dry (do not wipe off before dry, as evaporation/contact time is part of antimicrobial action)",
+      "Use one tiny drop and wipe it off with a tissue after 1 second",
+      "Apply on top of visibly muddy hands",
+      "Rinse hands with water right after applying ABHR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply enough product to cover all surfaces of both hands and rub hands together until dry (do not wipe off before dry, as evaporation/contact time is part of antimicrobial action)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18311,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which portal of exit is most directly involved when a patient coughs or sneezes respiratory secretions?",
+    "options": [
+      "Respiratory tract (nose/mouth)",
+      "Intact toenail",
+      "Hair follicle on the scalp",
+      "Ear lobe"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Respiratory tract (nose/mouth)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18312,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is hand hygiene after touching patient surroundings (even without touching the patient directly) included in WHO hand hygiene guidance?",
+    "options": [
+      "Bedrails, overbed tables, IV pumps, and monitors near a patient can become contaminated with pathogens, which can transfer to the nurse's hands and spread to other patients or surfaces",
+      "Hospital furniture is sterile",
+      "Pathogens cannot survive on bedrails",
+      "Hand hygiene is only needed after eating lunch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bedrails, overbed tables, IV pumps, and monitors near a patient can become contaminated with pathogens, which can transfer to the nurse's hands and spread to other patients or surfaces\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18313,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse enters a patient's room, checks the patient's radial pulse and IV infusion, and then steps out to chart. Which hand-hygiene moments apply?",
+    "options": [
+      "Perform hand hygiene before touching the patient and immediately after touching the patient (and after touching surroundings if applicable)",
+      "Perform hand hygiene only at the start of the next day",
+      "No hand hygiene is needed if gloves were not worn",
+      "Wipe hands on a dry paper towel only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform hand hygiene before touching the patient and immediately after touching the patient (and after touching surroundings if applicable)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18314,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "After assisting a patient with an emesis basin, a nurse removes her gloves and sees blood/vomitus on her right hand. What should she do?",
+    "options": [
+      "Wash hands thoroughly with soap and water rather than using alcohol rub alone",
+      "Use only a quick dab of alcohol rub",
+      "Put on clean gloves over the soiled hand",
+      "Leave the room without washing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Wash hands thoroughly with soap and water rather than using alcohol rub alone\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18315,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has confirmed Clostridioides difficile diarrhea. A nurse finishes caring for the patient and removes her gown and gloves. Which hand-hygiene method is best?",
+    "options": [
+      "Wash hands with soap and water because alcohol-based hand rubs do not reliably kill C. difficile spores",
+      "Rely solely on alcohol-based hand rub",
+      "Skip hand hygiene because a gown was worn",
+      "Rinse with cold water for 1 second"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Wash hands with soap and water because alcohol-based hand rubs do not reliably kill C. difficile spores\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18316,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is about to insert a peripheral IV catheter and prepares a sterile field/supplies. Which type of asepsis is critical during the invasive procedure?",
+    "options": [
+      "Surgical asepsis (sterile technique) for sterile entry/supplies alongside standard precautions and skin antisepsis",
+      "No asepsis needed",
+      "Wiping the insertion site with a dirty cloth",
+      "Touching the sterile needle tip with bare unwashed fingers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Surgical asepsis (sterile technique) for sterile entry/supplies alongside standard precautions and skin antisepsis\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18317,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient admitted 4 days ago with a hip fracture develops fever, wound redness, and purulent drainage at the surgical incision site. How is this classified?",
+    "options": [
+      "A healthcare-associated infection (HAI / surgical site infection)",
+      "Normal healthy bone growth",
+      "An incubation period before exposure",
+      "A seasonal allergy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A healthcare-associated infection (HAI / surgical site infection)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18318,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient exposed to an infectious respiratory virus has no symptoms yet during the first 3 days after exposure. Which stage of infection is this?",
+    "options": [
+      "Incubation stage",
+      "Convalescent stage",
+      "Recovery stage",
+      "Discharge stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Incubation stage\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18319,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient with influenza has low-grade fever, body aches, and fatigue for 1 day before developing high fever, cough, and sore throat. Those initial vague symptoms represent which stage?",
+    "options": [
+      "Prodromal stage",
+      "Convalescent stage",
+      "Sterilization stage",
+      "Post-mortem stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prodromal stage\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18320,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient recovering from pneumonia has normal temperature, improving energy, and resolving cough. Which stage of infection is this?",
+    "options": [
+      "Convalescent stage",
+      "Incubation stage",
+      "Prodromal stage",
+      "Exposure stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Convalescent stage\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18321,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse cleans a patient's overbed table and bedrail with a hospital-approved disinfectant wipe and then performs hand hygiene. Which link in the chain of infection is she addressing?",
+    "options": [
+      "Mode of transmission (reducing indirect contact spread via contaminated surfaces/fomites and hands)",
+      "Increasing susceptibility of the host",
+      "Creating a new infectious agent",
+      "Bypassing skin barriers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mode of transmission (reducing indirect contact spread via contaminated surfaces/fomites and hands)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18322,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse applies alcohol-based hand rub to her hands and rubs them for 5 seconds before wiping them dry on her apron. What mistake did she make?",
+    "options": [
+      "She did not rub all surfaces thoroughly until completely dry and wiped the rub off prematurely",
+      "She used an antimicrobial agent",
+      "She cleaned her hands before care",
+      "There was no mistake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"She did not rub all surfaces thoroughly until completely dry and wiped the rub off prematurely\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18323,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has MRSA growing on a nasal swab culture without any signs or symptoms of illness or tissue infection. How is this described?",
+    "options": [
+      "Colonization (presence and multiplication of microorganisms without active tissue invasion/clinical infection)",
+      "Active septic shock",
+      "Convalescent recovery",
+      "Sterilization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Colonization (presence and multiplication of microorganisms without active tissue invasion/clinical infection)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18324,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is caring for an immunocompromised neutropenic patient. Which infection- control practice is essential?",
+    "options": [
+      "Strict hand hygiene, protecting from sick contacts/infection sources, maintaining sterile/clean technique for procedures, and reporting any fever or infection signs immediately",
+      "Skipping hand hygiene before entering the room",
+      "Allowing visitors with active respiratory illness to visit freely",
+      "Ignoring a new fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strict hand hygiene, protecting from sick contacts/infection sources, maintaining sterile/clean technique for procedures, and reporting any fever or infection signs immediately\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18325,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse uses chlorhexidine/alcohol skin prep on a patient's intact skin prior to venipuncture. Is this antisepsis or disinfection?",
+    "options": [
+      "Antisepsis (applying an antimicrobial preparation to living skin to reduce microorganisms)",
+      "Sterilization of a metal surgical instrument",
+      "Mopping a floor",
+      "Measuring blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antisepsis (applying an antimicrobial preparation to living skin to reduce microorganisms)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18326,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A surgical instrument that enters sterile body tissue must undergo what level of microbial processing before reuse?",
+    "options": [
+      "Sterilization (destroying all microorganisms including bacterial spores) per central sterile processing standards",
+      "Wiping with a dry paper towel",
+      "Rinsing with cold tap water only",
+      "Leaving it on a counter overnight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sterilization (destroying all microorganisms including bacterial spores) per central sterile processing standards\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18327,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse finishes adjusting a patient's IV pump and bedrail, does not touch the patient directly, and walks out of the room. What should she do?",
+    "options": [
+      "Perform hand hygiene after touching patient surroundings",
+      "No hand hygiene is needed because she did not touch the patient",
+      "Shake hands with the next patient immediately",
+      "Put on dirty gloves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform hand hygiene after touching patient surroundings\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18328,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which component of the chain of infection is represented by a contaminated needle or an unwashed stethoscope?",
+    "options": [
+      "Mode of transmission (indirect contact via contaminated fomite/object)",
+      "Susceptible host",
+      "Convalescent recovery",
+      "Normal blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mode of transmission (indirect contact via contaminated fomite/object)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18329,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse wears clean examination gloves while emptying a urinary drainage bag, removes the gloves, and then prepares to give oral medication to another patient. What must she do between removing gloves and touching the next patient/medications?",
+    "options": [
+      "Perform hand hygiene immediately after removing gloves (and before clean/aseptic tasks or touching another patient)",
+      "Skip hand hygiene because gloves protected her hands",
+      "Blow on her hands",
+      "Use the same gloves again"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform hand hygiene immediately after removing gloves (and before clean/aseptic tasks or touching another patient)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 18330,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which patient group is generally a \"susceptible host\" at greater risk of acquiring infection?",
+    "options": [
+      "A premature infant, older adult, or patient receiving immunosuppressive therapy or having invasive lines/wounds",
+      "A healthy person with intact skin and normal immunity",
+      "A sterile surgical drape",
+      "A hospital sink"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A premature infant, older adult, or patient receiving immunosuppressive therapy or having invasive lines/wounds\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18331,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse has long acrylic fingernails and chipped nail polish while working on a medical-surgical unit. Why is this a concern?",
+    "options": [
+      "Artificial nails and chipped polish can harbor microorganisms, hinder thorough hand hygiene, and increase glove perforation risk",
+      "Acrylic nails sterilize hands automatically",
+      "Nail polish has no effect on infection control",
+      "Long nails prevent needlesticks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Artificial nails and chipped polish can harbor microorganisms, hinder thorough hand hygiene, and increase glove perforation risk\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18332,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is teaching a patient and family about preventing respiratory/wound infections at home. Which habit is foundational?",
+    "options": [
+      "Regular, thorough hand hygiene (especially before eating/preparing food, after using the bathroom/coughing/sneezing, and before/after wound or device care)",
+      "Avoiding handwashing after using the restroom",
+      "Sharing contaminated wound dressings",
+      "Ignoring signs of redness, pus, or fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Regular, thorough hand hygiene (especially before eating/preparing food, after using the bathroom/coughing/sneezing, and before/after wound or device care)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18333,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which portal of exit is involved when bloodborne pathogens exit during an accidental needlestick or open bleeding wound?",
+    "options": [
+      "Blood / non-intact skin or vascular breach",
+      "Earwax",
+      "Intact hair shaft",
+      "Sweat gland alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood / non-intact skin or vascular breach\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18334,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is hand hygiene performed BEFORE a clean or aseptic procedure (such as preparing an IV or dressing a wound)?",
+    "options": [
+      "To prevent introducing microorganisms from the nurse's hands into a sterile field, wound, or vascular/urinary site",
+      "Because soap tastes better before lunch",
+      "To dry out the skin",
+      "Hand hygiene is only needed after procedures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To prevent introducing microorganisms from the nurse's hands into a sterile field, wound, or vascular/urinary site\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18335,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has recovered from typhoid fever but continues to harbor and shed Salmonella Typhi without symptoms. What is this individual considered?",
+    "options": [
+      "A carrier",
+      "A fomite",
+      "A sterile instrument",
+      "A vaccine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A carrier\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18336,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which sequence correctly lists the four stages of an infectious disease from exposure to recovery?",
+    "options": [
+      "Incubation stage → Prodromal stage → Illness stage → Convalescent stage",
+      "Convalescent stage → Illness stage → Prodromal stage → Incubation stage",
+      "Illness stage → Incubation stage → Convalescent stage → Prodromal stage",
+      "Prodromal stage → Convalescent stage → Incubation stage → Illness stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Incubation stage → Prodromal stage → Illness stage → Convalescent stage\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18337,
+    "examTags": [
+      "NF_INFECTION_HAND_HYGIENE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which summary statement best captures NORCET/PGI priorities for Basics of Infection and Hand Hygiene?",
+    "options": [
+      "Break the chain of infection at every opportunity; follow WHO hand-hygiene moments; use ABHR for visibly clean hands and soap and water when visibly soiled or after spore exposure (such as C. difficile); perform hand hygiene before and after gloving; and distinguish clean vs. sterile technique and disinfection vs. sterilization",
+      "Use ABHR instead of soap and water for visibly dirty hands and C. difficile",
+      "Skip hand hygiene after removing gloves",
+      "Treat colonization and severe sepsis identically without assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Break the chain of infection at every opportunity; follow WHO hand-hygiene moments; use ABHR for visibly clean hands and soap and water when visibly soiled or after spore exposure (such as C. difficile); perform hand hygiene before and after gloving; and distinguish clean vs. sterile technique and disinfection vs. sterilization\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  }
+]

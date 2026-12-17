@@ -1,0 +1,902 @@
+[
+  {
+    "id": 8167,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the fundamental pathophysiological defect in Diabetes Insipidus (DI)?",
+    "options": [
+      "Deficient secretion of antidiuretic hormone (ADH / vasopressin) from the posterior pituitary/hypothalamus (central DI) or impaired renal response to ADH (nephrogenic DI)",
+      "Lack of insulin from pancreatic beta cells",
+      "Excessive insulin secretion",
+      "Excessive aldosterone from adrenal cortex alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deficient secretion of antidiuretic hormone (ADH / vasopressin) from the posterior pituitary/hypothalamus (central DI) or impaired renal response to ADH (nephrogenic DI)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8168,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the hallmark clinical symptoms of untreated Diabetes Insipidus?",
+    "options": [
+      "Marked polyuria (large volumes of dilute urine) and intense thirst/polydipsia (with dehydration/hypernatremia if fluid intake cannot keep up)",
+      "Oliguria with hyponatremia and concentrated dark urine",
+      "High blood glucose of 500 mg/dL with ketonuria",
+      "Bradycardia with cold intolerance and dry skin only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked polyuria (large volumes of dilute urine) and intense thirst/polydipsia (with dehydration/hypernatremia if fluid intake cannot keep up)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8169,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Two days after transsphenoidal pituitary surgery, a patient has a urine output of 420 mL over 1 hour, urine specific gravity of 1.002, intense thirst, and serum sodium of 151 mEq/L. What condition should the nurse suspect?",
+    "options": [
+      "Central Diabetes Insipidus (post-pituitary surgery ADH deficiency)",
+      "SIADH",
+      "Hypoglycemia",
+      "Acute urinary retention"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central Diabetes Insipidus (post-pituitary surgery ADH deficiency)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8170,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which urine laboratory findings are characteristic of Diabetes Insipidus?",
+    "options": [
+      "High urine volume with low urine specific gravity (typically ~1.001–1.005) and low urine osmolality",
+      "Low urine volume with very high specific gravity (> 1.030) and high urine osmolality",
+      "High urine glucose above 500 mg/dL",
+      "Frank blood clots in all cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High urine volume with low urine specific gravity (typically ~1.001–1.005) and low urine osmolality\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8171,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which serum laboratory findings typically occur when water losses in Diabetes Insipidus are not fully replaced?",
+    "options": [
+      "Elevated serum sodium (hypernatremia) and elevated serum osmolality",
+      "Low serum sodium (hyponatremia) and low serum osmolality",
+      "Low blood sugar of 35 mg/dL",
+      "High platelet count above 900,000/µL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevated serum sodium (hypernatremia) and elevated serum osmolality\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8172,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the difference between Central DI and Nephrogenic DI?",
+    "options": [
+      "Central DI results from insufficient ADH release from the hypothalamus/posterior pituitary; Nephrogenic DI results from renal tubular unresponsiveness to ADH",
+      "Central DI is caused by kidney stones; Nephrogenic DI is caused by high blood sugar",
+      "There is no anatomical difference",
+      "Nephrogenic DI is caused by excess ADH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central DI results from insufficient ADH release from the hypothalamus/posterior pituitary; Nephrogenic DI results from renal tubular unresponsiveness to ADH\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8173,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with long-term lithium therapy develops polyuria, polydipsia, dilute urine (specific gravity 1.003), and elevated serum sodium despite normal ADH levels. Which type of DI is most likely?",
+    "options": [
+      "Nephrogenic Diabetes Insipidus (drug-induced renal resistance to ADH)",
+      "Central DI from excess ADH",
+      "SIADH",
+      "Diabetic ketoacidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nephrogenic Diabetes Insipidus (drug-induced renal resistance to ADH)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8174,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which synthetic vasopressin analog is commonly used to treat central Diabetes Insipidus?",
+    "options": [
+      "Desmopressin (DDAVP)",
+      "Regular insulin",
+      "Furosemide",
+      "Warfarin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Desmopressin (DDAVP)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8175,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI is receiving desmopressin (DDAVP) and fluid replacement. Which parameters should the nurse monitor closely to evaluate response and avoid overcorrection?",
+    "options": [
+      "Hourly/daily urine output and urine specific gravity, serum sodium and osmolality, daily weight, vital signs, and signs of fluid retention or hyponatremia",
+      "Serum lipase only",
+      "Bleeding time only",
+      "Pupil size only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hourly/daily urine output and urine specific gravity, serum sodium and osmolality, daily weight, vital signs, and signs of fluid retention or hyponatremia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8176,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is a patient with Diabetes Insipidus who has an impaired thirst mechanism or altered consciousness at particularly high risk?",
+    "options": [
+      "They cannot sense or access water to replace rapid free-water losses, risking severe hypernatremic dehydration and shock",
+      "They absorb water through their skin automatically",
+      "Their kidneys stop making urine completely",
+      "Their blood sugar drops to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They cannot sense or access water to replace rapid free-water losses, risking severe hypernatremic dehydration and shock\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8177,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with head trauma/traumatic brain injury has urine output of 350 mL/hr for 3 hours, urine specific gravity 1.001, and serum sodium 154 mEq/L. What is the priority nursing action?",
+    "options": [
+      "Notify the neuro/critical care provider immediately, track strict hourly I&O and urine specific gravity/osmolality, monitor serum sodium/neuro status, and administer prescribed fluids/desmopressin per orders",
+      "Restrict all fluids to 50 mL/day",
+      "Ignore the urine output because trauma patients urinate a lot",
+      "Give a loop diuretic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the neuro/critical care provider immediately, track strict hourly I&O and urine specific gravity/osmolality, monitor serum sodium/neuro status, and administer prescribed fluids/desmopressin per orders\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8178,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Where is Antidiuretic Hormone (ADH / vasopressin) synthesized and released?",
+    "options": [
+      "Synthesized in the hypothalamus (supraoptic and paraventricular nuclei) and stored/released from the posterior pituitary gland",
+      "Synthesized in the thyroid gland",
+      "Synthesized in the gallbladder",
+      "Synthesized in the spleen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Synthesized in the hypothalamus (supraoptic and paraventricular nuclei) and stored/released from the posterior pituitary gland\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8179,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "After starting desmopressin for central DI, a patient’s urine output drops from 380 mL/hr to 55 mL/hr, urine specific gravity rises from 1.002 to 1.015, and serum sodium trends from 152 toward 142 mEq/L. What does this indicate?",
+    "options": [
+      "Positive therapeutic response with restored water conservation and improving hypernatremia",
+      "Worsening diabetes insipidus",
+      "Acute urinary tract obstruction",
+      "Hypoglycemic shock"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Positive therapeutic response with restored water conservation and improving hypernatremia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8180,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neurohypophyseal hormone is primarily responsible for promoting free-water reabsorption in the renal collecting ducts?",
+    "options": [
+      "Antidiuretic hormone (ADH / vasopressin)",
+      "Insulin",
+      "Parathyroid hormone (PTH)",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antidiuretic hormone (ADH / vasopressin)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8181,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Diabetes Insipidus is thirsty and alert and asks for cool water while awaiting IV/medication orders. What should the nurse consider?",
+    "options": [
+      "Allow oral fluids as permitted by clinical/swallowing status and orders while tracking strict I&O, electrolytes, and provider guidance",
+      "Withhold all water from a thirsty, alert DI patient with hypernatremia without an order",
+      "Give concentrated hypertonic salt tablets",
+      "Ignore urine output measurements"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Allow oral fluids as permitted by clinical/swallowing status and orders while tracking strict I&O, electrolytes, and provider guidance\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8182,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How does Diabetes Insipidus differ from Diabetes Mellitus on routine urinalysis/glucose testing?",
+    "options": [
+      "Diabetes Insipidus produces large volumes of dilute urine WITHOUT glycosuria or hyperglycemia, whereas Diabetes Mellitus involves hyperglycemia and often glycosuria when elevated",
+      "Diabetes Insipidus always causes blood glucose > 600 mg/dL",
+      "Diabetes Mellitus causes low urine output only",
+      "Both are caused by lack of ADH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetes Insipidus produces large volumes of dilute urine WITHOUT glycosuria or hyperglycemia, whereas Diabetes Mellitus involves hyperglycemia and often glycosuria when elevated\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8183,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI receives an excessive dose of desmopressin and drinks large amounts of water, developing headache, nausea, confusion, and a serum sodium of 125 mEq/L. What complication occurred?",
+    "options": [
+      "Dilutional hyponatremia / water intoxication from over-antidiuresis",
+      "Hypernatremic dehydration",
+      "DKA",
+      "Hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dilutional hyponatremia / water intoxication from over-antidiuresis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8184,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neurological symptoms can develop if hypernatremia in severe untreated DI rises rapidly or markedly?",
+    "options": [
+      "Irritability, restlessness, lethargy, confusion, neuromuscular weakness, seizures, or coma",
+      "Sneezing and runny nose only",
+      "Hair loss only",
+      "Gingival hyperplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Irritability, restlessness, lethargy, confusion, neuromuscular weakness, seizures, or coma\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8185,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is caring for a patient after pituitary surgery and notices a \"triphasic\" pattern risk in water balance. What can occur after pituitary stalk/posterior lobe injury?",
+    "options": [
+      "Initial DI (polyuria/hypernatremia), followed by a phase of SIADH-like ADH release (water retention/hyponatremia), and then potential recurrent or permanent DI",
+      "Immediate permanent cure of all endocrine glands",
+      "Only high blood sugar",
+      "Only low platelets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Initial DI (polyuria/hypernatremia), followed by a phase of SIADH-like ADH release (water retention/hyponatremia), and then potential recurrent or permanent DI\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8186,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing measurement helps track rapid fluid shifts in Diabetes Insipidus?",
+    "options": [
+      "Strict hourly intake and output (I&O), urine specific gravity/osmolality, and daily/frequent weights",
+      "Checking radial pulse once a week",
+      "Measuring head circumference in adults",
+      "Checking stool guaiac once a month"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strict hourly intake and output (I&O), urine specific gravity/osmolality, and daily/frequent weights\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8187,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Diabetes Insipidus has a urine output of 320 mL/hr and poor skin turgor, dry tongue, and HR 114/min. What does this indicate?",
+    "options": [
+      "Ongoing polyuria with clinical signs of volume depletion/dehydration requiring urgent medical review and fluid/electrolyte management",
+      "Normal hydration",
+      "SIADH fluid overload",
+      "Resolution of polyuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ongoing polyuria with clinical signs of volume depletion/dehydration requiring urgent medical review and fluid/electrolyte management\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8188,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is desmopressin generally less effective as monotherapy in nephrogenic DI compared with central DI?",
+    "options": [
+      "Nephrogenic DI involves renal resistance/unresponsiveness to ADH at the kidney tubules rather than simple lack of circulating ADH",
+      "Desmopressin only treats low blood sugar",
+      "Nephrogenic DI is caused by excess insulin",
+      "Kidneys do not respond to water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nephrogenic DI involves renal resistance/unresponsiveness to ADH at the kidney tubules rather than simple lack of circulating ADH\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8189,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI is receiving intranasal or IV desmopressin. How should the nurse evaluate whether the medication is working?",
+    "options": [
+      "Monitor for decreased urine output, increased urine specific gravity, reduced excessive thirst, and stabilization of serum sodium toward normal",
+      "Monitor only for increased urine output to 500 mL/hr",
+      "Check serum amylase",
+      "Check bleeding time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor for decreased urine output, increased urine specific gravity, reduced excessive thirst, and stabilization of serum sodium toward normal\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 8190,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is a typical dilute urine specific gravity range seen in uncontrolled Diabetes Insipidus?",
+    "options": [
+      "Approximately 1.001 to 1.005",
+      "1.025 to 1.035",
+      "1.050 to 1.080",
+      "0.900 to 0.920"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximately 1.001 to 1.005\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8191,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Diabetes Insipidus has serum sodium of 156 mEq/L. Why must overly rapid correction of chronic/marked hypernatremia be avoided per provider orders?",
+    "options": [
+      "Lowering serum sodium too rapidly can cause water to shift into brain cells and trigger cerebral edema and neurological injury",
+      "Slow correction causes immediate kidney stones",
+      "Rapid correction lowers blood pressure to 250/150 mmHg",
+      "Sodium never shifts water across membranes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lowering serum sodium too rapidly can cause water to shift into brain cells and trigger cerebral edema and neurological injury\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8192,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition can cause central Diabetes Insipidus?",
+    "options": [
+      "Pituitary/hypothalamic surgery, traumatic brain injury, brain tumors, CNS infections, or infiltrative/vascular lesions",
+      "Mild iron deficiency",
+      "Ingrown toenail",
+      "Seasonal allergies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pituitary/hypothalamic surgery, traumatic brain injury, brain tumors, CNS infections, or infiltrative/vascular lesions\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8193,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Diabetes Insipidus has had a urine output of 3.8 L in the past 12 hours and complains of extreme thirst. What should the nurse include in the report to the physician?",
+    "options": [
+      "Cumulative and hourly urine output (3.8 L/12 hr), urine specific gravity/osmolality, vital signs, hydration status, and latest serum sodium/osmolality",
+      "Only the patient’s favorite color",
+      "Only foot length",
+      "No report needed because 3.8 L is normal in all cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cumulative and hourly urine output (3.8 L/12 hr), urine specific gravity/osmolality, vital signs, hydration status, and latest serum sodium/osmolality\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8194,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physiological stimulus normally triggers ADH release in a healthy person?",
+    "options": [
+      "Increased plasma/serum osmolality or significant hypovolemia/hypotension",
+      "Very low serum osmolality with fluid overload",
+      "High blood glucose of 400 mg/dL alone",
+      "Deep sleep alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased plasma/serum osmolality or significant hypovolemia/hypotension\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8195,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI is receiving desmopressin and develops a new headache, nausea, and serum sodium dropping from 142 to 129 mEq/L. What should the nurse do?",
+    "options": [
+      "Notify the healthcare provider promptly, assess neurological status and fluid balance, and hold/adjust desmopressin and water intake per orders",
+      "Encourage drinking 3 liters of plain water immediately",
+      "Give a large dose of desmopressin without orders",
+      "Ignore the headache and sodium drop"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Notify the healthcare provider promptly, assess neurological status and fluid balance, and hold/adjust desmopressin and water intake per orders\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8196,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical sign is expected in untreated DI with significant free-water loss?",
+    "options": [
+      "Polydipsia, polyuria, dry mucous membranes, poor skin turgor, and hypernatremia",
+      "Pitting peripheral edema with hyponatremia of 118 mEq/L",
+      "High urine specific gravity of 1.032",
+      "Fruity breath with Kussmaul breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Polydipsia, polyuria, dry mucous membranes, poor skin turgor, and hypernatremia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8197,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DI is ordered strict I&O. How should the nurse handle measuring large hourly urine volumes?",
+    "options": [
+      "Empty and record the urometer/collection container accurately every hour (without letting it overflow or remain unrecorded) and match intake and output carefully",
+      "Record urine only once every 3 days",
+      "Estimate by looking across the room",
+      "Discard urine without measuring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Empty and record the urometer/collection container accurately every hour (without letting it overflow or remain unrecorded) and match intake and output carefully\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8198,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte abnormality is classically associated with unreplaced free-water loss in Diabetes Insipidus?",
+    "options": [
+      "Hypernatremia (elevated serum sodium)",
+      "Hypokalemia of 1.5 mEq/L always",
+      "Severe hyponatremia",
+      "Low serum calcium of 4.0 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypernatremia (elevated serum sodium)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8199,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Diabetes Insipidus is scheduled for diagnostic testing (such as a water deprivation/desmopressin evaluation per endocrinology protocol). Why is close nursing supervision essential during diagnostic fluid testing?",
+    "options": [
+      "Patients with DI can develop rapid dehydration and hypernatremia if fluid is restricted, requiring close monitoring of vitals, weight, urine volume/osmolality, and serum sodium/osmolality",
+      "Fluid restriction has no risk in severe DI",
+      "Vital signs do not change during DI",
+      "Weight does not change with fluid loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Patients with DI can develop rapid dehydration and hypernatremia if fluid is restricted, requiring close monitoring of vitals, weight, urine volume/osmolality, and serum sodium/osmolality\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8200,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the main difference between urine specific gravity in Diabetes Insipidus versus SIADH?",
+    "options": [
+      "DI typically shows very low/dilute urine specific gravity (~1.001–1.005), whereas SIADH typically shows inappropriately concentrated urine (higher specific gravity/osmolality relative to low serum osmolality)",
+      "DI shows high specific gravity and SIADH shows low specific gravity",
+      "Both always have specific gravity of 1.035",
+      "Neither affects urine concentration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DI typically shows very low/dilute urine specific gravity (~1.001–1.005), whereas SIADH typically shows inappropriately concentrated urine (higher specific gravity/osmolality relative to low serum osmolality)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8201,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI is being discharged home on desmopressin. Which discharge instruction is important?",
+    "options": [
+      "Take desmopressin exactly as prescribed, monitor for excessive thirst/urination or signs of water retention/headache/confusion, keep follow-up appointments, and wear medical identification",
+      "Stop taking desmopressin without asking if urine decreases",
+      "Drink unlimited water without regard to symptoms or instructions",
+      "Skip all follow-up labs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Take desmopressin exactly as prescribed, monitor for excessive thirst/urination or signs of water retention/headache/confusion, keep follow-up appointments, and wear medical identification\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8202,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which term describes excessive urination?",
+    "options": [
+      "Polyuria",
+      "Oliguria",
+      "Anuria",
+      "Dysuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Polyuria\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8203,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI has a serum sodium of 150 mEq/L and is alert with intact thirst. How does thirst help protect this patient?",
+    "options": [
+      "Thirst stimulates water intake to offset excessive free-water excretion and limit extreme hypernatremia",
+      "Thirst stops the kidneys from filtering blood",
+      "Thirst lowers blood sugar",
+      "Thirst increases urine volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thirst stimulates water intake to offset excessive free-water excretion and limit extreme hypernatremia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8204,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is nephrogenic DI sometimes associated with chronic electrolyte or medication factors?",
+    "options": [
+      "Medications (like lithium) or certain metabolic/renal conditions can impair ADH receptor signaling or aquaporin function in the kidney",
+      "Because of high hemoglobin",
+      "Because of excess vitamin C",
+      "Because of low heart rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medications (like lithium) or certain metabolic/renal conditions can impair ADH receptor signaling or aquaporin function in the kidney\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8205,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DI has a urine output of 290 mL/hr and dry oral mucosa. Which nursing intervention supports oral comfort safely?",
+    "options": [
+      "Provide gentle oral care and fluids per medical orders/swallowing ability while tracking strict I&O and electrolytes",
+      "Give dry crackers with no fluids",
+      "Leave dry oral mucosa untreated",
+      "Give oral fluids to an unconscious patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provide gentle oral care and fluids per medical orders/swallowing ability while tracking strict I&O and electrolytes\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8206,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What happens to serum osmolality when a patient with Diabetes Insipidus loses large amounts of free water without replacement?",
+    "options": [
+      "Serum osmolality increases (becomes hyperosmolar)",
+      "Serum osmolality drops to 100 mOsm/kg",
+      "Serum osmolality stays 0",
+      "Urine osmolality becomes 1,200 mOsm/kg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum osmolality increases (becomes hyperosmolar)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8207,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Diabetes Insipidus is receiving IV hypotonic/maintenance fluid per provider order while serum sodium is 153 mEq/L. Why is monitoring vital signs and neuro status important during fluid replacement?",
+    "options": [
+      "To ensure adequate perfusion while watching for neurological changes or signs of overly rapid osmolality shifts or volume overload",
+      "Because fluid replacement causes blindness",
+      "Neuro status never changes in DI",
+      "Vital signs are not needed during IV therapy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To ensure adequate perfusion while watching for neurological changes or signs of overly rapid osmolality shifts or volume overload\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8208,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which diagnostic feature helps confirm Diabetes Insipidus when evaluating polyuria?",
+    "options": [
+      "Persistently dilute urine (low urine osmolality/specific gravity) despite elevated serum osmolality/sodium or water-deprivation testing per protocol",
+      "High blood glucose of 450 mg/dL",
+      "Low serum potassium of 2.0 mEq/L",
+      "High serum lipase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistently dilute urine (low urine osmolality/specific gravity) despite elevated serum osmolality/sodium or water-deprivation testing per protocol\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8209,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with head injury has urine output of 400 mL/hr. Which lab value would support Diabetes Insipidus rather than simple osmotic diuresis from hyperglycemia?",
+    "options": [
+      "Low urine specific gravity (~1.001–1.005) and normal blood glucose without glycosuria",
+      "Blood glucose of 580 mg/dL with heavy glycosuria",
+      "Serum potassium of 7.0 mEq/L",
+      "High platelet count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low urine specific gravity (~1.001–1.005) and normal blood glucose without glycosuria\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8210,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which gland releases ADH into the bloodstream?",
+    "options": [
+      "Posterior pituitary gland (neurohypophysis), after synthesis in the hypothalamus",
+      "Anterior pituitary gland alone",
+      "Adrenal cortex",
+      "Pancreas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Posterior pituitary gland (neurohypophysis), after synthesis in the hypothalamus\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8211,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI has been stable on desmopressin. Suddenly, urine output rises to 350 mL/hr and urine specific gravity is 1.002. What might this indicate?",
+    "options": [
+      "Waning/inadequate desmopressin effect or recurring DI requiring medical review and dose/fluid evaluation",
+      "Normal expected response",
+      "SIADH water retention",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Waning/inadequate desmopressin effect or recurring DI requiring medical review and dose/fluid evaluation\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8212,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom is NOT characteristic of Diabetes Insipidus?",
+    "options": [
+      "Inappropriately concentrated dark urine with hyponatremia and water retention",
+      "Large volumes of dilute urine (polyuria)",
+      "Intense thirst (polydipsia)",
+      "Dehydration and hypernatremia when water is not replaced"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inappropriately concentrated dark urine with hyponatremia and water retention\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 8213,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with central DI is receiving desmopressin and has a serum sodium of 140 mEq/L, urine output of 65 mL/hr, and clear alert mental status. How should the nurse interpret this?",
+    "options": [
+      "Well-controlled fluid/sodium balance and urine output; continue monitoring per protocol",
+      "Severe life-threatening hypernatremia",
+      "Complete anuria",
+      "Immediate need for emergency surgery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Well-controlled fluid/sodium balance and urine output; continue monitoring per protocol\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8214,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why does hypernatremia occur in uncompensated Diabetes Insipidus?",
+    "options": [
+      "Excessive free-water excretion in dilute urine concentrates extracellular sodium",
+      "The kidneys retain extra salt while excreting zero water",
+      "Insulin causes salt retention",
+      "Sodium is created by red blood cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive free-water excretion in dilute urine concentrates extracellular sodium\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8215,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with DI has a nursing care plan including \"Risk for Deficient Fluid Volume.\" Which nursing interventions support this goal?",
+    "options": [
+      "Monitor strict hourly I&O and urine specific gravity, assess hydration/vital signs/neuro status, administer ordered fluids and desmopressin accurately, and track daily weights and electrolytes",
+      "Restrict all fluids and ignore urine output",
+      "Give diuretics to increase urine volume further",
+      "Skip vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor strict hourly I&O and urine specific gravity, assess hydration/vital signs/neuro status, administer ordered fluids and desmopressin accurately, and track daily weights and electrolytes\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8216,
+    "examTags": [
+      "MSN_DIABETES_INSIPIDUS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical phrase best summarizes Diabetes Insipidus?",
+    "options": [
+      "ADH deficiency or renal resistance causing large volumes of dilute urine, thirst, and potential dehydration/hypernatremia",
+      "Excess ADH causing concentrated urine and hyponatremia",
+      "Insulin deficiency causing hyperglycemia and ketoacidosis",
+      "Low blood sugar causing shakiness and sweating"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"ADH deficiency or renal resistance causing large volumes of dilute urine, thirst, and potential dehydration/hypernatremia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  }
+]

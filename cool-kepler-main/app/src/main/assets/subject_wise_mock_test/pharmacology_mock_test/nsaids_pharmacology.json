@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12557,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does aspirin differ from all other NSAIDs in its mechanism of cyclooxygenase (COX) inhibition?",
+    "options": [
+      "Aspirin irreversibly acetylates and inactivates COX-1 and COX-2 (inhibiting platelet thromboxane A2 for the entire 7–10 day platelet lifespan)",
+      "Aspirin selectively blocks COX-2 only",
+      "Aspirin stimulates prostaglandin E2 synthesis",
+      "Aspirin is a reversible COX inhibitor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aspirin irreversibly acetylates and inactivates COX-1 and COX-2 (inhibiting platelet thromboxane A2 for the entire 7–10 day platelet lifespan)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12558,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Aspirin is strictly contraindicated in children and adolescents recovering from viral infections (influenza, varicella/chickenpox) due to the risk of:",
+    "options": [
+      "Reye's syndrome (acute fatty liver encephalopathy with vomiting, confusion, and cerebral edema)",
+      "Stevens-Johnson syndrome",
+      "Gray baby syndrome",
+      "Kernicterus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reye's syndrome (acute fatty liver encephalopathy with vomiting, confusion, and cerebral edema)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12559,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the earliest classic clinical sign of acute salicylate (aspirin) toxicity in adults?",
+    "options": [
+      "Tinnitus (ringing in the ears), vertigo, and hyperventilation (causing mixed respiratory alkalosis and high-anion-gap metabolic acidosis)",
+      "Pinpoint pupils and bradypnea",
+      "Severe bradycardia",
+      "Jaundice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tinnitus (ringing in the ears), vertigo, and hyperventilation (causing mixed respiratory alkalosis and high-anion-gap metabolic acidosis)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12560,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acetaminophen (Paracetamol) possesses analgesic and antipyretic properties without significant peripheral anti-inflammatory or antiplatelet activity because it:",
+    "options": [
+      "Inhibits prostaglandin synthesis predominantly in the CNS (peroxidase site) and is inactivated in peripheral inflamed tissues",
+      "Irreversibly blocks platelet COX-1",
+      "Stimulates mu-opioid receptors",
+      "Blocks histamine H1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibits prostaglandin synthesis predominantly in the CNS (peroxidase site) and is inactivated in peripheral inflamed tissues\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12561,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the maximum recommended daily dose of acetaminophen in a healthy adult to prevent hepatotoxicity?",
+    "options": [
+      "4,000 mg (4 g) per day (reduced to 2,000 mg/day in chronic alcoholics or liver disease)",
+      "8,000 mg per day",
+      "1,000 mg per day",
+      "10,000 mg per day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"4,000 mg (4 g) per day (reduced to 2,000 mg/day in chronic alcoholics or liver disease)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12562,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Acute acetaminophen overdose causes centrilobular hepatic necrosis due to accumulation of which toxic reactive metabolite when hepatic glutathione stores are depleted?",
+    "options": [
+      "NAPQI (N-acetyl-p-benzoquinone imine)",
+      "Normeperidine",
+      "Acetaldehyde",
+      "Thiocyanate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NAPQI (N-acetyl-p-benzoquinone imine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12563,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for acetaminophen poisoning, and how does it protect the liver?",
+    "options": [
+      "N-acetylcysteine (NAC) — replenishes hepatic glutathione stores and directly conjugates NAPQI",
+      "Flumazenil",
+      "Naloxone",
+      "Deferoxamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"N-acetylcysteine (NAC) — replenishes hepatic glutathione stores and directly conjugates NAPQI\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12564,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Non-selective NSAIDs (ibuprofen, naproxen, diclofenac, ketorolac) cause gastric mucosal ulceration and GI bleeding primarily by:",
+    "options": [
+      "Inhibiting COX-1-mediated synthesis of cytoprotective prostaglandins (PGE2 and PGI2) that maintain gastric mucus, bicarbonate, and mucosal blood flow",
+      "Increasing gastric acid secretion directly",
+      "Destroying parietal cells",
+      "Causing esophageal varices"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibiting COX-1-mediated synthesis of cytoprotective prostaglandins (PGE2 and PGI2) that maintain gastric mucus, bicarbonate, and mucosal blood flow\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12565,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which prostaglandin E1 analog is specifically approved to prevent NSAID-induced gastric ulcers in high-risk patients (and is contraindicated in pregnancy)?",
+    "options": [
+      "Misoprostol",
+      "Omeprazole",
+      "Sucralfate",
+      "Famotidine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Misoprostol\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12566,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why do NSAIDs precipitate acute kidney injury (prerenal azotemia) in dehydrated patients, elderly patients, or those taking ACE inhibitors and loop diuretics (\"Triple Whammy\")?",
+    "options": [
+      "NSAIDs block prostaglandin-mediated afferent arteriolar vasodilation, sharply reducing glomerular filtration pressure",
+      "NSAIDs cause renal stones",
+      "NSAIDs dilate the efferent arteriole",
+      "NSAIDs cause acute glomerulonephritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NSAIDs block prostaglandin-mediated afferent arteriolar vasodilation, sharply reducing glomerular filtration pressure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12567,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ketorolac is a potent parenteral/oral NSAID providing opioid-level analgesia for moderate-to-severe acute postoperative pain, but its total duration of use must NOT exceed:",
+    "options": [
+      "5 days (due to high risk of severe GI bleeding, peptic perforation, and acute renal failure)",
+      "30 days",
+      "14 days",
+      "24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"5 days (due to high risk of severe GI bleeding, peptic perforation, and acute renal failure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12568,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Indomethacin is administered intravenously in premature neonates to pharmacologically close which congenital cardiovascular defect?",
+    "options": [
+      "Patent Ductus Arteriosus (PDA — PGE2 keeps the ductus open; COX inhibition induces closure)",
+      "Atrial septal defect",
+      "Tetralogy of Fallot",
+      "Coarctation of the aorta"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Patent Ductus Arteriosus (PDA — PGE2 keeps the ductus open; COX inhibition induces closure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12569,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Celecoxib is a selective COX-2 inhibitor that reduces gastrointestinal ulcer risk compared to naproxen, but carries an FDA black box warning for:",
+    "options": [
+      "Increased risk of serious cardiovascular thrombotic events (myocardial infarction and stroke — blocks endothelial PGI2 without blocking platelet TXA2)",
+      "Agranulocytosis",
+      "Pulmonary fibrosis",
+      "Severe hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased risk of serious cardiovascular thrombotic events (myocardial infarction and stroke — blocks endothelial PGI2 without blocking platelet TXA2)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12570,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Celecoxib contains a sulfonamide moiety and is contraindicated in patients with a history of:",
+    "options": [
+      "Severe allergic reaction to sulfonamides or aspirin-exacerbated respiratory disease (Samter's triad)",
+      "Osteoarthritis",
+      "Rheumatoid arthritis",
+      "Primary dysmenorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe allergic reaction to sulfonamides or aspirin-exacerbated respiratory disease (Samter's triad)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12571,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why do aspirin and NSAIDs trigger severe bronchospasm in patients with Aspirin-Exacerbated Respiratory Disease (AERD / asthma + nasal polyps)?",
+    "options": [
+      "COX inhibition shunts arachidonic acid metabolism toward the 5-lipoxygenase pathway, increasing bronchoconstricting cysteinyl leukotrienes",
+      "Direct beta-2 blockade",
+      "Histamine release",
+      "Vagal stimulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"COX inhibition shunts arachidonic acid metabolism toward the 5-lipoxygenase pathway, increasing bronchoconstricting cysteinyl leukotrienes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12572,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which NSAID carries the highest cardiovascular thrombotic risk among traditional non-selective NSAIDs and is avoided in patients with coronary artery disease?",
+    "options": [
+      "Diclofenac (naproxen has the most favorable cardiovascular profile among non-selective NSAIDs)",
+      "Low-dose aspirin",
+      "Acetaminophen",
+      "Topical methyl salicylate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diclofenac (naproxen has the most favorable cardiovascular profile among non-selective NSAIDs)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12573,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "NSAIDs are strictly contraindicated during the THIRD trimester of pregnancy (>30 weeks gestation) because they can cause:",
+    "options": [
+      "Premature closure of the fetal ductus arteriosus (causing persistent pulmonary hypertension of the newborn) and oligohydramnios",
+      "Macrosomia",
+      "Gestational diabetes",
+      "Placenta previa"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Premature closure of the fetal ductus arteriosus (causing persistent pulmonary hypertension of the newborn) and oligohydramnios\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12574,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is the first-line anti-inflammatory treatment for an ACUTE gouty arthritis flare (when NSAIDs or corticosteroids are not used)?",
+    "options": [
+      "Colchicine (binds tubulin to inhibit neutrophil migration into the inflamed joint; give early within 36 hours of flare onset)",
+      "Allopurinol",
+      "Febuxostat",
+      "Probenecid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Colchicine (binds tubulin to inhibit neutrophil migration into the inflamed joint; give early within 36 hours of flare onset)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12575,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the earliest dose-limiting adverse effect indicating toxicity during acute colchicine therapy?",
+    "options": [
+      "Severe gastrointestinal distress (nausea, vomiting, cramping, and profuse diarrhea — stop colchicine immediately when GI symptoms appear)",
+      "Constipation",
+      "Hypertension",
+      "Tinnitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe gastrointestinal distress (nausea, vomiting, cramping, and profuse diarrhea — stop colchicine immediately when GI symptoms appear)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12576,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why should allopurinol or febuxostat NEVER be initiated during an acute gout attack, and why is colchicine/NSAID co-administered when starting urate-lowering therapy?",
+    "options": [
+      "Rapidly lowering serum uric acid mobilizes monosodium urate crystals from tissues, triggering severe rebound acute gout flares",
+      "Allopurinol causes acute renal failure during flares",
+      "Allopurinol neutralizes colchicine",
+      "Uric acid rises during allopurinol initiation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapidly lowering serum uric acid mobilizes monosodium urate crystals from tissues, triggering severe rebound acute gout flares\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12577,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Allopurinol and febuxostat lower serum uric acid in chronic gout and tumor lysis syndrome by inhibiting which enzyme?",
+    "options": [
+      "Xanthine oxidase",
+      "Uricase",
+      "Cyclooxygenase",
+      "Dihydrofolate reductase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Xanthine oxidase\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12578,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Combining allopurinol with azathioprine or 6-mercaptopurine results in severe, potentially fatal bone marrow suppression because:",
+    "options": [
+      "Xanthine oxidase is required to inactivate 6-mercaptopurine/azathioprine; inhibiting it causes massive toxic drug accumulation",
+      "They precipitate in the stomach",
+      "Allopurinol destroys RBCs directly",
+      "Azathioprine induces allopurinol allergy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Xanthine oxidase is required to inactivate 6-mercaptopurine/azathioprine; inhibiting it causes massive toxic drug accumulation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12579,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pegloticase is an intravenous recombinant enzyme used for severe refractory tophaceous gout that converts uric acid into water-soluble allantoin. It is strictly contraindicated in:",
+    "options": [
+      "G6PD deficiency (hydrogen peroxide byproduct triggers severe hemolysis and methemoglobinemia)",
+      "Hypertension",
+      "Osteoarthritis",
+      "Chronic kidney disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"G6PD deficiency (hydrogen peroxide byproduct triggers severe hemolysis and methemoglobinemia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12580,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is the anchor conventional synthetic Disease-Modifying Antirheumatic Drug (DMARD) for Rheumatoid Arthritis?",
+    "options": [
+      "Low-dose weekly Methotrexate (7.5–25 mg ONCE WEEKLY — never daily!)",
+      "Ibuprofen",
+      "Colchicine",
+      "Celecoxib"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low-dose weekly Methotrexate (7.5–25 mg ONCE WEEKLY — never daily!)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12581,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which supplement is co-prescribed with low-dose methotrexate in rheumatoid arthritis to reduce mucositis, hepatotoxicity, and cytopenias without reducing efficacy?",
+    "options": [
+      "Folic acid (1 mg daily)",
+      "Vitamin K",
+      "Ascorbic acid",
+      "Calcium carbonate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Folic acid (1 mg daily)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12582,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Before initiating TNF-alpha inhibitors (etanercept, infliximab, adalimumab) for rheumatoid arthritis, which mandatory screening must be performed?",
+    "options": [
+      "Latent Tuberculosis screening (PPD skin test or QuantiFERON-TB Gold) and Hepatitis B serology (risk of reactivation of latent TB/HBV)",
+      "Serum uric acid",
+      "Audiometry",
+      "Bone mineral density"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Latent Tuberculosis screening (PPD skin test or QuantiFERON-TB Gold) and Hepatitis B serology (risk of reactivation of latent TB/HBV)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12583,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a topical NSAID gel applied over painful osteoarthritic knee or hand joints to provide localized COX inhibition with minimal systemic GI/renal toxicity?",
+    "options": [
+      "Diclofenac sodium topical gel (Voltaren)",
+      "Ketorolac",
+      "Indomethacin",
+      "Celecoxib"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diclofenac sodium topical gel (Voltaren)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12584,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Meloxicam and piroxicam belong to the oxicam NSAID class and have long elimination half-lives (~20–50 hours), permitting:",
+    "options": [
+      "Convenient once-daily dosing",
+      "Dosing every 2 hours",
+      "Intravenous bolus push only",
+      "Topical application only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Convenient once-daily dosing\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12585,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How do NSAIDs reduce fever (antipyretic action)?",
+    "options": [
+      "Inhibit COX-2-mediated PGE2 synthesis in the hypothalamic thermoregulatory center, resetting the elevated set-point",
+      "Directly cool peripheral blood vessels",
+      "Suppress sweat gland activity",
+      "Block thyroid hormone release"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibit COX-2-mediated PGE2 synthesis in the hypothalamic thermoregulatory center, resetting the elevated set-point\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12586,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why should oral NSAIDs (like ibuprofen or naproxen) be administered with food, milk, or an antacid?",
+    "options": [
+      "To minimize direct local gastric mucosal irritation and dyspepsia",
+      "Food doubles their anti-inflammatory potency",
+      "Food prevents renal toxicity",
+      "Food increases half-life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To minimize direct local gastric mucosal irritation and dyspepsia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12587,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which pharmacokinetic interaction occurs when ibuprofen is taken immediately before low-dose cardioprotective aspirin (81 mg)?",
+    "options": [
+      "Ibuprofen sterically blocks the COX-1 active site, preventing aspirin from irreversibly acetylating platelet COX-1 (give aspirin at least 30 minutes before or 8 hours after ibuprofen)",
+      "Ibuprofen doubles aspirin's antiplatelet effect",
+      "Ibuprofen destroys aspirin in the stomach",
+      "No interaction exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ibuprofen sterically blocks the COX-1 active site, preventing aspirin from irreversibly acetylating platelet COX-1 (give aspirin at least 30 minutes before or 8 hours after ibuprofen)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12588,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which uricosuric agent increases renal excretion of uric acid by inhibiting proximal tubular URAT1 reabsorption, but requires high fluid intake (2–3 L/day) to prevent uric acid kidney stones?",
+    "options": [
+      "Probenecid (ineffective if CrCl < 30–50 mL/min)",
+      "Allopurinol",
+      "Colchicine",
+      "Indomethacin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Probenecid (ineffective if CrCl < 30–50 mL/min)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12589,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Febuxostat carries an FDA black box warning compared to allopurinol for an increased risk of:",
+    "options": [
+      "Cardiovascular death (reserved for patients intolerant or unresponsive to allopurinol)",
+      "Stevens-Johnson syndrome",
+      "Agranulocytosis",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiovascular death (reserved for patients intolerant or unresponsive to allopurinol)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12590,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which genetic allele (HLA-B*5801) strongly predisposes patients of Han Chinese, Korean, or Thai descent to fatal allopurinol-induced Stevens-Johnson syndrome / DRESS?",
+    "options": [
+      "HLA-B*5801",
+      "HLA-B*5701",
+      "HLA-DR4",
+      "HLA-B27"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HLA-B*5801\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12591,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mefenamic acid is an anthranilic acid NSAID widely prescribed for primary dysmenorrhea because it:",
+    "options": [
+      "Inhibits endometrial prostaglandin F2α synthesis and antagonizes prostaglandin receptors, reducing uterine hypercontractility and menstrual cramping",
+      "Stimulates progesterone",
+      "Blocks oxytocin",
+      "Increases uterine blood flow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibits endometrial prostaglandin F2α synthesis and antagonizes prostaglandin receptors, reducing uterine hypercontractility and menstrual cramping\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12592,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which NSAID is a prodrug (converted to active sulfide metabolite) that has relatively weaker renal COX inhibition compared to indomethacin?",
+    "options": [
+      "Sulindac",
+      "Ketorolac",
+      "Piroxicam",
+      "Flurbiprofen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sulindac\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12593,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Nabumetone is a non-acidic prodrug NSAID converted in the liver to 6-MNA, offering lower direct gastric irritation because:",
+    "options": [
+      "It lacks a carboxylic acid group in the stomach (avoiding gastric mucosal ion trapping) and exhibits preferential COX-2 inhibition",
+      "It coats the stomach like sucralfate",
+      "It is an antacid",
+      "It is administered rectally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It lacks a carboxylic acid group in the stomach (avoiding gastric mucosal ion trapping) and exhibits preferential COX-2 inhibition\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12594,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How long prior to elective major surgery should aspirin be discontinued if hemostasis is critical?",
+    "options": [
+      "7 to 10 days (time required for bone marrow to release new functional platelets)",
+      "12 hours",
+      "24 hours",
+      "30 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"7 to 10 days (time required for bone marrow to release new functional platelets)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12595,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How long prior to surgery should reversible non-selective NSAIDs like ibuprofen be held?",
+    "options": [
+      "1 to 3 days (approximately 5 elimination half-lives, as platelet COX-1 recovers once drug clears)",
+      "14 days",
+      "30 days",
+      "2 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1 to 3 days (approximately 5 elimination half-lives, as platelet COX-1 recovers once drug clears)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12596,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antipyretic/analgesic is the ONLY safe over-the-counter option for pain and fever during all three trimesters of pregnancy?",
+    "options": [
+      "Acetaminophen (Paracetamol)",
+      "Ibuprofen",
+      "Naproxen",
+      "High-dose aspirin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acetaminophen (Paracetamol)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12597,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Topical capsaicin cream relieves localized osteoarthritis and postherpetic neuralgia pain by:",
+    "options": [
+      "Activating TRPV1 receptors on C-fiber nociceptors, depleting Substance P (causes initial burning sensation that subsides with regular application)",
+      "Blocking sodium channels like lidocaine",
+      "Inhibiting COX-2",
+      "Stimulating opioid receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Activating TRPV1 receptors on C-fiber nociceptors, depleting Substance P (causes initial burning sensation that subsides with regular application)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12598,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Leflunomide is an oral DMARD for rheumatoid arthritis that inhibits pyrimidine synthesis (dihydroorotate dehydrogenase) and is extremely teratogenic, requiring which washout procedure before pregnancy?",
+    "options": [
+      "Oral cholestyramine washout for 11 days until plasma metabolite levels are < 0.02 mg/L (otherwise drug persists up to 2 years via enterohepatic circulation)",
+      "24-hour water fast",
+      "IV normal saline for 6 hours",
+      "Single dose of vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oral cholestyramine washout for 11 days until plasma metabolite levels are < 0.02 mg/L (otherwise drug persists up to 2 years via enterohepatic circulation)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12599,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sulfasalazine is used in rheumatoid arthritis and ulcerative colitis and is cleaved by colonic bacteria into 5-aminosalicylic acid (5-ASA) and sulfapyridine. Which side effect should patients expect?",
+    "options": [
+      "Harmless yellow-orange discoloration of urine and skin, photosensitivity, and reversible oligospermia in men",
+      "Permanent blindness",
+      "Severe hypertension",
+      "Thyroid storm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Harmless yellow-orange discoloration of urine and skin, photosensitivity, and reversible oligospermia in men\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12600,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tofacitinib and upadacitinib are oral targeted synthetic DMARDs for rheumatoid arthritis that act by inhibiting:",
+    "options": [
+      "Janus Kinase (JAK) intracellular signaling enzymes",
+      "Cyclooxygenase-1",
+      "Xanthine oxidase",
+      "Phosphodiesterase-4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Janus Kinase (JAK) intracellular signaling enzymes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12601,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the mechanism of action of Nimesulide, and why is its use restricted or banned in pediatrics in many countries?",
+    "options": [
+      "Preferential COX-2 inhibitor associated with idiosyncratic severe hepatotoxicity (fulminant hepatic failure)",
+      "Causes Reye syndrome exclusively",
+      "Causes severe hypoglycemia",
+      "Causes blindness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Preferential COX-2 inhibitor associated with idiosyncratic severe hepatotoxicity (fulminant hepatic failure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12602,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In acute salicylate poisoning, why is intravenous sodium bicarbonate administered alongside aggressive fluid resuscitation?",
+    "options": [
+      "Alkalinizes plasma (reducing CNS entry of salicylate) and alkalinizes urine (pH 7.5–8.0), trapping ionized salicylate in renal tubules for rapid excretion",
+      "Neutralizes stomach acid",
+      "Reverses tinnitus directly",
+      "Prevents hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alkalinizes plasma (reducing CNS entry of salicylate) and alkalinizes urine (pH 7.5–8.0), trapping ionized salicylate in renal tubules for rapid excretion\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12603,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary and lifestyle modification should be taught to a patient taking allopurinol for chronic gout?",
+    "options": [
+      "Drink at least 2 liters of water daily, limit purine-rich organ meats/shellfish, avoid alcohol (especially beer) and high-fructose corn syrup",
+      "Follow a high-protein ketogenic diet",
+      "Restrict fluid intake to 1 liter/day",
+      "Take low-dose aspirin daily"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Drink at least 2 liters of water daily, limit purine-rich organ meats/shellfish, avoid alcohol (especially beer) and high-fructose corn syrup\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12604,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why does low-dose aspirin (75–325 mg/day) paradoxically worsen hyperuricemia and precipitate gout?",
+    "options": [
+      "Low-dose salicylates inhibit renal tubular uric acid secretion (high doses >3 g/day are uricosuric)",
+      "Aspirin breaks down DNA into purines",
+      "Aspirin blocks xanthine oxidase",
+      "Aspirin dehydrates the patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low-dose salicylates inhibit renal tubular uric acid secretion (high doses >3 g/day are uricosuric)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12605,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which ophthalmic NSAID (ketorolac tromethamine or nepafenac drops) is prescribed after cataract surgery to prevent:",
+    "options": [
+      "Postoperative ocular inflammation and cystoid macular edema",
+      "Acute angle-closure glaucoma",
+      "Bacterial endophthalmitis",
+      "Cataract recurrence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Postoperative ocular inflammation and cystoid macular edema\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12606,
+    "examTags": [
+      "PHARM_NSAIDS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which clinical finding in a patient taking chronic NSAIDs indicates occult upper gastrointestinal bleeding requiring immediate evaluation?",
+    "options": [
+      "Black tarry stools (melena), coffee-ground emesis, unexplained fatigue/pallor, and falling hemoglobin",
+      "Bright red urine",
+      "Yellow sclera",
+      "Clay-colored stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Black tarry stools (melena), coffee-ground emesis, unexplained fatigue/pallor, and falling hemoglobin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

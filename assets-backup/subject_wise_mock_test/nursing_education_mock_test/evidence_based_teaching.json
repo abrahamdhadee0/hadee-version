@@ -1,0 +1,827 @@
+[
+  {
+    "id": 24103,
+    "question": "Evidence-based teaching integrates the best available research evidence on learning and instruction with:",
+    "options": [
+      "Teacher professional judgment, classroom context, and learner needs/values",
+      "Blindly copying a single study without considering context",
+      "Ignoring student learning data",
+      "Treating every instructional claim as equally proven"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Teacher professional judgment, classroom context, and learner needs/values",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24104,
+    "question": "Why does evidence-based teaching emphasize combining research findings with local context?",
+    "options": [
+      "What works in one classroom or sample still requires adaptation to learners' prior knowledge, culture, and constraints",
+      "Research findings never apply anywhere",
+      "Context never changes outcomes",
+      "Teachers do not need judgment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: What works in one classroom or sample still requires adaptation to learners' prior knowledge, culture, and constraints",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24105,
+    "question": "In cognitive load theory, \"intrinsic load\" refers to the complexity inherent in:",
+    "options": [
+      "The material itself and element interactivity relative to the learner's prior knowledge",
+      "Poorly designed slides and distractions",
+      "Classroom noise",
+      "Grading rubrics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The material itself and element interactivity relative to the learner's prior knowledge",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24106,
+    "question": "4. \"Extraneous load\" in instruction is caused by:",
+    "options": [
+      "Poorly designed instructional materials or unnecessary distractions that waste working memory",
+      "Challenging subject matter",
+      "Prior schema activation",
+      "Focused practice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Poorly designed instructional materials or unnecessary distractions that waste working memory",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24107,
+    "question": "The \"redundancy effect\" in multimedia learning warns against:",
+    "options": [
+      "Presenting identical lengthy text on screen while reading the exact same words aloud simultaneously",
+      "Using clear diagrams alongside concise explanations",
+      "Spacing practice over time",
+      "Checking understanding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Presenting identical lengthy text on screen while reading the exact same words aloud simultaneously",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24108,
+    "question": "The \"split-attention effect\" occurs when learners must:",
+    "options": [
+      "Mentally integrate separated sources of information (such as a diagram and distant text) that could be integrated",
+      "Listen to a single clear explanation",
+      "Space retrieval across days",
+      "Summarize in their own words"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Mentally integrate separated sources of information (such as a diagram and distant text) that could be integrated",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24109,
+    "question": "The \"modality effect\" suggests that when a visual diagram is complex, pairing it with:",
+    "options": [
+      "Brief spoken narration can lighten visual working memory load compared to dense on-screen text",
+      "Long walls of small text on the same slide",
+      "Flashing animations",
+      "Background music"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Brief spoken narration can lighten visual working memory load compared to dense on-screen text",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24110,
+    "question": "Worked examples are particularly helpful for novice learners because they:",
+    "options": [
+      "Show step-by-step problem-solving procedures and reduce early trial-and-error working memory overload",
+      "Replace all independent practice permanently",
+      "Prevent learners from ever solving problems alone",
+      "Require no explanation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Show step-by-step problem-solving procedures and reduce early trial-and-error working memory overload",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24111,
+    "question": "As learners gain expertise in a domain, over-reliance on detailed guidance meant for novices can sometimes cause:",
+    "options": [
+      "The expertise reversal effect, where guidance that helps novices can hinder or slow more knowledgeable learners",
+      "Instant memory loss",
+      "Higher IQ scores automatically",
+      "Zero need for assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The expertise reversal effect, where guidance that helps novices can hinder or slow more knowledgeable learners",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24112,
+    "question": "10. \"Neuromyths\" in education are best described as:",
+    "options": [
+      "Popular misconceptions about the brain and learning that misinterpret or overextend neuroscience evidence",
+      "Proven principles of memory consolidation",
+      "Peer-reviewed randomized trials",
+      "Validated classroom assessments"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Popular misconceptions about the brain and learning that misinterpret or overextend neuroscience evidence",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24113,
+    "question": "Evidence from cognitive and educational psychology generally finds weak or unsupported claims for matching instruction strictly to:",
+    "options": [
+      "Fixed \"learning styles\" (such as visual vs. auditory learner labels) as the primary driver of outcomes",
+      "Prior knowledge and task demands",
+      "Retrieval practice",
+      "Clear goals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Fixed \"learning styles\" (such as visual vs. auditory learner labels) as the primary driver of outcomes",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24114,
+    "question": "Active learning in classrooms is best characterized as:",
+    "options": [
+      "Engaging students cognitively in meaningful activities—discussing, solving, explaining, and checking ideas—rather than passive listening alone",
+      "Random busywork without learning goals",
+      "Eliminating teacher explanation completely",
+      "Students talking off-topic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Engaging students cognitively in meaningful activities—discussing, solving, explaining, and checking ideas—rather than passive listening alone",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24115,
+    "question": "13. \"Wait time\" after a teacher asks a question is supported by classroom research because giving a few seconds of silence:",
+    "options": [
+      "Allows more students to formulate thoughtful answers and improves response quality and participation",
+      "Wastes instructional time",
+      "Forces teachers to answer their own question immediately",
+      "Discourages thinking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Allows more students to formulate thoughtful answers and improves response quality and participation",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24116,
+    "question": "14. \"Cold calling\" or equitable questioning routines, when paired with a supportive climate, help ensure that:",
+    "options": [
+      "Thinking and participation are distributed across the class rather than dominated by a few volunteers",
+      "Only one student ever speaks",
+      "Humiliation is used to motivate",
+      "Questions are never answered"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Thinking and participation are distributed across the class rather than dominated by a few volunteers",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24117,
+    "question": "15. \"Check for understanding\" routines (such as exit tickets or mini-whiteboards) help teachers:",
+    "options": [
+      "Gather real-time evidence of comprehension across learners and adjust instruction before moving on",
+      "Wait until the final exam to discover confusion",
+      "Assign punitive pop grades",
+      "Skip reteach opportunities"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Gather real-time evidence of comprehension across learners and adjust instruction before moving on",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24118,
+    "question": "Explicit (direct) instruction is especially valuable when:",
+    "options": [
+      "Introducing new foundational concepts, step-by-step procedures, or complex skills to novices",
+      "Students already possess deep mastery",
+      "No clear objective exists",
+      "Discovery alone would cause confusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Introducing new foundational concepts, step-by-step procedures, or complex skills to novices",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24119,
+    "question": "Guided inquiry and problem-based learning are most effective when supported by:",
+    "options": [
+      "Sufficient prior foundational knowledge, clear prompts, scaffolding, and structured debriefing/consolidation",
+      "Complete absence of teacher guidance or feedback",
+      "Unchecked misconceptions left uncorrected",
+      "No clear goals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sufficient prior foundational knowledge, clear prompts, scaffolding, and structured debriefing/consolidation",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24120,
+    "question": "18. \"Dual coding\" in instructional design pairs:",
+    "options": [
+      "Relevant visual graphics/diagrams with concise verbal explanation to support distinct mental representations",
+      "Decorative clip-art unrelated to the concept",
+      "Two contradictory explanations",
+      "Silent reading only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Relevant visual graphics/diagrams with concise verbal explanation to support distinct mental representations",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24121,
+    "question": "The \"generation effect\" in learning research indicates that information is often remembered better when learners:",
+    "options": [
+      "Actively generate an answer, summary, or connection rather than merely reading a pre-given answer",
+      "Copy answers passively",
+      "Skip trying",
+      "Only listen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Actively generate an answer, summary, or connection rather than merely reading a pre-given answer",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24122,
+    "question": "20. \"Pre-testing\" or asking a diagnostic question before teaching a topic can benefit learning by:",
+    "options": [
+      "Activating relevant prior knowledge, directing attention to key distinctions, and priming memory for subsequent instruction",
+      "Lowering final grades automatically",
+      "Replacing instruction",
+      "Causing permanent confusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Activating relevant prior knowledge, directing attention to key distinctions, and priming memory for subsequent instruction",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24123,
+    "question": "In evidence synthesis, a \"systematic review\" differs from an informal opinion piece because it:",
+    "options": [
+      "Uses explicit, transparent search and inclusion criteria to locate, appraise, and synthesize relevant studies",
+      "Cites only one favorite study",
+      "Ignores study quality",
+      "Relies purely on anecdote"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Uses explicit, transparent search and inclusion criteria to locate, appraise, and synthesize relevant studies",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24124,
+    "question": "A \"meta-analysis\" statistically combines results across multiple comparable studies to estimate:",
+    "options": [
+      "An overall pooled effect size and variability across studies",
+      "A single student's test score",
+      "Textbook prices",
+      "Classroom attendance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: An overall pooled effect size and variability across studies",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24125,
+    "question": "An \"effect size\" in educational research helps educators interpret:",
+    "options": [
+      "The magnitude of a difference or intervention effect, complementing statistical significance",
+      "Only whether p < 0.05",
+      "Word count of a paper",
+      "Number of slides"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The magnitude of a difference or intervention effect, complementing statistical significance",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24126,
+    "question": "Randomized controlled trials (RCTs) in education are valued primarily for:",
+    "options": [
+      "Minimizing baseline selection bias between intervention and comparison groups to support causal inference",
+      "Replacing all qualitative insight",
+      "Working identically in every context without adaptation",
+      "Eliminating the need for implementation fidelity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Minimizing baseline selection bias between intervention and comparison groups to support causal inference",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24127,
+    "question": "Quasi-experimental designs are frequently used in schools when:",
+    "options": [
+      "Random assignment of individual students or classes is impractical or unethical, requiring statistical or design controls",
+      "No comparison group exists and no context is noted",
+      "Experiments are impossible to describe",
+      "Data are never collected"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Random assignment of individual students or classes is impractical or unethical, requiring statistical or design controls",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24128,
+    "question": "26. \"Implementation fidelity\" in an evidence-based teaching study checks whether:",
+    "options": [
+      "The instructional practice was actually delivered as intended rather than only in name",
+      "Students liked the room color",
+      "Tests were easy",
+      "Budgets balanced"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The instructional practice was actually delivered as intended rather than only in name",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24129,
+    "question": "27. \"Publication bias\" (the file-drawer problem) occurs when:",
+    "options": [
+      "Studies with statistically significant or positive results are published more often than null or negative studies",
+      "Every single study ever run is published",
+      "Null results are overrepresented",
+      "Peer review is skipped"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Studies with statistically significant or positive results are published more often than null or negative studies",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24130,
+    "question": "A \"p-value\" alone does not measure:",
+    "options": [
+      "Practical or educational importance/magnitude of an effect",
+      "Whether a hypothesis test was computed",
+      "Sample size influence",
+      "Tail direction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Practical or educational importance/magnitude of an effect",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24131,
+    "question": "29. \"Action research\" or teacher inquiry in classrooms typically involves:",
+    "options": [
+      "Identifying a practical teaching question, trying an adjustment, collecting student evidence, and reflecting iteratively",
+      "Conducting national census surveys only",
+      "Ignoring student outcomes",
+      "Avoiding reflection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Identifying a practical teaching question, trying an adjustment, collecting student evidence, and reflecting iteratively",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24132,
+    "question": "30. \"Lethal mutations\" in adapting evidence-based practices (Dylan Wiliam) refer to:",
+    "options": [
+      "Well-meaning modifications that strip away the active mechanism that made the strategy effective",
+      "Helpful classroom jokes",
+      "Clear rubrics",
+      "Spaced quizzes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Well-meaning modifications that strip away the active mechanism that made the strategy effective",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24133,
+    "question": "For example, turning formative assessment into a constant stream of high-stakes graded pop quizzes without feedback can undermine:",
+    "options": [
+      "The low-stakes diagnostic and learning-focused purpose of formative assessment",
+      "Test paper supply",
+      "Syllabus length",
+      "Seating rows"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The low-stakes diagnostic and learning-focused purpose of formative assessment",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24134,
+    "question": "32. \"Cognitive engagement\" differs from mere \"behavioral busyness\" because cognitive engagement means learners are:",
+    "options": [
+      "Actively connecting ideas, reasoning, monitoring understanding, and constructing meaning",
+      "Simply moving hands or clicking buttons without thinking",
+      "Sitting quietly without processing",
+      "Copying notes mechanically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Actively connecting ideas, reasoning, monitoring understanding, and constructing meaning",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24135,
+    "question": "33. \"Peer instruction\" (Eric Mazur) often pairs conceptual questions, individual voting, peer discussion, and:",
+    "options": [
+      "Re-voting and instructor explanation/clarification of reasoning",
+      "Skipping explanation completely",
+      "Grading peers on popularity",
+      "Silent reading only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Re-voting and instructor explanation/clarification of reasoning",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24136,
+    "question": "34. \"Fading\" guidance as learners progress means:",
+    "options": [
+      "Gradually reducing hints, prompts, and worked steps as competence grows so learners perform independently",
+      "Dropping all support on day one before any modeling",
+      "Keeping full hints forever",
+      "Increasing confusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Gradually reducing hints, prompts, and worked steps as competence grows so learners perform independently",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24137,
+    "question": "35. \"Schema activation\" at the start of a lesson helps students by:",
+    "options": [
+      "Bringing relevant prior mental frameworks to mind so new concepts can be linked and integrated",
+      "Erasing prior knowledge",
+      "Distracting from goals",
+      "Delaying thinking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Bringing relevant prior mental frameworks to mind so new concepts can be linked and integrated",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24138,
+    "question": "When students hold strong misconceptions about a scientific or disciplinary concept, simply repeating the correct statement once often fails unless instruction:",
+    "options": [
+      "Surfaces the misconception, creates cognitive conflict or comparison, and explains why the accurate model works better",
+      "Ignores the misconception",
+      "Speaks louder",
+      "Moves on immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Surfaces the misconception, creates cognitive conflict or comparison, and explains why the accurate model works better",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24139,
+    "question": "37. \"Chunking\" information into meaningful groups helps learners overcome:",
+    "options": [
+      "Short-term / working memory bottlenecks when handling multiple related items",
+      "The need for practice",
+      "Assessment standards",
+      "Long-term forgetting curves entirely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Short-term / working memory bottlenecks when handling multiple related items",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24140,
+    "question": "38. \"Advance organizers\" (David Ausubel) are introductory frameworks designed to:",
+    "options": [
+      "Bridge what learners already know with upcoming material and show structural relationships",
+      "Serve as final exams",
+      "Replace lesson content",
+      "List unrelated trivia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Bridge what learners already know with upcoming material and show structural relationships",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24141,
+    "question": "39. \"Concrete-representational-abstract\" (CRA) progression is widely used in mathematics and concept teaching to move learners from:",
+    "options": [
+      "Tangible models/manipulatives to visual representations to symbolic/abstract notation",
+      "Abstract symbols only to confusion",
+      "Memorization without meaning",
+      "Unrelated games"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Tangible models/manipulatives to visual representations to symbolic/abstract notation",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24142,
+    "question": "40. \"Mastery learning\" (Benjamin Bloom) emphasizes:",
+    "options": [
+      "Clear criteria, formative checks, corrective feedback/re-teaching, and varied time so most learners reach high mastery",
+      "Moving on to advanced units regardless of foundational gaps",
+      "Grading on a fixed curve",
+      "Single-shot testing only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear criteria, formative checks, corrective feedback/re-teaching, and varied time so most learners reach high mastery",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24143,
+    "question": "41. \"Spaced retrieval\" in a course is most effectively implemented by:",
+    "options": [
+      "Weaving low-stakes recall questions from earlier weeks into current lessons and warm-ups",
+      "Testing each topic once and never revisiting it",
+      "Cramming all review into the final hour",
+      "Giving answers before students think"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Weaving low-stakes recall questions from earlier weeks into current lessons and warm-ups",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24144,
+    "question": "42. \"Elaboration\" during instruction is encouraged when teachers prompt students to:",
+    "options": [
+      "Connect new ideas to examples, applications, or underlying mechanisms in their own words",
+      "Repeat sentences word-for-word",
+      "Memorize without asking why",
+      "Avoid examples"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Connect new ideas to examples, applications, or underlying mechanisms in their own words",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24145,
+    "question": "Using multiple varied examples and non-examples when teaching a concept helps learners:",
+    "options": [
+      "Identify essential defining features versus irrelevant surface features and avoid over- or under- generalization",
+      "Memorize only one narrow instance",
+      "Get confused by boundaries",
+      "Skip definition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Identify essential defining features versus irrelevant surface features and avoid over- or under- generalization",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24146,
+    "question": "44. \"Signaling\" (cueing) in instructional text or lectures helps learners by:",
+    "options": [
+      "Directing attention to key structure, headings, emphasis words, and main ideas",
+      "Hiding main points",
+      "Adding irrelevant tangents",
+      "Increasing clutter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Directing attention to key structure, headings, emphasis words, and main ideas",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24147,
+    "question": "45. \"Segmenting\" a complex lesson or video into coherent learner-paced chunks helps prevent:",
+    "options": [
+      "Continuous cognitive overload from an unbroken stream of complex information",
+      "Student reflection",
+      "Goal clarity",
+      "Comprehension checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Continuous cognitive overload from an unbroken stream of complex information",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24148,
+    "question": "A \"pre-training\" principle in multimedia learning prepares learners before a complex process by introducing:",
+    "options": [
+      "Key names, components, and characteristics of the system first",
+      "Advanced exceptions before basic terms",
+      "Unrelated anecdotes",
+      "Final exam grading rules only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Key names, components, and characteristics of the system first",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24149,
+    "question": "47. \"Personalization\" / conversational style in instructional explanations often supports engagement when it uses:",
+    "options": [
+      "Clear, accessible, human language rather than overly stiff or alienating phrasing, while preserving precision",
+      "Obscure jargon everywhere",
+      "Casual slang that distorts meaning",
+      "Ambiguous statements"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear, accessible, human language rather than overly stiff or alienating phrasing, while preserving precision",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24150,
+    "question": "48. \"Transfer\" is more likely to occur when instruction teaches:",
+    "options": [
+      "Underlying principles and deep structure across varied contexts, paired with practice applying them to new problems",
+      "Only surface tricks for one narrow problem type",
+      "Isolated memorization without context",
+      "Unreflective routine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Underlying principles and deep structure across varied contexts, paired with practice applying them to new problems",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24151,
+    "question": "In evaluating evidence-based teaching claims, a critical educator checks:",
+    "options": [
+      "Study design, sample/context similarity, outcome measures, effect size, and replication/consistency of findings",
+      "Only catchy headlines or marketing slogans",
+      "Whether a single person liked it",
+      "Social media likes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Study design, sample/context similarity, outcome measures, effect size, and replication/consistency of findings",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24152,
+    "question": "50. \"Lesson study\" or collaborative teaching inquiry strengthens evidence-based practice when teachers:",
+    "options": [
+      "Jointly plan, observe student learning closely, analyze evidence of understanding, and refine instruction",
+      "Judge teachers' personalities rather than student learning",
+      "Avoid sharing observations",
+      "Never revise lessons"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Jointly plan, observe student learning closely, analyze evidence of understanding, and refine instruction",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24153,
+    "question": "Formative classroom data is most useful when teachers act on it to:",
+    "options": [
+      "Group students flexibly, clarify specific misconceptions, reteach targeted points, or stretch ready learners",
+      "Collect data and never look at it",
+      "Label students permanently",
+      "Delay action for months"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Group students flexibly, clarify specific misconceptions, reteach targeted points, or stretch ready learners",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24154,
+    "question": "52. \"Self-explanation\" prompts—asking learners to explain why a step or principle makes sense to themselves—support learning by:",
+    "options": [
+      "Encouraging active sense-making and monitoring coherence during problem-solving or example study",
+      "Replacing all practice",
+      "Distracting from the task",
+      "Encouraging guessing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Encouraging active sense-making and monitoring coherence during problem-solving or example study",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24155,
+    "question": "53. \"Cognitive offloading\" (such as using external notes, diagrams, or checklists) is helpful when it:",
+    "options": [
+      "Frees limited working memory for higher-level reasoning rather than holding arbitrary details in head",
+      "Replaces learning essential concepts permanently",
+      "Creates messy clutter",
+      "Prevents thinking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Frees limited working memory for higher-level reasoning rather than holding arbitrary details in head",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24156,
+    "question": "When adopting a new evidence-based instructional routine, phasing it in thoughtfully helps because:",
+    "options": [
+      "Both teachers and students can build habits, troubleshoot norms, and maintain high quality",
+      "Every change at once is effortless",
+      "Norms do not matter",
+      "Feedback is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Both teachers and students can build habits, troubleshoot norms, and maintain high quality",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  },
+  {
+    "id": 24157,
+    "question": "Ultimately, evidence-based teaching treats teaching as:",
+    "options": [
+      "A disciplined, reflective, and adaptive profession grounded in learning science, classroom evidence, and human care",
+      "A rigid script identical in every room",
+      "Pure guesswork",
+      "Unchanging across decades"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A disciplined, reflective, and adaptive profession grounded in learning science, classroom evidence, and human care",
+    "tags": [
+      "subject_nedu_evidence_based_teaching"
+    ]
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "id": 29241,
+    "question": "A nurse states: “Patients receiving structured discharge education will have significantly LOWER 30-day readmission rates than patients receiving standard discharge instructions. ” What type of hypothesis is this?",
+    "options": [
+      "Directional research hypothesis",
+      "Non-directional null hypothesis",
+      "Assumption",
+      "Demographic variable"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A directional hypothesis predicts the specific expected direction of difference or relationship (here, “lower” readmission rates).",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29242,
+    "question": "One-liner: What is a “Null Hypothesis (H0)” in statistical hypothesis testing?",
+    "options": [
+      "A statement asserting no statistically significant difference or no relationship between the study variables in the population",
+      "A statement predicting a positive effect",
+      "A self-evident assumption not tested statistically",
+      "A qualitative interview theme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Statistical tests evaluate sample data against the null hypothesis to determine whether observed differences are unlikely due to chance alone.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29243,
+    "question": "A researcher states: “There is a difference in pain scores between patients receiving warm compresses and those receiving cold compresses. ” Why is this non-directional?",
+    "options": [
+      "It predicts that a difference exists without specifying which group will have higher or lower pain scores",
+      "It states there is zero difference",
+      "It is an assumption rather than a testable statement",
+      "It uses only qualitative data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-directional hypotheses specify existence of a difference/association without committing to a direction.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29244,
+    "question": "One-liner: What is an “Assumption” in nursing research?",
+    "options": [
+      "A statement taken for granted or accepted as true without direct empirical proof within the current study to allow the research to proceed",
+      "A statistical p-value < 0.01",
+      "A final meta-analysis forest plot",
+      "A consent signature NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 1 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Assumptions are foundational premises (e.g., “participants will answer questionnaire items honestly” or “standard BP cuffs are calibrated”) that are accepted rather than statistically tested as hypotheses.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29245,
+    "question": "How does a “Hypothesis” differ from an “Assumption”?",
+    "options": [
+      "A hypothesis is a predictive statement about relationships between variables formulated to be tested empirically/statistically; an assumption is a premise accepted as true without testing in the study",
+      "Assumptions are always tested with chi-square",
+      "Hypotheses are never testable",
+      "There is no conceptual difference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Distinguishing testable hypotheses from accepted assumptions is a classic nursing research exam concept.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29246,
+    "question": "One-liner: What is a “Type I Error (α error / false positive)”?",
+    "options": [
+      "Rejecting a true null hypothesis (concluding a difference or treatment effect exists when in reality no true effect exists in the population)",
+      "Failing to reject a false null hypothesis",
+      "Using a sample size of 100",
+      "Calculating the mean"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The probability of committing a Type I error is denoted by alpha (α), commonly set at 0.05.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29247,
+    "question": "One-liner: What is a “Type II Error (β error / false negative)”?",
+    "options": [
+      "Failing to reject a false null hypothesis (missing a true difference or effect that actually exists in the population)",
+      "Rejecting a true null hypothesis",
+      "Setting α = 0.05",
+      "Using random sampling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Type II error probability is denoted by beta (β), and statistical power equals 1 − β (the probability of correctly detecting a true effect).",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29248,
+    "question": "A study evaluates a new wound dressing with too few patients (underpowered study) and reports “no statistically significant difference” despite a clinically meaningful improvement. Which error risk is elevated?",
+    "options": [
+      "Type II error (β) / false negative due to insufficient sample size or power",
+      "Type I error caused by increasing sample size to 10,000",
+      "No statistical error exists",
+      "Elimination of beta"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Small samples and low power increase the risk of failing to detect a real difference (Type II error). NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 2 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29249,
+    "question": "One-liner: What is “Statistical Power (1 − β)”?",
+    "options": [
+      "Probability that a study correctly rejects a false null hypothesis (detects a true effect when one exists), conventionally targeted at ≥0.80 (80%)",
+      "Probability of Type I error",
+      "Number of questionnaire items",
+      "Response rate percentage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adequate power (commonly 80% or 90%) depends on sample size, effect size, variance, and significance level α.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29250,
+    "question": "Which statement about “Research Hypothesis (H1 or Ha)” is accurate?",
+    "options": [
+      "It states the researcher's expected relationship or difference between independent and dependent variables",
+      "It always states that two groups are identical with zero effect",
+      "It is only written after data analysis finishes",
+      "It cannot be stated in quantitative research"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The research (alternative) hypothesis expresses the anticipated relationship or group difference.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29251,
+    "question": "One-liner: When is a hypothesis generally NOT required in a research study?",
+    "options": [
+      "In purely exploratory, descriptive, or qualitative studies aimed at describing phenomena or generating concepts rather than testing relationships",
+      "In experimental randomized controlled trials testing an intervention",
+      "In hypothesis-testing comparative studies",
+      "In correlational studies testing a predicted association"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Descriptive and qualitative studies often use research questions or aims rather than formal statistical hypotheses.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29252,
+    "question": "What is the relationship between Type I error (α) and Type II error (β) for a fixed sample size?",
+    "options": [
+      "Lowering α (making rejection criteria stricter) tends to increase β (risk of missing a true effect) unless sample size is increased",
+      "Lowering α automatically lowers β to zero with no sample change",
+      "They are unrelated to sample size",
+      "Type I error equals 100%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Increasing sample size is the standard way to improve power (reduce β) without sacrificing α.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29253,
+    "question": "One-liner: What does a “One-Tailed Test” correspond to in hypothesis testing?",
+    "options": [
+      "A directional hypothesis where the rejection region is placed in one tail of the sampling distribution",
+      "Two separate studies",
+      "Qualitative coding",
+      "Zero variance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A two-tailed test corresponds to a non-directional hypothesis, placing rejection regions in both tails. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 3 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29254,
+    "question": "One-liner: Which characteristic makes a hypothesis “Testable”?",
+    "options": [
+      "Variables are clearly defined/operationalized and can be measured and analyzed empirically using appropriate data/methods",
+      "It uses vague moralistic wording that cannot be measured",
+      "It relies on supernatural beliefs",
+      "It has no dependent variable"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A good hypothesis is clear, specific, grounded in theory/literature, and empirically testable.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29255,
+    "question": "What is a “Simple Hypothesis” vs. a “Complex Hypothesis”?",
+    "options": [
+      "A simple hypothesis specifies a relationship between ONE independent variable and ONE dependent variable; a complex hypothesis involves two or more independent and/or dependent variables",
+      "A complex hypothesis cannot be studied",
+      "A simple hypothesis has zero variables",
+      "They mean the same thing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Counting the number of independent and dependent variables distinguishes simple from complex hypotheses.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29256,
+    "question": "One-liner: What does “p < 0.05” generally indicate in hypothesis testing?",
+    "options": [
+      "The observed data (or more extreme) would occur by chance with probability less than 5% if the null hypothesis were true, leading to rejection of H0 at the 0.05 significance level",
+      "The treatment cures 100% of patients",
+      "The null hypothesis is proven true with certainty",
+      "The sample size was 5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Statistical significance (p < 0.05) indicates likelihood under H0 and is distinct from clinical importance.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29257,
+    "question": "Why can a study have a statistically significant result (p < 0.05) yet have limited “Clinical Significance”?",
+    "options": [
+      "A very large sample size can make a tiny, clinically trivial difference (such as a 1 mmHg BP change) statistically significant",
+      "p-values measure clinical value directly",
+      "Clinical significance never matters",
+      "Large samples prevent p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clinicians evaluate both statistical significance and clinical magnitude/effect size before changing practice. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 4 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29258,
+    "question": "One-liner: What is a “Universal (or Scientific) Assumption”?",
+    "options": [
+      "A fundamental premise widely accepted as true across scientific inquiry (such as cause-and-effect order or nature's regularity)",
+      "A local hospital shift roster",
+      "A participant's phone number",
+      "A bar chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Universal assumptions underpin scientific reasoning broadly, whereas study-specific assumptions apply to the particular study/sample.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29259,
+    "question": "One-liner: When a researcher fails to reject the null hypothesis, does that prove the null hypothesis is 100% true?",
+    "options": [
+      "No — statistical testing evaluates evidence against H0 and does not prove H0 is absolutely true (especially if power is low)",
+      "Yes — always with 100% certainty",
+      "Only when sample size is 2",
+      "Only in qualitative studies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Failing to reject H0 means insufficient evidence to reject it at the chosen significance level.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29260,
+    "question": "One-liner: What is a “False Positive” in hypothesis testing terminology?",
+    "options": [
+      "Type I error (α)",
+      "Type II error (β)",
+      "Power (1 − β)",
+      "Confidence level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A false positive falsely signals a significant effect when H0 is actually true. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 5 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29261,
+    "question": "One-liner: What is a “False Negative” in hypothesis testing terminology?",
+    "options": [
+      "Type II error (β)",
+      "Type I error (α)",
+      "Nominal scale",
+      "Operational definition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A false negative misses a true effect when H0 is actually false.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29262,
+    "question": "Why should hypotheses be formulated BEFORE data collection begins rather than invented after inspecting results (“HARKing” — hypothesizing after results are known)?",
+    "options": [
+      "To preserve objective hypothesis testing, control Type I error rate, and prevent post-hoc data dredging bias",
+      "Because hypotheses cannot be written in words",
+      "To avoid literature review",
+      "To skip ethics review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-specifying hypotheses maintains scientific rigor and credible inference.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29263,
+    "question": "One-liner: If β = 0.20, what is the statistical power of the study?",
+    "options": [
+      "0.80 (80%)",
+      "0.20 (20%)",
+      "0.05 (5%)",
+      "1.20 (120%)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Power = 1 − β = 1 − 0.20 = 0.80 (80%).",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29264,
+    "question": "Which factor generally INCREASES statistical power (holding other factors constant)?",
+    "options": [
+      "Increasing sample size (n) or larger true effect size",
+      "Shrinking sample size to 3 subjects",
+      "Increasing measurement noise/error",
+      "Lowering significance threshold to extreme levels with tiny n"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Larger sample sizes and clearer signal-to-noise ratios increase power to detect true effects.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29265,
+    "question": "One-liner: Where are hypotheses typically grounded before being stated in a quantitative study?",
+    "options": [
+      "In theoretical/conceptual frameworks and prior empirical literature review",
+      "In random guessing without rationale",
+      "In patient billing records",
+      "In ward cleaning schedules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Literature and theory justify why a predicted relationship is plausible. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 6 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29266,
+    "question": "A nurse writes: “There is no correlation between nursing shift length and medication error rates. ” What kind of hypothesis is this?",
+    "options": [
+      "Null hypothesis (stating no relationship/correlation)",
+      "Directional positive correlation hypothesis",
+      "Clinical assumption of harm",
+      "Qualitative research question"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "It asserts zero correlation between the two variables.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29267,
+    "question": "One-liner: Which statement is true about assumptions in research?",
+    "options": [
+      "Explicitly stating assumptions helps readers judge the soundness and limitations of the study",
+      "Assumptions are always statistically tested with t-tests",
+      "Assumptions replace operational definitions",
+      "Assumptions eliminate all bias automatically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent assumptions allow critical appraisal of how premises affect study validity.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29268,
+    "question": "One-liner: What does the Greek letter α (alpha) represent in hypothesis testing?",
+    "options": [
+      "Significance level / maximum tolerable probability of a Type I error",
+      "Statistical power",
+      "Sample mean",
+      "Standard deviation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alpha (e.g., 0.05) sets the threshold for statistical significance.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29269,
+    "question": "One-liner: What does the Greek letter β (beta) represent in hypothesis testing?",
+    "options": [
+      "Probability of committing a Type II error (failing to reject a false null hypothesis)",
+      "Confidence level",
+      "Median age",
+      "Sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Beta represents false-negative error probability.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29270,
+    "question": "Why should a research hypothesis avoid using value-laden or unmeasurable terms like “better nursing care” without operational criteria?",
+    "options": [
+      "Because “better” is vague unless defined measurably (e.g., lower fall rate, higher satisfaction score, or shorter time to analgesia)",
+      "Because hypotheses never need clarity",
+      "Because variables cannot be operationalized",
+      "Because numbers are forbidden in nursing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Operational precision makes hypotheses clear and testable. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 7 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29271,
+    "question": "One-liner: Which research design is strongest for testing causal hypotheses when ethical and practical conditions allow random assignment?",
+    "options": [
+      "Randomized controlled trial (experimental design)",
+      "Cross-sectional descriptive survey",
+      "Case series",
+      "Ecological observation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Randomization balances known and unknown confounders across groups, strengthening causal inference.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29272,
+    "question": "A researcher tests a hypothesis at α = 0.05 and obtains p = 0.02. What is the statistical decision?",
+    "options": [
+      "Reject the null hypothesis (H0) because p < 0.05",
+      "Accept/fail to reject H0 because p > 0.05",
+      "Double the sample size and ignore p",
+      "Delete the dataset"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because 0.02 is less than the preset 0.05 significance level, H0 is rejected.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29273,
+    "question": "A study at α = 0.05 yields p = 0.24. What is the statistical decision?",
+    "options": [
+      "Fail to reject the null hypothesis (H0) because p ≥ 0.05",
+      "Reject H0 because 0.24 > 0.05",
+      "Claim 100% proof of H0",
+      "Change α to 0.50 after seeing p"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A p-value of 0.24 exceeds the 0.05 threshold, so there is insufficient statistical evidence to reject H0.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29274,
+    "question": "Why can multiple hypothesis tests on the same dataset without adjustment increase Type I error risk?",
+    "options": [
+      "Each independent test carries an α chance of a false positive, so performing many comparisons increases the family-wise chance of at least one false positive",
+      "Multiple tests reduce error to zero",
+      "p-values disappear",
+      "Sample size doubles automatically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-specifying primary outcomes and accounting for multiple testing helps control false- positive inflation. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 8 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29275,
+    "question": "One-liner: In a non-directional hypothesis, how is the alternative hypothesis phrased?",
+    "options": [
+      "As a difference or relationship existing without specifying whether it is greater/higher or less/lower",
+      "As an exact prediction of “higher” or “lower”",
+      "As zero difference",
+      "As a consent form"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-directional phrasing tests for any difference or association in either direction.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29276,
+    "question": "Which statement best describes the relationship between research objectives and hypotheses?",
+    "options": [
+      "Objectives state what the researcher aims to achieve/measure, while hypotheses translate predictive expectations into testable statements",
+      "Hypotheses are always written before choosing a topic",
+      "Objectives contradict hypotheses",
+      "Hypotheses replace data collection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Objectives and hypotheses work together to align study design with planned analysis.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29277,
+    "question": "One-liner: Which error occurs if a nurse concludes a new nursing protocol works when it actually has NO true effect?",
+    "options": [
+      "Type I error (false positive)",
+      "Type II error (false negative)",
+      "Sampling frame error",
+      "Transcription error"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Falsely claiming an ineffective intervention works is a Type I error.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29278,
+    "question": "One-liner: Which error occurs if a study concludes a truly effective nursing intervention has NO effect?",
+    "options": [
+      "Type II error (false negative)",
+      "Type I error (false positive)",
+      "Alpha error",
+      "Zero error"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Missing a truly effective intervention is a Type II error.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29279,
+    "question": "One-liner: Why do researchers state “Limitations” alongside “Assumptions”?",
+    "options": [
+      "Limitations acknowledge design, sample, or measurement constraints that may affect generalizability or internal validity",
+      "Limitations prove the study is perfect",
+      "Limitations are statistical formulas",
+      "Limitations replace results"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Candid discussion of limitations strengthens scientific credibility and guides future research.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29280,
+    "question": "One-liner: What is the standard significance level (α) most commonly used in nursing and biomedical research?",
+    "options": [
+      "0.05 (5%)",
+      "0.95 (95%)",
+      "5.00 (500%)",
+      "0.00001"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "α = 0.05 is the conventional benchmark significance level (corresponding to a 95% confidence level in estimation).",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29281,
+    "question": "Why should a hypothesis be stated clearly in declarative form rather than as a question?",
+    "options": [
+      "Hypotheses are declarative predictive statements (whereas research questions are phrased as interrogative questions)",
+      "Declarative sentences cannot be tested",
+      "Questions cannot be asked in research",
+      "Declarative form replaces statistics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Research questions ask what/how/whether; hypotheses state a testable expected relationship/difference.",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29282,
+    "question": "One-liner: What does a hypothesis test directly evaluate?",
+    "options": [
+      "Compatibility of observed sample data with the null hypothesis (H0)",
+      "Maternal hemoglobin",
+      "Fetal heart rate",
+      "Hospital budget"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inferential tests quantify how compatible observed sample results are with H0. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 10 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29283,
+    "question": "Which summary rule best guides NORCET/PGI questions on Hypothesis and Assumptions?",
+    "options": [
+      "Separate testable hypotheses (null vs. directional/non-directional research) from accepted assumptions, link Type I error to α (false positive) and Type II error to β (false negative), and remember power = 1 − β",
+      "Confuse Type I and Type II errors",
+      "Treat assumptions as statistical p-values",
+      "Ignore sample size effects on power"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear distinctions among H0, H1, assumptions, α, β, and power answer core research methodology questions reliably. NORCET & PGI Topic Bank — Hypothesis and Assumptions Page 11 of 11",
+    "subject": "Hypothesis & Assumptions",
+    "examTag": "Subject-NR-Hypothesis",
+    "difficulty": "MODERATE"
+  }
+]

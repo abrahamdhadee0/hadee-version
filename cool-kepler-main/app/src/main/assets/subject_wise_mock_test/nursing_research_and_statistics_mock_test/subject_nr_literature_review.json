@@ -1,0 +1,884 @@
+[
+  {
+    "id": 29192,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "A nursing postgraduate student begins researching pressure injury prevention in ICU patients. What is a primary purpose of conducting a systematic literature review early in the study?",
+    "options": [
+      "Identify what is already known, uncover knowledge gaps, refine the research question/design, and avoid duplicating work already settled",
+      "Copy another author's results without citing them",
+      "Eliminate the need for ethics approval",
+      "Replace data collection completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reviewing existing evidence anchors the study in current knowledge, identifies gaps, and informs sound methodology.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29193,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is a “Primary Source” in a literature review?",
+    "options": [
+      "An original report of a study written directly by the researcher(s) who conducted and observed the investigation",
+      "A textbook summary or commentary summarizing someone else's study",
+      "A casual rumor",
+      "A blank consent form"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primary sources present original study methods and findings directly from the investigators.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29194,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is a “Secondary Source” in a literature review?",
+    "options": [
+      "A description, summary, critique, or synthesis of primary studies written by someone other than the original investigators (such as a narrative review or textbook chapter)",
+      "Raw laboratory data collected by the original authors",
+      "Original clinical trial consent records",
+      "Direct observation notes from one's own ward"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Researchers rely primarily on primary sources when possible so they evaluate original methods and data directly rather than second-hand interpretations.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29195,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "When searching a database like CINAHL or PubMed for studies on “fall prevention” AND “elderly” AND “nursing” , what does the Boolean operator “AND” do?",
+    "options": [
+      "Narrows the search by retrieving only records that contain ALL specified search terms, increasing specificity/precision",
+      "Broadens the search by retrieving records with ANY of the terms",
+      "Excludes all nursing articles",
+      "Deletes search results"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "AND narrows results; OR broadens results by combining synonyms/related terms; NOT excludes specific terms. NORCET & PGI Topic Bank — Literature Review Page 1 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29196,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "A researcher searches `(nurse OR nursing) AND (burnout OR stress)` used between synonyms like “nurse” and “nursing”? . Why is “OR”",
+    "options": [
+      "To broaden retrieval so articles using either term are captured, increasing sensitivity/recall",
+      "To restrict results to zero articles",
+      "To remove stress articles",
+      "To format citations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Combining synonyms with OR prevents missing relevant studies due to terminology differences. literature?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29197,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Which database is specifically dedicated to nursing and allied health",
+    "options": [
+      "CINAHL (Cumulative Index to Nursing and Allied Health Literature)",
+      "ICD-10 coding manual",
+      "Apgar reference card",
+      "Bishop score sheet"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "CINAHL indexes nursing, midwifery, and allied health journals alongside general biomedical databases like PubMed/MEDLINE and Cochrane Library.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29198,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "What is “Grey Literature” in a literature review?",
+    "options": [
+      "Research and reports produced outside traditional commercial/academic peer-reviewed journal publishing—such as theses/dissertations, government/WHO guidelines, conference proceedings, and technical reports",
+      "Black-and-white printed books only",
+      "Retracted fraudulent papers",
+      "Outdated dictionaries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Including relevant grey literature can reduce publication bias (such as underreporting of null or negative findings).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29199,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is “Publication Bias” (or “file-drawer bias”)?",
+    "options": [
+      "Tendency for studies with statistically significant, positive, or exciting results to be published more readily and rapidly than null, negative, or inconclusive studies",
+      "Bias caused by printing on glossy paper",
+      "Bias in choosing font type",
+      "Bias from using large tables"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Publication bias can distort systematic reviews if unpublished null trials are missed.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29200,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why should a nurse critically appraise each reviewed study rather than accepting every published paper at face value?",
+    "options": [
+      "Published studies vary in methodological quality, sample size, bias control, and applicability to local clinical settings",
+      "All published articles have zero flaws",
+      "Critical appraisal is only for editors",
+      "Appraisal replaces reading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Critical appraisal evaluates validity, reliability/precision, and clinical applicability before using evidence. NORCET & PGI Topic Bank — Literature Review Page 2 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29201,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is the difference between “Summarizing” literature and “Synthesizing” literature?",
+    "options": [
+      "Summarizing describes individual studies one by one; synthesizing integrates, compares, contrasts, and identifies patterns/gaps across multiple studies to build a coherent argument",
+      "Synthesizing means copying text verbatim",
+      "Summarizing means deleting references",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Strong literature reviews synthesize findings across sources around themes, methods, and gaps rather than merely listing study-by-study abstracts.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29202,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Which Boolean operator excludes a term from search retrieval (e.g., `diabetes NOT gestational`)?",
+    "options": [
+      "NOT",
+      "AND",
+      "OR",
+      "PLUS"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NOT removes records containing unwanted terms, though overuse can accidentally exclude relevant papers.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29203,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is a “Literature Gap (Research Gap)”?",
+    "options": [
+      "An area where existing evidence is missing, conflicting, outdated, understudied in a specific population/setting, or methodologically limited",
+      "A missing page in a library book",
+      "A blank space between paragraphs",
+      "A citation typo"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Identifying a clear gap justifies why a new study is needed.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29204,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "When reviewing articles for a clinical question, why are current peer-reviewed primary studies and systematic reviews generally prioritized over decades-old non- peer-reviewed blogs?",
+    "options": [
+      "Peer review and current evidence reflect rigorous scrutiny and up-to-date clinical standards",
+      "Older sources are always wrong in every domain",
+      "Peer-reviewed journals never publish mistakes",
+      "Blogs are always primary RCTs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both currency and methodological rigor matter when appraising sources (while classic seminal works may still be cited contextually when appropriate).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29205,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is a “Narrative Literature Review”?",
+    "options": [
+      "A broad overview/discussion of literature on a topic without necessarily using a rigid, exhaustive systematic protocol or quantitative meta-analysis",
+      "A blood test",
+      "A surgical incision",
+      "A consent form"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Narrative reviews provide broad conceptual context, whereas systematic reviews follow pre-defined search, screening, and risk-of-bias methods. NORCET & PGI Topic Bank — Literature Review Page 3 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29206,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why must every source cited in the text of a literature review or research paper have a corresponding entry in the reference list?",
+    "options": [
+      "To ensure academic honesty, traceability, and verifiability of every claim or statistic cited",
+      "To increase word count artificially",
+      "To confuse readers",
+      "To avoid formatting rules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate matching of in-text citations and reference entries is essential for scholarly integrity. (e.g., `nurs*`)?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29207,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What does “Truncation / Wildcard (*)` typically do in a literature search",
+    "options": [
+      "Searches multiple word endings/variants sharing the root (such as nurse, nurses, nursing, nursery)",
+      "Deletes the entire database",
+      "Translates articles into Latin",
+      "Calculates p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Truncation captures morphological variants of a root term efficiently.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29208,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "When using phrase searching with quotation marks (e.g., does the database do? `\"pressure injury\"`), what",
+    "options": [
+      "Searches for those exact words appearing together in that specific phrase order",
+      "Ignores both words",
+      "Searches only single letters",
+      "Removes all recent articles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phrase searching increases precision for multi-word clinical concepts.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29209,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Which database provides systematic reviews of healthcare interventions (such as Cochrane Reviews)?",
+    "options": [
+      "The Cochrane Library",
+      "Telephone directory",
+      "Ward duty roster",
+      "Grocery catalog"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Cochrane Library is a premier source of systematic reviews and meta-analyses in healthcare.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29210,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "What is “Predatory Publishing” that researchers should avoid when selecting literature sources or journals?",
+    "options": [
+      "Deceptive outlets that charge publication fees without genuine peer review, editorial quality control, or scholarly preservation",
+      "Established peer-reviewed scientific journals",
+      "Official university repositories",
+      "National health guidelines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Avoiding predatory journals protects both the quality of evidence reviewed and one's own research dissemination. NORCET & PGI Topic Bank — Literature Review Page 4 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29211,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Why is keeping a “Search Log / Audit Trail” important during a literature review?",
+    "options": [
+      "It records databases searched, keywords/Boolean strings, dates, filters, and inclusion/exclusion counts so the review is transparent and reproducible",
+      "It replaces reading full-text articles",
+      "It guarantees positive results",
+      "It skips citations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Documenting search terms and dates makes literature searching systematic and repeatable.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29212,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Which statement best describes “Inclusion and Exclusion Criteria” in a literature review?",
+    "options": [
+      "Explicit rules defining which studies are eligible (e.g., population, intervention, study design, language, date range) and which are excluded",
+      "Randomly picking articles with eyes closed",
+      "Keeping only articles that agree with one's bias",
+      "Excluding all RCTs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-defined eligibility criteria reduce selection bias during screening.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29213,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is “MeSH” in PubMed/MEDLINE searching?",
+    "options": [
+      "Medical Subject Headings — a controlled vocabulary thesaurus used to index biomedical articles consistently",
+      "A surgical suture",
+      "A blood pressure cuff",
+      "A statistical test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Combining controlled MeSH terms with free-text keywords improves search thoroughness in MEDLINE/PubMed.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29214,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why is “Critical Appraisal” of a study's methods necessary before citing it as strong evidence?",
+    "options": [
+      "Even a published study may have small sample size, lack of control group, high attrition, confounding, or measurement bias",
+      "Every published study is flawless",
+      "Appraisal only checks spelling",
+      "Appraisal changes numbers after publication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Critical appraisal assesses internal validity, precision, and applicability.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29215,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is a “Scoping Review”?",
+    "options": [
+      "A structured review that maps key concepts, types of evidence, and knowledge gaps across a broad topic area rather than answering a narrow clinical effect question alone",
+      "A blood gas test",
+      "A pelvic exam",
+      "A pulse oximeter reading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Scoping reviews chart the breadth and nature of existing literature on a topic. NORCET & PGI Topic Bank — Literature Review Page 5 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29216,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "When organizing a written literature review, what structure is generally more effective than a random list of unrelated summaries?",
+    "options": [
+      "Thematic or conceptual organization grouped around variables, populations, interventions, findings, and gaps, ending with a clear summary/synthesis",
+      "Listing papers in random order with no transitions",
+      "Repeating the title 50 times",
+      "Omitting headings and conclusions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thematic synthesis creates a logical narrative leading directly to the study's objectives and framework.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29217,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Which source is an example of a “Primary Source”?",
+    "options": [
+      "An original peer-reviewed article reporting a clinical trial conducted by the authors",
+      "A general textbook summary of that trial",
+      "A magazine opinion column",
+      "A dictionary entry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Original research reports from investigators are primary sources.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29218,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Which source is typically a “Secondary Source”?",
+    "options": [
+      "A nursing textbook chapter or general review summarizing prior studies",
+      "Raw patient survey sheets collected by the researcher",
+      "Original trial protocol by the investigators",
+      "Direct observational log by the investigator"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Textbooks and general reviews interpret or summarize previously published primary work.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29219,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "How does reviewing prior literature help select an appropriate “Conceptual or Theoretical Framework”?",
+    "options": [
+      "It shows how existing nursing or health models have been applied to similar variables and where theoretical gaps exist",
+      "It eliminates all variables",
+      "It replaces statistical analysis",
+      "It forces using random numbers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Literature reveals established frameworks and theoretical linkages relevant to the problem.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29220,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is “Citation Management Software” (such as Zotero, Mendeley, EndNote) used for?",
+    "options": [
+      "Organizing references/PDFs and formatting in-text citations and bibliographies consistently across styles (e.g., APA, Vancouver)",
+      "Measuring blood pressure",
+      "Sterilizing instruments",
+      "Drawing blood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reference managers reduce manual formatting errors and keep citations synchronized. NORCET & PGI Topic Bank — Literature Review Page 6 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29221,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why should a researcher check for “Errata, Corrections, or Retractions” of a study before relying on its conclusions?",
+    "options": [
+      "To avoid citing findings that were corrected for error or formally retracted due to major flaws or misconduct",
+      "Because retractions make data stronger",
+      "Because corrections are optional",
+      "Retractions never happen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checking retraction/correction notices prevents incorporating invalid or retracted evidence into practice or reviews.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29222,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What does “Peer Review” mean in scholarly publishing?",
+    "options": [
+      "Independent evaluation of a manuscript by qualified experts in the field prior to publication to assess validity, clarity, and rigor",
+      "Reading by one's roommate",
+      "Automatic approval without review",
+      "Advertisement placement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peer review is a core quality screen in academic publishing, though readers still critically appraise methodology themselves.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29223,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "When screening titles and abstracts vs. full text in a systematic review, what is the standard two-stage workflow?",
+    "options": [
+      "First screen titles/abstracts against broad eligibility criteria to remove obvious non-matches, then retrieve and read full texts of potentially eligible articles to make final inclusion decisions",
+      "Publish before reading any title",
+      "Keep every article regardless of eligibility",
+      "Delete full texts without reading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Two-stage screening manages large search yields efficiently and systematically.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29224,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is “Self-Plagiarism (Text Recycling)”?",
+    "options": [
+      "Reusing substantial portions of one's own previously published text or data without transparent disclosure or citation",
+      "Citing another author properly",
+      "Using a new table",
+      "Running a t-test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent attribution and avoiding unacknowledged duplicate publication protect scholarly integrity.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29225,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Which search strategy helps locate additional relevant studies after finding key articles on a topic?",
+    "options": [
+      "“Citation chasing / snowballing” — reviewing reference lists of key articles (backward citation searching) and identifying papers that cite them (forward citation searching)",
+      "Closing the browser immediately",
+      "Searching unrelated topics",
+      "Ignoring reference lists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Backward and forward citation tracking complements database keyword/MeSH searches. NORCET & PGI Topic Bank — Literature Review Page 7 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29226,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Why do literature reviews often use a “Summary / Extraction Table”?",
+    "options": [
+      "To extract and compare key details systematically across studies (author/year, setting, sample, design, intervention/tool, main findings, limitations)",
+      "To replace written prose completely",
+      "To hide study limitations",
+      "To list random numbers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Data extraction tables make comparing study designs and results across papers clear and organized.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29227,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Which statement is true when conflicting results appear across two similar nursing studies in a literature review?",
+    "options": [
+      "Examine differences in sample characteristics, intervention intensity/fidelity, measurement tools, settings, and study quality to explain why findings differ rather than ignoring one study",
+      "Delete the study with unexpected findings",
+      "Claim statistics are fake",
+      "Stop writing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Analyzing methodological and contextual differences adds analytical depth and nuance to a review.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29228,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What does “Open Access” generally mean in scholarly publishing?",
+    "options": [
+      "Articles are freely available online to read (and often reuse per license) without paywall subscription barriers",
+      "Articles have no peer review",
+      "Articles are hidden from search engines",
+      "Articles cost nothing to produce"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Open access improves equitable access to research evidence for clinicians, educators, and students worldwide.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29229,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why should a literature review avoid over-relying on secondary summaries when original primary trial reports are available?",
+    "options": [
+      "Secondary summaries can introduce interpretation errors, omit methodological details, or lag behind primary publications",
+      "Primary articles are always shorter",
+      "Secondary articles have no authors",
+      "Primary articles never have tables"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checking primary studies directly ensures accurate verification of methods, outcomes, and limitations.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29230,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "What is a “Preprint” in scientific communication?",
+    "options": [
+      "A complete manuscript posted online prior to formal peer review and journal publication",
+      "A printed book from 1800",
+      "A final ethics approval certificate",
+      "A statistical formula"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preprints share early findings rapidly but have not yet completed peer review.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29231,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What does “Risk of Bias” assessment evaluate in a study?",
+    "options": [
+      "Potential systematic flaws in design, conduct, allocation, blinding, attrition, or outcome reporting that could skew results away from truth",
+      "Whether the author smiled in a photo",
+      "Number of pages in the journal",
+      "Font color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Assessing risk of bias helps weigh how much confidence to place in each study's findings.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29232,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why is defining clear inclusion/exclusion criteria helpful before running searches and screening articles?",
+    "options": [
+      "It keeps the review focused on the intended population, intervention/exposure, outcomes, and designs while minimizing subjective cherry-picking",
+      "It prevents reading any study",
+      "It guarantees 100% agreement without effort",
+      "It eliminates references"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Explicit criteria establish consistent screening rules across all candidate studies.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29233,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: Which database is widely used for biomedical and life-sciences citations maintained by the US National Library of Medicine?",
+    "options": [
+      "PubMed / MEDLINE",
+      "Ward census book",
+      "Pharmacy stock register",
+      "Diet chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PubMed/MEDLINE is a core biomedical literature database alongside CINAHL and Cochrane.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29234,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "What is the main limitation of a purely “unsystematic / ad-hoc” literature search?",
+    "options": [
+      "It may miss important relevant studies or selectively favor familiar/positive papers, introducing bias",
+      "It uses too many databases",
+      "It has clear search terms",
+      "It documents every step"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systematic search planning reduces omitted evidence and selection bias. NORCET & PGI Topic Bank — Literature Review Page 9 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29235,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What does “Synthesis” produce at the end of a literature review section?",
+    "options": [
+      "A clear picture of current consensus, contradictions, methodological limitations, and the specific research gap the planned study addresses",
+      "A list of unrelated quotes",
+      "Final patient discharge summaries",
+      "Laboratory blood results"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A strong review synthesis bridges prior knowledge directly to the study's problem statement and design.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29236,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Why should paraphrases of another researcher's findings still include an in-text citation?",
+    "options": [
+      "Even when rewritten in one's own words, another person's idea, finding, or argument requires proper credit to avoid plagiarism",
+      "Citations are only needed for exact word-for-word quotes",
+      "Paraphrasing makes ideas belong to the reader",
+      "Citations are optional in nursing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both direct quotations and paraphrases of others' ideas require attribution.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29237,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What does “DOI (Digital Object Identifier)” provide for a journal article?",
+    "options": [
+      "A persistent unique alphanumeric identifier linking reliably to the electronic resource even if web URLs change",
+      "A blood group code",
+      "A hospital bed number",
+      "A p-value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "DOIs provide stable, permanent identification for digital scholarly publications.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29238,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "When evaluating whether a reviewed study applies to an Indian tertiary hospital ward, what clinical question should be asked?",
+    "options": [
+      "Are the patient population, clinical resources, staffing, and intervention feasibility comparable enough to apply findings safely and practically?",
+      "Does the paper have colorful graphs?",
+      "Is the author's name short?",
+      "Are there 100 abbreviations?"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "External applicability/transferability considers setting, resources, and patient characteristics.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29239,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "One-liner: What is a “Review Article” compared with an “Original Empirical Study”?",
+    "options": [
+      "A review article analyzes/synthesizes previously published studies rather than collecting new primary participant data in a single study",
+      "A review article never cites references",
+      "An empirical study never uses data",
+      "They are always identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Distinguishing primary empirical studies from review articles helps classify sources accurately. NORCET & PGI Topic Bank — Literature Review Page 10 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29240,
+    "examTags": [
+      "Subject-NR-Literature-Review",
+      "subject_nr_literature_review"
+    ],
+    "subject": "Literature Review",
+    "text": "Which summary rule best guides NORCET/PGI questions on Literature Review?",
+    "options": [
+      "Distinguish primary vs. secondary sources, use AND (narrow) / OR (broaden) / NOT (exclude) accurately, know CINAHL/PubMed/Cochrane roles, and synthesize gaps rather than merely summarizing",
+      "Confuse AND with OR",
+      "Treat secondary summaries as original trials",
+      "Ignore plagiarism and publication bias"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "These core review principles cover search strategy, source classification, bias awareness, and synthesis. NORCET & PGI Topic Bank — Literature Review Page 11 of 11",
+    "difficulty": "MODERATE"
+  }
+]

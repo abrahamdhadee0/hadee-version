@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15876,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which five parameters are assessed in the Apgar score (each scored 0, 1, or 2 at 1 and 5 minutes), and how does Apgar relate to newborn resuscitation?",
+    "options": [
+      "The five Apgar components are: Heart rate (absent = 0, <100/min = 1, ≥100/min = 2), Respiratory effort (absent = 0, slow/weak/irregular = 1, good/crying = 2), Muscle tone (limp = 0, some flexion = 1, active motion = 2), Reflex irritability (no response = 0, grimace = 1, cry/cough/sneeze = 2), and Color (blue/pale = 0, body pink with blue extremities/acrocyanosis = 1, completely pink = 2); CRITICAL RULE: Do NOT wait for the 5-minute Apgar score to start resuscitation—stabilize airway/breathing/circulation immediately whenever a newborn needs support",
+      "Delay all warming, drying, stimulation, and breathing support for 5 full minutes until the second Apgar score is recorded",
+      "Apgar score measures blood glucose and bilirubin levels directly",
+      "Blood pressure and head circumference are two of the five Apgar components"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The five Apgar components are: Heart rate (absent = 0, <100/min = 1, ≥100/min = 2), Respiratory effort (absent = 0, slow/weak/irregular = 1, good/crying = 2), Muscle tone (limp = 0, some flexion = 1, active motion = 2), Reflex irritability (no response = 0, grimace = 1, cry/cough/sneeze = 2), and Color (blue/pale = 0, body pink with blue extremities/acrocyanosis = 1, completely pink = 2); CRITICAL RULE: Do NOT wait for the 5-minute Apgar score to start resuscitation—stabilize airway/breathing/circulation immediately whenever a newborn needs support\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15877,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are newborns—especially preterm or low-birth-weight infants—at high risk for Cold Stress / Hypothermia, and how do Thermoregulation and Kangaroo Mother Care (KMC) help?",
+    "options": [
+      "Newborns have a high surface-area-to-volume ratio, thin skin, limited subcutaneous fat/insulation, and rely on non-shivering thermogenesis (brown adipose tissue); cold stress increases oxygen consumption and metabolic demand, risking hypoxia, hypoglycemia, and metabolic acidosis—so dry and wrap/warm promptly, maintain neutral thermal environment, and use Kangaroo Mother Care (continuous or prolonged skin-to-skin contact on the parent's chest with diaper/hat as appropriate and breastfeeding support) to stabilize temperature, heart/respiratory rate, and bonding",
+      "Cold stress decreases oxygen consumption and lowers metabolic demand in premature infants",
+      "Kangaroo mother care harms infant temperature regulation",
+      "Leaving a wet newborn uncovered in a cool draft prevents cold stress"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Newborns have a high surface-area-to-volume ratio, thin skin, limited subcutaneous fat/insulation, and rely on non-shivering thermogenesis (brown adipose tissue); cold stress increases oxygen consumption and metabolic demand, risking hypoxia, hypoglycemia, and metabolic acidosis—so dry and wrap/warm promptly, maintain neutral thermal environment, and use Kangaroo Mother Care (continuous or prolonged skin-to-skin contact on the parent's chest with diaper/hat as appropriate and breastfeeding support) to stabilize temperature, heart/respiratory rate, and bonding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15878,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing care applies to a newborn receiving Phototherapy for Neonatal Hyperbilirubinemia (jaundice)?",
+    "options": [
+      "Protect the newborn's eyes with properly fitted opaque eye shields (checking that eyelids are closed underneath and removing shields periodically for eye care/parental bonding), expose maximum skin surface safely while maintaining neutral thermal environment, monitor hydration/feeding/urine output and stooling (as phototherapy increases insensible water loss and bilirubin excretion), turn/reposition periodically, and monitor bilirubin levels and signs of acute bilirubin encephalopathy/kernicterus (such as worsening lethargy, hypotonia or hypertonia/arching, high-pitched cry, or poor feeding)",
+      "Leave the newborn's eyes completely uncovered directly under intense phototherapy lights",
+      "Keep the infant completely clothed from neck to toes under phototherapy",
+      "Ignore dehydration or lethargy during phototherapy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Protect the newborn's eyes with properly fitted opaque eye shields (checking that eyelids are closed underneath and removing shields periodically for eye care/parental bonding), expose maximum skin surface safely while maintaining neutral thermal environment, monitor hydration/feeding/urine output and stooling (as phototherapy increases insensible water loss and bilirubin excretion), turn/reposition periodically, and monitor bilirubin levels and signs of acute bilirubin encephalopathy/kernicterus (such as worsening lethargy, hypotonia or hypertonia/arching, high-pitched cry, or poor feeding)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15879,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is Neonatal Respiratory Distress Syndrome (RDS), and which clinical features and care apply?",
+    "options": [
+      "Primarily surfactant deficiency in premature infants causing alveolar collapse (atelectasis), decreased lung compliance, hypoxemia, and respiratory acidosis—presenting soon after birth with tachypnea, grunting (an attempt to maintain positive end-expiratory pressure/prevent alveolar collapse), nasal flaring, retractions, and cyanosis; managed with respiratory support (such as CPAP/mechanical ventilation), exogenous surfactant therapy per protocol, neutral thermal environment, gentle handling, and close oxygenation/blood gas/perfusion monitoring",
+      "Caused by excess surfactant in term infants with zero grunting or retractions",
+      "Grunting in a preterm infant is a reassuring sign of normal lung expansion",
+      "RDS never occurs in premature newborns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Primarily surfactant deficiency in premature infants causing alveolar collapse (atelectasis), decreased lung compliance, hypoxemia, and respiratory acidosis—presenting soon after birth with tachypnea, grunting (an attempt to maintain positive end-expiratory pressure/prevent alveolar collapse), nasal flaring, retractions, and cyanosis; managed with respiratory support (such as CPAP/mechanical ventilation), exogenous surfactant therapy per protocol, neutral thermal environment, gentle handling, and close oxygenation/blood gas/perfusion monitoring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15880,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is Necrotizing Enterocolitis (NEC), and which clinical findings suggest it in a vulnerable (often preterm) infant?",
+    "options": [
+      "A serious gastrointestinal emergency—most common in preterm infants—involving intestinal mucosal inflammation, ischemia, and potential necrosis/perforation; early/key signs include feeding intolerance (emesis, increased gastric residuals), abdominal distension or tenderness/erythema, bloody/guaiac-positive stools, and systemic instability (temperature instability, apnea/bradycardia, lethargy, or poor perfusion)—requiring immediate NPO status, gastric decompression (such as NG/OG tube per orders), IV fluids/broad-spectrum antibiotics, surgical evaluation, and close abdominal/vital sign monitoring",
+      "Continue feeding full volumes immediately when a preterm infant develops abdominal distension, bloody stools, and apnea",
+      "NEC affects only healthy 14-year-olds with no abdominal signs",
+      "Gastric decompression and NPO are contraindicated in suspected NEC"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A serious gastrointestinal emergency—most common in preterm infants—involving intestinal mucosal inflammation, ischemia, and potential necrosis/perforation; early/key signs include feeding intolerance (emesis, increased gastric residuals), abdominal distension or tenderness/erythema, bloody/guaiac-positive stools, and systemic instability (temperature instability, apnea/bradycardia, lethargy, or poor perfusion)—requiring immediate NPO status, gastric decompression (such as NG/OG tube per orders), IV fluids/broad-spectrum antibiotics, surgical evaluation, and close abdominal/vital sign monitoring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15881,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which safe infant sleep practices help reduce the risk of Sudden Infant Death Syndrome (SIDS) and sleep-related infant deaths?",
+    "options": [
+      "Place the infant on their BACK (supine) for EVERY sleep (naps and nighttime) until 1 year of age; use a firm, flat sleep surface (crib/bassinet) with a fitted sheet; keep the sleep area FREE of loose blankets, pillows, bumper pads, stuffed toys, and weighted items; share a room (parent's room on a separate sleep surface) rather than bed-sharing; avoid overheating; support breastfeeding and human milk feeding; and keep the infant's environment smoke-free",
+      "Place a healthy 2-month-old infant to sleep prone (on their stomach) with plush pillows and loose heavy quilts",
+      "Put soft bumper pads and stuffed animals all around the crib",
+      "Expose the infant to cigarette smoke indoors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place the infant on their BACK (supine) for EVERY sleep (naps and nighttime) until 1 year of age; use a firm, flat sleep surface (crib/bassinet) with a fitted sheet; keep the sleep area FREE of loose blankets, pillows, bumper pads, stuffed toys, and weighted items; share a room (parent's room on a separate sleep surface) rather than bed-sharing; avoid overheating; support breastfeeding and human milk feeding; and keep the infant's environment smoke-free\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15882,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical signs and nursing actions apply to Neonatal Hypoglycemia?",
+    "options": [
+      "Signs may include jitteriness/tremors, irritability or lethargy/hypotonia, poor feeding, high- pitched or weak cry, sweating, tachypnea/apnea, temperature instability, or seizures—and some infants can be asymptomatic initially; check point-of-care blood glucose promptly, provide early/frequent feeding (breastfeeding or formula/expressed milk per protocol) if awake/tolerating and permitted by protocol, or administer ordered IV dextrose/treatment promptly for symptomatic or persistent/low glucose per protocol, and recheck glucose as scheduled",
+      "Ignore jitteriness and lethargy in a newborn of a diabetic mother or a preterm infant",
+      "Never recheck blood glucose after giving treatment",
+      "Neonatal hypoglycemia has no effect on the brain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Signs may include jitteriness/tremors, irritability or lethargy/hypotonia, poor feeding, high- pitched or weak cry, sweating, tachypnea/apnea, temperature instability, or seizures—and some infants can be asymptomatic initially; check point-of-care blood glucose promptly, provide early/frequent feeding (breastfeeding or formula/expressed milk per protocol) if awake/tolerating and permitted by protocol, or administer ordered IV dextrose/treatment promptly for symptomatic or persistent/low glucose per protocol, and recheck glucose as scheduled\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15883,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are infants of mothers with diabetes (IDMs) and late-preterm/small-for-gestational-age infants closely monitored in the early hours after birth?",
+    "options": [
+      "They are at heightened risk for neonatal hypoglycemia (due to hyperinsulinemia in IDMs or limited glycogen/fat stores in preterm/SGA infants), as well as cold stress, respiratory distress, or hyperbilirubinemia",
+      "Infants of diabetic mothers have zero risk of low blood sugar after birth",
+      "Blood glucose never fluctuates in the first 24 hours of life",
+      "Thermoregulation is effortless in preterm infants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They are at heightened risk for neonatal hypoglycemia (due to hyperinsulinemia in IDMs or limited glycogen/fat stores in preterm/SGA infants), as well as cold stress, respiratory distress, or hyperbilirubinemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15884,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is \"grunting\" an important clinical sign of respiratory distress in a newborn?",
+    "options": [
+      "Expiratory grunting occurs as the infant partially closes the glottis during expiration to generate positive end-expiratory pressure and keep small airways/alveoli from collapsing",
+      "Grunting means the newborn is completely relaxed and breathing effortlessly",
+      "Grunting is a sign of normal digestion only",
+      "Grunting never occurs in respiratory distress"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Expiratory grunting occurs as the infant partially closes the glottis during expiration to generate positive end-expiratory pressure and keep small airways/alveoli from collapsing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15885,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which benefit is associated with Kangaroo Mother Care (KMC) for a stable low-birth-weight or preterm infant?",
+    "options": [
+      "Promotes thermal stability, supports cardiorespiratory stability and breastfeeding/bonding, and reduces cold stress",
+      "Increases cold stress and decreases parent-infant bonding",
+      "Prevents all breathing in premature infants",
+      "Replaces medical care in severe shock"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Promotes thermal stability, supports cardiorespiratory stability and breastfeeding/bonding, and reduces cold stress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15886,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why must eye shields in a newborn under Phototherapy be checked carefully so they do not occlude the nares or injure eyelids?",
+    "options": [
+      "Slipped eye shields can obstruct the infant's nose (causing airway obstruction/apnea in an obligate nose breather) or rub/injure the eyes, while eyelids should be closed beneath the shield to prevent corneal irritation",
+      "Nose breathing is unimportant in newborns",
+      "Eye shields should be taped tightly over the nose and mouth",
+      "Eye shields never slip"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Slipped eye shields can obstruct the infant's nose (causing airway obstruction/apnea in an obligate nose breather) or rub/injure the eyes, while eyelids should be closed beneath the shield to prevent corneal irritation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15887,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sign suggests possible Acute Bilirubin Encephalopathy / Kernicterus in a jaundiced newborn?",
+    "options": [
+      "Marked lethargy/hypotonia or hypertonia/arching (retrocollis/opisthotonos), high-pitched cry, poor suck/feeding refusal, or fever/seizures",
+      "Alert feeding, normal tone, and mild yellow skin on day 3 with falling bilirubin",
+      "Soft non-tender abdomen with normal sleep",
+      "Mild freckle on cheek"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked lethargy/hypotonia or hypertonia/arching (retrocollis/opisthotonos), high-pitched cry, poor suck/feeding refusal, or fever/seizures\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15888,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are feeds held (NPO) and gastric decompression initiated promptly when Necrotizing Enterocolitis (NEC) is suspected?",
+    "options": [
+      "Resting the bowel and decompressing distended stomach/gas reduce intestinal distension, ischemia, and perforation risk while medical/surgical therapy is initiated",
+      "Feeding larger meals heals inflamed necrotic bowel faster",
+      "Abdominal distension improves when feeding continues forcefully",
+      "NEC is a benign toothache"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Resting the bowel and decompressing distended stomach/gas reduce intestinal distension, ischemia, and perforation risk while medical/surgical therapy is initiated\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15889,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should infants be placed on their BACK (supine) for sleep rather than on their stomach (prone) or side?",
+    "options": [
+      "Supine sleeping provides the lowest risk of Sudden Infant Death Syndrome (SIDS); side-lying is unstable and prone sleeping significantly increases SIDS risk",
+      "Prone sleeping has the lowest risk of SIDS",
+      "Sleep position makes no difference to infant safety",
+      "Soft pillows under the head improve airway safety in infants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supine sleeping provides the lowest risk of Sudden Infant Death Syndrome (SIDS); side-lying is unstable and prone sleeping significantly increases SIDS risk\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15890,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which newborn sign may reflect Hypoglycemia?",
+    "options": [
+      "Jitteriness/tremors, lethargy/floppiness or irritability, poor feeding, high-pitched/weak cry, sweating, apnea/tachypnea, or seizures",
+      "Calm normal feeding with normal blood glucose and normal tone",
+      "Currant jelly stools",
+      "High blood cholesterol with 4+ proteinuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Jitteriness/tremors, lethargy/floppiness or irritability, poor feeding, high-pitched/weak cry, sweating, apnea/tachypnea, or seizures\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15891,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is drying and wrapping/warming a newborn immediately after birth essential?",
+    "options": [
+      "Evaporation from wet skin and conductive/convective/radiant heat loss cause rapid heat drop right after birth, triggering cold stress",
+      "Wet skin keeps newborns warmer than dry blankets",
+      "Heat loss does not occur in a delivery room",
+      "Cold stress is beneficial for newborns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Evaporation from wet skin and conductive/convective/radiant heat loss cause rapid heat drop right after birth, triggering cold stress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15892,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding in a premature infant with Respiratory Distress Syndrome (RDS) reflects surfactant deficiency?",
+    "options": [
+      "Alveolar collapse and stiff lungs causing early tachypnea, expiratory grunting, nasal flaring, retractions, and cyanosis/hypoxemia",
+      "Strong loud cry with zero retractions and SpO2 99% in room air",
+      "Currant jelly stools",
+      "Painless scrotal swelling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alveolar collapse and stiff lungs causing early tachypnea, expiratory grunting, nasal flaring, retractions, and cyanosis/hypoxemia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15893,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should loose blankets, pillows, and crib bumpers be kept out of an infant's sleep area?",
+    "options": [
+      "They pose risks of suffocation, entrapment, or rebreathing carbon dioxide in a young infant who cannot easily move away",
+      "Loose quilts prevent suffocation",
+      "Crib bumpers are required for SIDS prevention",
+      "Infants can easily push heavy pillows off their face at 1 month old"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They pose risks of suffocation, entrapment, or rebreathing carbon dioxide in a young infant who cannot easily move away\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15894,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which abdominal and stool signs warn of possible Necrotizing Enterocolitis (NEC) in a preterm infant?",
+    "options": [
+      "Abdominal distension/tenderness, feeding intolerance/emesis or high residuals, and bloody/guaiac-positive stools (often with systemic signs like apnea, bradycardia, or temperature instability)",
+      "Soft flat abdomen with normal feeds and normal stools",
+      "Barking seal-like cough",
+      "High blood cholesterol with 4+ proteinuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abdominal distension/tenderness, feeding intolerance/emesis or high residuals, and bloody/guaiac-positive stools (often with systemic signs like apnea, bradycardia, or temperature instability)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15895,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is hydration and stool/urine monitoring important during Phototherapy for neonatal jaundice?",
+    "options": [
+      "Phototherapy increases insensible water loss and promotes bilirubin excretion in stools and urine, so adequate milk intake/hydration and diaper output tracking support bilirubin clearance and prevent dehydration",
+      "Phototherapy stops all urine production",
+      "Bilirubin is excreted only through hair",
+      "Hydration worsens jaundice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phototherapy increases insensible water loss and promotes bilirubin excretion in stools and urine, so adequate milk intake/hydration and diaper output tracking support bilirubin clearance and prevent dehydration\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15896,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When should newborn resuscitation begin if a newborn is apneic/gasping or has a heart rate below 100/min at birth?",
+    "options": [
+      "Immediately—without waiting for the 1-minute or 5-minute Apgar score to finish",
+      "Only after 5 minutes of observation",
+      "Only if the baby is 1 year old",
+      "Resuscitation is never needed at birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediately—without waiting for the 1-minute or 5-minute Apgar score to finish\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15897,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which muscle-tone and reflex findings score 2 on the Apgar scale?",
+    "options": [
+      "Active motion (muscle tone = 2) and active cry/cough/sneeze reflex irritability (reflex = 2)",
+      "Completely limp muscle tone (0) and no reflex response (0)",
+      "Weak grimace only",
+      "Heart rate of 50/min"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Active motion (muscle tone = 2) and active cry/cough/sneeze reflex irritability (reflex = 2)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15898,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is maintaining a neutral thermal environment important in a sick or premature newborn?",
+    "options": [
+      "It keeps metabolic oxygen and energy demand at a minimum so the infant's limited reserves go toward breathing, growth, and healing rather than fighting cold or heat stress",
+      "Cold stress increases oxygen reserves",
+      "Overheating prevents apnea in preterm infants",
+      "Temperature has no effect on oxygen use"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It keeps metabolic oxygen and energy demand at a minimum so the infant's limited reserves go toward breathing, growth, and healing rather than fighting cold or heat stress\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15899,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which action should be taken if a newborn has a confirmed low blood glucose level and is symptomatic or unable to feed safely per protocol?",
+    "options": [
+      "Follow emergency/unit hypoglycemia protocol promptly—administering ordered IV dextrose/treatment and rechecking blood glucose as scheduled while monitoring neurological and vital signs",
+      "Force oral milk into a seizing or unresponsive infant",
+      "Ignore the low blood glucose result",
+      "Wait 12 hours before rechecking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow emergency/unit hypoglycemia protocol promptly—administering ordered IV dextrose/treatment and rechecking blood glucose as scheduled while monitoring neurological and vital signs\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15900,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How does a nurse support parents of a newborn in the neonatal unit or at discharge?",
+    "options": [
+      "Encourage early bonding/KMC and feeding participation, explain equipment/treatments/warning signs clearly without jargon, reinforce safe sleep and infection prevention, and offer compassionate emotional support",
+      "Exclude parents from learning safe sleep or feeding cues",
+      "Use confusing medical terms without explanation",
+      "Dismiss parental fear and stress"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Encourage early bonding/KMC and feeding participation, explain equipment/treatments/warning signs clearly without jargon, reinforce safe sleep and infection prevention, and offer compassionate emotional support\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15901,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which five parameters are included in the Apgar score?",
+    "options": [
+      "Heart rate, respiratory effort, muscle tone, reflex irritability, and color",
+      "Blood pressure, blood sugar, bilirubin, weight, and head circumference",
+      "Temperature, pulse oximetry, pupil size, blood type, and urine output",
+      "Grip strength, vision, hearing, dentition, and bone age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Heart rate, respiratory effort, muscle tone, reflex irritability, and color\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15902,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How does Kangaroo Mother Care (KMC) benefit a newborn?",
+    "options": [
+      "Skin-to-skin contact supports thermoregulation, cardiorespiratory stability, breastfeeding, and bonding",
+      "It causes hypothermia and prevents breastfeeding",
+      "It replaces urgent resuscitation in severe distress",
+      "It is harmful to parent-infant attachment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Skin-to-skin contact supports thermoregulation, cardiorespiratory stability, breastfeeding, and bonding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15903,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which eye-protection rule applies during Phototherapy for neonatal jaundice?",
+    "options": [
+      "Cover the eyes securely with proper opaque shields (with eyelids closed underneath and nose unoccluded), and remove periodically for eye care and bonding",
+      "Leave eyes uncovered directly under phototherapy lights",
+      "Tape shields tightly over the nose",
+      "Never remove shields for cleaning or inspection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cover the eyes securely with proper opaque shields (with eyelids closed underneath and nose unoccluded), and remove periodically for eye care and bonding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15904,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which condition in premature newborns is primarily caused by surfactant deficiency?",
+    "options": [
+      "Neonatal Respiratory Distress Syndrome (RDS)",
+      "Celiac disease",
+      "Acute rheumatic fever",
+      "Testicular torsion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neonatal Respiratory Distress Syndrome (RDS)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15905,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which immediate actions are required when Necrotizing Enterocolitis (NEC) is suspected in a preterm infant?",
+    "options": [
+      "Hold all feeds (NPO), initiate gastric decompression as ordered, start IV fluids/antibiotics per protocol, and monitor abdominal girth/tenderness, stools, and vital signs closely",
+      "Continue full oral feeds immediately",
+      "Give a strong laxative",
+      "Ignore abdominal distension and bloody stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold all feeds (NPO), initiate gastric decompression as ordered, start IV fluids/antibiotics per protocol, and monitor abdominal girth/tenderness, stools, and vital signs closely\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15906,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sleep position is recommended to reduce SIDS risk in infants?",
+    "options": [
+      "Supine (on the BACK) for every sleep on a firm, flat surface free of loose bedding, pillows, and bumpers",
+      "Prone (on the stomach) with plush pillows",
+      "Surrounded by heavy blankets and stuffed toys",
+      "In a smoke-filled room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supine (on the BACK) for every sleep on a firm, flat surface free of loose bedding, pillows, and bumpers\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15907,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which signs may indicate Neonatal Hypoglycemia?",
+    "options": [
+      "Jitteriness/tremors, lethargy/hypotonia or irritability, poor feeding, weak/high-pitched cry, sweating, apnea/tachypnea, or seizures",
+      "Normal feeding with normal glucose and calm alert behavior",
+      "Currant jelly stools",
+      "Barking seal-like cough"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Jitteriness/tremors, lethargy/hypotonia or irritability, poor feeding, weak/high-pitched cry, sweating, apnea/tachypnea, or seizures\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15908,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is \"grunting\" observed in newborns with respiratory distress?",
+    "options": [
+      "It is a compensatory mechanism helping maintain positive end-expiratory pressure to keep alveoli open",
+      "It indicates normal sleep without any effort",
+      "It occurs only in healthy adults",
+      "It means breathing has stopped permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is a compensatory mechanism helping maintain positive end-expiratory pressure to keep alveoli open\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15909,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are newborns prone to Cold Stress?",
+    "options": [
+      "High body surface-area-to-mass ratio, thin skin, limited insulating fat, and increased oxygen/energy demand when chilled",
+      "Thick insulating fat layers and low surface area",
+      "Cold stress lowers oxygen needs",
+      "Newborns produce unlimited heat without effort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High body surface-area-to-mass ratio, thin skin, limited insulating fat, and increased oxygen/energy demand when chilled\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15910,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which neurological signs warn of possible acute bilirubin toxicity/kernicterus in a jaundiced newborn?",
+    "options": [
+      "Marked lethargy/hypotonia or hypertonia/arching, high-pitched cry, or poor feeding/sucking",
+      "Alert feeding and normal muscle tone",
+      "Mild freckle on cheek",
+      "Soft normal stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked lethargy/hypotonia or hypertonia/arching, high-pitched cry, or poor feeding/sucking\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15911,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should crib bumpers, loose blankets, and pillows be avoided in an infant's crib?",
+    "options": [
+      "They increase suffocation, entrapment, or overheating hazards",
+      "They prevent SIDS",
+      "They are required for newborn weight gain",
+      "Infants never move into loose bedding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They increase suffocation, entrapment, or overheating hazards\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15912,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is feeding intolerance with abdominal distension and bloody stools in a preterm infant concerning?",
+    "options": [
+      "These are classic warning signs of Necrotizing Enterocolitis (NEC), requiring immediate NPO status, gastric decompression, and urgent medical/surgical care",
+      "They are normal signs of healthy digestion",
+      "Feeding more milk cures it",
+      "No evaluation is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"These are classic warning signs of Necrotizing Enterocolitis (NEC), requiring immediate NPO status, gastric decompression, and urgent medical/surgical care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15913,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which newborn group requires close blood glucose monitoring shortly after birth?",
+    "options": [
+      "Infants of mothers with diabetes (IDMs), preterm infants, small- or large-for-gestational-age infants, or any newborn with clinical signs of hypoglycemia",
+      "No newborns ever need glucose checks",
+      "Only 12-year-olds need glucose checks",
+      "Glucose is checked only after 1 year of age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Infants of mothers with diabetes (IDMs), preterm infants, small- or large-for-gestational-age infants, or any newborn with clinical signs of hypoglycemia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15914,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Should newborn resuscitation wait for the 5-minute Apgar score if the infant is not breathing or has a very slow heart rate at birth?",
+    "options": [
+      "No—resuscitation/stabilization begins immediately whenever needed rather than waiting for Apgar timing",
+      "Yes—always wait 5 minutes before helping a newborn breathe",
+      "Apgar score replaces clinical judgment",
+      "Resuscitation is never given to newborns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"No—resuscitation/stabilization begins immediately whenever needed rather than waiting for Apgar timing\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15915,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which principle summarizes safe nursing care for neonatal and high-risk newborn patients?",
+    "options": [
+      "Start resuscitation immediately when indicated without waiting for Apgar timing; prevent cold stress and support Kangaroo Mother Care; protect eyes and monitor hydration/bilirubin/neuro status during phototherapy; recognize RDS and NEC early (holding feeds and decompressing in suspected NEC); monitor/treat neonatal hypoglycemia promptly; and teach safe back-to-sleep infant care",
+      "Wait 5 minutes before helping a non-breathing newborn",
+      "Place infants on their stomach with pillows and loose blankets for sleep",
+      "Continue feeding full milk volumes when NEC is suspected"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Start resuscitation immediately when indicated without waiting for Apgar timing; prevent cold stress and support Kangaroo Mother Care; protect eyes and monitor hydration/bilirubin/neuro status during phototherapy; recognize RDS and NEC early (holding feeds and decompressing in suspected NEC); monitor/treat neonatal hypoglycemia promptly; and teach safe back-to-sleep infant care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15916,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A newborn is delivered limp and apneic with a heart rate of 68/min. Should the nurse wait until the 5-minute Apgar score to begin resuscitation?",
+    "options": [
+      "No—begin newborn resuscitation/stabilization immediately (warming, drying, stimulating, airway/ventilation, and resuscitation steps per protocol) without waiting for the 5-minute Apgar score",
+      "Wait 5 full minutes before providing any resuscitation",
+      "Check only eye color and wait",
+      "Leave the newborn uncovered on a cold table"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"No—begin newborn resuscitation/stabilization immediately (warming, drying, stimulating, airway/ventilation, and resuscitation steps per protocol) without waiting for the 5-minute Apgar score\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15917,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A stable 1,800-g preterm infant is medically ready for skin-to-skin contact with the mother. What is this practice called, and what does it support?",
+    "options": [
+      "Kangaroo Mother Care (KMC)—supporting thermoregulation, cardiorespiratory stability, breastfeeding, and bonding",
+      "Phototherapy eye shielding",
+      "Gastric decompression for NEC",
+      "Knee-chest positioning for a \"Tet\" spell"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kangaroo Mother Care (KMC)—supporting thermoregulation, cardiorespiratory stability, breastfeeding, and bonding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15918,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 3-day-old newborn with hyperbilirubinemia is placed under Phototherapy. Which nursing action is essential?",
+    "options": [
+      "Apply properly fitted opaque eye shields over closed eyelids without obstructing the nose, support feeds/hydration and output tracking, monitor temperature/skin/bilirubin, and watch for neurological signs",
+      "Leave the eyes completely uncovered under the lights",
+      "Tape the eye shields over the nostrils",
+      "Stop all feeds for 48 hours during routine phototherapy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply properly fitted opaque eye shields over closed eyelids without obstructing the nose, support feeds/hydration and output tracking, monitor temperature/skin/bilirubin, and watch for neurological signs\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15919,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 31-week premature newborn develops tachypnea, expiratory grunting, nasal flaring, retractions, and cyanosis shortly after birth due to surfactant deficiency. Which condition is most likely?",
+    "options": [
+      "Neonatal Respiratory Distress Syndrome (RDS)",
+      "Celiac disease",
+      "Acute rheumatic fever",
+      "Clubfoot"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neonatal Respiratory Distress Syndrome (RDS)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15920,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 30-week preterm infant on enteral feeds develops abdominal distension, feeding intolerance/emesis, bloody stools, and apnea/bradycardia. What is the priority nursing action?",
+    "options": [
+      "Suspect Necrotizing Enterocolitis (NEC)—keep the infant NPO immediately, initiate gastric decompression per orders, notify the neonatologist/provider urgently, and monitor abdominal girth/tenderness, vital signs, and perfusion",
+      "Increase the formula feed volume immediately",
+      "Give a laxative",
+      "Ignore the abdominal distension and bloody stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Suspect Necrotizing Enterocolitis (NEC)—keep the infant NPO immediately, initiate gastric decompression per orders, notify the neonatologist/provider urgently, and monitor abdominal girth/tenderness, vital signs, and perfusion\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15921,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "New parents ask how to place their 6-week-old infant to sleep safely at home to reduce SIDS risk. What should the nurse teach?",
+    "options": [
+      "Place the infant on their BACK (supine) for every sleep on a firm, flat sleep surface free of loose blankets, pillows, and crib bumpers, in a smoke-free environment",
+      "Place the infant on their stomach with soft pillows and loose quilts",
+      "Put plush stuffed animals and bumpers around the crib",
+      "Allow cigarette smoking near the crib"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place the infant on their BACK (supine) for every sleep on a firm, flat sleep surface free of loose blankets, pillows, and crib bumpers, in a smoke-free environment\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15922,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A newborn of a mother with diabetes is jittery and lethargic 2 hours after birth with a heel-stick blood glucose of 32 mg/dL. What is the priority action?",
+    "options": [
+      "Treat neonatal hypoglycemia promptly according to clinical status and unit protocol (such as early feeding if appropriate/ordered or ordered IV dextrose/treatment), and recheck blood glucose as scheduled",
+      "Ignore the jitteriness and low blood glucose",
+      "Wait 8 hours before checking blood glucose again",
+      "Give no treatment because low glucose is harmless in newborns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Treat neonatal hypoglycemia promptly according to clinical status and unit protocol (such as early feeding if appropriate/ordered or ordered IV dextrose/treatment), and recheck blood glucose as scheduled\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15923,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which five parameters are scored in the Apgar assessment?",
+    "options": [
+      "Heart rate, respiratory effort, muscle tone, reflex irritability, and color",
+      "Blood pressure, blood glucose, temperature, weight, and length",
+      "Bilirubin, hemoglobin, sodium, potassium, and calcium",
+      "Pupil size, gait, speech, reflexes, and bone density"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Heart rate, respiratory effort, muscle tone, reflex irritability, and color\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 15924,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is maintaining warmth and preventing cold stress crucial in a newborn?",
+    "options": [
+      "Cold stress increases oxygen consumption and metabolic demand, risking hypoxia, hypoglycemia, and acidosis",
+      "Cold stress decreases oxygen demand",
+      "Newborns are unaffected by cold rooms",
+      "Cold stress improves blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cold stress increases oxygen consumption and metabolic demand, risking hypoxia, hypoglycemia, and acidosis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15925,
+    "examTags": [
+      "chn_neonatal_nursing_high_risk_newborn",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which principle summarizes safe nursing care for neonatal and high-risk newborn patients (comprehensive review)?",
+    "options": [
+      "Begin resuscitation immediately when indicated without waiting for Apgar timing; prevent cold stress and support Kangaroo Mother Care; protect eyes and monitor hydration/bilirubin/neuro status during phototherapy; recognize RDS and NEC early (holding feeds and decompressing in suspected NEC); treat neonatal hypoglycemia promptly; and teach safe back-to-sleep infant care",
+      "Wait 5 minutes before helping a non-breathing newborn",
+      "Place infants on their stomach with pillows and loose blankets for sleep",
+      "Continue feeding full milk volumes when NEC is suspected"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Begin resuscitation immediately when indicated without waiting for Apgar timing; prevent cold stress and support Kangaroo Mother Care; protect eyes and monitor hydration/bilirubin/neuro status during phototherapy; recognize RDS and NEC early (holding feeds and decompressing in suspected NEC); treat neonatal hypoglycemia promptly; and teach safe back-to-sleep infant care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

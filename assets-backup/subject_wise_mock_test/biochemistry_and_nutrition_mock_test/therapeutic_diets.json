@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23201,
+    "question": "A 54-year-old man with Stage 4 chronic kidney disease (eGFR 22 mL/min/1.73 m2) not yet on dialysis asks how to adjust his daily protein intake. Which prescription aligns best with standard medical nutrition therapy?",
+    "options": [
+      "High-protein diet (1.5–1.8 g/kg/day) to prevent sarcopenia",
+      "Low-protein diet (0.6–0.8 g/kg/day) with adequate energy to limit uremic toxins",
+      "Zero-protein diet supplemented only with lipid emulsions",
+      "High-purine, high-protein diet rich in organ meats"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In non-dialysis CKD Stages 3–5, restricting protein to roughly 0.6–0.8 g/kg/day reduces urea and nitrogenous waste accumulation while maintaining adequate calories (25–35 kcal/kg/day) prevents protein catabolism.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23202,
+    "question": "A patient undergoing maintenance hemodialysis three times weekly has serum potassium of 5.8 mEq/L and serum phosphate of 6.2 mg/dL. Which food selection should the nurse counsel the patient to limit?",
+    "options": [
+      "White rice, apples, and egg whites",
+      "Bananas, lentils, colas, and processed cheese",
+      "Boiled cabbage, clear broth, and plain white bread",
+      "Unsalted butter, sugar, and distilled water"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bananas and legumes are potassium-dense, while dark colas, dairy/processed cheese, and legumes carry high inorganic/organic phosphate loads that worsen hyperphosphatemia and secondary hyperparathyroidism.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23203,
+    "question": "A patient with decompensated cirrhosis and Grade II hepatic encephalopathy is recovering from an acute episode. What is the current nutritional approach to protein intake?",
+    "options": [
+      "Strict lifelong protein elimination until ammonia normalizes",
+      "Do not severely restrict protein; provide 1.2–1.5 g/kg/day including vegetable/dairy sources and a late-evening snack",
+      "Restrict protein to 0.2 g/kg/day indefinitely",
+      "Replace all carbohydrates with medium-chain triglycerides only Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 1 of 14"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Prolonged protein restriction aggravates sarcopenia and worsens encephalopathy. Modern clinical guidance supports 1.2–1.5 g/kg/day protein, often favoring branched-chain amino acid–rich vegetable/dairy sources and a late-evening carbohydrate snack to prevent overnight gluconeogenesis.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23204,
+    "question": "A 28-year-old woman with celiac disease presents with iron-deficiency anemia and steatorrhea. Which dietary modification is lifelong and essential?",
+    "options": [
+      "Low-lactose diet for 4 weeks only",
+      "Strict gluten-free diet excluding wheat, barley, and rye",
+      "High-fiber wheat bran diet",
+      "Purine-restricted diet"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In celiac disease, gliadin peptides trigger an autoimmune enteropathy flattening duodenal villi. Lifelong exclusion of wheat, barley, and rye allows villous recovery and restores nutrient absorption.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23205,
+    "question": "Which of the following statements are true regarding a clear liquid diet? (PGIMER multi-statement format) 1. It provides complete macronutrient and micronutrient needs. 2. It leaves minimal residue in the gastrointestinal tract. 3. Examples include clear broth, apple juice, and gelatin. 4. It is typically used short- term postoperatively or during acute GI intolerance.",
+    "options": [
+      "1, 2, and 3 only",
+      "2, 3, and 4 only",
+      "1 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A clear liquid diet is nutritionally inadequate (low in calories, protein, and key micronutrients) and is intended only as a short-term low-residue transition diet (e.g., postoperative advancement or acute GI upset).",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23206,
+    "question": "A patient with acute pancreatitis is admitted with severe epigastric pain and elevated serum amylase and lipase. During the initial phase with ileus/severe pain, nutrition management prioritizes:",
+    "options": [
+      "Immediate high-fat solid meals to stimulate pancreatic enzyme secretion",
+      "Bowel rest initially, advancing as tolerated to low-fat oral/enteral feeding rather than prolonged routine parenteral nutrition",
+      "High-sucrose bolus feeds",
+      "Ketogenic high-lipid diet"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Early low-fat enteral nutrition (once tolerated) preserves gut mucosal barrier integrity and reduces infectious complications compared with unnecessary parenteral nutrition, while avoiding heavy fat loads that stimulate pancreatic secretion. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 2 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23207,
+    "question": "A patient with chronic cholecystitis and fat malabsorption is advised to follow a low-fat therapeutic diet. Which cooking oil choice is most appropriate when limited fat is permitted?",
+    "options": [
+      "Deep-fried foods and heavy cream sauces",
+      "Modest amounts of vegetable oil or medium-chain triglycerides (MCTs) if bile acid/lipase is limited, avoiding fried/greasy foods",
+      "High-fat cheese and lard",
+      "Coconut cream and butter-basted meats"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Reducing overall dietary fat prevents cholecystokinin-driven biliary colic and steatorrhea; MCTs can be absorbed more directly into the portal system without requiring micellar solubilization by bile salts.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23208,
+    "question": "A 62-year-old man with heart failure (NYHA Class III) and peripheral edema has a 24-hour sodium intake order of 2,000 mg/day. Which meal option best fits this restriction?",
+    "options": [
+      "Canned vegetable soup, ham sandwich, and pickles",
+      "Grilled chicken breast (unseasoned), steamed rice, and fresh green beans",
+      "Soy sauce–glazed noodles with salted peanuts",
+      "Processed deli turkey with cheddar cheese and salted crackers"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fresh, unprocessed foods naturally contain minimal sodium, whereas canned soups, cured meats, pickles, soy sauce, and processed cheeses add substantial sodium that promotes fluid retention.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23209,
+    "question": "A patient on warfarin therapy asks about dietary consistency. Which nutrition counseling point is most accurate?",
+    "options": [
+      "Completely eliminate all green leafy vegetables",
+      "Maintain a consistent intake of vitamin K–containing foods rather than abrupt large swings",
+      "Take high-dose vitamin K supplements daily to boost INR",
+      "Drink grapefruit juice with every warfarin dose"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vitamin K is required for γ-carboxylation of clotting factors II, VII, IX, and X. Consistent vitamin K intake keeps anticoagulation stable; sudden spikes lower INR while sudden drops raise bleeding risk.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23210,
+    "question": "A patient who underwent partial gastrectomy develops dizziness, diaphoresis, cramping, and diarrhea 20 minutes after eating a sweet breakfast. What dietary adjustment helps prevent early dumping syndrome?",
+    "options": [
+      "Drink large volumes of sweet juice with meals and lie flat immediately",
+      "Eat small, frequent meals; avoid concentrated simple sugars; separate liquids from solids by 30–60 minutes",
+      "Consume one large high-sugar meal daily",
+      "Increase hyperosmolar oral supplements during meals"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Rapid delivery of hyperosmolar chyme into the jejunum draws fluid intravascularly (causing vasomotor symptoms and GI motility). Small meals, complex carbohydrates/protein, and separating fluids from solids slow gastric emptying and osmotic load. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 3 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23211,
+    "question": "A child with newly diagnosed phenylketonuria (PKU) requires medical nutrition therapy. Which amino acid must be strictly restricted to prevent neurotoxicity?",
+    "options": [
+      "Leucine",
+      "Phenylalanine",
+      "Glutamine",
+      "Alanine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "PKU results from deficient phenylalanine hydroxylase (or tetrahydrobiopterin cofactor defects), leading to phenylalanine accumulation and tyrosine deficiency. Strict phenylalanine restriction with specialized medical formulas protects brain development.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23212,
+    "question": "A 48-year-old man with recurrent gouty arthritis is advised on dietary triggers. Which group of foods should be limited?",
+    "options": [
+      "Low-fat milk and cherries",
+      "Organ meats (liver, kidney), certain shellfish/anchovies, beer, and high-fructose beverages",
+      "Plain oatmeal and unsweetened yogurt",
+      "Apples and bell peppers"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Purine catabolism produces uric acid, and fructose phosphorylation increases ATP degradation to uric acid while alcohol impairs renal urate excretion.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23213,
+    "question": "A patient with severe burns covering 35% TBSA is in the hypermetabolic flow phase. Which nutritional principle supports wound healing and lean mass preservation?",
+    "options": [
+      "Hypocaloric starvation diet for the first two weeks",
+      "High-calorie, high-protein nutrition with adequate micronutrients (such as zinc and vitamin C)",
+      "Fluid restriction to 500 mL/day",
+      "Fat-free diet devoid of essential fatty acids"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Major burns markedly elevate basal metabolic rate and nitrogen loss. High protein and energy support tissue repair and immune function, while zinc and vitamin C serve as key cofactors in collagen synthesis and epithelialization.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23214,
+    "question": "Which statement(s) about a mechanical soft diet are correct? (PGIMER format) 1. Foods are chopped, ground, pureed, or moistened to ease chewing/swallowing. 2. It is identical to a full liquid diet. 3. It is commonly used for patients with dental problems, dysphagia, or jaw surgery. 4. Tough meats and dry crackers are generally avoided.",
+    "options": [
+      "1, 3, and 4 only",
+      "2 and 3 only",
+      "1 and 2 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mechanical soft diets modify food texture/consistency without restricting to liquids; hard, dry, sticky, or tough textures that pose choking or chewing difficulty are avoided. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 4 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23215,
+    "question": "A patient with type 2 diabetes mellitus and hypertension is started on the DASH eating pattern. What is a core feature of the DASH diet?",
+    "options": [
+      "Emphasis on fruits, vegetables, whole grains, low-fat dairy, and reduced sodium/saturated fat",
+      "High intake of red processed meats and refined sugar",
+      "Complete exclusion of potassium and magnesium sources",
+      "Zero carbohydrate intake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dietary Approaches to Stop Hypertension (DASH) lowers blood pressure by increasing potassium, magnesium, calcium, and fiber while limiting sodium and saturated/trans fats.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23216,
+    "question": "A patient with diverticulitis in the acute inflammatory phase is placed on a low- residue/low-fiber diet initially, then transitioned once acute symptoms resolve. Why is low fiber favored during acute flare-ups?",
+    "options": [
+      "To decrease stool bulk and mechanical gut stimulation during active inflammation",
+      "Because fiber causes permanent intestinal perforation",
+      "To induce severe osmotic diarrhea",
+      "To block calcium absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "During acute diverticulitis, reducing stool bulk and colonic motility minimizes discomfort; once acute inflammation subsides, gradual advancement to a higher-fiber diet supports long-term bowel regularity.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23217,
+    "question": "A patient with galactosemia (classic transferase deficiency) is a newborn presenting with jaundice, hepatomegaly, and vomiting. Which feeding choice is safe?",
+    "options": [
+      "Standard cow's milk infant formula",
+      "Breast milk without restriction",
+      "Lactose-free / galactose-free soy or elemental formula",
+      "Lactose-supplemented formula"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Lactose is a disaccharide of glucose and galactose. In galactose-1-phosphate uridyltransferase deficiency, galactose-1-phosphate accumulates; strict lactose/galactose elimination prevents liver failure, cataracts, and neurodevelopmental damage.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23218,
+    "question": "A malnourished patient with anorexia nervosa begins refeeding. Which electrolyte triad requires close monitoring during the first few days of refeeding?",
+    "options": [
+      "Hyperkalemia, hyperphosphatemia, and hypermagnesemia",
+      "Hypokalemia, hypophosphatemia, and hypomagnesemia",
+      "Hypernatremia, hypercalcemia, and metabolic alkalosis",
+      "Hyperchloremia, hyperuricemia, and hyponatremia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Carbohydrate reintroduction triggers an insulin surge that drives phosphate, potassium, and magnesium intracellularly for phosphorylation and anabolism, alongside increased thiamine demand—causing potentially fatal refeeding syndrome. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 5 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23219,
+    "question": "Which vitamin supplementation is critical before or alongside carbohydrate refeeding in a severely malnourished patient at risk for refeeding syndrome?",
+    "options": [
+      "Vitamin B1 (thiamine)",
+      "Vitamin D3",
+      "Vitamin K1",
+      "Biotin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thiamine pyrophosphate is an essential cofactor for pyruvate dehydrogenase and α- ketoglutarate dehydrogenase; giving carbohydrates without thiamine can precipitate acute Wernicke encephalopathy or lactic acidosis.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23220,
+    "question": "A patient with nephrotic syndrome exhibits heavy proteinuria, hypoalbuminemia, edema, and hyperlipidemia. What dietary guidance applies to protein and sodium?",
+    "options": [
+      "Moderate protein (~0.8–1.0 g/kg/day, avoiding excessive high-protein loads) and sodium restriction",
+      "Unlimited sodium and zero protein",
+      "Restrict water to 200 mL/day regardless of serum sodium",
+      "High-sodium broth to expand intravascular volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sodium restriction helps control edema and hypertension, while excessively high protein intake can increase glomerular proteinuria without reliably raising serum albumin; balanced moderate protein is generally recommended.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23221,
+    "question": "A patient with a history of calcium oxalate kidney stones asks how to lower stone recurrence risk. Which advice is evidence-based?",
+    "options": [
+      "Restrict dietary calcium severely and drink minimal water",
+      "Maintain high fluid intake, limit excess oxalate-rich foods (e.g., spinach, nuts), and keep normal dietary calcium with meals",
+      "Take high-dose vitamin C megadoses daily",
+      "Eat high-sodium processed foods to increase urine volume"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Normal dietary calcium consumed with meals binds oxalate in the gut, reducing intestinal oxalate absorption and urinary oxalate excretion; high fluid intake dilutes stone-forming solutes.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23222,
+    "question": "A patient with Crohn's disease has a stricturing terminal ileal lesion and vitamin B12 deficiency. Why does terminal ileal disease cause B12 deficiency?",
+    "options": [
+      "Intrinsic factor is produced in the terminal ileum",
+      "The intrinsic factor–vitamin B12 complex is absorbed specifically in the terminal ileum",
+      "Gastric parietal cells are located in the ileum",
+      "Vitamin B12 is synthesized by ileal enterocytes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gastric parietal cells secrete intrinsic factor, which binds dietary vitamin B12 and enables receptor-mediated uptake in the terminal ileum. Resection or inflammation there impairs B12 absorption. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 6 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23223,
+    "question": "Which of the following are indications for a high-fiber therapeutic diet? (PGIMER format) 1. Chronic constipation. 2. Diverticulosis (non-acute). 3. Hypercholesterolemia. 4. Acute bowel obstruction.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High dietary fiber increases stool bulk/water retention in constipation and diverticulosis and binds bile acids in the gut to lower LDL cholesterol, whereas acute bowel obstruction is a contraindication.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23224,
+    "question": "A patient with refractory epilepsy is started on a classic ketogenic diet. What metabolic shift occurs when carbohydrate intake is markedly restricted?",
+    "options": [
+      "Increased hepatic ketogenesis producing acetoacetate and β-hydroxybutyrate as alternative brain fuels",
+      "Rapid glycogen storage in skeletal muscle",
+      "Suppression of lipolysis and fatty acid oxidation",
+      "Immediate conversion of ketone bodies into dietary fiber"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low insulin and low glucose promote adipose lipolysis and hepatic fatty acid β-oxidation, generating ketone bodies (acetoacetate, β-hydroxybutyrate, acetone) that cross the blood-brain barrier.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23225,
+    "question": "A patient with gastroesophageal reflux disease (GERD) experiences heartburn after evening meals. Which habit modification is recommended?",
+    "options": [
+      "Lie flat immediately after dinner and wear tight waistbands",
+      "Avoid large late-evening meals, limit trigger foods (e.g., caffeine, peppermint, alcohol, spicy/fatty foods), and avoid lying down for 2–3 hours post-meal",
+      "Drink carbonated beverages right before sleep",
+      "Eat high-fat fried snacks at bedtime"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Lower esophageal sphincter relaxation and delayed gastric emptying worsen nocturnal reflux; spacing meals before recumbency and avoiding known reflux triggers reduce symptoms.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23226,
+    "question": "A patient on long-term total parenteral nutrition (TPN) develops dry scaly dermatitis and poor wound healing due to essential fatty acid deficiency (EFAD). Which fatty acids must be supplied to prevent EFAD?",
+    "options": [
+      "Oleic and palmitic acids",
+      "Linoleic acid (omega-6) and α-linolenic acid (omega-3)",
+      "Stearic and myristic acids",
+      "Butyric and propionic acids"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Humans lack desaturase enzymes to introduce double bonds beyond carbon-9; linoleic and α-linolenic acids are essential fatty acids required in lipid emulsions or oral/enteral intake. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 7 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23227,
+    "question": "A patient receiving continuous nasogastric enteral feeding has residual gastric volume checked and develops abdominal distension and diarrhea. What is an important nutritional/nursing check?",
+    "options": [
+      "Verify formula osmolarity, infusion rate, contamination risk, and concurrent medications (such as sorbitol-containing elixirs or antibiotics)",
+      "Add concentrated table sugar directly to the formula bag",
+      "Place the patient completely supine during feeding",
+      "Stop all electrolytes permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enteral feeding diarrhea is frequently linked to hyperosmolar formulas, rapid infusion, microbial contamination, or hyperosmolar liquid medications/antibiotics rather than formula intolerance alone; head-of-bed elevation (30°–45°) helps prevent aspiration.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23228,
+    "question": "A patient with hyperlipidemia is advised to reduce saturated and trans fatty acids. Which food substitution lowers LDL cholesterol most effectively?",
+    "options": [
+      "Butter and ghee instead of unsaturated vegetable oils",
+      "Partially hydrogenated shortening instead of olive or canola oil",
+      "Unsaturated vegetable oils and soluble fiber (oats, beans) in place of saturated/trans fats",
+      "Bacon fat instead of legumes"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Replacing saturated and trans fats with monounsaturated/polyunsaturated fats and soluble fiber decreases hepatic LDL receptor downregulation and increases cholesterol excretion.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23229,
+    "question": "A 34-year-old woman with gestational diabetes mellitus (GDM) requires meal planning. Which nutritional approach helps control postprandial glucose excursions?",
+    "options": [
+      "Distribute carbohydrates across smaller meals/snacks, favor low-glycemic complex carbs with fiber/protein, and limit concentrated sweets",
+      "Skip breakfast and consume all daily carbs in one evening meal",
+      "Drink fruit juice freely throughout the day",
+      "Eliminate all carbohydrates completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spreading carbohydrate intake evenly and pairing complex carbohydrates with protein and fiber blunts postprandial glucose spikes while supporting fetal growth without ketosis.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23230,
+    "question": "A patient with maple syrup urine disease (MSUD) has a defect in branched- chain α-keto acid dehydrogenase. Which amino acids must be restricted in the diet?",
+    "options": [
+      "Leucine, isoleucine, and valine",
+      "Methionine, cysteine, and homocysteine",
+      "Tryptophan, tyrosine, and phenylalanine",
+      "Arginine, citrulline, and ornithine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MSUD impairs catabolism of the branched-chain amino acids (BCAAs)—leucine, isoleucine, and valine—with leucine particularly associated with acute encephalopathy and cerebral edema. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 8 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23231,
+    "question": "Which of the following pairs correctly matches a therapeutic diet with its primary clinical goal? (PGIMER format) 1. Low-residue diet — reduce stool frequency/volume. 2. High-potassium diet — manage thiazide-induced hypokalemia (if renal function allows). 3. Low-purine diet — reduce uric acid production. 4. High- sodium diet — treat uncontrolled essential hypertension.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low-residue diets decrease stool bulk, potassium-rich foods help replenish potassium lost via loop/thiazide diuretics (when kidneys excrete potassium normally), and low-purine diets reduce urate load; hypertension requires sodium reduction, not increase.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23232,
+    "question": "A patient with short bowel syndrome following extensive small-bowel resection has watery diarrhea and steatorrhea. What dietary strategy supports adaptation?",
+    "options": [
+      "Small, frequent meals with high osmotic load and large boluses of concentrated sugars",
+      "Small, frequent meals; tailor carbohydrates/fats to remaining bowel length and colon presence; consider MCTs if steatorrhea is significant",
+      "Unrestricted intake of hypertonic fruit juices",
+      "Complete fasting for several weeks without fluids"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Intestinal adaptation benefits from small frequent meals and individualized macronutrient balance; concentrated simple sugars worsen secretory/osmotic diarrhea, while MCTs can assist fat absorption when bile/surface area is limited.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23233,
+    "question": "A patient with Wilson disease (hepatolenticular degeneration) is on copper- chelating therapy. Which foods should be restricted to limit dietary copper?",
+    "options": [
+      "Shellfish, organ meats (liver), chocolate, mushrooms, and nuts/seeds",
+      "White rice, apples, and skimmed milk",
+      "Plain refined sugar and distilled water",
+      "Egg whites and clear broth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wilson disease involves impaired biliary copper excretion and copper accumulation in liver, brain, and cornea; limiting high-copper foods (shellfish, liver, chocolate, nuts, mushrooms) complements chelation or zinc therapy.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23234,
+    "question": "A patient with chronic obstructive pulmonary disease (COPD) becomes dyspneic and fatigued while eating large meals. Which dietary adjustment helps reduce respiratory workload?",
+    "options": [
+      "5–6 small, nutrient-dense meals per day with soft/easy-to-chew foods rather than three large meals",
+      "Large heavy meals high in simple sugars right before exercise",
+      "High fluid intake during meals to distend the stomach",
+      "Avoid all protein sources Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 9 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gastric distension from large meals pushes upward on the diaphragm and increases dyspnea; smaller, frequent, nutrient-dense meals and avoiding gas-forming foods ease breathing during meals.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23235,
+    "question": "A patient with iron-deficiency anemia takes oral ferrous sulfate. Which dietary pairing enhances non-heme iron absorption?",
+    "options": [
+      "Tea or coffee taken at the same time as the iron tablet",
+      "Vitamin C (ascorbic acid)–rich food or juice (e.g., citrus/amla) taken with non-heme iron, while spacing tea/calcium/antacids",
+      "High-dose calcium supplements taken simultaneously with iron",
+      "Large bran meals taken with every iron dose"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Ascorbic acid reduces ferric (Fe3+) to more soluble ferrous (Fe2+) iron and chelates it in the gut, whereas polyphenols/tannins in tea/coffee, calcium, and phytates inhibit non-heme iron absorption.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23236,
+    "question": "A patient with Stage 5 CKD on peritoneal dialysis (PD) has higher protein needs than a non-dialysis CKD patient because:",
+    "options": [
+      "Peritoneal dialysate removes amino acids and proteins across the peritoneal membrane",
+      "Peritoneal dialysis stops all protein synthesis",
+      "Dialysate contains no glucose",
+      "Peritoneal dialysis causes hyperkalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Peritoneal dialysis causes ongoing amino acid and protein losses into the effluent (and increases during peritonitis), so PD patients generally require higher protein (~1.0–1.2 g/kg/day or more during stress/peritonitis) and must also account for glucose absorbed from PD dialysate.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23237,
+    "question": "A 42-year-old woman with irritable bowel syndrome (IBS) experiences bloating, gas, and abdominal pain. A trial of a low-FODMAP diet aims to reduce symptoms by limiting:",
+    "options": [
+      "Fermentable oligo- , di- , monosaccharides, and polyols",
+      "Fat-soluble vitamins A, D, E, and K",
+      "Sodium and potassium chloride",
+      "Long-chain saturated triglycerides"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "FODMAPs are poorly absorbed, osmotically active short-chain carbohydrates rapidly fermented by colonic bacteria, producing gas and luminal water that trigger symptoms in visceral hypersensitivity.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23238,
+    "question": "Which statement about a full liquid diet is accurate? (PGIMER format) 1. It includes foods that are liquid or turn liquid at room/body temperature (e.g., milk, yogurt, custard, cream soups, clear liquids). 2. It provides more energy and variety than a clear liquid diet. 3. It is appropriate for patients with lactose intolerance without modification. 4. It is often used as a transitional step between clear liquids and soft/solid foods. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 10 of 14",
+    "options": [
+      "1, 2, and 4 only",
+      "1 and 3 only",
+      "2, 3, and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Full liquid diets expand beyond clear liquids to include milk/dairy, puddings, and strained soups, offering higher calories and protein, though lactose-intolerant patients need lactose-free options.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23239,
+    "question": "A patient with severe hypertriglyceridemia (fasting triglycerides > 1,000 mg/dL) is at risk for acute pancreatitis. Which dietary measures are key?",
+    "options": [
+      "Strict reduction of dietary fats (especially saturated/trans fats), elimination of alcohol, and reduction of simple sugars/refined carbs",
+      "High alcohol intake and concentrated fruit juices",
+      "High-sucrose diet with unlimited fried foods",
+      "Sodium loading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Marked hypertriglyceridemia (> 1,000 mg/dL) increases chylomicron and VLDL levels and pancreatitis risk; restricting fat, avoiding alcohol, and limiting simple sugars/refined carbohydrates lower triglyceride synthesis and clearance load.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23240,
+    "question": "A patient with pernicious anemia has autoimmune destruction of gastric parietal cells. Why is oral dietary vitamin B12 alone often insufficient initially?",
+    "options": [
+      "Lack of intrinsic factor prevents normal receptor-mediated intestinal B12 absorption",
+      "Parietal cells secrete pancreatic lipase needed for B12",
+      "Vitamin B12 is destroyed by bile salts",
+      "Pernicious anemia is caused by excess folate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Without intrinsic factor, physiological absorption of dietary vitamin B12 in the terminal ileum is markedly impaired, so parenteral B12 (or high-dose therapy as clinically indicated) is used to restore stores.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23241,
+    "question": "A patient with chronic kidney disease and hyperkalemia asks how boiling vegetables helps before eating.",
+    "options": [
+      "Boiling leaches water-soluble potassium into the cooking water, which is then discarded",
+      "Boiling converts potassium into insoluble starch",
+      "Boiling increases sodium content in vegetables",
+      "Boiling eliminates all calories"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Potassium is water-soluble; boiling/leaching vegetables in plenty of water and discarding the cooking liquid reduces potassium content in the cooked vegetables. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 11 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23242,
+    "question": "A 6-month-old infant has hereditary fructose intolerance (aldolase B deficiency). Which dietary restriction prevents hypoglycemia, vomiting, and liver/renal injury?",
+    "options": [
+      "Strict exclusion of fructose, sucrose (table sugar), and sorbitol",
+      "Exclusion of all amino acids",
+      "High intake of honey and fruit purees",
+      "Exclusion of all dietary lipids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aldolase B deficiency causes fructose-1-phosphate accumulation upon fructose or sucrose (glucose + fructose) intake, trapping phosphate, inhibiting glycogenolysis/gluconeogenesis, and causing acute hypoglycemia and hepatorenal toxicity.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23243,
+    "question": "A patient with dysphagia secondary to stroke is recommended nectar-thickened liquids and chin-tuck posture by speech/nutrition therapy. Why are thin liquids often risky in neurogenic dysphagia?",
+    "options": [
+      "Thin liquids flow rapidly into the pharynx before airway closure is complete, increasing aspiration risk",
+      "Thin liquids cause immediate gastric ulceration",
+      "Thin liquids have no water content",
+      "Thin liquids prevent swallowing reflex initiation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Delayed pharyngeal swallow onset or poor airway closure makes fast-moving thin liquids more prone to premature spillage and aspiration; thickening slows bolus velocity to allow safer airway protection.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23244,
+    "question": "A patient with cancer cachexia experiences early satiety, taste alterations, and anorexia. Which nutritional strategy is most supportive?",
+    "options": [
+      "Small, frequent, high-calorie, high-protein meals; pleasant aroma/temperature adjustments; avoiding forcing large portions",
+      "Strict calorie restriction during active chemotherapy",
+      "Only clear water until treatment ends",
+      "High-fiber bulky meals that fill the stomach quickly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early satiety and cytokine-driven anorexia make large or overly bulky meals difficult; small, energy- and protein-dense meals tailored to taste/smell preferences help preserve nutritional status.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23245,
+    "question": "Which statements about nutrition in pregnancy are true? (PGIMER format) 1. Folate supplementation around conception and early pregnancy helps prevent neural tube defects. 2. Iron requirements increase to support expanded maternal red cell mass and fetoplacental growth. 3. Raw/undercooked meats and unpasteurized dairy should be avoided to reduce foodborne infection risk. 4. Alcohol use has a well- established safe threshold in pregnancy. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 12 of 14",
+    "options": [
+      "1, 2, and 3 only",
+      "2 and 4 only",
+      "1 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adequate folate prevents neural tube defects, iron needs rise substantially during pregnancy, and avoiding raw meats/unpasteurized dairy lowers listeriosis/toxoplasmosis risk; there is no known safe amount or safe time for alcohol in pregnancy.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23246,
+    "question": "A patient with chronic liver disease has ascites and peripheral edema. What is the typical initial dietary sodium limit?",
+    "options": [
+      "Approximately 2,000 mg (88 mmol) sodium per day alongside diuretic therapy as prescribed",
+      "10,000 mg sodium per day",
+      "Complete elimination of all water intake to 100 mL/day",
+      "High-salt snacks to replace ascitic protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In cirrhotic ascites, limiting sodium to roughly 2 g/day helps reduce fluid retention and improve response to diuretics, while routine fluid restriction is generally reserved for significant hyponatremia.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23247,
+    "question": "A patient with dumping syndrome who experiences late postprandial hypoglycemia (2–3 hours after a meal) is experiencing this because:",
+    "options": [
+      "Rapid carbohydrate absorption triggers an exaggerated insulin surge followed by reactive hypoglycemia",
+      "Pancreatic insulin secretion is completely absent",
+      "Gluconeogenesis is accelerated to dangerous highs",
+      "Dietary fat blocks glucose uptake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Late dumping reflects reactive hypoglycemia caused by a brisk early rise in blood glucose and exaggerated insulin release after rapid carbohydrate delivery to the small intestine.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23248,
+    "question": "A patient with phenylketonuria becomes pregnant. Why is strict metabolic control of maternal phenylalanine before conception and throughout pregnancy vital?",
+    "options": [
+      "Elevated maternal phenylalanine crosses the placenta and can cause fetal microcephaly, congenital heart defects, and intellectual disability",
+      "Phenylalanine causes maternal osteoporosis only",
+      "High phenylalanine cures gestational diabetes",
+      "Maternal diet has no effect on fetal exposure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Maternal hyperphenylalaninemia exposes the developing fetus to high phenylalanine levels (maternal PKU syndrome), making pre-conception and continuous pregnancy dietary control essential. Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 13 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23249,
+    "question": "A patient on long-term high-dose loop diuretic therapy without potassium supplementation is at risk for which electrolyte and acid-base disturbance?",
+    "options": [
+      "Hypokalemia and contraction metabolic alkalosis",
+      "Hyperkalemia and severe respiratory acidosis",
+      "Hypermagnesemia and hyperchloremic acidosis",
+      "Hypocalcemia due to increased renal calcium reabsorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Loop diuretics inhibit Na+/K+/2Cl− cotransporters in the thick ascending limb, increasing urinary potassium, magnesium, and hydrogen/chloride losses and predisposing to hypokalemia and metabolic alkalosis.",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  },
+  {
+    "id": 23250,
+    "question": "When evaluating whether a patient can transition from parenteral nutrition to enteral nutrition, which clinical criterion is most important?",
+    "options": [
+      "A functioning, accessible gastrointestinal tract without contraindications such as mechanical obstruction or uncontrolled shock/ischemia",
+      "Serum albumin above 5.0 g/dL",
+      "Complete absence of bowel sounds for 72 hours",
+      "Discontinuation of all intravenous lines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Whenever the gut is functional and safe to use, enteral nutrition is preferred over parenteral nutrition because it maintains gut barrier integrity, lowers infection risk, and is more physiological and cost-effective. Quick Answer Key Q# Ans Q# Ans Q# Ans Q# Ans Q# Ans 1 B 11 B 21 B 31 A 41 A 2 B 12 B 22 B 32 B 42 A 3 B 13 B 23 A 33 A 43 A 4 B 14 A 24 A 34 A 44 A 5 B 15 A 25 B 35 B 45 A 6 B 16 A 26 B 36 A 46 A 7 B 17 C 27 A 37 A 47 A 8 B 18 B 28 C 38 A 48 A 9 B 19 A 29 A 39 A 49 A 10 B 20 A 30 A 40 A 50 A Biochemistry & Nutrition — Therapeutic Diets (50 MCQs) Page 14 of 14",
+    "tags": [
+      "subject_biochem_therapeutic_diets"
+    ]
+  }
+]

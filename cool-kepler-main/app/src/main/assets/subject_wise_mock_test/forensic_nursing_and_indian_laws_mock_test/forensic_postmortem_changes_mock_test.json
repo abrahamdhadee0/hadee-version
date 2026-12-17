@@ -1,0 +1,938 @@
+[
+  {
+    "id": 25741,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem changes\" (thanatology changes) are traditionally grouped into:",
+    "options": [
+      "Immediate/early changes (such as algor mortis, livor mortis, rigor mortis, ocular/skin changes) and late changes (autolysis, putrefaction, adipocere, mummification, skeletonization)",
+      "Only changes occurring before conception",
+      "Only changes visible on an X-ray before death",
+      "Only hospital billing codes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Immediate/early changes (such as algor mortis, livor mortis, rigor mortis, ocular/skin changes) and late changes (autolysis, putrefaction, adipocere, mummification, skeletonization).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25742,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Algor mortis\" refers to the gradual change in body temperature after death as the body exchanges heat with its environment via:",
+    "options": [
+      "Conduction, convection, radiation, and evaporation",
+      "Active sweating and shivering",
+      "Normal thyroid hormone surge",
+      "Arterial blood pumping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Conduction, convection, radiation, and evaporation.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25743,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why does \"algor mortis\" often follow a sigmoidal (S-shaped) cooling curve rather than a rigid straight-line drop from minute zero?",
+    "options": [
+      "Because there may be a brief initial plateau/lag while residual heat and thermal gradients equilibrate, followed by faster cooling and a slowing tail as body temperature approaches ambient temperature",
+      "Because a body cools at 10°C per minute everywhere",
+      "Because thermometers never change",
+      "Because heat is generated forever after death"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because there may be a brief initial plateau/lag while residual heat and thermal gradients equilibrate, followed by faster cooling and a slowing tail as body temperature approaches ambient temperature.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25744,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem caloricity\" (postmortem rise in body temperature) can occur after death in situations such as:",
+    "options": [
+      "Severe sepsis/infection, heat stroke, certain CNS/metabolic conditions, or intense bacterial fermentation/muscle activity shortly after death",
+      "Submersion in near-freezing ice water",
+      "Exposure to −30°C wind",
+      "Complete absence of metabolism Postmortem Changes — 52 MCQs Page 1 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Severe sepsis/infection, heat stroke, certain CNS/metabolic conditions, or intense bacterial fermentation/muscle activity shortly after death.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25745,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem lividity\" (livor mortis / postmortem hypostasis) is caused by:",
+    "options": [
+      "Gravity-driven pooling/settling of blood into dependent capillaries and venules after circulation stops",
+      "Active contraction of sweat glands",
+      "Calcium deposition in tendons",
+      "Bacterial gas in the lungs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Gravity-driven pooling/settling of blood into dependent capillaries and venules after circulation stops.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25746,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Where does \"postmortem lividity\" typically appear when a body lies flat on its back (supine)?",
+    "options": [
+      "Along posterior dependent surfaces (back, buttocks, calves, heels), while sparing areas directly compressed against a firm surface (such as shoulder blades, buttocks pressure points, and heels resting on a hard floor)",
+      "Only on the tip of the nose",
+      "Only inside the stomach",
+      "On top of a hard mattress"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Along posterior dependent surfaces (back, buttocks, calves, heels), while sparing areas directly compressed against a firm surface (such as shoulder blades, buttocks pressure points, and heels resting on a hard floor).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25747,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why does \"contact pallor\" (blanching of lividity at pressure points) occur in postmortem hypostasis?",
+    "options": [
+      "Because mechanical pressure from body weight against a supporting surface compresses vessels and prevents blood from pooling in those exact contact zones",
+      "Because blood turns white",
+      "Because skin is painted white",
+      "Because gravity stops working"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because mechanical pressure from body weight against a supporting surface compresses vessels and prevents blood from pooling in those exact contact zones.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25748,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Early \"livor mortis\" can typically be blanched temporarily by firm thumb pressure and may shift partially if the body is moved early, whereas \"fixed lividity\" develops later when:",
+    "options": [
+      "Blood clots/sludges, hemolysis stains vessel walls/tissues, and putrefactive changes set in so pressing or repositioning no longer shifts the discoloration",
+      "The body is touched once for two seconds",
+      "Skin cools to 30°C",
+      "Rigor mortis disappears"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Blood clots/sludges, hemolysis stains vessel walls/tissues, and putrefactive changes set in so pressing or repositioning no longer shifts the discoloration.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25749,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Unusual colors of \"postmortem lividity\" can occasionally provide forensic clues, such as bright cherry-pink lividity associated with:",
+    "options": [
+      "Carbon monoxide (carboxyhemoglobin) or cyanide/cold exposure effects in appropriate contexts (always confirmed by toxicology rather than color alone)",
+      "Normal water",
+      "Routine sleeping",
+      "Mild paper cut Postmortem Changes — 52 MCQs Page 2 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Carbon monoxide (carboxyhemoglobin) or cyanide/cold exposure effects in appropriate contexts (always confirmed by toxicology rather than color alone).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25750,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Rigor mortis\" (postmortem stiffening) classically begins in smaller/finer muscles (such as eyelids and jaw) and spreads downward to neck, trunk, and limbs before:",
+    "options": [
+      "Gradually resolving/passing off in roughly the same order as proteolytic enzymes and decomposition break down muscle proteins",
+      "Turning bones into rubber",
+      "Making joints flexible forever",
+      "Preventing bacterial growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Gradually resolving/passing off in roughly the same order as proteolytic enzymes and decomposition break down muscle proteins.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25751,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why does \"rigor mortis\" NOT return once broken by forceful manipulation after rigor is fully established?",
+    "options": [
+      "Because stretching/tearing actin-myosin cross-links after ATP depletion disrupts the mechanical lock and there is no ongoing metabolic ATP synthesis to reset it",
+      "Because muscles turn to stone",
+      "Because joints weld shut",
+      "Because blood freezes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because stretching/tearing actin-myosin cross-links after ATP depletion disrupts the mechanical lock and there is no ongoing metabolic ATP synthesis to reset it.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25752,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Environmental temperature affects the timing of \"rigor mortis\" because:",
+    "options": [
+      "Higher temperatures generally accelerate onset and resolution, whereas cold/freezing delays onset and prolongs stiffness while thawed",
+      "Temperature never affects muscle chemistry",
+      "Cold speeds up rigor in two minutes",
+      "Heat stops all biochemical reactions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Higher temperatures generally accelerate onset and resolution, whereas cold/freezing delays onset and prolongs stiffness while thawed.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25753,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Cadaveric spasm\" differs from ordinary \"rigor mortis\" because cadaveric spasm:",
+    "options": [
+      "Appears instantaneously at the moment of death without a primary flaccid stage and typically affects localized muscle groups (such as a hand grasping an object/weapon/plant)",
+      "Occurs three weeks after burial",
+      "Affects every corpse identically",
+      "Is caused by decomposition gas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Appears instantaneously at the moment of death without a primary flaccid stage and typically affects localized muscle groups (such as a hand grasping an object/weapon/plant).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25754,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Ocular changes after death include loss of corneal reflex, intraocular tension falling (making the eyeball soft/flaccid), pupillary changes, and:",
+    "options": [
+      "Clouding/hazing of the cornea and scleral drying (tache noire) if eyelids remain open",
+      "Active pupillary constriction to bright light",
+      "Tear secretion increasing",
+      "Sharp crisp vision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Clouding/hazing of the cornea and scleral drying (tache noire) if eyelids remain open.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25755,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Autolysis\" (self-digestion) is a postmortem cellular change caused by:",
+    "options": [
+      "Release of intracellular digestive enzymes (such as lysosomal hydrolases) as cell membranes break down—occurring even in the absence of bacteria (e.g., sterile tissues)",
+      "External insect feeding alone",
+      "Drying of desert sand",
+      "Normal blood circulation Postmortem Changes — 52 MCQs Page 3 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Release of intracellular digestive enzymes (such as lysosomal hydrolases) as cell membranes break down—occurring even in the absence of bacteria (e.g., sterile tissues).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25756,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Putrefaction\" differs from \"autolysis\" because putrefaction is primarily driven by:",
+    "options": [
+      "Microorganisms (especially endogenous gut bacteria like Clostridium spp. and environmental bacteria) breaking down proteins, carbohydrates, and lipids, producing gases and odors",
+      "Absence of all microbes",
+      "Freezing at −40°C",
+      "Desiccation alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Microorganisms (especially endogenous gut bacteria like Clostridium spp. and environmental bacteria) breaking down proteins, carbohydrates, and lipids, producing gases and odors.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25757,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "An early external sign of putrefaction in many temperate environments is:",
+    "options": [
+      "Greenish discoloration of the skin over the right iliac fossa (lower right abdomen) due to hydrogen sulfide reacting with hemoglobin to form sulfhemoglobin",
+      "Bright red fingernails",
+      "Snow-white hair",
+      "Shrinkage of the skull to 2 cm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Greenish discoloration of the skin over the right iliac fossa (lower right abdomen) due to hydrogen sulfide reacting with hemoglobin to form sulfhemoglobin.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25758,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Marbling\" during decomposition appears as branching dark/greenish-brown or purplish lines along superficial veins caused by:",
+    "options": [
+      "Hemolysis and bacterial gas/pigments staining the lining of blood vessels beneath the skin",
+      "Surgical ink drawn by a nurse",
+      "Frostbite blisters",
+      "Normal healthy circulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Hemolysis and bacterial gas/pigments staining the lining of blood vessels beneath the skin.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25759,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Putrefactive gas production\" (such as methane, hydrogen sulfide, ammonia, and carbon dioxide) during decomposition causes:",
+    "options": [
+      "Bloating/distension of the abdomen, face, neck, and scrotum/breasts, and sometimes bloody/frothy \"purge\" fluid emerging from mouth and nostrils due to internal pressure",
+      "Complete shrinkage of all cavities",
+      "Instantaneous freezing",
+      "Hardening of skin into glass"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Bloating/distension of the abdomen, face, neck, and scrotum/breasts, and sometimes bloody/frothy \"purge\" fluid emerging from mouth and nostrils due to internal pressure.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25760,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why can \"postmortem purge fluid\" coming from the nose or mouth during decomposition be mistaken by an untrained observer for fresh antemortem hemorrhage?",
+    "options": [
+      "Because decomposed blood-tinged fluid pushed out by abdominal/chest gas pressure looks dark red or reddish-brown, yet reflects postmortem decomposition rather than active bleeding",
+      "Because it always spurts from an active artery",
+      "Because gas never builds up inside a body",
+      "Because it only happens in living people"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because decomposed blood-tinged fluid pushed out by abdominal/chest gas pressure looks dark red or reddish-brown, yet reflects postmortem decomposition rather than active bleeding.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25761,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Skin slippage\" and \"blister formation\" (gas-filled or fluid blisters) during decomposition occur as: Postmortem Changes — 52 MCQs Page 4 of 11",
+    "options": [
+      "Epidermal-dermal junctions loosen from autolysis, putrefaction, or immersion, allowing sheets of epidermis to slip or peel easily",
+      "New healthy skin grows",
+      "Scars heal cleanly",
+      "Calluses thicken"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Epidermal-dermal junctions loosen from autolysis, putrefaction, or immersion, allowing sheets of epidermis to slip or peel easily.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25762,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Adipocere\" (saponification) is favored by:",
+    "options": [
+      "Moisture/dampness, warmth/moderate temperature, and limited oxygen (such as bodies in water, damp graves, or wet enclosed spaces)",
+      "Dry desert heat with brisk wind",
+      "Deep freezing",
+      "Cremation furnaces"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Moisture/dampness, warmth/moderate temperature, and limited oxygen (such as bodies in water, damp graves, or wet enclosed spaces).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25763,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Mummification\" of soft tissues is favored by:",
+    "options": [
+      "Dry, warm, or breezy conditions that draw moisture out of tissues rapidly, inhibiting putrefactive bacteria",
+      "Deep submersion in cold water",
+      "High humidity with zero airflow",
+      "Heavy bacterial inoculation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Dry, warm, or breezy conditions that draw moisture out of tissues rapidly, inhibiting putrefactive bacteria.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25764,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Skeletonization\" represents the advanced stage of remains breakdown when:",
+    "options": [
+      "Soft tissues have largely decomposed or been consumed by scavengers/insects/environment, leaving bones, teeth, or calcified remains",
+      "Skin turns green in two hours",
+      "Rigor mortis begins in the jaw",
+      "Lividity blanches"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Soft tissues have largely decomposed or been consumed by scavengers/insects/environment, leaving bones, teeth, or calcified remains.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25765,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is the classic rule of thumb \"1 to 1.5°F (or ~0.5–1°C) cooling per hour\" only a rough teaching approximation rather than a rigid law?",
+    "options": [
+      "Because body mass, clothing, ambient temperature, humidity/airflow, initial body temperature, and illness/activity before death cause wide real-world variation",
+      "Because every corpse cools at the exact same speed everywhere",
+      "Because thermometers measure time",
+      "Because cooling stops at 37°C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because body mass, clothing, ambient temperature, humidity/airflow, initial body temperature, and illness/activity before death cause wide real-world variation.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25766,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In forensic pathology, \"postmortem artifacts\" are changes or marks produced after death that can mimic or obscure antemortem injuries, such as:",
+    "options": [
+      "Animal/rodent/insect/marine scavenging, resuscitation/handling marks, transport abrasions, or embalming/autopsy incisions",
+      "Every gunshot wound",
+      "Every antemortem fracture with vital hemorrhage",
+      "Normal heartbeat Postmortem Changes — 52 MCQs Page 5 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Animal/rodent/insect/marine scavenging, resuscitation/handling marks, transport abrasions, or embalming/autopsy incisions.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25767,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem clotting\" vs. \"antemortem thrombus\" is distinguished during autopsy because a postmortem clot is typically:",
+    "options": [
+      "Soft, glistening, gelatinous (\"currant jelly\" or \"chicken fat\" layers), non-adherent to the vessel wall, and does not show lines of Zahn",
+      "Firmly attached with lines of Zahn",
+      "Always calcified bone",
+      "Found only in fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Soft, glistening, gelatinous (\"currant jelly\" or \"chicken fat\" layers), non-adherent to the vessel wall, and does not show lines of Zahn.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25768,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem hypostasis in internal organs\" (such as dependent pooling of blood in the posterior lungs, kidneys, or bowel loops) must be distinguished from:",
+    "options": [
+      "True antemortem pathology such as pneumonia, pulmonary infarction, or bowel strangulation/ischemia",
+      "Normal fingernails",
+      "Hair growth",
+      "Dental enamel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: True antemortem pathology such as pneumonia, pulmonary infarction, or bowel strangulation/ischemia.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25769,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Casper's dictum\" is a classic historical rule of thumb in forensic literature comparing rates of decomposition across environments (such as air, water, and earth), while modern forensic science stresses that:",
+    "options": [
+      "Local microclimate, temperature, depth, scavenging, clothing, and individual factors heavily modify decomposition rates in practice",
+      "Water and air always decompose bodies at identical speeds",
+      "Decomposition never varies by environment",
+      "Rules of thumb replace autopsy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Local microclimate, temperature, depth, scavenging, clothing, and individual factors heavily modify decomposition rates in practice.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25770,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Hair and nail postmortem appearance\" —such as apparent prominence of beard stubble or fingernails after death—is primarily due to:",
+    "options": [
+      "Postmortem dehydration and retraction/shrinkage of surrounding skin/soft tissue making existing hair/nails appear more prominent, rather than active ongoing growth",
+      "Rapid mitosis fueled by high metabolic energy after death",
+      "Calcium injection",
+      "Sunlight alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Postmortem dehydration and retraction/shrinkage of surrounding skin/soft tissue making existing hair/nails appear more prominent, rather than active ongoing growth.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25771,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem vitreous humor chemistry\" (such as potassium rise over time after death) is sometimes studied in forensic medicine as one supplementary indicator of postmortem interval, subject to:",
+    "options": [
+      "Temperature effects, analytical variability, and wide confidence intervals that prevent using it as an exact clock",
+      "Zero variability",
+      "Exact minute-by-minute certainty",
+      "Replacing all other findings Postmortem Changes — 52 MCQs Page 6 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Temperature effects, analytical variability, and wide confidence intervals that prevent using it as an exact clock.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25772,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Gastric emptying / stomach contents\" examination at autopsy offers at best an approximate clue regarding timing of the last meal because:",
+    "options": [
+      "Gastric emptying varies widely across individuals and is affected by meal composition/volume, stress, pain, trauma, drugs/opioids, and illness",
+      "Every food empties in exactly 90 minutes",
+      "Trauma speeds up digestion",
+      "Stomachs never hold food"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Gastric emptying varies widely across individuals and is affected by meal composition/volume, stress, pain, trauma, drugs/opioids, and illness.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25773,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Saponification\" (conversion of body fats into adipocere) typically requires weeks to months depending on conditions, producing remains that are:",
+    "options": [
+      "Greasy, firm or crumbly when dry, grayish-white to tan, and relatively resistant to further microbial decay",
+      "Dry brittle ash",
+      "Liquid water",
+      "Fresh pink muscle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Greasy, firm or crumbly when dry, grayish-white to tan, and relatively resistant to further microbial decay.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25774,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "During decomposition, \"intravascular gas\" and pressure can push blood or decomposed fluid upward or outward, sometimes causing:",
+    "options": [
+      "Protrusion of the tongue and eyes and purging of dark fluid from orifices",
+      "Instantaneous rigor mortis",
+      "Complete bone softening in one hour",
+      "Normal pulse restoration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Protrusion of the tongue and eyes and purging of dark fluid from orifices.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25775,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is distinguishing \"antemortem vital reaction\" from \"postmortem change\" important in wound evaluation?",
+    "options": [
+      "Because vital reactions (such as true tissue hemorrhage/infiltration, inflammatory cell response, or healing) indicate injury inflicted while circulation/vital responses were active, whereas postmortem changes lack vital circulation/response",
+      "Because dead tissues bleed with arterial spurts",
+      "Because timing of injury never matters",
+      "Because bruises appear only after burial"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because vital reactions (such as true tissue hemorrhage/infiltration, inflammatory cell response, or healing) indicate injury inflicted while circulation/vital responses were active, whereas postmortem changes lack vital circulation/response.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25776,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Heat stiffening\" differs from classic \"rigor mortis\" because heat stiffening occurs when a body is exposed to extreme heat (such as fire or boiling fluid), causing:",
+    "options": [
+      "Direct heat coagulation of muscle proteins—often producing a \"pugilistic attitude\" (flexed arms/legs because stronger flexor muscles contract more than extensors)—which does not relax with subsequent putrefaction like ordinary rigor",
+      "Softening of muscles into jelly",
+      "Identical chemistry to ATP depletion",
+      "Cooling of the corpse Postmortem Changes — 52 MCQs Page 7 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Direct heat coagulation of muscle proteins—often producing a \"pugilistic attitude\" (flexed arms/legs because stronger flexor muscles contract more than extensors)—which does not relax with subsequent putrefaction like ordinary rigor.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25777,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Cold stiffening\" occurs when exposure to freezing temperatures freezes body fluids and stiffens tissues, which differs from rigor mortis because:",
+    "options": [
+      "The stiffness results from physical freezing of tissues/fluids and disappears/thaws once warmed, whereas true rigor mortis depends on biochemical muscle actin-myosin state",
+      "Freezing is identical to bacterial putrefaction",
+      "Cold never stiffens tissues",
+      "Thawing increases freezing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: The stiffness results from physical freezing of tissues/fluids and disappears/thaws once warmed, whereas true rigor mortis depends on biochemical muscle actin-myosin state.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25778,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem lividity\" typically starts becoming visible in many cases within:",
+    "options": [
+      "Roughly 30 minutes to a couple of hours after death (varying with blood volume, hemoglobin level, and position), coalescing and becoming more prominent over several hours",
+      "Ten years after burial",
+      "Only after skeletonization",
+      "Before the heart stops"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Roughly 30 minutes to a couple of hours after death (varying with blood volume, hemoglobin level, and position), coalescing and becoming more prominent over several hours.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25779,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Rigor mortis\" in typical temperate conditions often begins appearing within a few hours (commonly ~2–6 hours), reaches peak stiffness around ~6–12+ hours, and persists for roughly ~24–36+ hours before resolving, while recognizing that:",
+    "options": [
+      "Wide individual and environmental variation means these figures are general guides rather than exact timestamps",
+      "Every body follows the exact same clock to the minute",
+      "Rigor lasts 100 years indoors",
+      "Rigor never resolves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Wide individual and environmental variation means these figures are general guides rather than exact timestamps.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25780,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In a body found lying prone (face down), where would \"postmortem lividity\" primarily develop?",
+    "options": [
+      "Across anterior dependent surfaces (face, chest, abdomen, anterior thighs/legs), except where direct pressure from the surface causes contact pallor",
+      "Exclusively on the upper back",
+      "Only inside the skull",
+      "Nowhere at all"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Across anterior dependent surfaces (face, chest, abdomen, anterior thighs/legs), except where direct pressure from the surface causes contact pallor.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25781,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is it essential for nurses and mortuary staff to handle a deceased body gently and avoid dragging or tossing it?",
+    "options": [
+      "Rough handling can tear fragile/slipping skin, fracture stiffened joints or brittle bones, displace trace evidence, and create postmortem artifacts that complicate forensic interpretation",
+      "Rough handling improves skin integrity",
+      "Bones never break after death",
+      "Dignity does not apply after death Postmortem Changes — 52 MCQs Page 8 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Rough handling can tear fragile/slipping skin, fracture stiffened joints or brittle bones, displace trace evidence, and create postmortem artifacts that complicate forensic interpretation.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25782,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Imbibition of bile\" during postmortem autolysis/putrefaction causes:",
+    "options": [
+      "Yellowish-green staining of the gallbladder bed and adjacent tissues/viscera as bile diffuses through permeable walls after death",
+      "Bright blue bones",
+      "Instantaneous mummification",
+      "Healing of ulcers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Yellowish-green staining of the gallbladder bed and adjacent tissues/viscera as bile diffuses through permeable walls after death.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25783,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem lividity\" can sometimes be confused with \"hypostatic congestion\" or \"bruising\" , so forensic examiners evaluate:",
+    "options": [
+      "Anatomical distribution relative to posture/gravity, blanching/fixation, absence of overlying epidermal abrasion/swelling, and incision into the tissue to see whether blood is confined to vessels or infiltrated into interstitial tissues",
+      "Only skin color under dim lighting",
+      "Clothing brand",
+      "Room number"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Anatomical distribution relative to posture/gravity, blanching/fixation, absence of overlying epidermal abrasion/swelling, and incision into the tissue to see whether blood is confined to vessels or infiltrated into interstitial tissues.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25784,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Pseudomelanosis\" (blackish/slate-gray discoloration of gastrointestinal mucosa or tissues) during decomposition is caused by:",
+    "options": [
+      "Hydrogen sulfide reacting with iron from degraded hemoglobin to form iron sulfide",
+      "Melanoma spreading after death",
+      "Sunlight tanning",
+      "High blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Hydrogen sulfide reacting with iron from degraded hemoglobin to form iron sulfide.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25785,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why can severe anemia or exsanguination alter the appearance of \"postmortem lividity\"?",
+    "options": [
+      "Markedly reduced circulating blood volume or hemoglobin can make lividity faint, delayed, or less conspicuous",
+      "Anemia makes lividity bright purple and huge",
+      "Blood volume never affects lividity",
+      "Exsanguination increases blood volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Markedly reduced circulating blood volume or hemoglobin can make lividity faint, delayed, or less conspicuous.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25786,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In a hanging case, \"dependent lividity\" often accumulates in:",
+    "options": [
+      "The lower legs, feet, hands/forearms, and lower dependent parts of the body when suspended vertically",
+      "Only the forehead",
+      "The soles of shoes only",
+      "Nowhere"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: The lower legs, feet, hands/forearms, and lower dependent parts of the body when suspended vertically.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25787,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Refrigeration\" of a deceased body in a hospital mortuary primarily slows postmortem decomposition and microbial proliferation by:",
+    "options": [
+      "Lowering tissue temperature, which reduces enzymatic and bacterial reaction rates (though it does not permanently stop all decay or substitute for timely legal/autopsy examination)",
+      "Sterilizing every bacterium instantaneously forever",
+      "Turning tissues into stone",
+      "Preventing all postmortem changes forever Postmortem Changes — 52 MCQs Page 9 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Lowering tissue temperature, which reduces enzymatic and bacterial reaction rates (though it does not permanently stop all decay or substitute for timely legal/autopsy examination).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25788,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "When documenting observations of a deceased patient in a clinical setting, nurses should record:",
+    "options": [
+      "Objective time, clinical/pronouncement facts, body position/condition observed, notifications made (physician, family, authorities/organ procurement if applicable), and postmortem care/property handoff",
+      "Speculative guesses about time of death or crime",
+      "Emotional slang",
+      "Incomplete notes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Objective time, clinical/pronouncement facts, body position/condition observed, notifications made (physician, family, authorities/organ procurement if applicable), and postmortem care/property handoff.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25789,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Postmortem lividity\" is an example of a \"sure/late sign of somatic death\" (unlike transient fainting) because:",
+    "options": [
+      "Gravity-driven pooling of blood in dependent vessels reflects cessation of active circulation",
+      "Living people with normal circulation develop dependent lividity all over their backs",
+      "It is a sign of health",
+      "It prevents rigor mortis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Gravity-driven pooling of blood in dependent vessels reflects cessation of active circulation.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25790,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Putrefaction\" proceeds faster in warm, humid conditions with abundant bacteria and slower in:",
+    "options": [
+      "Cold, dry, or frozen environments (or embalmed/arid settings)",
+      "Hot damp tropical summers",
+      "Unrefrigerated rooms with sepsis",
+      "High-humidity incubators"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Cold, dry, or frozen environments (or embalmed/arid settings).",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25791,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why do forensic pathologists integrate multiple postmortem changes—rather than relying on a single sign like rigor mortis or livor mortis alone—when estimating postmortem interval?",
+    "options": [
+      "Because each change has its own overlapping timeline and modifying factors, so cross-checking multiple indicators produces a more realistic, cautious estimate",
+      "Because single signs are always exact to one minute",
+      "Because postmortem changes never overlap",
+      "Because environment never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Because each change has its own overlapping timeline and modifying factors, so cross-checking multiple indicators produces a more realistic, cautious estimate.",
+    "topic": "Postmortem Changes"
+  },
+  {
+    "id": 25792,
+    "examTags": [
+      "subject_forensic_postmortem_changes",
+      "forensic_postmortem_changes_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Understanding postmortem changes enables nurses and forensic learners to:",
+    "options": [
+      "Recognize normal postmortem physiology versus potential pathology or artifacts, handle remains respectfully and safely, and support accurate medicolegal processes",
+      "Confuse decomposition with fresh wounds",
+      "Ignore dignity in postmortem care",
+      "Make unverified claims about time of death Postmortem Changes — 52 MCQs Page 10 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer is A: Recognize normal postmortem physiology versus potential pathology or artifacts, handle remains respectfully and safely, and support accurate medicolegal processes.",
+    "topic": "Postmortem Changes"
+  }
+]

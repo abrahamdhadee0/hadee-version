@@ -1,0 +1,937 @@
+[
+  {
+    "id": 24752,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "\"Primary nursing\" as a nursing care delivery model is characterized by:",
+    "options": [
+      "A designated primary nurse holding 24-hour accountability for planning and coordinating care for a small group of patients across stay, with associate nurses assisting when off-duty",
+      "Fragmenting tasks so one nurse only takes vital signs and another only gives medications all day",
+      "Eliminating care plans",
+      "Having no accountability"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A designated primary nurse holding 24-hour accountability for planning and coordinating care for a small group of patients across stay, with associate nurses assisting when off-duty"
+  },
+  {
+    "id": 24753,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "2. \"Team nursing\" in hospital care delivery typically organizes:",
+    "options": [
+      "Nursing personnel of varied skill levels (e.g., registered nurses and assistive/licensed team members) led by a team leader to care for a group of patients collaboratively",
+      "One nurse working with zero communication with colleagues",
+      "Patients managing their own IV pumps without training",
+      "Unsupervised task guessing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Nursing personnel of varied skill levels (e.g., registered nurses and assistive/licensed team members) led by a team leader to care for a group of patients collaboratively"
+  },
+  {
+    "id": 24754,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "3. \"Functional nursing\" organizes work primarily around:",
+    "options": [
+      "Specific tasks or functions assigned to different staff (e.g., medication nurse, treatment nurse, admission nurse), which can risk fragmentation if coordination is weak",
+      "Holistic continuity with one primary care coordinator",
+      "Community home visits exclusively",
+      "Long-term residential care only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Specific tasks or functions assigned to different staff (e.g., medication nurse, treatment nurse, admission nurse), which can risk fragmentation if coordination is weak"
+  },
+  {
+    "id": 24755,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "4. \"Total patient care\" (case method) assigns a nurse to:",
+    "options": [
+      "Provide comprehensive, direct nursing care for an assigned patient or small group during a shift",
+      "Only clean supply rooms",
+      "Only file insurance claims",
+      "Avoid bedside assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Provide comprehensive, direct nursing care for an assigned patient or small group during a shift"
+  },
+  {
+    "id": 24756,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "5. \"Case management\" in nursing and health services focuses strongly on:",
+    "options": [
+      "Coordinating care across settings, timelines, resources, and multidisciplinary teams for complex or high-risk episodes to support quality and safe transitions",
+      "Ignoring post-discharge needs",
+      "Duplicating tests without coordination",
+      "Limiting care to a single room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Coordinating care across settings, timelines, resources, and multidisciplinary teams for complex or high-risk episodes to support quality and safe transitions"
+  },
+  {
+    "id": 24757,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "The \"Five Rights of Delegation\" in nursing help safe assignment by checking right task, right circumstance, right person, right direction/communication, and:",
+    "options": [
+      "Right supervision/evaluation",
+      "Right profit margin",
+      "Right rumor",
+      "Right shortcut"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Right supervision/evaluation"
+  },
+  {
+    "id": 24758,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Functions requiring independent nursing clinical judgment, initial/complex assessment, care plan formulation, and patient/family teaching generally:",
+    "options": [
+      "Cannot be delegated to unlicensed assistive personnel (UAP)",
+      "Should always be dumped on UAP without assessment",
+      "Require no supervision",
+      "Are optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Cannot be delegated to unlicensed assistive personnel (UAP)"
+  },
+  {
+    "id": 24759,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "8. \"Patient classification / acuity systems\" help nurse managers estimate nursing workload based on:",
+    "options": [
+      "Patient care needs, clinical instability, dependency, monitoring intensity, and teaching/support requirements rather than raw bed count alone",
+      "Patient shoe size",
+      "Room number alone",
+      "Visitor count alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Patient care needs, clinical instability, dependency, monitoring intensity, and teaching/support requirements rather than raw bed count alone"
+  },
+  {
+    "id": 24760,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Why is \"nurse-to-patient ratio\" alone sometimes an incomplete measure of unit workload?",
+    "options": [
+      "Five patients with high acuity, complex infusions, or frequent turns require far more nursing hours than five stable, low-dependency patients",
+      "Acuity never changes workload",
+      "All patients require identical time",
+      "Admissions and discharges take zero time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Five patients with high acuity, complex infusions, or frequent turns require far more nursing hours than five stable, low-dependency patients"
+  },
+  {
+    "id": 24761,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Structured shift handoffs (such as SBAR: Situation, Background, Assessment, Recommendation) improve patient safety by:",
+    "options": [
+      "Standardizing critical information exchange, highlighting risks/pending tasks, and allowing questions at care transitions",
+      "Rushing through vague notes with no opportunity to clarify",
+      "Skipping critical allergies or abnormal findings",
+      "Replacing bedside safety checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Standardizing critical information exchange, highlighting risks/pending tasks, and allowing questions at care transitions"
+  },
+  {
+    "id": 24762,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "11. \"Bedside shift report\" (when appropriate and respectful of privacy/preferences) supports nursing management by:",
+    "options": [
+      "Involving the patient in care updates, verifying visual/environmental safety cues together, and strengthening continuity",
+      "Excluding patients from every conversation",
+      "Taking three hours per patient",
+      "Hiding charts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Involving the patient in care updates, verifying visual/environmental safety cues together, and strengthening continuity"
+  },
+  {
+    "id": 24763,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "In hospital nursing management, safeguards such as: \"medication safety\" relies on system",
+    "options": [
+      "Independent double-checks for high-alert drugs, clear labeling, barcode/verification checks, allergy/clinical review, and non-punitive error/near-miss reporting",
+      "Relying on memory in dim lighting",
+      "Storing look-alike/sound-alike drugs right next to each other unlabelled",
+      "Hiding near-misses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Independent double-checks for high-alert drugs, clear labeling, barcode/verification checks, allergy/clinical review, and non-punitive error/near-miss reporting"
+  },
+  {
+    "id": 24764,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "13. \"Fall prevention\" and \"pressure injury prevention\" in inpatient nursing require:",
+    "options": [
+      "Risk screening, individualized prevention bundles (mobility, skin inspection, offloading, toileting/assistive support), and consistent team execution",
+      "Restraining everyone in bed all day",
+      "Ignoring skin or mobility changes",
+      "Single-day checks only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Risk screening, individualized prevention bundles (mobility, skin inspection, offloading, toileting/assistive support), and consistent team execution"
+  },
+  {
+    "id": 24765,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "A \"charge nurse\" or unit nursing supervisor on a shift primarily coordinates:",
+    "options": [
+      "Patient flow/admissions/discharges, staff assignments and acuity balance, emergent clinical support, escalations, and smooth unit operations",
+      "Hospital-wide real estate purchases",
+      "External university curricula",
+      "Payroll tax software code"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Patient flow/admissions/discharges, staff assignments and acuity balance, emergent clinical support, escalations, and smooth unit operations"
+  },
+  {
+    "id": 24766,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "When an unexpected surge of admissions or a staff illness hits a hospital nursing unit, an effective nurse manager first:",
+    "options": [
+      "Assesses acuity and immediate safety priorities, reallocates/floats or calls in support per protocol, and communicates clearly with leadership and staff",
+      "Panics and leaves the unit unstaffed",
+      "Hides the shortage",
+      "Ignores patient safety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Assesses acuity and immediate safety priorities, reallocates/floats or calls in support per protocol, and communicates clearly with leadership and staff"
+  },
+  {
+    "id": 24767,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "16. \"Shared governance\" in hospital nursing structures empowers clinical nurses to:",
+    "options": [
+      "Participate meaningfully in councils/committees shaping practice standards, quality improvement, education, and work environment policies",
+      "Have zero voice in clinical practice",
+      "Bypass safety standards",
+      "Work without accountability"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Participate meaningfully in councils/committees shaping practice standards, quality improvement, education, and work environment policies"
+  },
+  {
+    "id": 24768,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "17. \"Magnet / pathway-style excellence frameworks\" in nursing services typically emphasize:",
+    "options": [
+      "Transformational leadership, structural empowerment, exemplary professional practice, new knowledge/innovation, and empirical quality outcomes",
+      "Unchecked burnout",
+      "Secrecy around outcomes",
+      "Outdated routines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Transformational leadership, structural empowerment, exemplary professional practice, new knowledge/innovation, and empirical quality outcomes"
+  },
+  {
+    "id": 24769,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Managing nursing services in the \"community\" differs from inpatient hospital management because community care:",
+    "options": [
+      "Operates in homes, clinics, schools, workplaces, and neighborhoods with greater environmental/social context, family involvement, and travel/field logistics",
+      "Happens inside sterile operating rooms",
+      "Involves no families or social determinants",
+      "Requires zero planning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Operates in homes, clinics, schools, workplaces, and neighborhoods with greater environmental/social context, family involvement, and travel/field logistics"
+  },
+  {
+    "id": 24770,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "19. \"Primary health care\" (PHC) principles in community nursing emphasize:",
+    "options": [
+      "Essential accessible care, community participation, intersectoral collaboration, appropriate technology, and equity/health promotion",
+      "Hospital-only acute care with no prevention",
+      "Excluding community members",
+      "Ignoring social factors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Essential accessible care, community participation, intersectoral collaboration, appropriate technology, and equity/health promotion"
+  },
+  {
+    "id": 24771,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "20. \"Social determinants of health\" (SDOH) in community nursing management include factors such as:",
+    "options": [
+      "Housing stability, income/employment, food security, transportation, education, safety, and access to care",
+      "Only blood type",
+      "Hospital wallpaper",
+      "Surgical suture gauge"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Housing stability, income/employment, food security, transportation, education, safety, and access to care"
+  },
+  {
+    "id": 24772,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "21. \"Home visiting\" in community nursing requires careful management of:",
+    "options": [
+      "Pre-visit planning and safety/lone-worker protocols, cultural respect, environmental/family assessment, clear care goals, and documentation",
+      "Entering homes unannounced without safety awareness",
+      "Ignoring family caregivers",
+      "Leaving no records"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Pre-visit planning and safety/lone-worker protocols, cultural respect, environmental/family assessment, clear care goals, and documentation"
+  },
+  {
+    "id": 24773,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "22. \"Lone-worker safety\" for community/field nurses includes practices such as:",
+    "options": [
+      "Sharing itineraries/check-in schedules, assessing neighborhood/home cues, carrying communication tools, and knowing escalation/exit steps",
+      "Never telling anyone where you are for days",
+      "Ignoring personal safety",
+      "Carrying loose unsecure medications"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sharing itineraries/check-in schedules, assessing neighborhood/home cues, carrying communication tools, and knowing escalation/exit steps"
+  },
+  {
+    "id": 24774,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "23. \"Cold chain management\" in community immunization and clinic services is critical because:",
+    "options": [
+      "Vaccines and temperature-sensitive biologics lose potency or effectiveness if exposed to improper temperatures",
+      "Fridges never fail",
+      "Temperature monitoring is optional",
+      "Expired stock is safe"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Vaccines and temperature-sensitive biologics lose potency or effectiveness if exposed to improper temperatures"
+  },
+  {
+    "id": 24775,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "24. \"Outreach clinics and mobile health units\" in community nursing services help reach:",
+    "options": [
+      "Rural, underserved, or hard-to-reach populations facing geographic, financial, or mobility barriers",
+      "Only corporate executives",
+      "Inpatient ICU patients",
+      "Tourists at airports only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Rural, underserved, or hard-to-reach populations facing geographic, financial, or mobility barriers"
+  },
+  {
+    "id": 24776,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "25. \"Community health assessment\" (CHA) before planning a community nursing program helps identify:",
+    "options": [
+      "Local health needs, priority risks, demographic/environmental factors, existing community assets, and service gaps",
+      "Only national statistics with no local data",
+      "Unneeded interventions",
+      "Staff shoe sizes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Local health needs, priority risks, demographic/environmental factors, existing community assets, and service gaps"
+  },
+  {
+    "id": 24777,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "26. \"Intersectoral collaboration\" in community nursing involves partnering with sectors outside health such as:",
+    "options": [
+      "Schools, municipal housing/sanitation, social services, local leaders, and non-governmental organizations",
+      "No external agencies ever",
+      "Only one nurse",
+      "Secret groups"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Schools, municipal housing/sanitation, social services, local leaders, and non-governmental organizations"
+  },
+  {
+    "id": 24778,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "27. \"Continuity of care\" across hospital and community services is strengthened when:",
+    "options": [
+      "Timely discharge summaries, medication reconciliation, care plans, and referrals connect hospital teams with community/primary providers",
+      "Discharged patients receive no instructions or follow-up link",
+      "Records are lost",
+      "Medications are duplicated unintentionally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Timely discharge summaries, medication reconciliation, care plans, and referrals connect hospital teams with community/primary providers"
+  },
+  {
+    "id": 24779,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "28. \"Medication reconciliation\" at admission, transfer, and discharge helps prevent:",
+    "options": [
+      "Omissions, duplications, dosing errors, or adverse drug interactions across care transitions",
+      "Clear medication lists",
+      "Safe therapy",
+      "Patient understanding"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Omissions, duplications, dosing errors, or adverse drug interactions across care transitions"
+  },
+  {
+    "id": 24780,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "29. \"Epidemiological surveillance\" in community and public health nursing relies on:",
+    "options": [
+      "Systematic collection, analysis, interpretation, and timely reporting of disease/health data to guide prevention and control",
+      "Guessing outbreak trends",
+      "Hiding reportable cases",
+      "Ignoring patterns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Systematic collection, analysis, interpretation, and timely reporting of disease/health data to guide prevention and control"
+  },
+  {
+    "id": 24781,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "During a community disease outbreak or public health emergency, community nursing leaders coordinate:",
+    "options": [
+      "Case finding/contact follow-up, risk communication/health education, vaccination/prophylaxis logistics, infection control, and referral pathways",
+      "Spreading panic",
+      "Abandoning vulnerable households",
+      "Ignoring public health authorities"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Case finding/contact follow-up, risk communication/health education, vaccination/prophylaxis logistics, infection control, and referral pathways"
+  },
+  {
+    "id": 24782,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "31. \"Health promotion\" in community nursing differs from purely curative hospital care because health promotion focuses on:",
+    "options": [
+      "Enabling individuals and communities to increase control over and improve health, prevent illness, and build supportive environments",
+      "Treating acute emergencies exclusively",
+      "Ignoring lifestyle and environment",
+      "Waiting until advanced disease occurs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Enabling individuals and communities to increase control over and improve health, prevent illness, and build supportive environments"
+  },
+  {
+    "id": 24783,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "32. \"Levels of prevention\" in community health guide nursing interventions across primary, secondary, and tertiary prevention, where \"secondary prevention\" focuses on:",
+    "options": [
+      "Early detection and prompt intervention/screening to halt or slow disease progression",
+      "Preventing initial exposure before disease starts",
+      "Rehabilitation and limiting disability after established disease",
+      "Post-mortem coding only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Early detection and prompt intervention/screening to halt or slow disease progression"
+  },
+  {
+    "id": 24784,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "33. \"Tertiary prevention\" in hospital or community nursing aims to:",
+    "options": [
+      "Reduce complications, support rehabilitation, optimize functioning, and prevent relapse in established chronic illness or disability",
+      "Conduct routine childhood immunizations only",
+      "Skip follow-up care",
+      "Ignore quality of life"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reduce complications, support rehabilitation, optimize functioning, and prevent relapse in established chronic illness or disability"
+  },
+  {
+    "id": 24785,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "34. \"Community health workers\" (CHWs) or village/field health volunteers work alongside community nurses best when supported with:",
+    "options": [
+      "Clear role boundaries, practical training, supportive supervision, supply readiness, and respectful partnership",
+      "Unsupervised medical procedures beyond training",
+      "Lack of supplies",
+      "Disrespect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear role boundaries, practical training, supportive supervision, supply readiness, and respectful partnership"
+  },
+  {
+    "id": 24786,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "35. \"Culturally congruent care\" in both hospital and community nursing management requires:",
+    "options": [
+      "Adapting care plans and communication to respect patients'/families' cultural values, beliefs, languages, and preferences while maintaining safety",
+      "Imposing one rigid cultural norm on everyone",
+      "Using medical jargon with no interpreter when language differs",
+      "Stereotyping individuals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Adapting care plans and communication to respect patients'/families' cultural values, beliefs, languages, and preferences while maintaining safety"
+  },
+  {
+    "id": 24787,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "36. \"Biomedical / clinical waste management\" in nursing services is essential to protect staff, patients, and the community from:",
+    "options": [
+      "Sharps injuries, infectious exposure, chemical/pharmaceutical hazards, and environmental contamination",
+      "Clean segregation",
+      "Safe disposal",
+      "Regulatory compliance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sharps injuries, infectious exposure, chemical/pharmaceutical hazards, and environmental contamination"
+  },
+  {
+    "id": 24788,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "37. \"Sharps safety\" in nursing practice includes using safety-engineered devices when available, never recapping needles unsafely, and:",
+    "options": [
+      "Disposing of sharps immediately into puncture-resistant sharps containers at point of use without overfilling",
+      "Leaving uncapped needles on bedsheets",
+      "Carrying loose sharps in pockets",
+      "Squeezing containers to pack more in"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Disposing of sharps immediately into puncture-resistant sharps containers at point of use without overfilling"
+  },
+  {
+    "id": 24789,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "38. \"Supply and equipment readiness\" on a nursing unit or community bag requires:",
+    "options": [
+      "Routine checks of expiration dates, stock levels, emergency equipment function, and clean/dirty separation",
+      "Discovering expired or broken gear during an emergency",
+      "Mixing sterile and used supplies",
+      "Ignoring stockouts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Routine checks of expiration dates, stock levels, emergency equipment function, and clean/dirty separation"
+  },
+  {
+    "id": 24790,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "39. \"Overtime and fatigue management\" for nurses is a safety and management issue because excessive fatigue can:",
+    "options": [
+      "Impair vigilance, clinical reasoning, reaction time, and emotional regulation, raising error and injury risks",
+      "Improve concentration indefinitely",
+      "Eliminate errors",
+      "Replace rest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Impair vigilance, clinical reasoning, reaction time, and emotional regulation, raising error and injury risks"
+  },
+  {
+    "id": 24791,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "40. \"Clinical supervision and preceptorship\" for newly graduated or orienting nurses supports safe integration by pairing:",
+    "options": [
+      "Structured guidance, competency validation, debriefing, and graded responsibility with an experienced preceptor/supervisor",
+      "Full high-acuity independent load on day one with zero backup",
+      "Punishment for learning questions",
+      "No feedback"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Structured guidance, competency validation, debriefing, and graded responsibility with an experienced preceptor/supervisor"
+  },
+  {
+    "id": 24792,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "41. \"Nursing audit\" evaluates nursing care quality by comparing actual nursing practice and/or outcomes against:",
+    "options": [
+      "Agreed nursing standards, protocols, and clinical criteria to identify strengths and improvement opportunities",
+      "Personal favoritism",
+      "Unstated expectations",
+      "Guessing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Agreed nursing standards, protocols, and clinical criteria to identify strengths and improvement opportunities"
+  },
+  {
+    "id": 24793,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "42. \"Structure, process, and outcome\" (Donabedian framework) in evaluating nursing services examines:",
+    "options": [
+      "Structure (staffing, equipment, policies), Process (how care is delivered), and Outcome (patient/community health results and safety)",
+      "Only building paint",
+      "Only billing totals",
+      "Outcomes with no context"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Structure (staffing, equipment, policies), Process (how care is delivered), and Outcome (patient/community health results and safety)"
+  },
+  {
+    "id": 24794,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "43. \"Family-centered care\" in hospital and community nursing recognizes that:",
+    "options": [
+      "Families/caregivers (as defined by the patient) play a vital role in support, decision-making, and ongoing care when appropriate",
+      "Families should be barred from all teaching or support",
+      "Confidentiality can be ignored",
+      "Caregivers need no training"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Families/caregivers (as defined by the patient) play a vital role in support, decision-making, and ongoing care when appropriate"
+  },
+  {
+    "id": 24795,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "44. \"Vulnerable populations\" in community nursing management (such as frail older adults, infants, unhoused individuals, or those with chronic/mental health conditions) often require:",
+    "options": [
+      "Proactive outreach, tailored accessible communication, coordination of social/health supports, and advocacy",
+      "One-size-fits-all rigid rules that create barriers",
+      "Neglecting follow-up",
+      "Fragmented referrals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Proactive outreach, tailored accessible communication, coordination of social/health supports, and advocacy"
+  },
+  {
+    "id": 24796,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "45. \"Record-keeping and documentation\" in both hospital and community nursing must be:",
+    "options": [
+      "Accurate, timely, objective, complete, legible/retrievable, and confidential",
+      "Delayed until weeks later from memory",
+      "Full of guesses and blame",
+      "Shared casually with unauthorized people"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Accurate, timely, objective, complete, legible/retrievable, and confidential"
+  },
+  {
+    "id": 24797,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "46. \"Ethical advocacy\" by a nurse manager or community nurse often involves:",
+    "options": [
+      "Speaking up for fair resource access, safe staffing, informed consent, dignity, and appropriate care goals",
+      "Silencing legitimate patient or staff safety concerns",
+      "Ignoring rights",
+      "Acting outside competence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Speaking up for fair resource access, safe staffing, informed consent, dignity, and appropriate care goals"
+  },
+  {
+    "id": 24798,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "47. \"Disaster/emergency response\" in nursing services relies on clear roles, communication, triage/prioritization, and:",
+    "options": [
+      "Adaptability, calm coordination, mutual support, and rapid verification of critical supplies and patient safety",
+      "Rigid inflexibility when plans meet reality",
+      "Leaving vulnerable patients unaccounted for",
+      "Chaos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Adaptability, calm coordination, mutual support, and rapid verification of critical supplies and patient safety"
+  },
+  {
+    "id": 24799,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "48. \"Staff morale and well-being\" in nursing service management matter because:",
+    "options": [
+      "Sustainable workloads, supportive leadership, recognition, and psychological safety directly influence retention, teamwork, and care quality",
+      "Burnout improves clinical judgment",
+      "Staff well-being has zero effect on patients",
+      "Respect is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sustainable workloads, supportive leadership, recognition, and psychological safety directly influence retention, teamwork, and care quality"
+  },
+  {
+    "id": 24800,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "49. \"Program evaluation\" of a community nursing initiative (such as a maternal/child or chronic disease program) checks:",
+    "options": [
+      "Reach, implementation fidelity, appropriateness, health/behavioral outcomes, and sustainability in the community",
+      "Only how many flyers were printed",
+      "Ignoring community feedback",
+      "Never adapting the program"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reach, implementation fidelity, appropriateness, health/behavioral outcomes, and sustainability in the community"
+  },
+  {
+    "id": 24801,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "50. \"Emergency / rapid response\" readiness on a hospital ward or clinic depends on:",
+    "options": [
+      "Clear roles during resuscitation/emergencies, working emergency equipment, timely recognition of deterioration, and post-event debriefing",
+      "Hunting for missing equipment during a code",
+      "Unclear call numbers",
+      "Skipping debriefing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear roles during resuscitation/emergencies, working emergency equipment, timely recognition of deterioration, and post-event debriefing"
+  },
+  {
+    "id": 24802,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "51. \"Health literacy\" considerations in hospital discharge and community teaching mean nurses should:",
+    "options": [
+      "Use plain language, prioritize key actionable steps, avoid jargon, and use \"teach-back\" to confirm understanding",
+      "Read dense medical pamphlets fast without checking comprehension",
+      "Blame patients for not understanding jargon",
+      "Skip teaching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Use plain language, prioritize key actionable steps, avoid jargon, and use \"teach-back\" to confirm understanding"
+  },
+  {
+    "id": 24803,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "52. \"Teach-back\" during patient or family education asks the learner to:",
+    "options": [
+      "Explain key instructions or warning signs in their own words so the nurse can check clarity and fill gaps gently",
+      "Take a graded written exam",
+      "Repeat medical Latin",
+      "Nod silently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Explain key instructions or warning signs in their own words so the nurse can check clarity and fill gaps gently"
+  },
+  {
+    "id": 24804,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "53. \"Resource stewardship\" in nursing management balances cost-consciousness with quality by:",
+    "options": [
+      "Preventing waste, overuse, and avoidable complications while protecting essential safety, staffing, and care standards",
+      "Cutting corners on infection control or safe staffing to save money",
+      "Hoarding supplies",
+      "Ignoring budgets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Preventing waste, overuse, and avoidable complications while protecting essential safety, staffing, and care standards"
+  },
+  {
+    "id": 24805,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "54. \"Interdisciplinary teamwork\" across hospital and community teams works best when members:",
+    "options": [
+      "Respect each discipline's distinct expertise, share timely information, align around patient/community goals, and resolve disagreements constructively",
+      "Compete for ego rather than shared outcomes",
+      "Keep plans secret from one another",
+      "Leave gaps between roles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Respect each discipline's distinct expertise, share timely information, align around patient/community goals, and resolve disagreements constructively"
+  },
+  {
+    "id": 24806,
+    "examTags": [
+      "subject_nml_nursing_services",
+      "management_of_nursing_services"
+    ],
+    "subject": "Nursing Management & Leadership",
+    "text": "Ultimately, effective management of nursing services in both hospital and community settings integrates:",
+    "options": [
+      "Sound management functions, clinical safety and ethics, workforce support, and responsive care tailored to hospital and community contexts",
+      "Bureaucracy detached from patient and community needs",
+      "Task speed at the expense of safety",
+      "Static habits resistant to evidence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sound management functions, clinical safety and ethics, workforce support, and responsive care tailored to hospital and community contexts"
+  }
+]

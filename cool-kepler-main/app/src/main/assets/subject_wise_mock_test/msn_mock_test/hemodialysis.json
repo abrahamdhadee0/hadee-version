@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 8735,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physical principle is primarily responsible for the clearance of small solutes such as urea and creatinine from the blood into the dialysate during conventional hemodialysis?",
+    "options": [
+      "Osmosis",
+      "Diffusion",
+      "Convection",
+      "Adsorption"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Diffusion\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8736,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 54-year-old male with end-stage renal disease (ESRD) arrives for his scheduled hemodialysis session. His pre-dialysis weight is 74.5 kg, and his prescribed dry weight is 71.0 kg. He receives 500 mL of normal saline during priming and rinse-back. What is the total ultrafiltration (UF) goal that the dialysis nurse must set for this session?",
+    "options": [
+      "3,000 mL",
+      "3,500 mL",
+      "4,000 mL",
+      "4,500 mL"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"4,000 mL\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8737,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In a hemodialysis circuit, blood and dialysate flow in opposite directions across the dialyzer membrane. What is this flow configuration called, and why is it used?",
+    "options": [
+      "Concurrent flow; to prevent blood clotting",
+      "Countercurrent flow; to maximize the concentration gradient",
+      "Laminar flow; to reduce transmembrane pressure",
+      "Turbulent flow; to increase ultrafiltration rate"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Countercurrent flow; to maximize the concentration gradient\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8738,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During routine pre-dialysis setup, a nursing officer notices that the conductivity alarm on the hemodialysis machine is sounding with a reading of 11.8 mS/cm (normal range: 13.0–15.5 mS/cm). What is the priority nursing action before connecting the patient?",
+    "options": [
+      "Initiate dialysis at a lower blood flow rate",
+      "Place the machine in bypass mode and verify the acid/bicarbonate concentrate connections",
+      "Administer a 200 mL normal saline bolus to the patient",
+      "Increase the dialysate temperature to 38.5 °C"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Place the machine in bypass mode and verify the acid/bicarbonate concentrate connections\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8739,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which component is intentionally omitted from standard hemodialysis dialysate so that it can diffuse out of the patient's blood?",
+    "options": [
+      "Bicarbonate",
+      "Calcium",
+      "Urea and creatinine",
+      "Sodium"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Urea and creatinine\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8740,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which buffer is predominantly used in modern hemodialysis dialysate to correct metabolic acidosis in chronic kidney disease patients?",
+    "options": [
+      "Lactate",
+      "Citrate",
+      "Bicarbonate",
+      "Acetate"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Bicarbonate\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 8741,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A dialysis nurse checks the dialysate temperature monitor and sees a reading of 41.5 °C due to a heater malfunction while the patient is undergoing treatment. What immediate life-threatening complication is the patient at highest risk for?",
+    "options": [
+      "Hypothermia and shivering",
+      "Thermal hemolysis and hyperkalemia",
+      "Air embolism",
+      "Dialysis disequilibrium syndrome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Thermal hemolysis and hyperkalemia\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8742,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the clinical definition of a hemodialysis patient's \"Dry Weight\"?",
+    "options": [
+      "Weight measured immediately before starting hemodialysis",
+      "Lowest tolerated post-dialysis weight achieved without signs of hypovolemia or hypervolemia",
+      "Ideal body weight calculated using Body Mass Index (BMI)",
+      "Weight after fasting for 12 hours"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Lowest tolerated post-dialysis weight achieved without signs of hypovolemia or hypervolemia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8743,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Transmembrane Pressure (TMP) in a dialyzer primarily drives which process during hemodialysis?",
+    "options": [
+      "Diffusion of potassium",
+      "Ultrafiltration of water across the membrane",
+      "Heparinization of the blood circuit",
+      "Oxygenation of venous blood"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Ultrafiltration of water across the membrane\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8744,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute kidney injury (AKI) and a serum potassium of 6.9 mEq/L with peaked T waves on ECG is started on emergency hemodialysis. Which dialysate potassium bath concentration is most appropriate for rapid, safe potassium removal?",
+    "options": [
+      "0.0 mEq/L (Zero-K bath)",
+      "2.0 mEq/L",
+      "4.0 mEq/L",
+      "5.5 mEq/L"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"2.0 mEq/L\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8745,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which phenomenon occurs when solute removal is extremely rapid during a patient's very first hemodialysis session, causing cerebral edema?",
+    "options": [
+      "First-use syndrome",
+      "Dialysis disequilibrium syndrome (DDS)",
+      "Steal syndrome",
+      "Reverse ultrafiltration"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Dialysis disequilibrium syndrome (DDS)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8746,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "To prevent Dialysis Disequilibrium Syndrome in a new uremic patient with BUN 160 mg/dL, what initial prescription modification is recommended?",
+    "options": [
+      "High blood flow rate (450 mL/min) for 4 hours",
+      "Short duration (2 hours) with a low blood flow rate (150–200 mL/min)",
+      "High dialysate temperature (39 °C)",
+      "Hypotonic dialysate sodium (125 mEq/L)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Short duration (2 hours) with a low blood flow rate (150–200 mL/min)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8747,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which vascular access is considered the \"gold standard\" for long-term maintenance hemodialysis due to lowest infection and thrombosis rates?",
+    "options": [
+      "Tunneled cuffed central venous catheter",
+      "Synthetic polytetrafluoroethylene (PTFE) arteriovenous graft",
+      "Autogenous arteriovenous fistula (AVF)",
+      "Non-tunneled femoral dialysis catheter"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Autogenous arteriovenous fistula (AVF)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 8748,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nursing officer assesses a patient's left forearm radiocephalic AV fistula prior to cannulation. Upon palpation, there is a strong pulsation at the anastomosis, but the continuous vibration (thrill) disappears halfway up the vein, and auscultation reveals a high-pitched systolic whistle. What do these findings indicate?",
+    "options": [
+      "Normal fistula maturation",
+      "Venous outflow stenosis",
+      "Arterial inflow occlusion",
+      "Pseudoaneurysm rupture"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Venous outflow stenosis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8749,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the minimum maturation period typically required before a newly created autogenous AV fistula can be safely cannulated?",
+    "options": [
+      "24 to 48 hours",
+      "1 to 2 weeks",
+      "6 to 8 weeks (minimum 4–6 weeks)",
+      "6 to 9 months"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"6 to 8 weeks (minimum 4–6 weeks)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8750,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "According to the KDOQI \"Rule of 6s\" for assessing AV fistula maturation, which criteria indicate a mature fistula?",
+    "options": [
+      "Flow > 600 mL/min, diameter > 6 mm, depth < 6 mm from skin",
+      "Flow > 300 mL/min, diameter > 3 mm, depth < 10 mm from skin",
+      "Flow > 1,200 mL/min, diameter > 10 mm, depth < 2 mm from skin",
+      "Flow > 400 mL/min, diameter > 4 mm, depth < 8 mm from skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Flow > 600 mL/min, diameter > 6 mm, depth < 6 mm from skin\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8751,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Two weeks after receiving a left brachiocephalic AV fistula, a 62-year-old diabetic patient complains of severe pain, numbness, tingling, and coldness in his left fingers, particularly during hemodialysis. On examination, the left hand is pale with sluggish capillary refill. What is the priority nursing interpretation?",
+    "options": [
+      "Normal postoperative edema",
+      "Dialysis-associated steal syndrome (DASS)",
+      "Carpal tunnel syndrome",
+      "Cellulitis of the forearm"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Dialysis-associated steal syndrome (DASS)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8752,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cannulation technique for an AV fistula involves rotating needle insertion sites along the entire length of the vessel to prevent aneurysm formation?",
+    "options": [
+      "Buttonhole (constant-site) technique",
+      "Rope-ladder (site-rotation) technique",
+      "Area puncture technique",
+      "Single-needle technique"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Rope-ladder (site-rotation) technique\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8753,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the minimum recommended distance between the arterial needle tip and the venous needle tip during AV fistula cannulation to prevent access recirculation?",
+    "options": [
+      "1 cm (0.4 inches)",
+      "2 cm (0.8 inches)",
+      "5 cm (2 inches)",
+      "10 cm (4 inches)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"5 cm (2 inches)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8754,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During hemodialysis via a left forearm AV graft, the venous needle accidentally dislodges, and blood begins spraying onto the floor. What is the very first action the nursing officer must take?",
+    "options": [
+      "Apply direct manual pressure over the venous needle site with sterile gauze",
+      "Stop the blood pump immediately and clamp the blood lines",
+      "Measure the patient's blood pressure",
+      "Infuse 500 mL of normal saline"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Stop the blood pump immediately and clamp the blood lines\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8755,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which anatomical site is strongly preferred for placing a tunneled cuffed hemodialysis catheter when an AV access is not available?",
+    "options": [
+      "Left subclavian vein",
+      "Right internal jugular vein",
+      "Left femoral vein",
+      "Right subclavian vein"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Right internal jugular vein\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8756,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why must a nurse aspirate and discard 3 to 5 mL of blood from each lumen of a tunneled hemodialysis catheter before initiating dialysis?",
+    "options": [
+      "To obtain a sample for blood culture",
+      "To remove the concentrated heparin or citrate locking solution and check patency",
+      "To reduce the patient's hematocrit",
+      "To prevent air from entering the dialysate compartment"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"To remove the concentrated heparin or citrate locking solution and check patency\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8757,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient develops a localized hematoma around the venous needle site during needle insertion into a newly matured AV fistula. What is the appropriate immediate nursing management?",
+    "options": [
+      "Leave the needle in place and start the blood pump slowly",
+      "Remove the needle, apply gentle direct pressure until hemostasis, and apply an ice pack",
+      "Apply a warm compress immediately and wrap the arm tightly with an elastic bandage",
+      "Administer protamine sulfate intravenously"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Remove the needle, apply gentle direct pressure until hemostasis, and apply an ice pack\". Professional nursing management requires upholding legal standards, ethical accountability, appropriate delegation within scope of practice, and patient advocacy."
+  },
+  {
+    "id": 8758,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which direction should the arterial needle bevel/tip point during cannulation of an AV fistula?",
+    "options": [
+      "Always antegrade (in the direction of blood flow)",
+      "Either antegrade or retrograde (against blood flow), at least 3–5 cm from the anastomosis",
+      "Always directly into the surgical anastomosis",
+      "Perpendicular (90 degrees) to the vessel wall"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Either antegrade or retrograde (against blood flow), at least 3–5 cm from the anastomosis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8759,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which skin antiseptic is recommended by CDC guidelines as the first-line agent for disinfecting a central venous dialysis catheter exit site and hub?",
+    "options": [
+      "70% Isopropyl alcohol alone",
+      "> 0.5% Chlorhexidine gluconate with 70% alcohol",
+      "3% Hydrogen peroxide",
+      "Normal saline"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"> 0.5% Chlorhexidine gluconate with 70% alcohol\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8760,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing precaution is mandatory for a hospitalized patient with a functioning left arm AV fistula?",
+    "options": [
+      "Keep the left arm immobilized in a sling at all times",
+      "Avoid blood pressure measurements, venipunctures, and IV cannulation in the left arm",
+      "Apply a tight tourniquet above the fistula every 4 hours",
+      "Shave the skin over the fistula daily with a razor"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Avoid blood pressure measurements, venipunctures, and IV cannulation in the left arm\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 8761,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the single most common acute complication occurring during routine hemodialysis treatments?",
+    "options": [
+      "Air embolism",
+      "Intradialytic hypotension (IDH)",
+      "Anaphylactic dialyzer reaction",
+      "Hemolysis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Intradialytic hypotension (IDH)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8762,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Two hours into hemodialysis, a 58-year-old female complains of sudden dizziness, yawning, and nausea. Her blood pressure drops from 138/84 mmHg to 86/50 mmHg. What is the sequence of priority nursing interventions?",
+    "options": [
+      "Increase ultrafiltration rate, sit the patient upright, and give oral antihypertensives",
+      "Place the patient in Trendelenburg (or supine with legs elevated), minimize/stop ultrafiltration, and administer a 100–250 mL normal saline bolus",
+      "Terminate dialysis immediately and discard the blood in the circuit",
+      "Administer intravenous furosemide 40 mg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Place the patient in Trendelenburg (or supine with legs elevated), minimize/stop ultrafiltration, and administer a 100–250 mL normal saline bolus\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8763,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "While a patient is on hemodialysis via an internal jugular catheter, the arterial line disconnects from the catheter hub, and air is drawn into the venous bloodline. The patient suddenly coughs, becomes dyspneic, and develops chest pain. In which position must the nurse immediately place the patient after clamping the venous line and stopping the blood pump?",
+    "options": [
+      "High Fowler's position",
+      "Left lateral decubitus and Trendelenburg position (Durant's maneuver)",
+      "Right lateral decubitus with head elevated 45 degrees",
+      "Prone position"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Left lateral decubitus and Trendelenburg position (Durant's maneuver)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8764,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which observation in the venous bloodline is the classic visual hallmark of acute hemolysis during hemodialysis?",
+    "options": [
+      "Dark, coffee-ground clotting in the drip chamber",
+      "Translucent \"cherry-red\" or \"port-wine\" colored blood",
+      "Foamy pink froth",
+      "Pale yellow plasma separation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Translucent \"cherry-red\" or \"port-wine\" colored blood\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8765,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Within 5 minutes of initiating hemodialysis with a newly opened dialyzer, a patient develops severe dyspnea, bronchospasm, chest tightness, urticaria, and hypotension. What condition is occurring, and what is the critical action regarding the blood in the extracorporeal circuit?",
+    "options": [
+      "Type A dialyzer reaction (anaphylaxis); stop dialysis, clamp lines, and do NOT return the blood",
+      "Type B dialyzer reaction; continue dialysis and give acetaminophen",
+      "Pyrogenic reaction; return blood rapidly and draw blood cultures",
+      "Muscle cramps; administer hypertonic saline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type A dialyzer reaction (anaphylaxis); stop dialysis, clamp lines, and do NOT return the blood\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8766,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are Angiotensin-Converting Enzyme (ACE) inhibitors contraindicated in patients dialyzed with negatively charged polyacrylonitrile (AN69) membranes?",
+    "options": [
+      "They cause severe hypertension",
+      "They inhibit bradykinin degradation, precipitating severe anaphylactoid reactions",
+      "They cause dialyzer clotting",
+      "They block heparin binding"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"They inhibit bradykinin degradation, precipitating severe anaphylactoid reactions\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8767,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During the final 30 minutes of hemodialysis, a patient experiences painful spasms in both gastrocnemius (calf) muscles. His blood pressure is 112/70 mmHg. Which nursing action directly addresses the underlying cause of intradialytic muscle cramps?",
+    "options": [
+      "Increase the ultrafiltration rate to finish the session early",
+      "Reduce or pause the ultrafiltration rate and administer an isotonic normal saline bolus",
+      "Administer intravenous potassium chloride",
+      "Lower the dialysate sodium to 128 mEq/L"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Reduce or pause the ultrafiltration rate and administer an isotonic normal saline bolus\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8768,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient who was afebrile before dialysis develops shaking chills (rigors) and a temperature of 38.8 °C 45 minutes into treatment, without redness or tenderness at the vascular access site. The fever resolves shortly after dialysis ends. What is the most likely etiology?",
+    "options": [
+      "Pyrogenic reaction caused by bacterial endotoxins in the dialysate/water system",
+      "Catheter-related bloodstream infection (CRBSI)",
+      "Dialysis disequilibrium syndrome",
+      "Hypocalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pyrogenic reaction caused by bacterial endotoxins in the dialysate/water system\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8769,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which dialysate modification is most effective in preventing recurrent intradialytic hypotension in hemodynamically unstable patients?",
+    "options": [
+      "Increasing dialysate temperature to 38.0 °C",
+      "Cool dialysate temperature (35.0–35.5 °C)",
+      "Decreasing dialysate calcium to 1.0 mmol/L",
+      "Increasing blood flow rate to 500 mL/min"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Cool dialysate temperature (35.0–35.5 °C)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8770,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "While monitoring the hemodialysis machine, the nurse notes a sudden sharp rise in arterial pressure (becoming excessively negative, e.g., −280 mmHg) accompanied by collapsing/chattering of the arterial bloodline tubing. What is the most probable cause?",
+    "options": [
+      "Clotting in the venous drip chamber",
+      "Kinked arterial line or arterial needle bevel pressed against the vessel wall",
+      "Venous needle infiltration",
+      "High dialysate conductivity"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Kinked arterial line or arterial needle bevel pressed against the vessel wall\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8771,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A sudden spike in positive venous pressure on the hemodialysis machine indicates an obstruction in which part of the circuit?",
+    "options": [
+      "Between the arterial needle and the blood pump",
+      "Distal to the venous drip chamber (clotted venous chamber, kinked venous line, or venous needle infiltration/stenosis)",
+      "Inside the water treatment reverse osmosis unit",
+      "In the acid concentrate pump"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Distal to the venous drip chamber (clotted venous chamber, kinked venous line, or venous needle infiltration/stenosis)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8772,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "If the blood leak detector alarm sounds on a hemodialysis machine, how should the nurse verify whether a true dialyzer membrane rupture has occurred?",
+    "options": [
+      "Increase the blood flow rate to flush the sensor",
+      "Test a sample from the dialysate outflow line using a hemoglobin/blood dipstick",
+      "Administer protamine sulfate immediately",
+      "Reset the alarm three times before checking"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Test a sample from the dialysate outflow line using a hemoglobin/blood dipstick\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8773,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient undergoing hemodialysis has a blood pressure of 192/106 mmHg before dialysis, and despite removing 2.5 L of fluid, his blood pressure rises to 214/118 mmHg near the end of treatment (intradialytic hypertension). Which pathophysiological mechanism contributes to this paradoxical rise?",
+    "options": [
+      "Excessive removal of dialyzable antihypertensive medications and activation of the renin-angiotensin-aldosterone system (RAAS)",
+      "Severe hypokalemia",
+      "Excessive heparin administration",
+      "Use of a cool dialysate bath"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Excessive removal of dialyzable antihypertensive medications and activation of the renin-angiotensin-aldosterone system (RAAS)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8774,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In the event of an electrical power failure during hemodialysis with no backup generator active, what is the nurse's priority action to prevent clotting and return the patient's blood?",
+    "options": [
+      "Leave the lines clamped for 30 minutes until power returns",
+      "Clamp the venous line, remove it from the air detector, and manually hand-crank the blood pump while visually watching for air",
+      "Disconnect the arterial needle while the pump is stationary",
+      "Drain the dialysate compartment manually"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Clamp the venous line, remove it from the air detector, and manually hand-crank the blood pump while visually watching for air\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8775,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which anticoagulant is most commonly used routinely to prevent clotting in the extracorporeal hemodialysis circuit?",
+    "options": [
+      "Warfarin",
+      "Unfractionated heparin",
+      "Clopidogrel",
+      "Alteplase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Unfractionated heparin\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8776,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient scheduled for hemodialysis underwent a renal biopsy 12 hours ago and has an active risk of bleeding. Which anticoagulation strategy should the dialysis nurse anticipate implementing?",
+    "options": [
+      "Standard full-dose heparin bolus plus continuous infusion",
+      "Heparin-free dialysis with periodic 100–200 mL normal saline flushes every 30 minutes and high blood flow rate",
+      "Oral warfarin 10 mg before dialysis",
+      "Subcutaneous enoxaparin 60 mg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Heparin-free dialysis with periodic 100–200 mL normal saline flushes every 30 minutes and high blood flow rate\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8777,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which medication is the specific antidote used to reverse severe bleeding caused by unfractionated heparin overdose during hemodialysis?",
+    "options": [
+      "Vitamin K (Phytonadione)",
+      "Protamine sulfate",
+      "Naloxone",
+      "Deferoxamine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Protamine sulfate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 8778,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A hemodialysis patient with renal anemia has a hemoglobin of 8.6 g/dL, serum ferritin of 45 ng/mL, and transferrin saturation (TSAT) of 14%. Before initiating Epoetin alfa (erythropoiesis-stimulating agent), what is the priority intervention?",
+    "options": [
+      "Administer high-dose Epoetin alfa immediately",
+      "Administer intravenous iron supplementation to replenish iron stores",
+      "Transfuse 3 units of packed red blood cells",
+      "Restrict dietary protein intake"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Administer intravenous iron supplementation to replenish iron stores\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 8779,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the target hemoglobin range recommended by KDIGO guidelines for chronic hemodialysis patients receiving erythropoiesis-stimulating agents (ESAs)?",
+    "options": [
+      "7.0 to 8.5 g/dL",
+      "10.0 to 11.5 g/dL (not exceeding 11.5–12.0 g/dL)",
+      "13.5 to 15.0 g/dL",
+      "15.0 to 17.0 g/dL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"10.0 to 11.5 g/dL (not exceeding 11.5–12.0 g/dL)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8780,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which of the following medications is readily cleared by hemodialysis and should therefore be administered AFTER the dialysis session rather than before?",
+    "options": [
+      "Atorvastatin",
+      "Water-soluble vitamins (B-complex, Vitamin C) and water-soluble antibiotics (e.g., Cefazolin, Gentamicin)",
+      "Warfarin",
+      "Digoxin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Water-soluble vitamins (B-complex, Vitamin C) and water-soluble antibiotics (e.g., Cefazolin, Gentamicin)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8781,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are routine morning doses of antihypertensive medications frequently held prior to a hemodialysis session?",
+    "options": [
+      "To prevent severe hyperkalemia",
+      "To reduce the risk of intradialytic hypotension during ultrafiltration",
+      "Because antihypertensives cause dialyzer clotting",
+      "To increase urea clearance"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"To reduce the risk of intradialytic hypotension during ultrafiltration\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8782,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the recommended daily dietary protein intake for a clinically stable adult undergoing maintenance hemodialysis?",
+    "options": [
+      "0.6 g/kg/day (strict protein restriction)",
+      "1.0 to 1.2 g/kg/day (high biological value protein)",
+      "0.3 g/kg/day",
+      "2.5 g/kg/day"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"1.0 to 1.2 g/kg/day (high biological value protein)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8783,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A hemodialysis patient presents with a serum phosphorus level of 7.4 mg/dL (normal: 2.5–4.5 mg/dL) and pruritus. He is prescribed calcium acetate (PhosLo). What is the most important dietary teaching regarding when to take this medication?",
+    "options": [
+      "On an empty stomach 1 hour before breakfast",
+      "Immediately with meals and snacks",
+      "At bedtime with a glass of milk",
+      "Only on non-dialysis days"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Immediately with meals and snacks\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8784,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which water treatment component removes chlorine and chloramines from municipal tap water before it enters the reverse osmosis (RO) unit?",
+    "options": [
+      "Water softener",
+      "Granular activated carbon (GAC) tanks",
+      "Deionizer resin",
+      "Sediment filter"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Granular activated carbon (GAC) tanks\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8785,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "According to AAMI standards, what is the maximum allowable total chloramine concentration in hemodialysis product water?",
+    "options": [
+      "< 0.1 mg/L (ppm)",
+      "< 0.5 mg/L (ppm)",
+      "< 2.0 mg/L (ppm)",
+      "< 5.0 mg/L (ppm)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"< 0.1 mg/L (ppm)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8786,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Contamination of dialysis water with high levels of aluminum is classically associated with which triad of clinical toxicity?",
+    "options": [
+      "Dialysis dementia (encephalopathy), osteomalacia, and microcytic anemia",
+      "Hyperkalemia, metabolic alkalosis, and hypertension",
+      "Hypoglycemia, pancreatitis, and retinopathy",
+      "Pulmonary fibrosis, alopecia, and nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dialysis dementia (encephalopathy), osteomalacia, and microcytic anemia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 8787,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the minimum target single-pool Kt/V (spKt/V) per hemodialysis session recommended by KDOQI guidelines for thrice-weekly maintenance hemodialysis?",
+    "options": [
+      "0.8 (minimum 0.6)",
+      "1.4 (minimum delivered ≥ 1.2)",
+      "2.5 (minimum 2.0)",
+      "3.0 (minimum 2.8)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"1.4 (minimum delivered ≥ 1.2)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8788,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse must draw a post-dialysis blood urea nitrogen (BUN) sample to accurately calculate the Urea Reduction Ratio (URR) and Kt/V. What is the correct standardized technique (\"slow-flow method\") for obtaining this sample?",
+    "options": [
+      "Draw blood directly from the venous return line while the pump is at 400 mL/min",
+      "Turn off ultrafiltration, reduce the blood pump speed to 100 mL/min for 15 seconds, stop the pump, and draw from the arterial sampling port",
+      "Draw blood 2 hours after the patient leaves the dialysis unit",
+      "Draw blood from the dialysate effluent port"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Turn off ultrafiltration, reduce the blood pump speed to 100 mL/min for 15 seconds, stop the pump, and draw from the arterial sampling port\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 8789,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A new patient is admitted to an outpatient hemodialysis center and tests positive for Hepatitis B surface antigen (HBsAg+). According to CDC infection control guidelines, what isolation protocol is mandatory?",
+    "options": [
+      "Dialyze in the general treatment area with standard gloves only",
+      "Dialyze in a dedicated isolation room using a dedicated hemodialysis machine, equipment, and dedicated nursing staff",
+      "Dialyze on a shared machine after wiping with alcohol",
+      "Place the patient next to Hepatitis C positive patients in the same bay"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Dialyze in a dedicated isolation room using a dedicated hemodialysis machine, equipment, and dedicated nursing staff\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 8790,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the recommended Hepatitis B vaccination dosage schedule for adult hemodialysis patients?",
+    "options": [
+      "Standard 20 mcg IM at 0, 1, and 6 months",
+      "Double-dose (40 mcg IM) administered in 3 or 4 doses (e.g., 0, 1, 2, and 6 months)",
+      "Single 10 mcg intradermal dose",
+      "Oral live-attenuated vaccine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Double-dose (40 mcg IM) administered in 3 or 4 doses (e.g., 0, 1, 2, and 6 months)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 8791,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which laboratory finding confirms that a hemodialysis patient has developed protective immunity following Hepatitis B vaccination?",
+    "options": [
+      "Positive HBsAg",
+      "Anti-HBs (Hepatitis B surface antibody) titer ≥ 10 mIU/mL",
+      "Positive IgM anti-HBc",
+      "Positive HBeAg"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Anti-HBs (Hepatitis B surface antibody) titer ≥ 10 mIU/mL\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 8792,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How much interdialytic fluid weight gain (IDWG) is generally considered safe and acceptable between thrice-weekly hemodialysis sessions?",
+    "options": [
+      "Less than 3% to 4% of dry body weight (typically ≤ 1.5–2.0 kg)",
+      "8% to 10% of dry body weight",
+      "5.0 kg per day",
+      "Zero weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Less than 3% to 4% of dry body weight (typically ≤ 1.5–2.0 kg)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8793,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A hemodialysis patient with anuria asks the nurse how much fluid he is allowed to drink each day. If his daily urine output is 0 mL, what is the standard daily fluid restriction formula?",
+    "options": [
+      "500 mL/day",
+      "1,000 mL/day (24-hour urine output + 1,000 mL)",
+      "2,500 mL/day",
+      "3,000 mL/day"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"1,000 mL/day (24-hour urine output + 1,000 mL)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 8794,
+    "examTags": [
+      "MSN_HEMODIALYSIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient returns home after hemodialysis and notices bleeding from the AV fistula puncture site after removing the adhesive bandage. What is the priority self-care instruction the nurse must emphasize during discharge teaching?",
+    "options": [
+      "Wrap a tight tourniquet completely around the upper arm until bleeding stops",
+      "Apply firm, direct two-finger pressure over the bleeding site with clean gauze for 10–15 minutes without peeking, and seek emergency care if bleeding persists",
+      "Soak the arm in hot water",
+      "Take an extra dose of aspirin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Apply firm, direct two-finger pressure over the bleeding site with clean gauze for 10–15 minutes without peeking, and seek emergency care if bleeding persists\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

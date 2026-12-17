@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23251,
+    "question": "A 58-year-old man presents with crushing substernal chest pain lasting 4 hours. Which creatine kinase (CK) isoenzyme is most enriched in myocardium and rises early after myocardial injury?",
+    "options": [
+      "CK-MB (MB dimer)",
+      "CK-MM (MM dimer)",
+      "CK-BB (BB dimer)",
+      "Macro-CK alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "CK-MB constitutes a substantial fraction of myocardial CK (~20–30% in cardiac muscle) and rises within ~4–6 hours of acute myocardial injury, peaking around 18–24 hours (though cardiac troponins are now the preferred biomarker for myocardial infarction).",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23252,
+    "question": "Which CK isoenzyme predominates in normal skeletal muscle and is typically elevated after strenuous exercise, intramuscular injections, or rhabdomyolysis?",
+    "options": [
+      "CK-MM",
+      "CK-MB",
+      "CK-BB",
+      "LDH-1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Skeletal muscle contains predominantly CK-MM (> 90%), whereas CK-BB is found mainly in brain, smooth muscle, and certain tissues.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23253,
+    "question": "Lactate dehydrogenase (LDH) is a tetramer composed of H (heart) and M (muscle) subunits forming five isoenzymes (LDH-1 through LDH-5). In normal human serum, which pattern is typically observed?",
+    "options": [
+      "LDH-2 > LDH-1 (normal \"flipped\" pattern is LDH-1 > LDH-2)",
+      "LDH-5 > LDH-1 > LDH-2 > LDH-3 > LDH-4",
+      "LDH-1 is absent in healthy adults",
+      "LDH-4 is always the highest fraction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In healthy serum, LDH-2 (H3M) is normally greater than LDH-1 (H4); elevation of LDH-1 above LDH-2 (\"flipped LDH\") can occur in myocardial injury, megaloblastic anemia, or hemolytic anemia. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 1 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23254,
+    "question": "Which LDH isoenzyme is predominantly found in skeletal muscle and liver, and often rises in hepatocellular injury or skeletal muscle damage?",
+    "options": [
+      "LDH-5 (M4)",
+      "LDH-1 (H4)",
+      "LDH-2 (H3M)",
+      "CK-BB"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LDH-5 consists of four M subunits and predominates in liver and skeletal muscle.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23255,
+    "question": "Which of the following statements about alkaline phosphatase (ALP) isoenzymes are correct? (PGIMER format) 1. Major tissue sources in serum include liver, bone, intestine, and placenta. 2. Growing children and adolescents physiologically have higher serum ALP due to osteoblastic bone activity. 3. Pregnancy increases placental ALP in the third trimester. 4. ALP is a specific marker of acute hepatocellular necrosis rather than cholestasis.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ALP rises in cholestatic/biliary obstruction and high bone turnover (growth, Paget disease, rickets/osteomalacia, bone metastases) and pregnancy; ALT/AST reflect hepatocellular injury more directly.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23256,
+    "question": "A patient has an elevated serum ALP with normal GGT (γ-glutamyl transferase) and normal bilirubin. Which source is more likely than hepatobiliary disease?",
+    "options": [
+      "Bone or physiological growth/pregnancy",
+      "Extrahepatic biliary obstruction",
+      "Acute cholangitis",
+      "Primary biliary cholangitis with jaundice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Co-elevation of GGT (or 5' -nucleotidase) with ALP supports a hepatobiliary origin, whereas normal GGT points toward non-hepatic sources such as bone.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23257,
+    "question": "In acute viral or drug-induced hepatocellular injury, which pair of plasma transaminases is characteristically markedly elevated?",
+    "options": [
+      "Alanine aminotransferase (ALT) and aspartate aminotransferase (AST)",
+      "Amylase and lipase",
+      "Acid phosphatase and aldolase",
+      "Pseudocholinesterase and lipoprotein lipase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ALT is predominantly cytosolic in hepatocytes and more liver-specific; AST is present in liver, heart, skeletal muscle, kidney, and brain (both cytosolic and mitochondrial). Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 2 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23258,
+    "question": "In alcoholic liver disease, what is the classic pattern of AST relative to ALT?",
+    "options": [
+      "AST is typically higher than ALT (often AST/ALT ratio > 2), partly due to pyridoxal phosphate (vitamin B6) depletion affecting ALT more than AST",
+      "ALT is typically 10 times higher than AST",
+      "Both AST and ALT are undetectable",
+      "AST is zero while ALT is markedly elevated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chronic alcohol use often produces an AST-predominant elevation (frequently AST/ALT > 2 with modest absolute levels), associated with mitochondrial AST release and pyridoxal-5' -phosphate deficiency.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23259,
+    "question": "Which cofactor (derived from Vitamin B6) is essential for both ALT and AST transamination reactions?",
+    "options": [
+      "Pyridoxal phosphate (PLP)",
+      "Thiamine pyrophosphate (TPP)",
+      "Flavin adenine dinucleotide (FAD)",
+      "Tetrahydrofolate (THF)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aminotransferases use pyridoxal phosphate (PLP) as a prosthetic group to shuttle amino groups between amino acids and α-keto acids (such as α-ketoglutarate and glutamate).",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23260,
+    "question": "A 40-year-old woman presents with acute epigastric pain radiating to the back after a heavy meal. Between serum amylase and serum lipase in suspected acute pancreatitis, which statement is accurate?",
+    "options": [
+      "Serum lipase is more specific for the pancreas and generally remains elevated longer than serum amylase",
+      "Serum amylase is exclusively synthesized in pancreatic acinar cells",
+      "Serum lipase normalizes within 2 hours of symptom onset",
+      "Neither enzyme rises in acute pancreatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Amylase is also found in salivary glands (ptyalin) and other tissues and clears faster, whereas serum lipase is more specific to exocrine pancreas and stays elevated for ~8–14 days.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23261,
+    "question": "Plasma enzymes are classically grouped into plasma-specific (functional) enzymes and non-plasma (indicative) enzymes. Which enzyme is an example of a functional plasma enzyme synthesized in the liver?",
+    "options": [
+      "Pseudocholinesterase (butyrylcholinesterase) or coagulation factors (prothrombin)",
+      "Alanine aminotransferase (ALT)",
+      "Creatine kinase (CK)",
+      "Acid phosphatase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Functional plasma enzymes (such as pseudocholinesterase, lipoprotein lipase, and coagulation zymogens) perform physiological roles in blood/circulation, whereas ALT, CK, and amylase act intracellularly or in secretions/tissues and appear in plasma primarily via cell turnover or injury. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 3 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23262,
+    "question": "Low plasma pseudocholinesterase (butyrylcholinesterase) activity can be clinically relevant because:",
+    "options": [
+      "It may indicate impaired hepatic synthetic function or prolong neuromuscular blockade after succinylcholine",
+      "It causes immediate hyperkalemia",
+      "It diagnoses acute myocardial infarction",
+      "It prevents blood coagulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatic pseudocholinesterase hydrolyzes choline esters including succinylcholine; low activity from liver disease or genetic variants can prolong apnea after succinylcholine.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23263,
+    "question": "Which enzyme is elevated in cholestatic liver disorders and is frequently measured alongside ALP to confirm a hepatobiliary source?",
+    "options": [
+      "Gamma-glutamyl transferase (GGT)",
+      "Tartrate-resistant acid phosphatase",
+      "Hexokinase",
+      "Creatine kinase-MB"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "GGT is present in biliary epithelial cells and hepatocytes and is induced by cholestasis and alcohol; rising GGT alongside ALP supports biliary/hepatic origin.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23264,
+    "question": "Which of the following statements about isoenzymes are true? (PGIMER format) 1. Isoenzymes catalyze the same chemical reaction. 2. They differ in amino acid sequence, quaternary structure, electrophoretic mobility, or kinetic properties. 3. They can show tissue-specific distribution. 4. All isoenzymes of an enzyme have identical molecular weight and charge.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Isoenzymes catalyze the same reaction but differ structurally (e.g., distinct subunits or genes), allowing separation by electrophoresis/chromatography/immunoassay and tissue localization.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23265,
+    "question": "A patient has skeletal muscle trauma after a road traffic accident. Total CK is markedly elevated, and CK-MB is slightly above the upper limit of normal, but CK- MB represents less than 1–2% of total CK and cardiac troponin is normal. What is the best interpretation?",
+    "options": [
+      "Predominant skeletal muscle source rather than primary myocardial infarction",
+      "Definite massive ST-elevation myocardial infarction",
+      "Acute pancreatitis",
+      "Hemolytic uremic syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Injured skeletal muscle contains small amounts of CK-MB, so massive skeletal muscle injury can raise absolute CK-MB slightly while the relative index (CK-MB/total CK) is low and cardiac troponin remains normal. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 4 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23266,
+    "question": "In diagnosing acute myocardial infarction today, why have cardiac troponins (troponin I and troponin T) largely superseded CK-MB and LDH?",
+    "options": [
+      "Higher myocardial specificity and sensitivity, plus a wider diagnostic window",
+      "Lower sensitivity in small infarcts",
+      "Rapid normalization within 30 minutes",
+      "Exclusivity to skeletal muscle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cardiac troponins I and T have superior sensitivity and specificity for cardiomyocyte injury and remain elevated for days, making them the preferred biomarkers for MI diagnosis.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23267,
+    "question": "Which enzyme deficiency is classically associated with hemolytic anemia when red blood cells are exposed to oxidative stress?",
+    "options": [
+      "Glucose-6-phosphate dehydrogenase (G6PD)",
+      "Lipase",
+      "Amylase",
+      "Alkaline phosphatase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "G6PD maintains NADPH levels needed to regenerate reduced glutathione, protecting hemoglobin and red cell membranes from oxidative damage.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23268,
+    "question": "Which plasma enzyme catalyzes the hydrolysis of triglycerides in chylomicrons and VLDL on capillary endothelium?",
+    "options": [
+      "Lipoprotein lipase (LPL)",
+      "Alanine aminotransferase",
+      "Lactate dehydrogenase",
+      "Creatine kinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lipoprotein lipase, anchored on capillary endothelial surfaces of adipose and muscle tissue and activated by apoC-II, hydrolyzes circulating triglycerides into free fatty acids and glycerol.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23269,
+    "question": "Familial lipoprotein lipase deficiency (or apoC-II deficiency) characteristically causes:",
+    "options": [
+      "Severe chylomicronemia / fasting hypertriglyceridemia and eruptive xanthomas",
+      "Isolated hypercholesterolemia with normal triglycerides",
+      "Severe hypoglycemia",
+      "Hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired clearance of triglyceride-rich chylomicrons and VLDL leads to marked hypertriglyceridemia, lipemic plasma, eruptive xanthomas, and risk of acute pancreatitis.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23270,
+    "question": "Acid phosphatase has distinct isoenzymes including prostatic and tartrate- resistant (osteoclast/hairy cell) forms. Historically, serum prostatic acid phosphatase (PAP) was studied in relation to: Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 5 of 13",
+    "options": [
+      "Prostatic tissue/carcinoma (now largely supplanted by PSA in clinical practice)",
+      "Acute viral hepatitis",
+      "Acute pancreatitis",
+      "Hypothyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prostatic acid phosphatase is enriched in prostatic epithelium, whereas tartrate-resistant acid phosphatase (TRAP) is associated with osteoclasts and certain hematologic conditions.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23271,
+    "question": "Which of the following statements about enzyme kinetics and clinical assays are accurate? (PGIMER format) 1. At saturating substrate concentration ([S] >> Km), reaction velocity approaches Vmax and becomes zero-order with respect to substrate. 2. In clinical enzyme assays, substrate is typically provided in excess so measured activity reflects enzyme concentration. 3. Km represents the substrate concentration at which reaction velocity is half of Vmax. 4. Higher Km always means higher substrate affinity.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Km is the substrate concentration at ½ Vmax; a lower Km indicates higher apparent substrate affinity (more substrate needed to reach ½ Vmax when Km is high).",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23272,
+    "question": "A patient has markedly elevated serum amylase after an episode of parotitis (mumps) with no abdominal pain. Which amylase isoenzyme predominates in this setting?",
+    "options": [
+      "Salivary-type amylase (S-type / ptyalin)",
+      "Pancreatic-type amylase (P-type)",
+      "CK-MB",
+      "LDH-5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Parotitis or salivary duct obstruction increases salivary (S-type) amylase rather than pancreatic (P-type) amylase.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23273,
+    "question": "Macroamylasemia occurs when serum amylase binds to immunoglobulins or other large molecules, resulting in:",
+    "options": [
+      "Persistently high serum amylase due to reduced glomerular filtration, with normal or low urine amylase",
+      "Very high urine amylase and undetectable serum amylase",
+      "Fulminant acute pancreatitis in every case",
+      "Severe hypocalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the macro-amylase complex is too large to pass easily through the glomerulus, serum amylase stays elevated while renal clearance/urine amylase is low or normal. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 6 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23274,
+    "question": "Which enzyme catalyzes the esterification of cholesterol with a long-chain fatty acid in plasma HDL to form cholesteryl ester?",
+    "options": [
+      "Lecithin–cholesterol acyltransferase (LCAT)",
+      "Creatine kinase",
+      "Aldolase",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LCAT (activated by apoA-I on HDL) transfers a fatty acid from phosphatidylcholine (lecithin) to free cholesterol, trapping cholesteryl ester in the hydrophobic core of HDL.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23275,
+    "question": "Which enzyme is elevated in muscular dystrophies (such as Duchenne muscular dystrophy) and myositis due to sarcolemmal damage?",
+    "options": [
+      "Creatine kinase (CK)",
+      "Pseudocholinesterase",
+      "Angiotensin-converting enzyme",
+      "Pepsinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Markedly elevated serum CK (predominantly CK-MM) is a hallmark of active skeletal muscle fiber breakdown or dystrophinopathy.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23276,
+    "question": "Why does hemolysis of a blood specimen frequently interfere with serum potassium and LDH measurements?",
+    "options": [
+      "Erythrocytes contain high concentrations of potassium and LDH, which leak into serum upon lysis",
+      "Hemolysis destroys albumin and calcium",
+      "Erythrocytes contain more ALP than bile",
+      "Hemolysis lowers serum bilirubin to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Red blood cells have high intracellular K+ and LDH activity, so in vitro or in vivo hemolysis spuriously elevates measured serum/plasma K+ and LDH.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23277,
+    "question": "Angiotensin-converting enzyme (ACE), found largely on vascular endothelial cells (especially pulmonary capillaries), converts:",
+    "options": [
+      "Angiotensin I to angiotensin II (and degrades bradykinin)",
+      "Fibrinogen to fibrin",
+      "Uric acid to allantoin",
+      "Glucose to glycogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ACE cleaves inactive decapeptide angiotensin I into potent vasoconstrictor/aldosterone- stimulating octapeptide angiotensin II and inactivates bradykinin.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23278,
+    "question": "Which statements about cholestatic vs. hepatocellular enzyme patterns are accurate? (PGIMER format) 1. Cholestatic pattern typically shows a disproportionate rise in ALP and GGT relative to transaminases. 2. Hepatocellular pattern typically shows a predominant rise in ALT and AST relative to ALP. 3. Extrahepatic biliary obstruction can secondarily cause transient transaminase elevation. 4. ALP is never elevated in extrahepatic biliary obstruction. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 7 of 13",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholestasis classically elevates ALP and GGT prominently, whereas hepatocellular injury elevates ALT/AST markedly; acute biliary obstruction can also cause transient ALT/AST spikes.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23279,
+    "question": "Aldolase is an enzyme of glycolysis that is also elevated in:",
+    "options": [
+      "Skeletal muscle injury/myositis and hepatocellular injury",
+      "Pure iron deficiency without tissue damage",
+      "Normal healthy fasting state",
+      "Type 1 hypersensitivity alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aldolase (isoenzymes A in muscle, B in liver/kidney, C in brain) rises in skeletal muscle and hepatic injury, though CK and ALT/AST are more commonly used clinically.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23280,
+    "question": "Which enzyme is inhibited by organophosphate insecticides via phosphorylation of its active-site serine residue?",
+    "options": [
+      "Acetylcholinesterase (and butyrylcholinesterase)",
+      "Hexokinase",
+      "Catalase",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Organophosphates covalently inhibit cholinesterases, preventing acetylcholine breakdown at neuromuscular junctions and muscarinic/nicotinic synapses and causing cholinergic toxicity.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23281,
+    "question": "In clinical chemistry, what is the primary advantage of measuring cardiac troponin over LDH isoenzymes in suspected acute coronary syndrome?",
+    "options": [
+      "Much higher cardiac specificity and earlier detection of myocardial injury",
+      "Lower cost in all settings regardless of specificity",
+      "Inability to detect non-ST-segment elevation MI",
+      "Elevation only in skeletal muscle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LDH-1 rises later and is also abundant in red blood cells and kidneys (causing false positives in hemolysis/renal injury), whereas cardiac troponin is specific to cardiac myocytes and rises earlier.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23282,
+    "question": "Which enzyme is responsible for converting angiotensinogen to angiotensin I?",
+    "options": [
+      "Renin (secreted by juxtaglomerular cells of the kidney)",
+      "Creatine kinase",
+      "Lipase",
+      "Amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Renin is the rate-limiting enzyme of the renin–angiotensin–aldosterone system (RAAS), cleaving hepatic angiotensinogen into angiotensin I. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 8 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23283,
+    "question": "A patient with hemolytic anemia has elevated indirect (unconjugated) bilirubin, elevated LDH, and low haptoglobin. Why is serum LDH elevated?",
+    "options": [
+      "Red blood cells contain abundant LDH (especially LDH-1 and LDH-2), which is released during intravascular or intramedullary hemolysis",
+      "Hemolysis stimulates hepatic bile duct proliferation",
+      "LDH binds free hemoglobin in urine",
+      "Hemolysis converts direct bilirubin into LDH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lysis of red blood cells releases intracellular LDH into plasma, making elevated LDH a classic supportive laboratory marker of hemolysis alongside low haptoglobin and elevated reticulocytes/indirect bilirubin.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23284,
+    "question": "Which statements about plasma enzymes and diagnostic specificity are true? (PGIMER format) 1. No single plasma enzyme is 100% immune to pre-analytical or extra-organ confounders. 2. Combining enzyme panels with clinical presentation and organ-specific markers improves diagnostic accuracy. 3. CK-BB is typically the predominant CK isoenzyme in healthy adult serum. 4. Serial measurements help track rising and falling enzyme trends.",
+    "options": [
+      "1, 2, and 4 only",
+      "1 and 3 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Healthy serum contains mostly CK-MM (with minor CK-MB), whereas serial measurements and multi-parameter clinical correlation help interpret release kinetics and confounders.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23285,
+    "question": "Which enzyme catalyzes the reversible oxidation/reduction of pyruvate and lactate with NAD+/NADH?",
+    "options": [
+      "Lactate dehydrogenase (LDH)",
+      "Creatine kinase",
+      "Alkaline phosphatase",
+      "Glutamate dehydrogenase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lactate dehydrogenase catalyzes the interconversion of pyruvate and L-lactate with concomitant NADH oxidation or NAD+ reduction.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23286,
+    "question": "In bone disorders characterized by increased osteoblastic activity (such as rickets, osteomalacia, or Paget disease of bone), serum alkaline phosphatase is typically:",
+    "options": [
+      "Elevated",
+      "Absent",
+      "Diagnostic of acute pancreatitis",
+      "Unaffected by bone remodeling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Osteoblasts express bone alkaline phosphatase during bone matrix mineralization/remodeling, so increased osteoblastic activity elevates serum ALP. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 9 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23287,
+    "question": "Which enzyme catalyzes the transfer of a phosphate group from phosphocreatine to ADP to rapidly regenerate ATP in skeletal and cardiac muscle?",
+    "options": [
+      "Creatine kinase (CK)",
+      "Amylase",
+      "Lipase",
+      "Alkaline phosphatase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Creatine kinase buffers cellular ATP/ADP levels during sudden energy demand by catalyzing: Phosphocreatine + ADP ↔ Creatine + ATP.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23288,
+    "question": "Why does cholestasis increase serum alkaline phosphatase activity?",
+    "options": [
+      "Bile acids induce synthesis of ALP and solubilize canalicular membrane ALP into circulation",
+      "ALP is produced exclusively by gallstones",
+      "Bile acids destroy serum ALP",
+      "Cholestasis decreases hepatic protein synthesis to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholestasis promotes increased synthesis and release of ALP from canalicular/biliary membranes into the bloodstream.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23289,
+    "question": "A patient with acute viral hepatitis has markedly elevated ALT (1,800 U/L) and AST (1,450 U/L). Which description best fits this pattern?",
+    "options": [
+      "Hepatocellular injury pattern with high transaminases",
+      "Pure bone resorption pattern",
+      "Isolated salivary gland enzyme elevation",
+      "Normal liver enzyme profile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Markedly elevated aminotransferases (often hundreds to thousands of U/L) are characteristic of acute hepatocellular injury such as viral or drug-induced hepatitis or ischemic hepatitis.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23290,
+    "question": "Which enzyme is present in plasma and helps inactivate vasoactive peptides such as bradykinin in addition to forming angiotensin II?",
+    "options": [
+      "Angiotensin-converting enzyme (ACE)",
+      "Creatine kinase",
+      "Lipase",
+      "Acid phosphatase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ACE converts angiotensin I to angiotensin II and degrades bradykinin; ACE inhibitors therefore raise bradykinin levels (contributing to dry cough or angioedema).",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23291,
+    "question": "Which of the following statements about GGT (γ-glutamyl transferase) is accurate? (PGIMER format) 1. GGT is sensitive to hepatobiliary disease and alcohol induction. 2. GGT is not elevated in bone disease alone, helping distinguish hepatic from osseous ALP elevation. 3. GGT transfers γ-glutamyl groups between peptides/amino acids. 4. GGT is a specific marker of acute myocardial infarction. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 10 of 13",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "GGT catalyzes γ-glutamyl group transfer, rises in biliary/hepatic conditions and alcohol induction, and remains normal in isolated bone disorders.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23292,
+    "question": "In a patient with acute pancreatitis, why is serum lipase often preferred over amylase later in the course (e.g., 4–7 days after onset)?",
+    "options": [
+      "Lipase generally remains elevated longer in serum than amylase",
+      "Lipase is found only in tears",
+      "Amylase never rises in pancreatitis",
+      "Lipase is measured only in stool"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serum amylase typically peaks early and returns toward normal within ~3–5 days, whereas serum lipase remains elevated longer, giving a broader diagnostic window.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23293,
+    "question": "Which enzyme is responsible for the initial digestion of dietary starch in the mouth?",
+    "options": [
+      "Salivary α-amylase (ptyalin)",
+      "Pancreatic lipase",
+      "Pepsin",
+      "Trypsin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Salivary α-amylase begins hydrolyzing α-1,4 glycosidic bonds in starch in the mouth and is inactivated upon exposure to acidic gastric juice.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23294,
+    "question": "Why does severe acute liver failure often cause prolonged prothrombin time (PT/INR)?",
+    "options": [
+      "Impaired hepatic synthesis of vitamin K–dependent and other coagulation factors",
+      "Excessive platelet destruction in the lungs",
+      "Increased hepatic synthesis of fibrinogen",
+      "Hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The liver synthesizes most clotting factors (II, VII, IX, X, fibrinogen, etc.); loss of synthetic function prolongs PT/INR.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23295,
+    "question": "Which enzyme is used to catalyze the conversion of superoxide to hydrogen peroxide in intracellular antioxidant defense?",
+    "options": [
+      "Superoxide dismutase (SOD)",
+      "Alkaline phosphatase",
+      "Creatine kinase",
+      "Amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "SOD dismutates superoxide radicals into hydrogen peroxide and oxygen. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 11 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23296,
+    "question": "A patient has a markedly elevated CK with muscle weakness and dark reddish- brown urine positive for myoglobin (rhabdomyolysis). Which complication requires vigilant monitoring?",
+    "options": [
+      "Acute kidney injury (pigment nephropathy), hyperkalemia, and hypocalcemia/hyperphosphatemia",
+      "Hypokalemic metabolic alkalosis",
+      "Isolated hypoglycemia",
+      "Hypernatremic dehydration only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Massive skeletal muscle breakdown releases myoglobin, potassium, phosphate, and creatine kinase, risking acute tubular injury, hyperkalemia, and electrolyte disturbances.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23297,
+    "question": "Which statement regarding enzyme activity units in clinical laboratories is accurate?",
+    "options": [
+      "Enzyme activity is typically expressed in units (U/L) or katals based on rate of substrate conversion under standardized assay conditions",
+      "Enzyme activity is measured in milligrams per deciliter like glucose",
+      "Higher temperature always increases clinical enzyme stability indefinitely",
+      "Enzyme activity is independent of pH and temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clinical laboratories report enzyme catalytic activity (e.g., U/L, where 1 U catalyzes 1 µmol of substrate per minute under defined conditions), which depends on temperature, pH, and assay standardization.",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23298,
+    "question": "Which of the following statements about lactate dehydrogenase isoenzymes is true? (PGIMER format) 1. LDH has 5 isoenzymes formed from H and M subunits. 2. LDH-1 is H4 and LDH-5 is M4. 3. Hemolysis can falsely raise serum LDH. 4. LDH is exclusively present in cardiac muscle.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LDH is widely distributed across tissues (heart, RBCs, kidney, liver, skeletal muscle, lung), with isoenzymes LDH-1 (H4) through LDH-5 (M4).",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23299,
+    "question": "When evaluating a patient with suspected biliary obstruction, which two tests are commonly paired to confirm cholestasis?",
+    "options": [
+      "Alkaline phosphatase (ALP) and bilirubin / GGT",
+      "Creatine kinase and troponin I",
+      "Serum lipase and amylase",
+      "Hemoglobin A1c and fasting insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elevated ALP together with conjugated bilirubin and/or GGT supports cholestatic/biliary tract obstruction. Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 12 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  },
+  {
+    "id": 23300,
+    "question": "Why are reference intervals for serum alkaline phosphatase higher in children than in adults?",
+    "options": [
+      "Active skeletal growth and osteoblastic bone formation increase the bone isoenzyme fraction",
+      "Children have complete biliary obstruction",
+      "Children lack hepatic enzymes",
+      "Adult kidneys excrete all ALP"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "During childhood and adolescent growth spurts, active osteoblastic bone remodeling elevates circulating bone ALP, making age-specific reference ranges essential. Quick Answer Key Q# Ans Q# Ans Q# Ans Q# Ans Q# Ans 1 A 11 A 21 A 31 A 41 A 2 A 12 A 22 A 32 A 42 A 3 A 13 A 23 A 33 A 43 A 4 A 14 A 24 A 34 A 44 A 5 A 15 A 25 A 35 A 45 A 6 A 16 A 26 A 36 A 46 A 7 A 17 A 27 A 37 A 47 A 8 A 18 A 28 A 38 A 48 A 9 A 19 A 29 A 39 A 49 A 10 A 20 A 30 A 40 A 50 A Biochemistry & Nutrition — Isoenzymes and Other Plasma Enzymes (50 MCQs) Page 13 of 13",
+    "tags": [
+      "subject_biochem_isoenzymes"
+    ]
+  }
+]

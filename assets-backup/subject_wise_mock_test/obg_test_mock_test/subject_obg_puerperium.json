@@ -1,0 +1,827 @@
+[
+  {
+    "id": 28652,
+    "question": "How long does the puerperium (the period after childbirth during which reproductive organs and maternal physiology return largely to their pre-pregnant state) last?",
+    "options": [
+      "6 weeks (42 days)",
+      "7 days",
+      "6 months",
+      "24 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The puerperium spans 6 weeks (42 days) following delivery of the placenta, while lactation and ovarian cycle return may extend longer.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28653,
+    "question": "Immediately after delivery of the placenta, where should a normally contracted, involuting uterus be palpated on abdominal examination?",
+    "options": [
+      "Firm, midline, and at or just below the level of the umbilicus (descending ~1 cm/day thereafter and entering the true pelvis by ~2 weeks)",
+      "Above the xiphoid process",
+      "Palpable only on deep pelvic examination on Day 1",
+      "Displaced 10 cm to the right upper quadrant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fundal height drops roughly 1–1.5 cm per day postpartum; subinvolution occurs if the uterus remains enlarged, soft, or higher than expected.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28654,
+    "question": "A nurse palpates a boggy, soft uterus displaced upward and to the right on Day 1 postpartum with moderate vaginal bleeding. What is the most common cause of fundal displacement and uterine atony in the early puerperium, and what should be done first?",
+    "options": [
+      "Distended urinary bladder; assist or catheterize to empty the bladder first, then gently massage the fundus until firm",
+      "Immediate hysterectomy",
+      "Administer magnesium sulfate",
+      "Apply a cold compress to the forehead"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A full bladder elevates and deviates the uterus (commonly to the right) and prevents effective myometrial contraction; emptying the bladder allows firm uterine contraction. NORCET OBG Topic Bank — Puerperium Page 1 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28655,
+    "question": "Which sequence accurately describes the normal progression of lochia during the puerperium?",
+    "options": [
+      "Lochia rubra (red/bloody, Days 1–3/4) → Lochia serosa (pinkish-brown/serosanguineous, ~Days 4–10) → Lochia alba (white/yellowish-white, ~Days 10–14 up to 3–6 weeks)",
+      "Lochia alba → Lochia serosa → Lochia rubra",
+      "Lochia serosa only throughout all 6 weeks",
+      "Foul-smelling green discharge from Day 1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Normal lochia transitions from red blood/decidua (rubra) to pinkish-brown exudate/leukocytes (serosa) to pale white/yellowish fluid (alba) and has a fleshy/earthy odor—never foul/putrid.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28656,
+    "question": "On Day 9 postpartum, a mother reports that her vaginal discharge has suddenly turned bright red again with passage of small clots after she lifted a heavy laundry basket. What is the most likely cause?",
+    "options": [
+      "Premature dislodgement of the eschar/thrombus over the healing placental site (or late/secondary postpartum hemorrhage / endometritis)",
+      "Normal lochia alba",
+      "Ovulation",
+      "Breast engorgement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reappearance of bright red bleeding after lochia serosa/alba has begun warrants evaluation for secondary PPH (>24 hours to 12 weeks postpartum), retained placental fragments, or endometritis.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28657,
+    "question": "What is the classic definition of Primary Postpartum Hemorrhage (PPH)?",
+    "options": [
+      "Cumulative blood loss ≥500 mL after vaginal birth or ≥1,000 mL after cesarean birth (or any blood loss causing hemodynamic instability/signs of hypovolemia) within the first 24 hours after delivery",
+      "Blood loss of 50 mL on Day 5",
+      "Bleeding occurring 8 weeks postpartum",
+      "Loss of 100 mL of amniotic fluid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Primary PPH occurs within 24 hours of birth; secondary PPH occurs between 24 hours and 12 weeks postpartum.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28658,
+    "question": "What are the “Four Ts” mnemonic causes of postpartum hemorrhage in order of frequency?",
+    "options": [
+      "Tone (uterine atony, ~70%), Trauma (lacerations/hematoma/uterine rupture), Tissue (retained placenta/cotyledons), and Thrombin (coagulopathy)",
+      "Temperature, Tachypnea, Tachycardia, Tremor",
+      "Thyroid, Thymus, Tonsils, Testes",
+      "Tetanus, Typhoid, Tuberculosis, Toxemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Uterine atony accounts for ~70% of PPH cases; bimanual uterine massage, uterotonics (oxytocin, carboprost, misoprostol), tranexamic acid, and inspection for genital tract lacerations/retained tissue are key interventions. NORCET OBG Topic Bank — Puerperium Page 2 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28659,
+    "question": "A mother on Day 5 postpartum presents with fever (38.8°C), lower abdominal pain, boggy tender uterus, and foul-smelling lochia. What is the diagnosis, and which antibiotic regimen is standard?",
+    "options": [
+      "Postpartum endometritis; broad-spectrum IV antibiotics covering aerobes and anaerobes (such as clindamycin plus gentamicin, or ampicillin-sulbactam)",
+      "Simple milk fever; withhold antibiotics",
+      "Normal afterpains; oral ibuprofen only",
+      "Gallstones; cholecystectomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Endometritis is the leading cause of puerperal fever/sepsis, typically polymicrobial (ascending vaginal/cervical flora, Group A/B strep, E. coli, Bacteroides), and responds well to timely broad-spectrum antibiotics.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28660,
+    "question": "A breastfeeding mother on Day 18 postpartum presents with a sudden flu-like chill, fever of 39.0°C, myalgias, and a painful, red, warm, wedge-shaped area on one breast. What is the diagnosis and best management?",
+    "options": [
+      "Lactational mastitis; continue frequent/effective breastfeeding or pumping from BOTH breasts (milk stasis worsens mastitis), apply warm compresses before feeding, hydrate/rest, and take a safe anti-staphylococcal antibiotic (such as dicloxacillin or cephalexin)",
+      "Stop breastfeeding permanently and bind the breasts tightly",
+      "Apply ice only and withhold fluids",
+      "Perform immediate mastectomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Continuing milk removal from the affected breast prevents milk stasis and progression to a breast abscess; dicloxacillin and cephalexin are safe during lactation.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28661,
+    "question": "How does simple “breast engorgement” (around Days 3–5 postpartum) differ clinically from “lactational mastitis”?",
+    "options": [
+      "Engorgement is typically bilateral, diffuse, firm, warm, and tender without systemic high fever/chills and improves rapidly with frequent feeding; mastitis is usually unilateral/wedge- shaped with fever, chills, and flu-like symptoms",
+      "Engorgement always requires surgical incision",
+      "Mastitis occurs only in non-lactating women",
+      "Engorgement causes foul vaginal lochia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Physiological engorgement reflects venous/lymphatic congestion and milk accumulation around lactogenesis II, relieved by frequent nursing, warm showers, or gentle reverse pressure softening before latching.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28662,
+    "question": "Which medication is contraindicated in a postpartum patient with bronchial asthma who has refractory uterine atony?",
+    "options": [
+      "Carboprost tromethamine (15-methyl PGF2α / Hemabate)",
+      "Oxytocin",
+      "Tranexamic acid",
+      "Packed red blood cells"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Carboprost can induce severe bronchospasm in asthmatic patients; ergometrine is avoided in hypertension, and misoprostol can cause fever/shivering. NORCET OBG Topic Bank — Puerperium Page 3 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28663,
+    "question": "Why do multiparous women often experience stronger “afterpains” (intermittent uterine cramping during the first 2–3 days postpartum, especially while breastfeeding) than primiparas?",
+    "options": [
+      "Multiparas have less sustained myometrial tone and require stronger intermittent contractions to maintain hemostasis, amplified by oxytocin release during suckling",
+      "Multiparas have a second placenta inside",
+      "Afterpains indicate uterine rupture",
+      "Multiparas have no uterus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Suckling stimulates posterior pituitary oxytocin release, causing uterine contractions that aid involution and hemostasis while creating temporary cramping.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28664,
+    "question": "A postpartum mother on Day 3 cries easily, feels overwhelmed, has mild insomnia, and experiences mood swings that resolve spontaneously within 10–14 days without suicidal thoughts or psychosis. What is this condition?",
+    "options": [
+      "Postpartum “baby blues” (maternity blues)",
+      "Postpartum psychosis",
+      "Schizophrenia",
+      "Delirium tremens"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum blues affect up to 50–80% of new mothers around Days 3–5 due to abrupt hormone shifts and fatigue, peaking by Day 5 and resolving within 2 weeks with reassurance and rest support.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28665,
+    "question": "A mother 3 weeks postpartum presents with bizarre delusions that her baby is evil, auditory hallucinations commanding her to harm herself or the infant, severe agitation, and disorganized behavior. What psychiatric emergency is this?",
+    "options": [
+      "Postpartum psychosis — an acute psychiatric emergency requiring urgent safety evaluation, hospitalization, and antipsychotic/mood-stabilizing treatment",
+      "Normal postpartum blues",
+      "Mild iron deficiency",
+      "Normal lochia alba"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum psychosis is a rare (~0.1–0.2%) medical/psychiatric emergency carrying high risk of infanticide and suicide, requiring immediate protection and psychiatric care.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28666,
+    "question": "How does “Postpartum Depression (PPD)” differ from “Postpartum Blues”?",
+    "options": [
+      "PPD lasts ≥2 weeks (often emerging within the first few weeks to months postpartum) and features persistent depressed mood, anhedonia, worthlessness/guilt, sleep/appetite disturbance, or thoughts of self-harm/inability to care for the infant",
+      "PPD always resolves in 24 hours",
+      "PPD occurs only during pregnancy",
+      "PPD causes high fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum depression is screened using tools like the Edinburgh Postnatal Depression Scale (EPDS) and treated with psychotherapy and/or SSRIs. NORCET OBG Topic Bank — Puerperium Page 4 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28667,
+    "question": "Which complication can follow severe intrapartum or postpartum hemorrhage with hypovolemic shock, leading to ischemic necrosis of the anterior pituitary gland and failure of lactation (“lactogenesis failure”) and amenorrhea?",
+    "options": [
+      "Sheehan's syndrome (postpartum pituitary necrosis)",
+      "Asherman's syndrome",
+      "Simmonds' disease from head trauma",
+      "Cushing's syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The enlarged pregnancy pituitary is vulnerable to hypotension/ischemia; Sheehan's syndrome classically presents postpartum with failure to lactate (absent prolactin surge) and secondary hypopituitarism.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28668,
+    "question": "When does ovulation typically resume in a non-lactating postpartum woman versus a woman who practices exclusive breastfeeding?",
+    "options": [
+      "Non-lactating women often ovulate around 4–6 weeks (first menses ~6–8 weeks); exclusively breastfeeding women experience lactational amenorrhea for variable periods (up to ~6 months under LAM criteria) due to suckling-induced prolactin/GnRH suppression",
+      "Ovulation never returns after childbirth",
+      "Exclusively breastfeeding women always ovulate on Day 2",
+      "Non-lactating women never menstruate again"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Even during breastfeeding, ovulation can precede the first postpartum menstrual period, so contraceptive counseling is essential before 6 weeks.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28669,
+    "question": "Which perineal/episiotomy care instruction is appropriate during the first week postpartum?",
+    "options": [
+      "Rinse perineum from front to back with warm water after voiding/bowel movements, pat dry gently, change sanitary pads frequently, use ice packs in the first 24 hours for edema, and do Kegel pelvic floor exercises",
+      "Wipe from back to front with a rough towel",
+      "Apply tight constrictive bandages over the perineum",
+      "Avoid voiding until the next day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Front-to-back hygiene prevents enteric bacterial contamination of perineal sutures, and cold therapy reduces acute perineal swelling.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28670,
+    "question": "A postpartum woman on Day 4 develops unilateral calf pain, swelling, warmth, and erythema, or sudden pleuritic chest pain with dyspnea and tachycardia. Which puerperal condition must be evaluated urgently?",
+    "options": [
+      "Deep vein thrombosis (DVT) or pulmonary embolism (PE)",
+      "Normal uterine involution",
+      "Lochia rubra",
+      "Physiological diuresis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thromboembolism risk remains elevated throughout the 6-week puerperium (highest in the first 1–2 weeks), especially after cesarean delivery. NORCET OBG Topic Bank — Puerperium Page 5 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28671,
+    "question": "Why does a marked physiological diuresis (large urine output) commonly occur during the first 2–5 days postpartum?",
+    "options": [
+      "Excretion of excess extracellular water retained during pregnancy as estrogen and progesterone levels fall",
+      "Acute renal failure",
+      "Diabetes mellitus",
+      "Excessive water drinking only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Falling pregnancy hormones and mobilization of extravascular fluid produce brisk postpartum diuresis and diaphoresis.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28672,
+    "question": "When should an unsensitized Rh-negative mother who delivered an Rh-positive infant receive postpartum anti-D immunoglobulin?",
+    "options": [
+      "Within 72 hours of delivery",
+      "At 6 months postpartum",
+      "Only if she develops mastitis",
+      "Never after delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum anti-D immunoglobulin (300 mcg IM) prevents Rh alloimmunization from fetomaternal hemorrhage at delivery.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28673,
+    "question": "Which sign suggests a fluctuant collection of pus requiring surgical drainage or ultrasound-guided aspiration in a mother with mastitis whose symptoms fail to improve after 48–72 hours of appropriate antibiotics?",
+    "options": [
+      "Breast abscess",
+      "Normal colostrum",
+      "Successful involution",
+      "Physiological diuresis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Persistent localized induration, fluctuance, and fever despite antibiotics indicate a breast abscess requiring drainage while continuing milk removal from the unaffected/draining breast.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28674,
+    "question": "Which action is a core component of Active Management of the Third Stage of Labor (AMTSL) to prevent postpartum hemorrhage?",
+    "options": [
+      "Administration of a uterotonic (oxytocin 10 IU IM/IV) soon after birth of the baby, controlled cord traction after signs of placental separation, and uterine fundal massage/assessment after delivery",
+      "Withholding oxytocin until Day 3",
+      "Pulling forcefully on the cord before the placenta separates",
+      "Leaving the mother unmonitored for 4 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "AMTSL is the single most effective evidence-based intervention for preventing uterine atony and PPH.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28675,
+    "question": "A postpartum woman has a firm contracted uterus but continues to trickle bright red blood vaginally after delivery. Which cause of PPH should be suspected?",
+    "options": [
+      "Genital tract trauma (cervical, vaginal, or perineal laceration) or retained placental tissue",
+      "Uterine atony alone",
+      "Physiological lochia alba",
+      "Breast engorgement NORCET OBG Topic Bank — Puerperium Page 6 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bright red bleeding despite a firmly contracted uterus points to lower genital tract lacerations or retained fragments rather than atony.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28676,
+    "question": "What is “subinvolution” of the uterus?",
+    "options": [
+      "Slower-than-expected or arrested return of the uterus to its non-pregnant size and position, often associated with endometritis or retained placental fragments",
+      "Rapid shrinking of the uterus within 2 hours",
+      "Normal fundal descent of 1 cm/day",
+      "Absence of lochia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Subinvolution presents with a larger, softer uterus than expected for the postpartum day, prolonged lochia rubra/serosa, and pelvic discomfort.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28677,
+    "question": "Which vaccination is routinely offered postpartum (if not already given/immune) to protect the mother and infant?",
+    "options": [
+      "MMR (measles-mumps-rubella) and Tdap if not received during pregnancy",
+      "Live oral polio vaccine to the mother",
+      "Smallpox vaccine",
+      "No vaccines are permitted postpartum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Live attenuated vaccines like MMR are safe postpartum (even during breastfeeding) and given before hospital discharge if the mother is rubella-susceptible.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28678,
+    "question": "Why is early skin-to-skin contact and initiating breastfeeding within the first hour after birth beneficial in the puerperium?",
+    "options": [
+      "Promotes infant thermoregulation and metabolic stability, releases maternal oxytocin to enhance uterine contraction/bonding, and stimulates prolactin milk production",
+      "Prevents maternal sleep for 6 months",
+      "Replaces all postpartum vital sign checks",
+      "Causes uterine atony"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early suckling triggers oxytocin and prolactin release while supporting newborn adaptation and maternal-infant attachment.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28679,
+    "question": "Which dietary advice applies to a healthy breastfeeding mother?",
+    "options": [
+      "Drink to thirst with adequate fluids, eat a balanced nutrient-dense diet with ~450–500 extra kcal/day, and continue iron/calcium/vitamin D as needed",
+      "Force 8 liters of water hourly regardless of thirst",
+      "Follow a strict 800-kcal crash diet",
+      "Avoid all protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excessive forced fluid intake does not increase milk supply and can cause discomfort, whereas adequate nutrition and drinking to thirst support lactation.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28680,
+    "question": "A mother on Day 2 postpartum has a severe perineal/vaginal hematoma causing intense rectal/perineal pressure and pain out of proportion to external appearance. What is the appropriate action? NORCET OBG Topic Bank — Puerperium Page 7 of 14",
+    "options": [
+      "Inspect and evaluate the vulva/vagina/rectum promptly, as large or expanding puerperal hematomas require surgical evacuation and hemostasis",
+      "Ignore the pain as normal afterpains",
+      "Apply a hot water bottle directly to the perineum",
+      "Discharge immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe unrelenting perineal/vaginal pain or rectal pressure postpartum can signal a concealed genital tract hematoma.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28681,
+    "question": "Which finding on a postpartum woman's vital signs warrants immediate assessment for hemorrhage or infection?",
+    "options": [
+      "Persistent tachycardia (>100 bpm), hypotension, tachypnea, or fever ≥38.0°C (100.4°F) after the first 24 hours",
+      "Mild bradycardia of 62 bpm in the first 24 hours",
+      "Blood pressure of 114/72 mmHg",
+      "Mild sweating during sleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tachycardia can be an early sign of hypovolemic shock before blood pressure falls sharply, and fever >38°C after 24 hours requires sepsis/infection workup.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28682,
+    "question": "Which contraceptive method can be safely started immediately postpartum (even before hospital discharge) in a breastfeeding woman who has no medical contraindications?",
+    "options": [
+      "Postpartum intrauterine device (PPIUD), progestin-only implant, or progestin-only pills (minipill)",
+      "Combined estrogen-progestin pills started on Day 1 in all women",
+      "Diaphragm fitted on Day 1",
+      "Estrogen vaginal ring on Day 1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progestin-only methods and PPIUDs do not impair milk production and avoid estrogen- related thromboembolism risk early postpartum.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28683,
+    "question": "Why are combined oral contraceptives (containing estrogen and progestin) generally delayed until at least 3–6 weeks postpartum (especially in non-breastfeeding women with risk factors or breastfeeding women)?",
+    "options": [
+      "Estrogen increases thromboembolic risk during the postpartum hypercoagulable window and may reduce milk volume if started very early in lactation",
+      "Estrogen causes uterine rupture",
+      "Estrogen stops ovulation permanently",
+      "Estrogen increases lochia rubra for 1 year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Timing of combined hormonal contraception follows WHO MEC guidelines based on postpartum day, VTE risk factors, and breastfeeding status.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28684,
+    "question": "What is “colostrum” secreted by the breasts during late pregnancy and the first 2–4 days postpartum?",
+    "options": [
+      "Thick, yellowish, antibody-rich (especially secretory IgA) fluid high in protein and immunoglobulins with mild laxative effect helping meconium passage",
+      "Dilute watery fluid with zero immune value",
+      "Pus from breast infection",
+      "Pure fat NORCET OBG Topic Bank — Puerperium Page 8 of 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Colostrum provides concentrated passive immunity and essential nutrients in small volumes matched to newborn stomach capacity.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28685,
+    "question": "Which nursing assessment helps verify that a breastfeeding newborn is getting adequate milk intake during the first week?",
+    "options": [
+      "Audible swallowing during feeds, ~6 or more wet diapers per day after Day 4–5, regular stools, and weight gain/stabilization after expected physiological birth weight loss (<7–10%)",
+      "Infant sleeping 14 hours without waking to feed",
+      "Zero wet diapers for 48 hours on Day 5",
+      "Mother experiencing severe unrelenting nipple pain throughout feeds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Diaper counts, swallowing sounds, and infant weight trajectory are objective indicators of effective feeding.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28686,
+    "question": "If a breastfeeding mother has sore, cracked nipples caused by a shallow latch, what is the primary corrective intervention?",
+    "options": [
+      "Improve latch and positioning so the baby takes a wide mouthful of breast tissue/areola (not just the nipple tip), express a little hindmilk/breast milk onto the nipple and air-dry, and vary positions",
+      "Stop breastfeeding for 10 days",
+      "Wash nipples with alcohol or harsh soap before every feed",
+      "Use nipple shields permanently without fixing latch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correcting shallow latch addresses the root mechanical cause of nipple trauma while maintaining milk supply.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28687,
+    "question": "Which drug is used in the acute management of severe refractory uterine atony when oxytocin and first-line uterotonics are insufficient?",
+    "options": [
+      "Methylergometrine (if non-hypertensive), carboprost (if non-asthmatic), misoprostol, tranexamic acid (1 g IV), uterine balloon tamponade, or surgical compression/hemostatic measures",
+      "Magnesium sulfate",
+      "Terbutaline",
+      "Nifedipine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Escalating uterotonics, early tranexamic acid (within 3 hours of birth), intrauterine balloon tamponade, and surgical interventions save lives in refractory PPH.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28688,
+    "question": "When is a postpartum woman typically advised she may resume driving a motor vehicle after an uncomplicated vaginal birth versus cesarean delivery?",
+    "options": [
+      "Once she is free of impairing narcotic pain medications, can perform an emergency stop comfortably without abdominal/perineal pain, and is medically cleared (often ~1–2 weeks after vaginal birth and ~2–4+ weeks after cesarean)",
+      "Immediately while taking strong opioids",
+      "Never again",
+      "Only after 1 year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Safe reaction time, absence of sedating analgesics, and incisional/perineal comfort govern return to driving. NORCET OBG Topic Bank — Puerperium Page 9 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28689,
+    "question": "When is vaginal intercourse generally advised to resume after childbirth?",
+    "options": [
+      "After perineal/cervical/uterine healing and cessation of lochia (commonly around 4–6 weeks postpartum) when comfortable, using contraception and water-based lubricant if vaginal dryness occurs from low estrogen",
+      "2 hours after delivery",
+      "Only after weaning the baby at 2 years",
+      "Before lochia rubra stops"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Waiting for tissue healing reduces infection and trauma risk, and low postpartum estrogen often causes temporary vaginal dryness.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28690,
+    "question": "Why should a postpartum woman avoid lifting heavy objects heavier than her baby during the early weeks after cesarean or perineal repair?",
+    "options": [
+      "Heavy lifting increases intra-abdominal and pelvic floor pressure, straining healing fascial/perineal incisions and contributing to pelvic organ prolapse",
+      "Heavy lifting increases milk fat content",
+      "Heavy lifting speeds up lochia alba",
+      "Heavy lifting cures anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protecting healing abdominal fascia and pelvic floor support is essential during early puerperal recovery.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28691,
+    "question": "Which post-cesarean care measure helps prevent postoperative atelectasis, ileus, and venous thromboembolism?",
+    "options": [
+      "Early ambulation (as soon as anesthesia wears off and vitals stabilize), deep breathing/incentive spirometry, progressive diet advancement as bowel sounds return, and thromboprophylaxis as indicated",
+      "Strict bed rest for 7 days",
+      "Withholding oral fluids for 4 days after bowel sounds return",
+      "Avoiding analgesia so the patient stays in bed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enhanced recovery principles promote early mobility, pulmonary hygiene, and pain control to speed healing and prevent clots.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28692,
+    "question": "What is a “perineal hematoma” vs. a “vulvar hematoma” postpartum?",
+    "options": [
+      "A collection of blood in the connective tissue of the perineum/vulva/paravaginal space beneath intact skin or mucosa caused by rupture of blood vessels during delivery",
+      "Normal lochia serosa",
+      "Breast milk accumulation",
+      "Uterine inversion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hematomas cause tense swelling, bruising, pain, or urinary retention and may require surgical evacuation if expanding or causing hemodynamic drop. NORCET OBG Topic Bank — Puerperium Page 10 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28693,
+    "question": "A postpartum patient has difficulty voiding 6 hours after delivery despite a palpable suprapubic mass and fundal deviation. What is the initial nursing action?",
+    "options": [
+      "Encourage voiding (running water, privacy, upright sitting), and if unable to void or bladder remains distended, perform straight/indwelling urinary catheterization as ordered",
+      "Ignore bladder distension for 24 hours",
+      "Administer a diuretic and leave her unassisted",
+      "Massage the fundus harder without emptying the bladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum urinary retention is common due to perineal edema, urethral trauma, or regional anesthesia and must be relieved to prevent atony and bladder overdistension.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28694,
+    "question": "Which statement about “lactational amenorrhea method (LAM)” as contraception is accurate?",
+    "options": [
+      "LAM provides ~98% pregnancy protection during the first 6 months postpartum ONLY if ALL three criteria are met: (1) amenorrhea, (2) exclusive/nearly exclusive breastfeeding on demand day and night, and (3) infant <6 months old",
+      "LAM is effective even if menses return at 6 weeks",
+      "LAM protects against HIV and STIs",
+      "LAM works when formula supplementation is used"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "If any one of the three LAM criteria changes (menses return, supplementation begins, or baby reaches 6 months), another contraceptive method must be started.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28695,
+    "question": "Which condition describes a uterus that turns inside out (partially or completely) during the third stage of labor, presenting with severe lower abdominal pain, shock, and a round mass in the vagina or missing fundus abdominally?",
+    "options": [
+      "Acute uterine inversion — an obstetric emergency requiring rapid hemodynamic resuscitation, cessation of uterotonics/relaxation if needed, and prompt manual/hydrostatic repositioning",
+      "Normal uterine involution",
+      "Cervical ectropion",
+      "Lactational mastitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Uterine inversion is a rare life-threatening emergency often linked to excessive cord traction before placental separation or fundal pressure on a relaxed uterus.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28696,
+    "question": "What is “lochia serosa” composed of microscopically?",
+    "options": [
+      "Old red blood cells, wound exudate, leukocytes, cervical mucus, and microorganisms",
+      "Pure amniotic fluid",
+      "Breast milk",
+      "Urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "As bleeding decreases after the first few days, serous exudate and white blood cells give lochia its pinkish-brown appearance. NORCET OBG Topic Bank — Puerperium Page 11 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28697,
+    "question": "When is the comprehensive postpartum follow-up visit typically scheduled after delivery (with earlier contact within 3 weeks for high-risk conditions like hypertension)?",
+    "options": [
+      "By 6 weeks postpartum (with early follow-up within 3–10 days for hypertension/preeclampsia or complications)",
+      "At 2 years postpartum",
+      "Only if the baby gets sick",
+      "Never"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Postpartum care is a continuum; early assessment is critical for hypertensive disorders, wound checks, mood screening, and family planning.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28698,
+    "question": "Why is postpartum screening for blood glucose recommended in a woman who had Gestational Diabetes Mellitus (GDM) during pregnancy?",
+    "options": [
+      "To identify persistent glucose intolerance or type 2 diabetes (typically with a 75-g 2-hour OGTT at 4–12 weeks postpartum) and establish ongoing metabolic surveillance",
+      "Because GDM always causes permanent blindness",
+      "Because insulin is required forever in everyone",
+      "No follow-up is needed after birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Women with prior GDM have a substantially elevated lifetime risk of type 2 diabetes and need postpartum OGTT screening and periodic testing.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28699,
+    "question": "Which symptom in a postpartum mother is a red flag for puerperal sepsis or wound infection?",
+    "options": [
+      "Fever ≥38.0°C, chills, severe abdominal/pelvic pain, purulent/foul-smelling lochia, or cesarean/perineal wound redness, warmth, purulent drainage, or dehiscence",
+      "Mild afterpains relieved by acetaminophen",
+      "Pale white lochia at Day 15",
+      "Milk let-down tingling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prompt recognition and treatment of puerperal infection prevent progression to sepsis and septic shock.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28700,
+    "question": "How does “foremilk” differ from “hindmilk” during a breastfeed?",
+    "options": [
+      "Foremilk appears early in the feed and is higher in water and lactose; hindmilk appears later as the breast empties and has higher fat/calorie density for weight gain and satiety",
+      "Foremilk is poisonous and must be discarded",
+      "Hindmilk contains no nutrients",
+      "There is no difference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Allowing the infant to finish nursing effectively on one breast before offering the second ensures rich hindmilk intake. NORCET OBG Topic Bank — Puerperium Page 12 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28701,
+    "question": "Which pelvic floor exercise helps restore muscle tone and prevent or treat postpartum urinary stress incontinence?",
+    "options": [
+      "Kegel exercises (voluntary contraction and relaxation of pubococcygeus / levator ani muscles)",
+      "Heavy sit-ups on Day 1",
+      "Breath-holding Valsalva straining",
+      "Leg pressing 100 kg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pelvic floor muscle training strengthens support around the urethra and pelvic organs.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28702,
+    "question": "If a breastfeeding mother takes a prescribed medication, how does a nurse verify whether it is compatible with lactation?",
+    "options": [
+      "Consult an evidence-based lactation drug reference (such as LactMed) considering infant age/prematurity, maternal dose, milk-to-plasma ratio, and oral bioavailability in the infant",
+      "Assume every medication is strictly forbidden during breastfeeding",
+      "Assume every medication is completely safe without checking",
+      "Give the mother's tablet to the baby"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Most medications are compatible with breastfeeding, while a few (e.g., chemotherapy, radioactive isotopes, certain drugs of abuse) require temporary interruption or avoidance.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28703,
+    "question": "What is “lochia alba” typically composed of?",
+    "options": [
+      "Predominantly leukocytes, decidual cells, cholesterol crystals, fatty acids, mucus, and microorganisms",
+      "Bright red arterial blood",
+      "Meconium",
+      "Amniotic vernix"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High white blood cell content gives lochia alba its creamy white or pale yellowish tint.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28704,
+    "question": "Why should a postpartum mother who develops signs of hypovolemic shock from PPH receive warm IV fluids/blood products and be kept normothermic?",
+    "options": [
+      "Hypothermia worsens coagulopathy and impairs platelet/clotting enzyme function, compounding bleeding",
+      "Cold fluids stop uterine contractions",
+      "Heat destroys red blood cells",
+      "Warmth lowers pulse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preventing hypothermia is part of the hemorrhage resuscitation bundle because cold temperatures impair coagulation.",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28705,
+    "question": "Which maternal emotion or behavior warrants immediate psychiatric assessment and safety planning in the postpartum period?",
+    "options": [
+      "Expressing thoughts of harming oneself or the infant, persecutory/grandiose delusions, severe insomnia with mania/agitation, or complete inability to care for self or baby",
+      "Feeling tired after a night feed",
+      "Crying briefly while watching a sentimental movie",
+      "Asking questions about diaper changing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Suicidal or infanticidal ideation and psychotic symptoms require urgent intervention and safety protection. NORCET OBG Topic Bank — Puerperium Page 13 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28706,
+    "question": "What is the key role of the nurse during the first 1–2 hours immediately after placental delivery (“fourth stage of labor” / early puerperium)?",
+    "options": [
+      "Frequent monitoring of uterine firmness and fundal position, lochia amount, perineum/incision, vital signs (BP, pulse, RR), bladder status, and early bonding/breastfeeding",
+      "Leaving the patient alone in a darkened room without checks",
+      "Administering ergometrine to every hypertensive patient",
+      "Skipping fundal checks if bleeding looks light"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The first 1–2 hours postpartum carry the highest risk of uterine atony and early PPH, making vigilant assessment essential. NORCET OBG Topic Bank — Puerperium Page 14 of 14",
+    "subject": "Puerperium & Postnatal Care",
+    "examTag": "Subject-OBG-Puerperium",
+    "difficulty": "MODERATE"
+  }
+]

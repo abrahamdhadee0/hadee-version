@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12757,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the therapeutic serum concentration range for phenytoin?",
+    "options": [
+      "10 to 20 mcg/mL (free phenytoin: 1 to 2 mcg/mL)",
+      "0.6 to 1.2 mEq/L",
+      "50 to 100 mcg/mL",
+      "2.0 to 5.0 ng/mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"10 to 20 mcg/mL (free phenytoin: 1 to 2 mcg/mL)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12758,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which classic cosmetic and oral adverse effects occur with chronic phenytoin therapy, and how does the nurse help prevent gingival hyperplasia?",
+    "options": [
+      "Gingival hyperplasia, hirsutism, and coarsening of facial features; prevented by strict oral hygiene, gentle gum massage, regular brushing/flossing, and dental visits",
+      "Alopecia and tooth loss",
+      "Blue skin discoloration",
+      "Severe weight loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gingival hyperplasia, hirsutism, and coarsening of facial features; prevented by strict oral hygiene, gentle gum massage, regular brushing/flossing, and dental visits\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12759,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Early neurological signs of phenytoin toxicity (>20 mcg/mL) include:",
+    "options": [
+      "Horizontal nystagmus, ataxia (unsteady gait), diplopia, and slurred speech",
+      "Pinpoint pupils and respiratory arrest",
+      "Severe hypertension",
+      "Hyperactivity and insomnia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Horizontal nystagmus, ataxia (unsteady gait), diplopia, and slurred speech\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12760,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering phenytoin via a nasogastric (NG) feeding tube to a patient receiving continuous enteral nutrition, what nursing action is essential?",
+    "options": [
+      "Hold enteral tube feedings for 1 to 2 hours before and after administering phenytoin (and flush with water) because enteral formulas bind phenytoin and reduce absorption by up to 70%",
+      "Mix phenytoin suspension directly into the enteral feeding bag",
+      "Double the dose",
+      "Flush with dextrose solution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold enteral tube feedings for 1 to 2 hours before and after administering phenytoin (and flush with water) because enteral formulas bind phenytoin and reduce absorption by up to 70%\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12761,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is the first-line treatment of choice for pure Absence Seizures (petit mal — 3 Hz spike-and-wave on EEG)?",
+    "options": [
+      "Ethosuximide (blocks T-type calcium channels in thalamic neurons)",
+      "Carbamazepine",
+      "Phenytoin",
+      "Gabapentin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ethosuximide (blocks T-type calcium channels in thalamic neurons)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12762,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are carbamazepine, phenytoin, and gabapentin CONTRAINDICATED in absence seizures and juvenile myoclonic epilepsy?",
+    "options": [
+      "They paradoxically exacerbate/worsen absence and myoclonic seizures",
+      "They cause immediate anaphylaxis",
+      "They are not absorbed in children",
+      "They cause severe hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They paradoxically exacerbate/worsen absence and myoclonic seizures\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12763,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sodium valproate (valproic acid / divalproex) is a broad-spectrum antiepileptic effective for generalized tonic-clonic, absence, and myoclonic seizures. Which black box warnings are associated with valproate?",
+    "options": [
+      "Fatal hepatotoxicity (highest in children < 2 years on polytherapy), hemorrhagic pancreatitis, and severe teratogenicity (neural tube defects — spina bifida)",
+      "Pulmonary fibrosis",
+      "Optic neuritis",
+      "Nephrogenic diabetes insipidus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fatal hepatotoxicity (highest in children < 2 years on polytherapy), hemorrhagic pancreatitis, and severe teratogenicity (neural tube defects — spina bifida)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12764,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiepileptic drug is strictly avoided in women of childbearing potential unless all other options fail, due to a ~10% risk of major congenital malformations (neural tube defects) and lower offspring IQ?",
+    "options": [
+      "Valproate (valproic acid)",
+      "Levetiracetam",
+      "Lamotrigine",
+      "Gabapentin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Valproate (valproic acid)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12765,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which two antiepileptic medications have the safest pregnancy profiles and are preferred during pregnancy (alongside daily high-dose folic acid 1–4 mg)?",
+    "options": [
+      "Levetiracetam and Lamotrigine",
+      "Valproate and Phenobarbital",
+      "Phenytoin and Topiramate",
+      "Carbamazepine and Trimethadione"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Levetiracetam and Lamotrigine\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12766,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Carbamazepine is the first-line drug of choice for Trigeminal Neuralgia (tic douloureux) and focal seizures. Which hematologic and electrolyte abnormalities require monitoring?",
+    "options": [
+      "Aplastic anemia / agranulocytosis (check CBC) and SIADH-induced hyponatremia (check serum sodium)",
+      "Polycythemia and hypernatremia",
+      "Hyperkalemia and thrombocytosis",
+      "Hypercalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aplastic anemia / agranulocytosis (check CBC) and SIADH-induced hyponatremia (check serum sodium)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12767,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prior to starting carbamazepine in patients of Asian ancestry, genetic testing for which allele is mandatory to prevent fatal Stevens-Johnson syndrome (SJS) and Toxic Epidermal Necrolysis (TEN)?",
+    "options": [
+      "HLA-B*1502",
+      "HLA-B*5701",
+      "HLA-B27",
+      "HLA-DR2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HLA-B*1502\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12768,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Carbamazepine induces its own hepatic CYP3A4 metabolism over the first 3–4 weeks of therapy (\"autoinduction\"), which requires:",
+    "options": [
+      "Gradual upward dose titration because plasma levels drop as clearance doubles",
+      "Immediate dose reduction by 50%",
+      "Stopping the drug after 3 weeks",
+      "Switching to IV administration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gradual upward dose titration because plasma levels drop as clearance doubles\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12769,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oxcarbazepine is a structural analog of carbamazepine that lacks autoinduction and causes less bone marrow suppression, but carries a HIGHER risk of:",
+    "options": [
+      "Clinically significant hyponatremia (especially in older adults)",
+      "Severe hypertension",
+      "Gingival hyperplasia",
+      "Weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clinically significant hyponatremia (especially in older adults)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12770,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Levetiracetam (Keppra) is widely used across focal and generalized epilepsies because it binds synaptic vesicle protein SV2A, is renally cleared without CYP450 drug interactions, and requires no blood level monitoring. What is its primary adverse effect?",
+    "options": [
+      "Behavioral/neuropsychiatric changes (irritability, agitation, mood swings, depression — \"Keppra rage\") and somnolence",
+      "Fatal hepatotoxicity",
+      "Stevens-Johnson syndrome",
+      "Gingival hyperplasia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Behavioral/neuropsychiatric changes (irritability, agitation, mood swings, depression — \"Keppra rage\") and somnolence\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12771,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Lamotrigine requires slow upward dose titration over 5 to 6 weeks (and half-dose initiation if combined with valproate) to prevent:",
+    "options": [
+      "Life-threatening Stevens-Johnson syndrome (SJS) / Toxic Epidermal Necrolysis (TEN)",
+      "Agranulocytosis",
+      "Renal calculi",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Life-threatening Stevens-Johnson syndrome (SJS) / Toxic Epidermal Necrolysis (TEN)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12772,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Gabapentin and pregabalin are structurally related to GABA, but actually exert their anticonvulsant and neuropathic pain effects by binding to:",
+    "options": [
+      "Alpha-2-delta (α2δ) subunits of presynaptic voltage-gated calcium channels, reducing excitatory glutamate/Substance P release",
+      "GABAA chloride channels",
+      "Sodium channels",
+      "Dopamine receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alpha-2-delta (α2δ) subunits of presynaptic voltage-gated calcium channels, reducing excitatory glutamate/Substance P release\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12773,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Vigabatrin is used for Infantile Spasms (West syndrome — especially with tuberous sclerosis) by irreversibly inhibiting GABA transaminase, but carries a black box warning for:",
+    "options": [
+      "Progressive, permanent bilateral concentric peripheral visual field constriction (tunnel vision — requires periodic ophthalmic exams)",
+      "Ototoxicity",
+      "Cardiomyopathy",
+      "Hemorrhagic cystitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Progressive, permanent bilateral concentric peripheral visual field constriction (tunnel vision — requires periodic ophthalmic exams)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12774,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the first-line hormonal therapy of choice for Infantile Spasms (West syndrome) not caused by tuberous sclerosis?",
+    "options": [
+      "Adrenocorticotropic Hormone (ACTH) intramuscularly or high-dose oral prednisolone",
+      "Phenytoin",
+      "Carbamazepine",
+      "Ethosuximide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adrenocorticotropic Hormone (ACTH) intramuscularly or high-dose oral prednisolone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12775,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the single most critical teaching point for ALL patients taking antiepileptic medications?",
+    "options": [
+      "Never discontinue antiepileptic drugs abruptly, as sudden withdrawal is the most common precipitant of life-threatening status epilepticus",
+      "Stop taking pills once seizure-free for 1 month",
+      "Double the dose if alcohol is consumed",
+      "Take medication only when an aura occurs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Never discontinue antiepileptic drugs abruptly, as sudden withdrawal is the most common precipitant of life-threatening status epilepticus\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12776,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Enzyme-inducing antiepileptic drugs (phenytoin, carbamazepine, phenobarbital, topiramate >200 mg) reduce the effectiveness of:",
+    "options": [
+      "Combined oral contraceptive pills (advise backup/non-hormonal contraception or IUD), warfarin, and corticosteroids",
+      "Acetaminophen only",
+      "Insulin",
+      "Lithium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Combined oral contraceptive pills (advise backup/non-hormonal contraception or IUD), warfarin, and corticosteroids\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12777,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Chronic use of enzyme-inducing antiepileptics (phenytoin, phenobarbital, carbamazepine) increases vitamin D catabolism, requiring supplementation with:",
+    "options": [
+      "Vitamin D and Calcium (to prevent osteomalacia/osteoporosis) plus Folic acid",
+      "Vitamin A",
+      "Iron only",
+      "Vitamin E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vitamin D and Calcium (to prevent osteomalacia/osteoporosis) plus Folic acid\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12778,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In the staged management of convulsive Status Epilepticus, if seizures persist 5–10 minutes after two adequate doses of IV lorazepam, what is the second-line intravenous therapy?",
+    "options": [
+      "IV Levetiracetam (60 mg/kg, max 4,500 mg), IV Fosphenytoin (20 mg PE/kg), or IV Valproate (40 mg/kg)",
+      "Oral ethosuximide",
+      "IV naloxone",
+      "Subcutaneous insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"IV Levetiracetam (60 mg/kg, max 4,500 mg), IV Fosphenytoin (20 mg PE/kg), or IV Valproate (40 mg/kg)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12779,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "If status epilepticus continues despite benzodiazepines and a second-line antiepileptic (refractory status epilepticus), what is the third-line intervention?",
+    "options": [
+      "Endotracheal intubation and continuous anesthetic infusion with Midazolam, Propofol, or Pentobarbital under continuous EEG monitoring",
+      "Oral carbamazepine",
+      "Intramuscular haloperidol",
+      "IV magnesium sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Endotracheal intubation and continuous anesthetic infusion with Midazolam, Propofol, or Pentobarbital under continuous EEG monitoring\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12780,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Topiramate and zonisamide inhibit carbonic anhydrase, which predisposes patients to:",
+    "options": [
+      "Calcium phosphate kidney stones (nephrolithiasis — maintain high hydration), metabolic acidosis, oligohidrosis/hyperthermia in children, and acute angle-closure glaucoma",
+      "Severe weight gain",
+      "Gingival hyperplasia",
+      "Hirsutism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium phosphate kidney stones (nephrolithiasis — maintain high hydration), metabolic acidosis, oligohidrosis/hyperthermia in children, and acute angle-closure glaucoma\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12781,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Lacosamide is a modern antiepileptic for focal seizures that selectively enhances slow inactivation of voltage-gated sodium channels and requires ECG caution due to dose-dependent:",
+    "options": [
+      "PR interval prolongation (avoid in second- or third-degree AV block)",
+      "QTc shortening",
+      "ST elevation",
+      "Sinus tachycardia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PR interval prolongation (avoid in second- or third-degree AV block)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12782,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Felbamate is reserved strictly for severe refractory Lennox-Gastaut syndrome due to high risks of:",
+    "options": [
+      "Fatal aplastic anemia and acute liver failure",
+      "Pulmonary fibrosis",
+      "Retinal detachment",
+      "Nephrogenic DI"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fatal aplastic anemia and acute liver failure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12783,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rufinamide is specifically FDA-approved as adjunctive therapy for seizures associated with:",
+    "options": [
+      "Lennox-Gastaut syndrome (contraindicated in familial Short QT syndrome as it shortens QTc)",
+      "Absence seizures only",
+      "Febrile seizures",
+      "Alcohol withdrawal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lennox-Gastaut syndrome (contraindicated in familial Short QT syndrome as it shortens QTc)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12784,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cannabidiol (Epidiolex — purified pharmaceutical CBD) is FDA-approved for severe childhood epilepsies including:",
+    "options": [
+      "Dravet syndrome, Lennox-Gastaut syndrome, and Tuberous Sclerosis Complex (monitor LFTs due to transaminase elevation, especially with valproate)",
+      "Adult migraine",
+      "Essential tremor",
+      "Absence epilepsy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dravet syndrome, Lennox-Gastaut syndrome, and Tuberous Sclerosis Complex (monitor LFTs due to transaminase elevation, especially with valproate)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12785,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Valproate therapy can cause hyperammonemic encephalopathy (confusion, lethargy, vomiting) even with normal liver enzymes, which is treated by stopping valproate and administering:",
+    "options": [
+      "L-carnitine (levocarnitine) and lactulose",
+      "Flumazenil",
+      "Atropine",
+      "Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"L-carnitine (levocarnitine) and lactulose\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12786,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiepileptic mechanism of action describes phenytoin, carbamazepine, and lamotrigine?",
+    "options": [
+      "Prolonging the inactivated state of voltage-gated sodium (Na+) channels, preventing high-frequency repetitive neuronal firing",
+      "Blocking T-type calcium channels",
+      "Inhibiting GABA transaminase",
+      "Stimulating NMDA receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prolonging the inactivated state of voltage-gated sodium (Na+) channels, preventing high-frequency repetitive neuronal firing\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12787,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which rescue medication can caregivers administer rectally or intranasally at home to abort prolonged acute repetitive seizures (cluster seizures)?",
+    "options": [
+      "Diazepam rectal gel (Diastat) or Intranasal Midazolam / Intranasal Diazepam spray",
+      "Oral phenytoin",
+      "Subcutaneous morphine",
+      "Oral carbamazepine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diazepam rectal gel (Diastat) or Intranasal Midazolam / Intranasal Diazepam spray\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12788,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Perampanel treats focal and generalized tonic-clonic seizures by acting as a selective non-competitive antagonist at:",
+    "options": [
+      "AMPA glutamate receptors (carries a black box warning for serious psychiatric/behavioral hostility and homicidal ideation)",
+      "GABAA receptors",
+      "T-type calcium channels",
+      "Muscarinic receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"AMPA glutamate receptors (carries a black box warning for serious psychiatric/behavioral hostility and homicidal ideation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12789,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tiagabine enhances GABAergic inhibition in focal seizures by:",
+    "options": [
+      "Inhibiting GAT-1 GABA reuptake transporters in neurons and glia",
+      "Inhibiting GABA transaminase",
+      "Binding directly to benzodiazepine receptors",
+      "Blocking glutamate release"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibiting GAT-1 GABA reuptake transporters in neurons and glia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12790,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which electrolyte imbalance must be corrected before antiepileptic drugs can successfully terminate seizures in a patient presenting with new-onset convulsions?",
+    "options": [
+      "Severe hyponatremia, hypocalcemia, hypomagnesemia, and hypoglycemia",
+      "Mild hyperkalemia",
+      "Hyperuricemia",
+      "Hyperphosphatemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe hyponatremia, hypocalcemia, hypomagnesemia, and hypoglycemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12791,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why does phenytoin exhibit nonlinear (zero-order) pharmacokinetics near the upper end of its therapeutic range (15–20 mcg/mL)?",
+    "options": [
+      "Hepatic CYP2C9/CYP2C19 hydroxylation enzymes become saturated, so small dose increments produce disproportionately large spikes in plasma concentration and toxicity",
+      "Renal excretion ceases above 15 mcg/mL",
+      "Intestinal absorption doubles",
+      "Plasma albumin binding increases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hepatic CYP2C9/CYP2C19 hydroxylation enzymes become saturated, so small dose increments produce disproportionately large spikes in plasma concentration and toxicity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12792,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In a patient with hypoalbuminemia (e.g., nephrotic syndrome or cirrhosis) taking phenytoin, why can a \"normal\" total serum phenytoin level of 14 mcg/mL still cause clinical toxicity?",
+    "options": [
+      "Phenytoin is 90% albumin-bound; low albumin increases the pharmacologically active unbound (free) phenytoin fraction (measure free phenytoin level or use Winter-Tozer equation)",
+      "Albumin destroys phenytoin",
+      "Total levels are always falsely zero",
+      "Hypoalbuminemia causes seizures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phenytoin is 90% albumin-bound; low albumin increases the pharmacologically active unbound (free) phenytoin fraction (measure free phenytoin level or use Winter-Tozer equation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12793,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which FDA warning applies to ALL antiepileptic drugs across every mechanism class?",
+    "options": [
+      "Increased risk of suicidal thoughts or behavior (monitor mood and behavior closely)",
+      "Gingival hyperplasia",
+      "Renal failure",
+      "Pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased risk of suicidal thoughts or behavior (monitor mood and behavior closely)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12794,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Brivaracetam is structurally related to levetiracetam and acts on SV2A with 15–30× higher affinity, offering which potential clinical benefit?",
+    "options": [
+      "Lower incidence of behavioral irritability (\"rage\") compared to levetiracetam",
+      "Complete cure of epilepsy",
+      "Effective for absence seizures",
+      "No renal clearance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lower incidence of behavioral irritability (\"rage\") compared to levetiracetam\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12795,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is routine prophylactic antiepileptic medication NOT recommended after simple febrile seizures in children aged 6 months to 5 years?",
+    "options": [
+      "Simple febrile seizures are benign with negligible risk of brain damage, whereas chronic AEDs carry significant cognitive and systemic toxicities (intermittent rectal/intranasal benzodiazepine may be used if prolonged >5 min)",
+      "AEDs cause febrile seizures",
+      "Children cannot swallow tablets",
+      "Febrile seizures always progress to status epilepticus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Simple febrile seizures are benign with negligible risk of brain damage, whereas chronic AEDs carry significant cognitive and systemic toxicities (intermittent rectal/intranasal benzodiazepine may be used if prolonged >5 min)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12796,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiepileptic drug causes marked weight gain, tremor, hair thinning/curling, and polycystic ovary syndrome (PCOS) features in young women?",
+    "options": [
+      "Valproate (valproic acid)",
+      "Topiramate (causes weight loss)",
+      "Zonisamide (causes weight loss)",
+      "Lamotrigine (weight neutral)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Valproate (valproic acid)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12797,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Stiripentol and fenfluramine are specifically approved as add-on therapies for which severe refractory genetic epilepsy?",
+    "options": [
+      "Dravet syndrome (associated with SCN1A sodium channel loss-of-function mutations — avoid sodium channel blockers like phenytoin/carbamazepine!)",
+      "Benign Rolandic epilepsy",
+      "Childhood absence epilepsy",
+      "Juvenile myoclonic epilepsy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dravet syndrome (associated with SCN1A sodium channel loss-of-function mutations — avoid sodium channel blockers like phenytoin/carbamazepine!)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12798,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are sodium channel blockers (carbamazepine, phenytoin, lamotrigine) contraindicated in Dravet syndrome?",
+    "options": [
+      "Dravet syndrome is caused by loss-of-function mutations in inhibitory interneuron SCN1A Na+ channels; Na+ channel blockers further impair inhibitory neurons and worsen status epilepticus",
+      "They cause liver failure in Dravet syndrome",
+      "They are not absorbed",
+      "They cause blindness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dravet syndrome is caused by loss-of-function mutations in inhibitory interneuron SCN1A Na+ channels; Na+ channel blockers further impair inhibitory neurons and worsen status epilepticus\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12799,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug interaction occurs when valproate is added to lamotrigine?",
+    "options": [
+      "Valproate inhibits UGT1A4 glucuronidation of lamotrigine, doubling lamotrigine half-life and dramatically increasing Stevens-Johnson syndrome risk",
+      "Valproate accelerates lamotrigine clearance",
+      "Lamotrigine causes valproate precipitation",
+      "No interaction exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Valproate inhibits UGT1A4 glucuronidation of lamotrigine, doubling lamotrigine half-life and dramatically increasing Stevens-Johnson syndrome risk\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12800,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the therapeutic serum level range for Valproic acid and Carbamazepine respectively?",
+    "options": [
+      "Valproic acid: 50 to 100 mcg/mL; Carbamazepine: 4 to 12 mcg/mL",
+      "Valproic acid: 1 to 2 mcg/mL; Carbamazepine: 50 to 100 mcg/mL",
+      "Both are 0.6 to 1.2 mEq/L",
+      "Both are 10 to 20 ng/mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Valproic acid: 50 to 100 mcg/mL; Carbamazepine: 4 to 12 mcg/mL\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12801,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which nursing safety precaution is priority during an active generalized tonic-clonic seizure in a hospitalized patient?",
+    "options": [
+      "Turn the patient onto their side (recovery position) to maintain airway patency/prevent aspiration, cushion the head, loosen tight clothing, time the seizure, and NEVER insert tongue blades or restrain limbs",
+      "Force a padded tongue blade between clenched teeth",
+      "Restrain extremities firmly",
+      "Give oral lorazepam tablet during convulsions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Turn the patient onto their side (recovery position) to maintain airway patency/prevent aspiration, cushion the head, loosen tight clothing, time the seizure, and NEVER insert tongue blades or restrain limbs\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12802,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ethosuximide commonly causes which dose-related gastrointestinal side effect that is minimized by taking capsules with food or divided doses?",
+    "options": [
+      "Nausea, gastric distress, and abdominal pain (plus drowsiness and hiccups)",
+      "Severe constipation",
+      "Gingival hyperplasia",
+      "Pancreatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nausea, gastric distress, and abdominal pain (plus drowsiness and hiccups)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12803,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cenobamate is a highly effective novel antiepileptic for refractory focal seizures that requires very slow titration (over 11 weeks) to avoid:",
+    "options": [
+      "DRESS syndrome (Drug Reaction with Eosinophilia and Systemic Symptoms) and Short QT syndrome",
+      "Gingival hyperplasia",
+      "Pulmonary fibrosis",
+      "Nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DRESS syndrome (Drug Reaction with Eosinophilia and Systemic Symptoms) and Short QT syndrome\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12804,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pregabalin is FDA-approved for focal seizures, neuropathic pain, fibromyalgia, and generalized anxiety disorder, and is classified as a Schedule V controlled substance due to:",
+    "options": [
+      "Potential for euphoria, misuse, and physical dependence if stopped abruptly",
+      "Severe respiratory arrest at low doses",
+      "Hallucinogenic properties",
+      "Opioid receptor agonism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Potential for euphoria, misuse, and physical dependence if stopped abruptly\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12805,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which vitamin deficiency can develop during chronic phenytoin or phenobarbital therapy and contribute to megaloblastic anemia?",
+    "options": [
+      "Folic acid deficiency (impaired intestinal folate conjugase and increased hepatic catabolism)",
+      "Vitamin C deficiency",
+      "Vitamin K excess",
+      "Vitamin E deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Folic acid deficiency (impaired intestinal folate conjugase and increased hepatic catabolism)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12806,
+    "examTags": [
+      "PHARM_ANTIEPILEPTICS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient on phenytoin for 2 years has been completely seizure-free and asks when they can stop taking the medication. What is the nurse's best response?",
+    "options": [
+      "\"After 2 to 5 seizure-free years, your neurologist may consider a slow, medically supervised taper over several months after reviewing an EEG and MRI, as driving restrictions and relapse risks must be evaluated.\"",
+      "\"You can stop taking it today since you have been seizure-free for 2 years.\"",
+      "\"You must take it every other day from now on.\"",
+      "\"Epilepsy never recurs after 1 year.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"After 2 to 5 seizure-free years, your neurologist may consider a slow, medically supervised taper over several months after reviewing an EEG and MRI, as driving restrictions and relapse risks must be evaluated.\"\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

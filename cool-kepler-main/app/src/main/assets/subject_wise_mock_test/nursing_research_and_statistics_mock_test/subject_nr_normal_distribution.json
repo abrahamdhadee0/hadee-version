@@ -1,0 +1,866 @@
+[
+  {
+    "id": 29584,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "In a perfectly symmetrical normal distribution, what is the relationship among the Mean, Median, and Mode?",
+    "options": [
+      "Mean = Median = Mode (all three coincide at the single central peak)",
+      "Mean is always much greater than Mode",
+      "Mode is always zero",
+      "Median is twice the Mean"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A normal curve is unimodal, bell-shaped, and symmetric around its mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29585,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: According to the Empirical Rule (68–95–99.7% rule) for a normal distribution, approximately what percentage of observations fall within ±1 SD of the mean (`μ ± 1σ`)?",
+    "options": [
+      "~68.2% (approx. 68%)",
+      "~95.4% (approx. 95%)",
+      "~99.7% (approx. 100%)",
+      "~50.0%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Roughly 68% lies within ±1 SD, ~95% within ±2 SD, and ~99.7% within ±3 SD of the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29586,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Approximately what percentage of observations in a normal distribution fall within ±2 SD of the mean (`μ ± 2σ`)?",
+    "options": [
+      "~95.4% (approx. 95%)",
+      "~68.2%",
+      "~50.0%",
+      "~25.0%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "About 95.4% (commonly cited as ~95%, or ~95.5% / ~1.96 SD for 95% exact) lies within ±2 SD of the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29587,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Approximately what percentage of observations in a normal distribution fall within ±3 SD of the mean (`μ ± 3σ`)?",
+    "options": [
+      "~99.7% (almost all observations)",
+      "~68.2%",
+      "~50.0%",
+      "~10.0%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "About 99.7% of values in a normal distribution fall within ±3 SD of the mean. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 1 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29588,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Serum cholesterol in a large healthy adult group follows a normal distribution with mean = 180 mg/dL and SD = 20 mg/dL. What is the Z-score of a person with cholesterol = 220 mg/dL?",
+    "options": [
+      "`Z = (X − μ) / σ = (220 − 180) / 20 = +2.0` (2 SD above the mean)",
+      "Z = −2.0",
+      "Z = 0.0",
+      "Z = +4.0"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A Z-score tells how many standard deviations a raw score X lies above (+) or below (−) the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29589,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What are the Mean and Standard Deviation of the “Standard Normal Distribution (Z-distribution)”?",
+    "options": [
+      "Mean (μ) = 0 and Standard Deviation (σ) = 1",
+      "Mean = 1 and SD = 0",
+      "Mean = 100 and SD = 15",
+      "Mean = 50 and SD = 10"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standardizing any normal variable to Z-scores centers it at 0 with SD = 1.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29590,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "What is the total area under the entire Normal Probability Curve (NPC)?",
+    "options": [
+      "1.00 (or 100% of total probability/area)",
+      "0.50",
+      "2.00",
+      "Zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the curve is symmetric around the mean, 50% (0.50) of the area lies above the mean and 50% (0.50) lies below the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29591,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Does the normal probability curve touch or cross the horizontal baseline axis at its tails?",
+    "options": [
+      "No — the tails are asymptotic to the horizontal axis (approaching it infinitely closely without touching or crossing it)",
+      "Yes — it drops straight to zero at Z = ±1",
+      "Yes — it crosses above 100%",
+      "It has no tails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Asymptotic tails extend theoretically toward −∞ and +∞ while probability density approaches zero.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29592,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If Z = 0 for a score in a normal distribution, what does that mean?",
+    "options": [
+      "The raw score is equal to the mean (at the 50th percentile in a normal distribution)",
+      "The raw score is zero",
+      "The standard deviation is zero",
+      "An error occurred"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Subtracting the mean in the numerator `X − μ` yields Z = 0 whenever `X = μ` . NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 2 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29593,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What does a negative Z-score (such as Z = −1.5) indicate?",
+    "options": [
+      "The observation lies 1.5 standard deviations BELOW the mean",
+      "The observation lies 1.5 standard deviations ABOVE the mean",
+      "An impossible negative area",
+      "The mean is negative"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Negative Z-scores indicate values below the mean; positive Z-scores indicate values above the mean. to Z = +1.0?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29594,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "In a normal distribution with mean = 100 and SD = 15, what raw score corresponds",
+    "options": [
+      "`X = μ + Z × σ = 100 + (1.0 × 15) = 115`",
+      "100",
+      "85",
+      "130"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rearranging `Z = (X − μ) / σ` gives `X = μ + Zσ`",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29595,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What is “Kurtosis” in a distribution? .",
+    "options": [
+      "A measure of “tailedness”/peakedness of a distribution relative to a normal curve (leptokurtic = heavier tails/sharper peak, mesokurtic = normal-like, platykurtic = lighter tails/flatter)",
+      "The sample mean",
+      "The p-value",
+      "The sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Modern statistical definitions emphasize tail weight/outliers alongside peak shape relative to the normal distribution.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29596,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Why is the Normal Distribution important in inferential statistics and central limit theory?",
+    "options": [
+      "Many sampling distributions (such as sample means for sufficiently large n) approximate a normal distribution, enabling probability calculations, confidence intervals, and parametric hypothesis tests",
+      "Every single raw variable in nature is always normal",
+      "Normal curves remove need for sample size",
+      "Normal curves are only used for blood group"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Even when raw individual data are skewed, the sampling distribution of the sample mean tends toward normality as n increases (Central Limit Theorem).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29597,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What does the “Central Limit Theorem (CLT)” state in simple terms?",
+    "options": [
+      "Given a sufficiently large sample size n, the sampling distribution of the sample mean (x̄ ) approaches a normal distribution centered at population mean μ with standard error regardless of the shape of the underlying population distribution",
+      "Every individual score becomes equal to 100",
+      "Variance becomes zero `σ / √n` ,",
+      "Sample size can be 1 for any distribution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Central Limit Theorem is a cornerstone of parametric estimation and hypothesis testing. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 3 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29598,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Approximately what percentage of values in a normal distribution lie ABOVE the mean (Z > 0)?",
+    "options": [
+      "50% (0.50 of total area)",
+      "68%",
+      "95%",
+      "99.7%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Symmetry splits the total area (1.00) evenly into 0.50 below the mean and 0.50 above the mean. distribution?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29599,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Which tail area lies beyond Z = +1.96 on a two-tailed standard normal",
+    "options": [
+      "0.025 (2.5%) in the upper tail, leaving 0.05 (5%) total across both tails (`|Z| > 1.96`)",
+      "0.50",
+      "0.95",
+      "0.25"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "About 95% of the standard normal curve falls between Z = −1.96 and Z = +1.96, leaving 2.5% in each tail.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29600,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If two normal distributions have the SAME mean (μ = 50) but Distribution A has SD = 5 while Distribution B has SD = 15, how do their curves compare?",
+    "options": [
+      "Both are centered at 50, but Distribution A (smaller SD) is narrower/more concentrated around 50 while Distribution B (larger SD) is wider/more spread out",
+      "Distribution B is centered at 150",
+      "Distribution A has no mean",
+      "They are identical curves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mean controls horizontal centering; SD controls horizontal spread/width of the normal curve. measurement?",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29601,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What does converting a raw score X to a Z-score do to the units of",
+    "options": [
+      "Makes the score dimensionless (unitless), expressing position in standard deviation units relative to the mean so scores on different scales can be compared",
+      "Turns it into millimeters of mercury",
+      "Turns it into kilograms",
+      "Turns it into a p-value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because numerator and denominator share the same unit, `Z = (X − μ) / σ` has no measurement unit.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29602,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If a patient's test score has Z = +2.5 on a normal distribution, where does that patient stand relative to peers?",
+    "options": [
+      "2.5 SD above the mean — higher than nearly 99.4% of scores (only ~0.6% lie above Z = +2.5)",
+      "Below average",
+      "Right at the median",
+      "At the 10th percentile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Z = +2.5 places the score far into the upper portion of the normal curve. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 4 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29603,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: In a normal distribution, approximately what percentage of scores lie BETWEEN the mean (Z = 0) and +1 SD (Z = +1)?",
+    "options": [
+      "~34.1% (half of the ~68.2% within ±1 SD)",
+      "~68.2%",
+      "~95.4%",
+      "~15.9%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Symmetry divides the ±1 SD span (~68.2%) equally into ~34.1% below the mean and ~34.1% above the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29604,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Why is a normal distribution described as a “Continuous Probability Distribution”?",
+    "options": [
+      "It models continuous variables across a smooth continuum where probabilities correspond to areas under the curve over intervals rather than a single point having non-zero probability",
+      "It only takes integer counts 0, 1, 2",
+      "It has sharp corners",
+      "It is a pie chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Probabilities on a continuous normal curve are represented by areas between two points/Z-values.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29605,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What is a “Positively Skewed (Right-Skewed)” distribution?",
+    "options": [
+      "A distribution whose right tail is stretched out longer toward higher values, with Mean > Median > Mode",
+      "A perfectly symmetric bell curve",
+      "A distribution stretched to the left toward lower values",
+      "A distribution with zero variance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Right skew pulls the mean higher than the median.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29606,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What is a “Negatively Skewed (Left-Skewed)” distribution?",
+    "options": [
+      "A distribution whose left tail is stretched out longer toward lower values, with Mean < Median < Mode",
+      "A distribution stretched to the right toward higher values",
+      "A symmetric normal curve",
+      "A constant value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Left skew pulls the mean lower than the median.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29607,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If newborn birth weight has mean = 3.0 kg and SD = 0.5 kg with a normal distribution, roughly what range captures ~95% of newborns?",
+    "options": [
+      "`3.0 ± 2(0.5) = 2.0 kg to 4.0 kg`",
+      "3.0 kg to 3.5 kg",
+      "1.0 kg to 5.0 kg",
+      "0.0 kg to 3.0 kg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Approximately 95% of a normal distribution falls within `μ ± 2σ` (here 2.0 to 4.0 kg). NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 5 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29608,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Why is checking normality (via visual plots/histograms/Q-Q plots and distributional checks) helpful before choosing a parametric test?",
+    "options": [
+      "Severe non-normality or extreme skew/outliers can affect validity of parametric assumptions, prompting non-parametric alternatives or appropriate transformations",
+      "Normality checks are forbidden",
+      "Every dataset is automatically normal",
+      "p-values are always zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checking distribution shape helps match statistical methods appropriately to data.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29609,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Approximately what percentage of values in a normal distribution fall BELOW the mean (Z < 0)?",
+    "options": [
+      "50% (0.50)",
+      "16%",
+      "84%",
+      "99%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Half of the symmetric bell curve lies below the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29610,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If a score in a normal distribution has Z = 0, what percentile rank does it correspond to?",
+    "options": [
+      "50th percentile (median)",
+      "16th percentile",
+      "84th percentile",
+      "99th percentile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In a symmetric normal distribution, 50% of values lie at or below the mean (Z = 0).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29611,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Approximately what percentage of scores in a normal distribution fall BELOW Z = +1 (above the mean by up to 1 SD)?",
+    "options": [
+      "~84.1% (50% below mean + ~34.1% between 0 and +1 SD)",
+      "~34.1%",
+      "~50.0%",
+      "~15.9%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adding the ~50% below the mean to the ~34.1% between Z = 0 and Z = +1 yields ~84.1%. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 6 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29612,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: Approximately what percentage of scores in a normal distribution fall BELOW Z = −1 (1 SD below the mean)?",
+    "options": [
+      "~15.9% (50% below mean − ~34.1% between −1 and 0 SD)",
+      "~84.1%",
+      "~50.0%",
+      "~95.0%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Subtracting ~34.1% from 50% leaves ~15.9% in the lower tail below Z = −1.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29613,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Which of the following is a hallmark property of a Normal Probability Curve?",
+    "options": [
+      "Unimodal, symmetric around the mean, asymptotic tails, and uniquely determined by its mean (μ) and standard deviation (σ)",
+      "Skewed to the right with two unequal peaks",
+      "Flat uniform line across all values",
+      "Bounded strictly between 0 and 1 with sharp corners"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mean μ and standard deviation σ completely define a normal distribution.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29614,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What does a Z-score of 0.0 represent?",
+    "options": [
+      "A score equal to the distribution mean (0 standard deviations away from the mean)",
+      "Zero raw score always",
+      "Zero variance",
+      "A 100% error"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Z = 0 means `X = μ` .",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29615,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If a nursing exam has mean = 70 and SD = 10 (normally distributed), what is the Z- score of a student scoring 55?",
+    "options": [
+      "`Z = (55 − 70) / 10 = −1.5`",
+      "Z = +1.5",
+      "Z = −0.5",
+      "Z = +0.5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "55 is 15 points below 70; dividing by SD = 10 gives Z = −1.5.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29616,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What is the area under the standard normal curve between Z = −2 and Z = +2?",
+    "options": [
+      "Approximately 0.954 (or ~95.4% of total area)",
+      "Approximately 0.50",
+      "Approximately 0.68",
+      "Approximately 0.10"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "About 95.4% of area lies within ±2 SD of the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29617,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Why does the Central Limit Theorem allow using normal-based inference for sample means even when individual observations are somewhat skewed (when n is reasonably large)? NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 7 of 10",
+    "options": [
+      "Because averaging across n observations smooths out individual skewness so the distribution of sample means approaches normality as n increases",
+      "Because individual data become identical",
+      "Because SD becomes negative",
+      "Because means never vary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The sampling distribution of the mean becomes more normal as sample size grows.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29618,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What are the two parameters that completely define any normal distribution?",
+    "options": [
+      "Mean (μ) and Standard Deviation (σ)",
+      "Median and Mode",
+      "Range and Sample Size",
+      "p-value and Alpha"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Changing μ shifts the curve left or right; changing σ spreads or narrows it.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29619,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If a score has Z = +2.0 in a normal distribution, roughly what percentage of observations fall BELOW it?",
+    "options": [
+      "~97.7% (50% below mean + ~47.7% between Z = 0 and Z = +2)",
+      "~50.0%",
+      "~68.2%",
+      "~2.3%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Roughly 95.4% lies between −2 and +2 SD, leaving ~2.3% in each tail; thus ~97.7% lies below Z = +2.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29620,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What is the approximate percentage of observations in the upper tail ABOVE Z = +2 in a normal distribution?",
+    "options": [
+      "~2.3% (half of the ~4.6% outside ±2 SD)",
+      "~50.0%",
+      "~34.1%",
+      "~95.4%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the curve is symmetric, the ~4.6% outside ±2 SD splits into ~2.3% in the lower tail and ~2.3% in the upper tail.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29621,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Why is Z-score standardization helpful when comparing a student's score on Test A (mean = 60, SD = 10) vs. Test B (mean = 80, SD = 5)?",
+    "options": [
+      "Z-scores express both scores on a common standard-deviation scale relative to each test's own mean and spread",
+      "Raw numbers cannot be compared unless converted to Z-scores or equivalent standardized scales",
+      "Z-scores eliminate all exams",
+      "Both tests already have identical means"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standardizing puts scores from different distributions onto a common Z scale. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 8 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29622,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What does “Mesokurtic” describe?",
+    "options": [
+      "A distribution with kurtosis/tail behavior similar to the standard normal distribution",
+      "A skewed distribution",
+      "A zero-variance distribution",
+      "A pie chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mesokurtic serves as the reference baseline relative to leptokurtic and platykurtic shapes.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29623,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If a raw score X equals the mean μ, what is its Z-score?",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "Equal to σ"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "`Z = (μ − μ) / σ = 0 / σ = 0` .",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29624,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: In a standard normal distribution, what is the probability/area between Z = −1 and Z = +1?",
+    "options": [
+      "Approximately 0.682 (68.2%)",
+      "Approximately 0.954 (95.4%)",
+      "Approximately 0.997 (99.7%)",
+      "Approximately 0.50"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "About 68.2% of values lie within 1 SD of the mean.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29625,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If a nursing student has a score with Z = −1.0 on a normal distribution, roughly what percentage of students scored HIGHER than this student?",
+    "options": [
+      "~84.1% (since ~15.9% scored below Z = −1.0,",
+      "~15.9% `100% − 15.9% ≈ 84.1%` scored above it)",
+      "~50.0%",
+      "~2.3%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Total area is 100%, so area above Z = −1 is `100% − 15.9% ≈ 84.1%` .",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29626,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Why can a bimodal dataset NOT be properly described as a normal bell curve?",
+    "options": [
+      "A normal distribution is unimodal (single central peak), whereas a bimodal distribution has two distinct peaks",
+      "Bimodal curves have zero area",
+      "Normal curves have 10 peaks",
+      "Bimodal means no numbers exist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unimodality is a defining characteristic of the normal probability curve. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 9 of 10",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29627,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What does a Z-score of +3.0 indicate in a normal distribution?",
+    "options": [
+      "A value 3 standard deviations above the mean (in the far upper tail, with ~99.87% below it)",
+      "A value equal to 3",
+      "A negative score",
+      "A p-value of 3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Values beyond ±3 SD are relatively uncommon in a normal distribution.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29628,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "If mean = 120 mmHg and SD = 10 mmHg in a normal distribution, what systolic BP corresponds to Z = −2.0?",
+    "options": [
+      "`120 + (−2.0 × 10) = 100 mmHg`",
+      "140 mmHg",
+      "120 mmHg",
+      "110 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Two SDs below 120 is `120 − 20 = 100 mmHg` .",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29629,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "One-liner: What is the “Standard Normal Curve”?",
+    "options": [
+      "The normal probability curve with mean μ = 0 and standard deviation σ = 1 (plotted against Z)",
+      "Any bar chart",
+      "A scatter plot",
+      "A pie chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Standard normal tables give areas/probabilities under the Z curve (`μ = 0, σ = 1`).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29630,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Which principle applies when using normal probability concepts in nursing research?",
+    "options": [
+      "Check whether data or sampling distributions justify normality, compute Z-scores accurately (`(X − μ) / σ`), and apply the 68–95–99.7% empirical landmarks properly",
+      "Treat every skewed dataset as normal without checking",
+      "Use negative areas",
+      "Forget symmetry around the mean"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sound grasp of normal curve geometry, Z-scores, and the empirical rule supports accurate statistical reasoning.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29631,
+    "examTags": [
+      "Subject-NR-Normal-Dist",
+      "subject_nr_normal_distribution"
+    ],
+    "subject": "Normal Distribution & NPC",
+    "text": "Which summary rule best guides NORCET/PGI questions on Normal Distribution and Normal Probability Curve?",
+    "options": [
+      "Mean = Median = Mode in normal curve; total area = 1.00 (0.50 each side); Z = (X − μ) / σ with standard normal μ = 0, σ = 1; ~68.2% within ±1 SD, ~95.4% within ±2 SD, ~99.7% within ±3 SD",
+      "Confuse Z = 0 with zero raw score",
+      "Forget that total area under the curve equals 1.00",
+      "Mix up 68%, 95%, and 99.7% intervals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "These core normal-distribution landmarks and formulas cover exam questions directly and reliably. NORCET & PGI Topic Bank — Normal Distribution and Normal Probability Curve Page 10 of 10",
+    "difficulty": "MODERATE"
+  }
+]

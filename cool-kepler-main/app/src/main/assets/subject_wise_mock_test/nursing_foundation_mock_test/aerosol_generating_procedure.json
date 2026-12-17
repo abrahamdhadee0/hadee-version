@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18138,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is an Aerosol-Generating Procedure (AGP) in clinical care?",
+    "options": [
+      "A medical or nursing procedure that can generate fine airborne aerosols/droplet nuclei from the respiratory tract, increasing potential inhalation exposure for nearby healthcare workers",
+      "Taking an axillary temperature with a probe cover",
+      "Checking a radial pulse",
+      "Reviewing a patient chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A medical or nursing procedure that can generate fine airborne aerosols/droplet nuclei from the respiratory tract, increasing potential inhalation exposure for nearby healthcare workers\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18139,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which airway procedures are classic Aerosol-Generating Procedures (AGPs)?",
+    "options": [
+      "Endotracheal intubation and extubation, open airway suctioning, bronchoscopy, non-invasive positive-pressure ventilation (CPAP/BiPAP), manual bag-mask ventilation/CPR, and nebulization/sputum induction per policy",
+      "Measuring blood pressure on the upper arm",
+      "Applying a heel protector",
+      "Recording intake and output"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Endotracheal intubation and extubation, open airway suctioning, bronchoscopy, non-invasive positive-pressure ventilation (CPAP/BiPAP), manual bag-mask ventilation/CPR, and nebulization/sputum induction per policy\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18140,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which respiratory protection is recommended for staff performing or assisting with AGPs on patients with suspected or confirmed transmissible respiratory pathogens per policy?",
+    "options": [
+      "Fit-tested N95 or higher-level particulate respirator (alongside eye/face protection, gown, and gloves per policy)",
+      "Loose surgical mask alone without eye protection",
+      "No mask",
+      "Hairnet alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fit-tested N95 or higher-level particulate respirator (alongside eye/face protection, gown, and gloves per policy)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18141,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is limiting the number of staff in the room during an AGP important?",
+    "options": [
+      "Fewer people in the room means fewer healthcare workers exposed to potentially infectious aerosols while maintaining focused airway care",
+      "Extra observers speed up intubation",
+      "Aerosols cannot reach people across the room",
+      "AGPs never create aerosols"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fewer people in the room means fewer healthcare workers exposed to potentially infectious aerosols while maintaining focused airway care\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18142,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is eye/face protection (face shield or goggles) important during AGPs?",
+    "options": [
+      "Coughing, gagging, suctioning, or airway manipulation during AGPs can project secretions/aerosols/droplets toward the eyes and face",
+      "Goggles improve hearing",
+      "Eyes cannot absorb pathogens",
+      "Eye protection is only for sunny days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Coughing, gagging, suctioning, or airway manipulation during AGPs can project secretions/aerosols/droplets toward the eyes and face\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18143,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How does closed-system inline suctioning compare with open suctioning in ventilated patients regarding aerosol/circuit disruption?",
+    "options": [
+      "Closed inline suctioning helps maintain circuit integrity and reduce aerosol/secretion dispersion and hypoxia/derecruitment when used appropriately per protocol (though staff still follow policy PPE)",
+      "Closed suctioning eliminates all need for infection control",
+      "Open suctioning never releases aerosols",
+      "Suctioning is never needed in ventilated patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Closed inline suctioning helps maintain circuit integrity and reduce aerosol/secretion dispersion and hypoxia/derecruitment when used appropriately per protocol (though staff still follow policy PPE)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18144,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is non-invasive ventilation (such as CPAP or BiPAP) often listed among AGPs or high-risk respiratory therapies?",
+    "options": [
+      "Positive airway pressure and mask leaks/exhalation ports can aerosolize respiratory secretions and disperse aerosols into the surrounding air",
+      "CPAP stops breathing",
+      "BiPAP is a pill",
+      "Mask leaks never occur"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Positive airway pressure and mask leaks/exhalation ports can aerosolize respiratory secretions and disperse aerosols into the surrounding air\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18145,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should be done with room air/ventilation and environmental cleaning after an AGP is performed per facility infection-control policy?",
+    "options": [
+      "Follow facility air-exchange/clearance timing and clean/disinfect high-touch and exposed surfaces using approved disinfectants per policy",
+      "Leave contaminated surfaces uncleaned",
+      "Never ventilate or clean the room",
+      "Reuse single-use airway items"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow facility air-exchange/clearance timing and clean/disinfect high-touch and exposed surfaces using approved disinfectants per policy\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18146,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which procedure is NOT typically an aerosol-generating procedure?",
+    "options": [
+      "Checking a radial pulse or taking an axillary temperature",
+      "Endotracheal intubation",
+      "Open airway suctioning",
+      "Bronchoscopy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Checking a radial pulse or taking an axillary temperature\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18147,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is a user seal check performed when donning a tight-fitting particulate respirator (such as an N95) before an AGP?",
+    "options": [
+      "To verify that the respirator fits snugly against the face without major air leaks around the edges",
+      "To sterilize the respirator",
+      "To replace annual/periodic fit testing",
+      "Seal checks are only for swimming goggles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To verify that the respirator fits snugly against the face without major air leaks around the edges\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18148,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why can cardiopulmonary resuscitation (CPR) / bag-mask ventilation involve aerosol generation risk?",
+    "options": [
+      "Chest compressions and manual bag-mask ventilation can force air and respiratory secretions/aerosols from the airway—so follow emergency CPR/AGP PPE protocols promptly without delaying life-saving care",
+      "CPR never moves air in the chest",
+      "Delaying CPR for 30 minutes helps the patient",
+      "Airway secretions do not exist during arrest"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chest compressions and manual bag-mask ventilation can force air and respiratory secretions/aerosols from the airway—so follow emergency CPR/AGP PPE protocols promptly without delaying life-saving care\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18149,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why can nebulizer therapy or sputum induction generate aerosols?",
+    "options": [
+      "Nebulizers atomize liquid into fine mist/aerosols and can stimulate coughing/secretion mobilization, increasing aerosol dispersion",
+      "Nebulizers turn liquid into solid ice cubes",
+      "Coughing never releases droplets or aerosols",
+      "Sputum induction dries the airway completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nebulizers atomize liquid into fine mist/aerosols and can stimulate coughing/secretion mobilization, increasing aerosol dispersion\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18150,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Where should a tight-fitting respirator be removed after leaving an AGP/isolation room per standard infection-control guidance?",
+    "options": [
+      "Outside the room/care area (after removing gloves, gown, and eye protection and performing hand hygiene per protocol), handling only by the straps/ties without touching the contaminated front filter",
+      "Touching the front mesh with bare fingers and rubbing eyes",
+      "Wearing it into the staff cafeteria",
+      "Never removing it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Outside the room/care area (after removing gloves, gown, and eye protection and performing hand hygiene per protocol), handling only by the straps/ties without touching the contaminated front filter\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18151,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a key rule when removing a gown and gloves after an AGP?",
+    "options": [
+      "Remove contaminated gloves first, perform hand hygiene, remove gown without touching the contaminated outside with bare skin, and perform hand hygiene again",
+      "Pull a soiled gown over your head and face",
+      "Keep contaminated gloves on to touch clean equipment",
+      "Skip hand hygiene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Remove contaminated gloves first, perform hand hygiene, remove gown without touching the contaminated outside with bare skin, and perform hand hygiene again\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18152,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is bronchoscopy considered an AGP?",
+    "options": [
+      "Passing a scope into the lower airways stimulates coughing/gagging and airway instrumentation that can generate infectious aerosols",
+      "Bronchoscopy is performed on the big toe",
+      "Bronchoscopy never touches respiratory mucosa",
+      "Bronchoscopy cures all infections on contact"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Passing a scope into the lower airways stimulates coughing/gagging and airway instrumentation that can generate infectious aerosols\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18153,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is extubation (removing an endotracheal tube) considered a potential AGP?",
+    "options": [
+      "Airway manipulation and coughing/gagging upon tube removal can project respiratory secretions and aerosols",
+      "Extubation happens inside a sealed glass box",
+      "Patients never cough during extubation",
+      "Extubation has zero airway risk"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airway manipulation and coughing/gagging upon tube removal can project respiratory secretions and aerosols\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18154,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is an airborne infection isolation room (negative-pressure room) preferred for AGPs on suspected/confirmed airborne pathogens when available?",
+    "options": [
+      "Negative pressure helps keep air flowing into the room rather than out into corridors and vents aerosols safely per facility engineering standards",
+      "Negative pressure blows aerosols into the hallway",
+      "Room airflow has no effect on airborne particles",
+      "Negative pressure makes patients heavier"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Negative pressure helps keep air flowing into the room rather than out into corridors and vents aerosols safely per facility engineering standards\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18155,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which sequence applies to hand hygiene around an AGP?",
+    "options": [
+      "Perform hand hygiene before donning PPE and immediately after doffing PPE (and whenever hands are contaminated or after body fluid/surface contact)",
+      "Perform hand hygiene only once a week",
+      "Never wash hands after removing gloves",
+      "Hand hygiene is optional during AGPs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perform hand hygiene before donning PPE and immediately after doffing PPE (and whenever hands are contaminated or after body fluid/surface contact)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18156,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should disposable airway suction/circuit components be disposed of properly after use?",
+    "options": [
+      "They are contaminated with respiratory secretions/pathogens and must be segregated into designated infectious waste containers without cross-contaminating clean surfaces",
+      "They can be placed on clean food trays",
+      "They are sterile after suctioning",
+      "Disposal rules do not apply to suction tubing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They are contaminated with respiratory secretions/pathogens and must be segregated into designated infectious waste containers without cross-contaminating clean surfaces\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18157,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should a nurse check before starting an AGP in a room?",
+    "options": [
+      "Required PPE (fit-tested respirator, eye/face protection, gown, gloves), suction and oxygen/airway equipment readiness, essential staff only, and patient oxygenation/monitoring",
+      "That doors are propped open into crowded hallways with no PPE",
+      "That suction is turned off and broken",
+      "Nothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Required PPE (fit-tested respirator, eye/face protection, gown, gloves), suction and oxygen/airway equipment readiness, essential staff only, and patient oxygenation/monitoring\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18158,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a loose surgical mask NOT be treated as equivalent to a fit-tested particulate respirator for AGPs on airborne pathogens?",
+    "options": [
+      "Surgical masks are designed primarily to block larger droplets/splashes and do not seal tightly around the face or filter fine aerosols as effectively as a fit-tested particulate respirator",
+      "Surgical masks have a tighter seal than respirators",
+      "Fine aerosols cannot pass through side gaps of a loose mask",
+      "Both offer identical aerosol protection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Surgical masks are designed primarily to block larger droplets/splashes and do not seal tightly around the face or filter fine aerosols as effectively as a fit-tested particulate respirator\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18159,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is patient monitoring (SpO2, heart rate, respiratory status) crucial during airway suctioning or intubation (AGPs)?",
+    "options": [
+      "Airway manipulation and suctioning can trigger hypoxia, vagal bradycardia/arrhythmias, or airway trauma requiring prompt support",
+      "Monitoring causes hypoxia",
+      "Oxygen saturation never changes during airway care",
+      "Monitoring is only for healthy runners"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airway manipulation and suctioning can trigger hypoxia, vagal bradycardia/arrhythmias, or airway trauma requiring prompt support\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18160,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient has a known airborne infection and needs an AGP, what should the nurse wear?",
+    "options": [
+      "Fit-tested N95 or higher-level particulate respirator, eye/face protection, gown, and gloves per policy",
+      "No PPE",
+      "Sunglasses only",
+      "Crutches"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fit-tested N95 or higher-level particulate respirator, eye/face protection, gown, and gloves per policy\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18161,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is keeping hair/facial hair compatible with respirator seal important for staff wearing tight-fitting respirators?",
+    "options": [
+      "Hair or straps passing across the sealing surface can break the facial seal and allow inward leakage of aerosols",
+      "Facial hair seals masks tighter",
+      "Seal integrity does not matter",
+      "Respirators only cover the chin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hair or straps passing across the sealing surface can break the facial seal and allow inward leakage of aerosols\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18162,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which principle summarizes Aerosol-Generating Procedure (AGP) safety for NORCET and PGI?",
+    "options": [
+      "Recognize AGPs (intubation, extubation, open suctioning, bronchoscopy, CPAP/BiPAP, bag- mask/CPR, nebulization/sputum induction); limit room staff to essential personnel; wear fit-tested respirator + eye/face protection + gown + gloves per policy; monitor the patient closely; and doff safely with hand hygiene and post-AGP room care",
+      "Treat vital-sign checks as AGPs and ignore intubation/suctioning",
+      "Wear no eye or respiratory protection during open suctioning of infectious patients",
+      "Touch the front of a used respirator with bare hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recognize AGPs (intubation, extubation, open suctioning, bronchoscopy, CPAP/BiPAP, bag- mask/CPR, nebulization/sputum induction); limit room staff to essential personnel; wear fit-tested respirator + eye/face protection + gown + gloves per policy; monitor the patient closely; and doff safely with hand hygiene and post-AGP room care\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18163,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient with suspected COVID-19 or respiratory viral illness requires open endotracheal suctioning. Which classification applies to this procedure?",
+    "options": [
+      "Aerosol-Generating Procedure (AGP)—requiring appropriate respiratory/barrier PPE and infection-control measures per policy",
+      "Non-aerosol vital sign check",
+      "Dietary counseling",
+      "Routine foot care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aerosol-Generating Procedure (AGP)—requiring appropriate respiratory/barrier PPE and infection-control measures per policy\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18164,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A team is preparing to intubate a patient with suspected airborne/respiratory infection. Which PPE should participating staff wear per policy?",
+    "options": [
+      "Fit-tested N95 or higher-level particulate respirator, eye/face protection (face shield/goggles), gown, and gloves",
+      "No mask and no gloves",
+      "Sunglasses only",
+      "Sandals only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fit-tested N95 or higher-level particulate respirator, eye/face protection (face shield/goggles), gown, and gloves\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18165,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During an AGP in a patient room, four extra nursing students who are not needed for the procedure stand near the bedside. What is best practice?",
+    "options": [
+      "Limit room entry during AGPs to essential personnel needed for safe care who are wearing proper PPE",
+      "Invite everyone in the hallway to watch closely without masks",
+      "Keep the room overcrowded",
+      "Remove all PPE during the procedure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Limit room entry during AGPs to essential personnel needed for safe care who are wearing proper PPE\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18166,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient is receiving non-invasive positive-pressure ventilation (BiPAP/CPAP). Why is this considered an AGP/high-risk aerosol procedure?",
+    "options": [
+      "Positive airway pressure and mask leaks/exhalation can generate and disperse respiratory aerosols into surrounding air",
+      "BiPAP prevents all air movement",
+      "BiPAP is an oral tablet",
+      "No aerosols are ever produced"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Positive airway pressure and mask leaks/exhalation can generate and disperse respiratory aerosols into surrounding air\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18167,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which of the following procedures is an Aerosol-Generating Procedure (AGP)?",
+    "options": [
+      "Bronchoscopy",
+      "Checking a radial pulse",
+      "Measuring height for BMI",
+      "Applying a heel offload pillow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bronchoscopy\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18168,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "After finishing an AGP, a nurse removes her gloves first, performs hand hygiene, removes her gown and face shield, steps out per protocol, removes her respirator by the straps without touching the front mesh, and performs hand hygiene. Is this sound?",
+    "options": [
+      "Yes—this follows safe doffing steps and avoids touching the contaminated front of the respirator",
+      "No—she should grab the front filter with bare fingers and rub her eyes",
+      "No—she should never perform hand hygiene",
+      "No—she should wear the soiled gown into the break room"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Yes—this follows safe doffing steps and avoids touching the contaminated front of the respirator\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18169,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is eye/face protection recommended alongside a respirator during AGPs?",
+    "options": [
+      "To protect eyes/mucous membranes from sprays, droplets, and aerosols generated during airway care",
+      "To improve vision in the dark",
+      "Eye protection is only for welding",
+      "Eyes cannot be infected"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To protect eyes/mucous membranes from sprays, droplets, and aerosols generated during airway care\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18170,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient is being extubated. Why is extubation considered a potential AGP?",
+    "options": [
+      "Tube removal and coughing/gagging can propel secretions and aerosols into the air",
+      "Extubation never causes coughing",
+      "Extubation is performed outside the hospital",
+      "No PPE is ever needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tube removal and coughing/gagging can propel secretions and aerosols into the air\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18171,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should be done with room surfaces after an AGP per facility infection-control policy?",
+    "options": [
+      "Clean and disinfect high-touch and exposed surfaces with an approved disinfectant per policy (and observe room air-clearance timing per policy)",
+      "Leave contaminated surfaces uncleaned",
+      "Reuse contaminated single-use tubing",
+      "Do nothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clean and disinfect high-touch and exposed surfaces with an approved disinfectant per policy (and observe room air-clearance timing per policy)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18172,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is a user seal check performed when putting on a tight-fitting respirator?",
+    "options": [
+      "To check that the respirator seals properly against the face without obvious leaks",
+      "To sterilize the respirator",
+      "To make it looser",
+      "Seal checks are optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To check that the respirator seals properly against the face without obvious leaks\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18173,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which of the following is NOT an aerosol-generating procedure?",
+    "options": [
+      "Taking an axillary temperature",
+      "Endotracheal intubation",
+      "Open airway suctioning",
+      "Non-invasive ventilation (CPAP/BiPAP)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Taking an axillary temperature\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18174,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why can nebulizer treatments be considered AGPs in infection-control guidance?",
+    "options": [
+      "Nebulizers generate fine aerosols and can provoke coughing and secretion release",
+      "Nebulizers stop all breathing",
+      "Nebulizers are only used on knees",
+      "Nebulizers never release mist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nebulizers generate fine aerosols and can provoke coughing and secretion release\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18175,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How does closed-system suctioning help during mechanical ventilation?",
+    "options": [
+      "It allows suctioning without disconnecting the ventilator circuit, helping preserve oxygenation/PEEP and reduce aerosol dispersion",
+      "It replaces hand hygiene",
+      "It eliminates the need to monitor SpO2",
+      "It is used only on the ears"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It allows suctioning without disconnecting the ventilator circuit, helping preserve oxygenation/PEEP and reduce aerosol dispersion\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18176,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During an AGP, what should the nurse monitor continuously on the patient?",
+    "options": [
+      "Oxygenation (SpO2), respiratory status/work of breathing, and heart rate/rhythm",
+      "Shoe size only",
+      "Hair color only",
+      "Nothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oxygenation (SpO2), respiratory status/work of breathing, and heart rate/rhythm\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18177,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is a fit-tested respirator preferred over a loose surgical mask for AGPs on suspected airborne/aerosol-transmissible pathogens?",
+    "options": [
+      "It seals more closely to the face and filters fine airborne aerosols more effectively than a loose surgical mask",
+      "Surgical masks have zero side leakage",
+      "Fine aerosols cannot be inhaled around a loose mask",
+      "Both are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It seals more closely to the face and filters fine airborne aerosols more effectively than a loose surgical mask\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18178,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When should hand hygiene be performed relative to an AGP?",
+    "options": [
+      "Before donning PPE and immediately after doffing PPE (and after body fluid/surface contact)",
+      "Only once a month",
+      "Never after removing gloves",
+      "Only before lunch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Before donning PPE and immediately after doffing PPE (and after body fluid/surface contact)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18179,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What should be done with used disposable suction catheters and airway waste after an AGP?",
+    "options": [
+      "Dispose of into designated infectious waste containers safely per biomedical waste policy",
+      "Leave on a clean table",
+      "Reuse across patients",
+      "Put in a drinking cup"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dispose of into designated infectious waste containers safely per biomedical waste policy\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18180,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is keeping airway, suction, and oxygen supplies ready before an AGP important?",
+    "options": [
+      "It ensures prompt, safe airway support and oxygenation without delays or unnecessary room entries/exits",
+      "Supplies never run out",
+      "Readiness is unnecessary",
+      "Suction is never used during intubation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It ensures prompt, safe airway support and oxygenation without delays or unnecessary room entries/exits\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18181,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which emergency procedure can involve aerosol generation from chest compressions or bag-mask ventilation?",
+    "options": [
+      "Cardiopulmonary resuscitation (CPR) / manual bag-mask ventilation",
+      "Checking a pedal pulse",
+      "Applying a heel pillow",
+      "Recording height"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiopulmonary resuscitation (CPR) / manual bag-mask ventilation\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18182,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is touching the front of a used respirator with bare hands risky?",
+    "options": [
+      "The outer surface may have trapped infectious aerosols/droplets/secretions that can transfer to hands and mucous membranes",
+      "The front of a used respirator is sterile",
+      "Pathogens cannot stick to respirator material",
+      "Touching the front cleans the mask"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The outer surface may have trapped infectious aerosols/droplets/secretions that can transfer to hands and mucous membranes\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18183,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which procedure is an AGP?",
+    "options": [
+      "Endotracheal intubation",
+      "Measuring blood pressure",
+      "Taking a radial pulse",
+      "Reviewing a chart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Endotracheal intubation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18184,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: Which procedure is an AGP?",
+    "options": [
+      "Open airway suctioning",
+      "Checking skin turgor",
+      "Weighing a patient",
+      "Reading a menu"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Open airway suctioning\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18185,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is negative-pressure rooming helpful for AGPs on airborne pathogens when available?",
+    "options": [
+      "It helps contain air/aerosols within the room and exhaust/filter air safely per facility engineering policy",
+      "It pushes aerosols into adjacent rooms",
+      "Room pressure has no effect",
+      "It stops all breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It helps contain air/aerosols within the room and exhaust/filter air safely per facility engineering policy\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18186,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When should a nurse put on eye/face protection for an AGP?",
+    "options": [
+      "Before starting/participating in the AGP (during PPE donning)",
+      "After the patient coughs in her face",
+      "Only after leaving the hospital",
+      "Never"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Before starting/participating in the AGP (during PPE donning)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18187,
+    "examTags": [
+      "NF_AGP_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Scenario: Which principle summarizes Aerosol-Generating Procedure (AGP) safety for NORCET and PGI?",
+    "options": [
+      "Recognize AGPs (intubation, extubation, open suctioning, bronchoscopy, CPAP/BiPAP, bag- mask/CPR, nebulization/sputum induction); limit room staff to essential personnel; wear fit-tested respirator + eye/face protection + gown + gloves per policy; monitor the patient closely; and doff safely with hand hygiene and post-AGP room care",
+      "Treat vital-sign checks as AGPs and ignore intubation/suctioning",
+      "Wear no eye or respiratory protection during open suctioning of infectious patients",
+      "Touch the front of a used respirator with bare hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recognize AGPs (intubation, extubation, open suctioning, bronchoscopy, CPAP/BiPAP, bag- mask/CPR, nebulization/sputum induction); limit room staff to essential personnel; wear fit-tested respirator + eye/face protection + gown + gloves per policy; monitor the patient closely; and doff safely with hand hygiene and post-AGP room care\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

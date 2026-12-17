@@ -1,0 +1,902 @@
+[
+  {
+    "id": 22356,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse in the ambulatory preoperative unit identifies that a client is more anxious than most clients. What is the nurse's best intervention?",
+    "options": [
+      "Attempt to identify the client's concerns.",
+      "Reassure the client that the surgery is routine.",
+      "Report the client's anxiety to the health care provider.",
+      "Provide privacy by pulling the curtain around the client."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 The nurse should assess and identify the client's specific concerns before planning an intervention."
+  },
+  {
+    "id": 22357,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client admitted with metastatic cancer has a temperature of 100.4° F, a distended abdomen, and abdominal pain. The client asks, \"Do you think that I'm going to have surgery?\" How should the nurse respond?",
+    "options": [
+      "\"You seem concerned about having surgery. \"",
+      "\"Some people with your problem do have surgery. \"",
+      "\"I'll find out for you. Your record will show if surgery is scheduled. \"",
+      "\"I don't know about any surgery. You'll have to ask your health care provider. \""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 This open-ended, reflective statement encourages the client to verbalize concerns."
+  },
+  {
+    "id": 22358,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What principle must a nurse consider when caring for a client with a closed wound drainage system?",
+    "options": [
+      "Gravity causes fluids to flow down a pressure gradient.",
+      "Fluid flow rate is determined by the diameter of the lumen.",
+      "Siphoning causes fluids to flow from one level to a lower level.",
+      "Fluids flow from an area of higher pressure to one of lower pressure."
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 A closed portable wound drainage system uses negative pressure; compressing the chamber creates lower pressure so fluid flows from the wound to the device."
+  },
+  {
+    "id": 22359,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client had extensive, prolonged surgery. Which electrolyte level should the nurse monitor most closely?",
+    "options": [
+      "Sodium",
+      "Calcium",
+      "Chloride",
+      "Potassium"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Surgical stress releases adrenocortical steroids (cortisol) , causing renal sodium retention and potassium excretion."
+  },
+  {
+    "id": 22360,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "How should a nurse prepare an IV piggyback (IVPB) medication for administration to a client receiving an IV infusion? (Select all that apply.) 1. Wear clean gloves to check the IV site.  2. Rotate the bag after adding the medication.  3. Use 100 mL of fluid to mix the medication. 4. Change the needle before adding the medication. 5. Place the IVPB at a lower level than the existing IV. 6. Use a sterile technique when preparing the medication.",
+    "options": [
+      "1, 2, 6",
+      "3, 4, 5",
+      "1, 2, 3",
+      "2, 3, 6"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1, 2, 6. Wear clean gloves to inspect the IV site, rotate the bag to mix the drug, and maintain sterile technique; hang the IVPB higher than the primary bag."
+  },
+  {
+    "id": 22361,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse administers an intravenous solution of 0.45% sodium chloride. In what category of fluids does this solution belong?",
+    "options": [
+      "Isotonic",
+      "Isomeric",
+      "Hypotonic",
+      "Hypertonic"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Hypotonic solutions contain less than 0.85 g of NaCl per 100 mL (lower osmolarity than body fluids)."
+  },
+  {
+    "id": 22362,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What clinical finding does a nurse anticipate when admitting a client with an extracellular fluid volume excess?",
+    "options": [
+      "Rapid, thready pulse",
+      "Distended jugular veins",
+      "Elevated hematocrit level",
+      "Increased serum sodium level"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Intravascular fluid overload increases venous pressure, causing visible jugular venous distention."
+  },
+  {
+    "id": 22363,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is caring for a client with diarrhea. In which clinical indicator does the nurse anticipate a decrease?",
+    "options": [
+      "Pulse rate",
+      "Tissue turgor",
+      "Specific gravity",
+      "Body temperature"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Loss of interstitial fluid in dehydration decreases skin elasticity (tissue turgor)."
+  },
+  {
+    "id": 22364,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client reports vomiting and diarrhea for 3 days. What clinical finding will most accurately indicate that the client has a fluid deficit?",
+    "options": [
+      "Presence of dry skin",
+      "Loss of body weight",
+      "Decrease in blood pressure",
+      "Altered general appearance"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Serial body weight measurements are the most accurate indicator of fluid balance (1 L of fluid ≈ 2.2 lb / 1 kg)."
+  },
+  {
+    "id": 22365,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is admitted with metabolic acidosis. What two body systems interact with the bicarbonate buffer system to preserve healthy body fluid pH?",
+    "options": [
+      "Skeletal and nervous",
+      "Circulatory and urinary",
+      "Respiratory and urinary",
+      "Muscular and endocrine"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 The lungs adjust CO2 rapidly via ventilation, and the kidneys conserve or excrete H+ and HCO3 −."
+  },
+  {
+    "id": 22366,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is reviewing a client's serum electrolyte laboratory report. What is a comparison between blood plasma and interstitial fluid?",
+    "options": [
+      "They both contain the same kinds of ions.",
+      "Plasma exerts lower osmotic pressure than does interstitial fluid.",
+      "Plasma contains more of each kind of ion than does interstitial fluid.",
+      "Sodium is higher in plasma, whereas potassium is higher in interstitial fluid."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Both blood plasma and interstitial fluid are extracellular fluids with essentially the same ionic composition."
+  },
+  {
+    "id": 22367,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "Extracellular body fluid is approximately 20% of total body weight. Which component of the extracellular fluid contributes the greatest proportion to this amount?",
+    "options": [
+      "Plasma",
+      "Interstitial",
+      "Dense tissue",
+      "Body secretions"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Interstitial fluid accounts for about 16% of total body weight, whereas plasma accounts for about 4%."
+  },
+  {
+    "id": 22368,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse assesses a client's serum electrolyte levels. What electrolyte in intracellular fluid should the nurse consider most important?",
+    "options": [
+      "Sodium",
+      "Calcium",
+      "Chloride",
+      "Potassium"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Potassium is the primary intracellular cation essential for establishing cellular membrane potential."
+  },
+  {
+    "id": 22369,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is reviewing the laboratory report of a client with a tentative diagnosis of kidney failure. What mechanism is maintained when ammonia is excreted by healthy kidneys?",
+    "options": [
+      "Osmotic pressure of the blood",
+      "Acid-base balance of the body",
+      "Low bacterial levels in the urine",
+      "Normal red blood cell production"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Excreted ammonia combines with H+ ions in the filtrate to form ammonium (NH4+) , eliminating excess acid and maintaining acid-base balance."
+  },
+  {
+    "id": 22370,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is evaluating the effectiveness of treatment for a client with excessive fluid volume. What clinical finding indicates that treatment has been successful?",
+    "options": [
+      "Clear breath sounds",
+      "Positive pedal pulses",
+      "Normal potassium level",
+      "Increased urine specific gravity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Fluid excess causes pulmonary crackles; clear breath sounds indicate resolution of pulmonary congestion."
+  },
+  {
+    "id": 22371,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is caring for a client with albuminuria resulting in edema. What pressure change does the nurse determine as the cause of the edema?",
+    "options": [
+      "Decrease in tissue hydrostatic pressure",
+      "Increase in plasma hydrostatic pressure",
+      "Increase in tissue colloid osmotic pressure",
+      "Decrease in plasma colloid oncotic pressure"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Loss of plasma albumin decreases plasma colloid oncotic pressure, allowing fluid to shift into interstitial spaces."
+  },
+  {
+    "id": 22372,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is reviewing orders for a client admitted with dehydration from prolonged watery diarrhea. Which order should the nurse question?",
+    "options": [
+      "Oral psyllium (Metamucil)",
+      "Oral potassium supplement",
+      "Parenteral half normal saline",
+      "Parenteral albumin (Albuminar)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Albumin is hypertonic and draws additional fluid out of already dehydrated tissues into the intravascular space."
+  },
+  {
+    "id": 22373,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is analyzing a hyperglycemic client's acid-base status. The chemical that buffers the client's excessive acetoacetic acid is:",
+    "options": [
+      "potassium.",
+      "bicarbonate.",
+      "carbon dioxide.",
+      "sodium chloride."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Sodium bicarbonate is a base and one of the body's primary buffers against metabolic acids."
+  },
+  {
+    "id": 22374,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "lavage? For what clinical indicator should a nurse assess a client who is having a gastric",
+    "options": [
+      "Decreased serum pH",
+      "Increased serum oxygen level",
+      "Increased serum bicarbonate level",
+      "Decreased serum osmotic pressure"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Excessive loss of gastric hydrochloric acid (HCl) leads to metabolic alkalosis with an elevated serum bicarbonate level."
+  },
+  {
+    "id": 22375,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is in a state of uncompensated acidosis. What approximate arterial blood pH does the nurse expect the client to have?",
+    "options": [
+      "7.20",
+      "7.35",
+      "7.45",
+      "7.48"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Normal arterial pH is 7.35–7.45; uncompensated acidosis produces a pH below 7.35 (e.g., 7.20)."
+  },
+  {
+    "id": 22376,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is concerned that a client is at risk for developing hyperkalemia. Which disease does the client have that has caused this concern?",
+    "options": [
+      "Crohn",
+      "Cushing",
+      "End-stage renal",
+      "Gastroesophageal reflux"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Kidneys eliminate potassium; end-stage renal disease impairs potassium excretion, leading to hyperkalemia."
+  },
+  {
+    "id": 22377,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client's serum potassium level has increased to 5.8 mEq/L. What action should the nurse implement first?",
+    "options": [
+      "Call the laboratory to repeat the test.",
+      "Take vital signs and notify the health care provider.",
+      "Inform the cardiac arrest team to place them on alert.",
+      "Take an electrocardiogram and have lidocaine available."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Hyperkalemia can cause life-threatening cardiac dysrhythmias; assess cardiorespiratory vital signs and notify the provider immediately."
+  },
+  {
+    "id": 22378,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What clinical indicators should the nurse expect a client with hyperkalemia to exhibit? (Select all that apply.) 1. Tetany 2. Seizures 3. Diarrhea  4. Weakness  5. Dysrhythmias",
+    "options": [
+      "3, 4, 5",
+      "1, 2",
+      "1, 3, 4",
+      "1, 4, 5"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "3, 4, 5. Hyperkalemia alters the Na+/K+ pump, causing diarrhea, muscle weakness, and cardiac dysrhythmias."
+  },
+  {
+    "id": 22379,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse adds 20 mEq of potassium chloride to the IV solution of a client with diabetic ketoacidosis. What is the primary purpose for administering this drug?",
+    "options": [
+      "Treat hyperpnea",
+      "Prevent flaccid paralysis",
+      "Replace excessive losses",
+      "Treat cardiac dysrhythmias"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Insulin therapy shifts potassium back into cells, unmasking total body potassium depletion and causing hypokalemia unless potassium is replaced."
+  },
+  {
+    "id": 22380,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "Over 8 hours (8 AM–4 PM): IV D5W had 900 mL at 8 AM and 550 mL at 4 PM; NGT feedings 9 AM to 3 PM (9 AM, 12 PM, 3 PM = 3 feedings) of 200 mL formula + 50 mL water q3h; voidings of 150 mL, 220 mL, and 235 mL. What is the difference between intake and output? (Whole number.)",
+    "options": [
+      "495 mL",
+      "619 mL",
+      "371 mL",
+      "743 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "495 mL. Intake = 350 mL (IV) = 605 mL. Difference = 1100 − 605 = 495 mL. + 600 mL (formula) + 150 mL (water) = 1100 mL. Output = 150 + 220 + 235"
+  },
+  {
+    "id": 22381,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "cause of the ascites? A nurse is caring for a client with ascites. What does the nurse consider to be the",
+    "options": [
+      "Portal hypotension",
+      "Kidney malfunction",
+      "Diminished plasma protein level",
+      "Decreased production of potassium"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Impaired hepatic synthesis of albumin lowers plasma oncotic pressure, leading to fluid shifting into the peritoneal cavity."
+  },
+  {
+    "id": 22382,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client receiving an IV infusion of 5% dextrose in water loses weight and develops a negative nitrogen balance. What nutritional problem prompts the nurse to notify the health care provider?",
+    "options": [
+      "Excessive carbohydrate intake",
+      "Lack of protein supplementation",
+      "Insufficient intake of water-soluble vitamins",
+      "Increased concentration of electrolytes in cells"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 D5W provides no protein; tissue breakdown occurs to supply essential amino acids, causing negative nitrogen balance."
+  },
+  {
+    "id": 22383,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "An IV solution of 1000 mL D5W is to be infused at 125 mL/hr over 8 hours using tubing that delivers 15 drops/mL. At how many drops per minute should the nurse set the flow rate? (Whole number.)",
+    "options": [
+      "31 gtt/min",
+      "39 gtt/min",
+      "23 gtt/min",
+      "47 gtt/min"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "31 gtt/min. (1000 mL × 15 gtt/mL) ÷ (8 hr × 60 min) = 15,000 ÷ 480 = 31.25 ≈ 31 gtt/min."
+  },
+  {
+    "id": 22384,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "is hyperventilating? What complication is prevented when a nurse addresses the needs of a client who",
+    "options": [
+      "Cardiac arrest",
+      "Carbonic acid deficit",
+      "Reduction in serum pH",
+      "Excess oxygen saturation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Hyperventilation blows off excess CO2, leading to a carbonic acid deficit and respiratory alkalosis."
+  },
+  {
+    "id": 22385,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "There was 200 mL left in a client's IV bag at shift start. When 50 mL remained, the nurse hung a new 1000 mL bag and discarded the 50 mL. Two IVPBs of 100 mL each were given. At shift end, the 1000 mL bag is at the 6 (600 mL infused) mark. How many mLs of IV fluid did the client receive?",
+    "options": [
+      "950 mL",
+      "1188 mL",
+      "712 mL",
+      "1426 mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "950 mL. 150 mL (first bag) + 200 mL (two IVPBs) + 600 mL (current bag) = 950 mL."
+  },
+  {
+    "id": 22386,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "An arterial blood gas report indicates the client's pH is 7.25, PCO2 is 35 mm Hg, and HCO3 − is 20 mEq/L. Which disturbance should the nurse identify?",
+    "options": [
+      "Metabolic acidosis",
+      "Metabolic alkalosis",
+      "Respiratory acidosis",
+      "Respiratory alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 A low pH (7.25) and low HCO3 − (20 mEq/L) with normal PCO2 indicate metabolic acidosis."
+  },
+  {
+    "id": 22387,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client's arterial blood gas report indicates pH 7.52, PCO2 32 mm Hg, and HCO3 − 24 mEq/L. What is a possible cause of these results?",
+    "options": [
+      "Airway obstruction",
+      "Inadequate nutrition",
+      "Prolonged gastric suction",
+      "Excessive mechanical ventilation"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 High pH and low PCO2 indicate respiratory alkalosis, which can be caused by aggressive mechanical ventilation."
+  },
+  {
+    "id": 22388,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is caring for a client with ascites who is receiving albumin. What infusion rate and oral fluid intake should have the greatest therapeutic effect?",
+    "options": [
+      "Slow IV rate and liberal fluid intake",
+      "Slow IV rate and restricted fluid intake",
+      "Rapid IV rate and withheld fluid intake",
+      "Rapid IV rate and moderate fluid intake"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Slow albumin infusion (≤ 5–10 mL/min) with restricted oral fluids pulls interstitial fluid into circulation safely without causing fluid overload."
+  },
+  {
+    "id": 22389,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is caring for a client who is receiving serum albumin. What therapeutic effect does the nurse anticipate?",
+    "options": [
+      "Improved clotting of blood",
+      "Formation of red blood cells",
+      "Activation of white blood cells",
+      "Maintenance of oncotic pressure"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Serum albumin establishes plasma colloid osmotic (oncotic) pressure due to its high molecular weight."
+  },
+  {
+    "id": 22390,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "infuse? What is the maximum length of time a nurse should allow an IV bag of solution to",
+    "options": [
+      "6 hours",
+      "12 hours",
+      "18 hours",
+      "24 hours"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 After 24 hours, the risk of bacterial contamination increases significantly and the IV bag should be changed."
+  },
+  {
+    "id": 22391,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "cause of the infiltration? A client's IV infusion infiltrates. What does the nurse identify as the most likely",
+    "options": [
+      "Excessive height of the IV bag",
+      "Failure to secure the catheter adequately",
+      "Contamination during the catheter insertion",
+      "Infusion of a chemically irritating medication"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Infiltration occurs when an inadequately secured catheter becomes dislodged from the vein, leaking fluid into surrounding tissue."
+  },
+  {
+    "id": 22392,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What are the clinical indicators that a nurse should identify when an IV has infiltrated? (Select all that apply.) 1. Heat 2. Pallor  3. Edema  4. Decreased flow rate  5. Increased blood pressure",
+    "options": [
+      "2, 3, 4",
+      "1, 5",
+      "1, 2, 3",
+      "1, 3, 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "2, 3, 4. Fluid leaking into interstitial tissues causes coolness, pallor, swelling (edema) , and a slowed or stopped drip rate (heat indicates phlebitis)."
+  },
+  {
+    "id": 22393,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse is caring for a client who is receiving an IV infusion. What should the nurse do first if the IV infusion infiltrates?",
+    "options": [
+      "Elevate the IV site.",
+      "Discontinue the infusion.",
+      "Attempt to flush the tubing.",
+      "Apply a warm, moist compress."
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "2 Immediately stop and remove the infiltrated IV catheter to prevent further edema, pain, and tissue damage."
+  },
+  {
+    "id": 22394,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client is to receive 2000 mL of IV fluid in 12 hours. At what rate should the nurse set the electronic infusion control device? (Whole number.)",
+    "options": [
+      "167 mL/hr",
+      "209 mL/hr",
+      "125 mL/hr",
+      "251 mL/hr"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "167 mL/hr. 2000 mL ÷ 12 hr = 166.66 mL/hr, which rounds to 167 mL/hr."
+  },
+  {
+    "id": 22395,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client with hypokalemia is placed on a cardiac monitor during IV potassium replacement. Before starting the infusion, what cardiac change is the nurse most likely to identify?",
+    "options": [
+      "Lowering of the T wave",
+      "Elevation of the ST segment",
+      "Shortening of the QRS complex",
+      "Increased deflection of the Q wave"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Hypokalemia causes flattening/lowering of the T wave, ST-segment depression, and widening of the QRS complex."
+  },
+  {
+    "id": 22396,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A nurse inadvertently allows an IV solution containing potassium to infuse too rapidly. The health care provider prescribes insulin added to a 10% dextrose in water solution. What is the rationale for the order?",
+    "options": [
+      "Potassium moves into body cells with glucose and insulin.",
+      "Increased insulin accelerates excretion of glucose and potassium.",
+      "Glucose with insulin increases metabolism, which accelerates potassium excretion.",
+      "Increased potassium causes a temporary slowing of pancreatic production of insulin."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Insulin drives potassium and glucose from the extracellular fluid into cells, rapidly lowering serum potassium to prevent fatal dysrhythmias."
+  },
+  {
+    "id": 22397,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What clinical finding indicates to a nurse that a client may have hypokalemia?",
+    "options": [
+      "Edema",
+      "Muscle spasms",
+      "Kussmaul breathing",
+      "Abdominal distention"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "4 Hypokalemia reduces smooth muscle contractility, causing intestinal flaccidity, decreased peristalsis, and abdominal distention."
+  },
+  {
+    "id": 22398,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "An IVPB of cefazolin (Kefzol) 500 mg in 50 mL of D5W is to be administered over 20 minutes using tubing with a drop factor of 15 drops/mL. At what rate per minute should the nurse regulate the infusion? (Whole number.)",
+    "options": [
+      "38 gtt/min",
+      "48 gtt/min",
+      "28 gtt/min",
+      "58 gtt/min"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "38 gtt/min. (50 mL × 15 gtt/mL) ÷ 20 min = 750 ÷ 20 = 37.5 ≈ 38 gtt/min."
+  },
+  {
+    "id": 22399,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A spouse spends most of the day with a client receiving chemotherapy for inoperable cancer and asks, \"What can I do to help?\" How can the nurse support the client's spouse?",
+    "options": [
+      "Assist the couple to maintain open communication.",
+      "Offer the couple a description of the disease process.",
+      "Instruct the spouse about the action of the medications.",
+      "Meet privately with the spouse to explore personal feelings."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Facilitating honest, open communication helps the couple share concerns and address future needs together."
+  },
+  {
+    "id": 22400,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "During admission a client appears anxious and says, lung cancer. My father died from cancer. I wish I had never smoked. nurse's best response? \"The doctor told me I have \" What is the 1. \"You are concerned about your diagnosis. \"  2. 3. 4. \"You are feeling guilty about your smoking. \" \"There have been advances in lung cancer therapy. \" \"Trust your doctor, who is very competent in treating cancer. \"",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1. This acknowledges the client's concerns without assuming a specific feeling, allowing the client to guide the discussion."
+  },
+  {
+    "id": 22401,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "When a disaster occurs, the nurse may have to treat mass hysteria first. Which response indicates that an individual should be cared for first?",
+    "options": [
+      "Panic",
+      "Coma",
+      "Euphoria",
+      "Depression otherwise in control."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Individuals in panic can trigger a contagious group panic reaction even among people who are"
+  },
+  {
+    "id": 22402,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "A client with hypothermia is brought to the emergency department. What treatment does the nurse anticipate?",
+    "options": [
+      "Core rewarming with warm fluids",
+      "Ambulation to increase metabolism",
+      "Frequent oral temperature assessments",
+      "Gastric tube feedings to increase fluid volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "1 Active core rewarming with heated oxygen and warmed oral or IV fluids is the preferred treatment for hypothermia."
+  },
+  {
+    "id": 22403,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "An unresponsive older adult is admitted to the ED on a hot, humid day with hot, dry skin, RR 36 breaths/min, and HR 128 beats/min. What is the initial nursing action?",
+    "options": [
+      "Offer cool fluids.",
+      "Suction the airway.",
+      "Remove the clothing.",
+      "Prepare for intubation."
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Clothing retains body heat and must be removed first before applying other cooling measures for heat stroke."
+  },
+  {
+    "id": 22404,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "Four near-drowning victims are admitted to the ED. Which victim should the nurse assess for signs of hypovolemia?",
+    "options": [
+      "72-year-old rescued from a lake",
+      "2-year-old rescued from a bathtub",
+      "50-year-old rescued from the ocean",
+      "17-year-old rescued from a backyard pool"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "3 Hypertonic ocean saltwater draws fluid from the vascular space into the alveoli, causing hypovolemia and pulmonary edema."
+  },
+  {
+    "id": 22405,
+    "examTags": [
+      "NORCET_NF_MOCK_SET_3",
+      "NORCET",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation (NORCET)",
+    "text": "What clinical indicators should a nurse identify when assessing a client with pyrexia (fever)? (Select all that apply.) 1. Dyspnea 2. Flushed face  3. Precordial pain 4. Increased pulse rate  5. Increased blood pressure",
+    "options": [
+      "2, 4",
+      "1, 3",
+      "1, 2",
+      "1, 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "2, 4. Fever causes vasodilation (flushed face) and increases metabolic oxygen demand, elevating the pulse rate."
+  }
+]

@@ -1,0 +1,827 @@
+[
+  {
+    "id": 23938,
+    "question": "In basic communication models, \"encoding\" refers to:",
+    "options": [
+      "Translating an idea or feeling into symbols, words, or behaviors by the sender",
+      "Interpreting a received message by the listener",
+      "Environmental background sound",
+      "Storing files on a server"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Translating an idea or feeling into symbols, words, or behaviors by the sender",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23939,
+    "question": "2. \"Decoding\" in communication occurs when the receiver:",
+    "options": [
+      "Interprets and assigns meaning to incoming verbal or nonverbal signals",
+      "Speaks louder than necessary",
+      "Ignores feedback",
+      "Transmits radio waves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Interprets and assigns meaning to incoming verbal or nonverbal signals",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23940,
+    "question": "Unlike linear transmission models, transactional communication models view communication as:",
+    "options": [
+      "A simultaneous, mutual process where participants act as sender and receiver and co-create meaning",
+      "One-way broadcasting with zero audience response",
+      "Mechanical signal transfer without context",
+      "Independent of relationships"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A simultaneous, mutual process where participants act as sender and receiver and co-create meaning",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23941,
+    "question": "In Shannon-Weaver terminology, \"noise\" refers to:",
+    "options": [
+      "Anything that interferes with or distorts message transmission or reception",
+      "Only loud traffic outside a window",
+      "The final conclusion of a speech",
+      "Written punctuation marks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Anything that interferes with or distorts message transmission or reception",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23942,
+    "question": "Semantic noise occurs when:",
+    "options": [
+      "Words, jargon, or symbols carry different meanings or ambiguities for sender and receiver",
+      "A microphone battery dies",
+      "A room is cold",
+      "A speaker has a headache"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Words, jargon, or symbols carry different meanings or ambiguities for sender and receiver",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23943,
+    "question": "Psychological noise includes:",
+    "options": [
+      "Preoccupation, stress, defensiveness, or strong biases affecting attention and interpretation",
+      "Static on a telephone line",
+      "Glare on a projection screen",
+      "Construction drilling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Preoccupation, stress, defensiveness, or strong biases affecting attention and interpretation",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23944,
+    "question": "Feedback in communication is vital because it:",
+    "options": [
+      "Enables the sender to check comprehension, adjust messages, and verify shared meaning",
+      "Eliminates the need for clarity",
+      "Ends conversation permanently",
+      "Replaces listening"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Enables the sender to check comprehension, adjust messages, and verify shared meaning",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23945,
+    "question": "Kinesics in nonverbal communication studies:",
+    "options": [
+      "Body movement, posture, gestures, and facial expressions",
+      "Use of personal space and distance",
+      "Vocal pitch, pace, volume, and inflection",
+      "Perception of time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Body movement, posture, gestures, and facial expressions",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23946,
+    "question": "Paralanguage (vocalics) refers to:",
+    "options": [
+      "How something is said—tone, pitch, rate, pauses, and volume—rather than the words themselves",
+      "Written spelling conventions",
+      "Handshake firmness only",
+      "Seating charts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: How something is said—tone, pitch, rate, pauses, and volume—rather than the words themselves",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23947,
+    "question": "Proxemics concerns:",
+    "options": [
+      "How people use physical space and interpersonal distance in interactions",
+      "Choice of vocabulary",
+      "Punctuality in meetings",
+      "Eye blink rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: How people use physical space and interpersonal distance in interactions",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23948,
+    "question": "Chronemics in intercultural and interpersonal communication examines:",
+    "options": [
+      "How time is structured, valued, and communicated (e.g., monochronic vs. polychronic norms)",
+      "Physical distance between chairs",
+      "Hand gestures",
+      "Font selection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: How time is structured, valued, and communicated (e.g., monochronic vs. polychronic norms)",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23949,
+    "question": "Haptics refers to communication through:",
+    "options": [
+      "Touch",
+      "Lighting",
+      "Diagrams",
+      "Silence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Touch",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23950,
+    "question": "When verbal words and nonverbal cues contradict each other, receivers frequently:",
+    "options": [
+      "Place greater weight on nonverbal cues or experience confusion/mistrust",
+      "Ignore nonverbal behavior completely",
+      "Always believe words over tone",
+      "Stop perceiving cues"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Place greater weight on nonverbal cues or experience confusion/mistrust",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23951,
+    "question": "Active listening involves:",
+    "options": [
+      "Paying full attention, withholding premature judgment, paraphrasing, and checking meaning",
+      "Planning a rebuttal while the speaker is mid-sentence",
+      "Checking messages during conversation",
+      "Interrupting to offer unsolicited advice immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Paying full attention, withholding premature judgment, paraphrasing, and checking meaning",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23952,
+    "question": "Paraphrasing during a conversation demonstrates:",
+    "options": [
+      "Restating the speaker's core message in your own words to verify understanding",
+      "Repeating every word verbatim like a parrot",
+      "Changing the subject abruptly",
+      "Diagnosing motives"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Restating the speaker's core message in your own words to verify understanding",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23953,
+    "question": "Empathetic listening focuses primarily on:",
+    "options": [
+      "Understanding the speaker's perspective, feelings, and experience without dismissing them",
+      "Winning an argument",
+      "Counting grammatical errors",
+      "Delivering a lecture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Understanding the speaker's perspective, feelings, and experience without dismissing them",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23954,
+    "question": "17. \"I-statements\" in constructive communication typically:",
+    "options": [
+      "Own one's observations, feelings, and needs without blaming or labeling the other person",
+      "Start with \"You always\" or \"You never\"",
+      "Attack the listener's character",
+      "Avoid stating any boundary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Own one's observations, feelings, and needs without blaming or labeling the other person",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23955,
+    "question": "Assertive communication is characterized by:",
+    "options": [
+      "Expressing needs, boundaries, and opinions directly and respectfully while honoring others' rights",
+      "Hostility, intimidation, or sarcasm",
+      "Passive compliance and self-denial",
+      "Indirect passive-aggressive hints"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Expressing needs, boundaries, and opinions directly and respectfully while honoring others' rights",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23956,
+    "question": "Passive-aggressive communication often appears as:",
+    "options": [
+      "Indirect resistance, sarcasm, or backhanded remarks while claiming cooperation",
+      "Calm, transparent negotiation",
+      "Open praise",
+      "Clear written agendas"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Indirect resistance, sarcasm, or backhanded remarks while claiming cooperation",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23957,
+    "question": "Open-ended questions generally:",
+    "options": [
+      "Invite broader explanation, reflection, or elaboration rather than a one-word answer",
+      "Force a \"yes\" or \"no\" response",
+      "Embed a leading answer inside the question",
+      "End dialogue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Invite broader explanation, reflection, or elaboration rather than a one-word answer",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23958,
+    "question": "Closed questions are most useful when a communicator needs:",
+    "options": [
+      "Specific factual confirmation, quick verification, or narrowing options",
+      "Deep exploratory storytelling",
+      "Open brainstorming of novel ideas",
+      "Emotional ventilation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Specific factual confirmation, quick verification, or narrowing options",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23959,
+    "question": "Selective perception in communication occurs when individuals:",
+    "options": [
+      "Filter and interpret information according to prior beliefs, expectations, and interests",
+      "Memorize every detail equally",
+      "Perceive without mental schemas",
+      "Read at constant speed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Filter and interpret information according to prior beliefs, expectations, and interests",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23960,
+    "question": "Confirmation bias influences communication by leading people to:",
+    "options": [
+      "Notice and favor information that supports existing views while discounting disconfirming evidence",
+      "Treat all evidence as equally surprising",
+      "Abandon prior opinions immediately",
+      "Ask only neutral questions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Notice and favor information that supports existing views while discounting disconfirming evidence",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23961,
+    "question": "High-context communication cultures typically rely more on:",
+    "options": [
+      "Implicit cues, shared background, relationships, and context rather than explicit verbal detail alone",
+      "Legalistic contracts for every minor remark",
+      "Literal word-for-word manuals only",
+      "Absence of nonverbal cues"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Implicit cues, shared background, relationships, and context rather than explicit verbal detail alone",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23962,
+    "question": "Low-context communication cultures tend to emphasize:",
+    "options": [
+      "Explicit, direct, and detailed verbal articulation of messages",
+      "Relying solely on unspoken hints",
+      "Avoiding written agreements",
+      "Ambiguity in instructions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Explicit, direct, and detailed verbal articulation of messages",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23963,
+    "question": "Ethnocentrism hinders intercultural communication when a person:",
+    "options": [
+      "Judges other cultures by the standards of their own culture as inherently superior",
+      "Learns greetings in another language",
+      "Asks clarifying questions respectfully",
+      "Adapts communication style thoughtfully"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Judges other cultures by the standards of their own culture as inherently superior",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23964,
+    "question": "In organizational communication, downward communication flows from:",
+    "options": [
+      "Higher levels or leadership to team members or subordinates",
+      "Subordinates to executives exclusively",
+      "Peers in separate departments only",
+      "External customers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Higher levels or leadership to team members or subordinates",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23965,
+    "question": "Upward communication in organizations helps leaders learn about:",
+    "options": [
+      "Frontline realities, challenges, ideas, and morale from team members",
+      "Only company stock prices",
+      "Competitors' patents",
+      "Building blueprints"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Frontline realities, challenges, ideas, and morale from team members",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23966,
+    "question": "Horizontal (lateral) communication takes place between:",
+    "options": [
+      "Colleagues or units at similar organizational levels coordinating work",
+      "A manager and an intern only",
+      "A board chair and a regulator",
+      "Automated servers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Colleagues or units at similar organizational levels coordinating work",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23967,
+    "question": "The organizational \"grapevine\" is an informal communication network that:",
+    "options": [
+      "Operates alongside formal channels and often speeds up rumor or informal information flow",
+      "Replaces all official policies",
+      "Never carries accurate information",
+      "Exists only in email logs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Operates alongside formal channels and often speeds up rumor or informal information flow",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23968,
+    "question": "Gatekeeping in communication refers to:",
+    "options": [
+      "Controlling, filtering, or routing information flow through specific channels or roles",
+      "Closing campus gates at night",
+      "Deleting spam filters",
+      "Reading aloud"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Controlling, filtering, or routing information flow through specific channels or roles",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23969,
+    "question": "Information overload occurs when:",
+    "options": [
+      "Incoming information exceeds a person's cognitive processing capacity, impairing decision-making",
+      "Too little data is available",
+      "Messages are concise",
+      "Priorities are clear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Incoming information exceeds a person's cognitive processing capacity, impairing decision-making",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23970,
+    "question": "Jargon can facilitate communication within a specialized group, but when used with outsiders it often:",
+    "options": [
+      "Creates confusion or exclusion if terms are unfamiliar or undefined",
+      "Guarantees instant understanding",
+      "Eliminates ambiguity for novices",
+      "Replaces clear examples"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Creates confusion or exclusion if terms are unfamiliar or undefined",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23971,
+    "question": "In instructional communication, \"signposting\" helps learners by:",
+    "options": [
+      "Highlighting structure, transitions, and key takeaways so learners follow the thread",
+      "Hiding the organization of a talk",
+      "Speaking faster without pauses",
+      "Removing headings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Highlighting structure, transitions, and key takeaways so learners follow the thread",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23972,
+    "question": "Defensive communication climates (as described by Jack Gibb) are fostered by:",
+    "options": [
+      "Superiority, control, neutrality/indifference, or certainty",
+      "Provisionalism, empathy, equality, and description",
+      "Openness and mutual respect",
+      "Clear shared goals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Superiority, control, neutrality/indifference, or certainty",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23973,
+    "question": "Supportive communication climates are encouraged by:",
+    "options": [
+      "Descriptive statements, problem orientation, empathy, and provisionalism",
+      "Sarcasm, blame, and rigid certainty",
+      "Manipulation and secrecy",
+      "Interrupting constantly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Descriptive statements, problem orientation, empathy, and provisionalism",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23974,
+    "question": "37. \"Provisionalism\" in supportive communication means:",
+    "options": [
+      "Presenting ideas with openness to new evidence and alternative viewpoints rather than dogmatism",
+      "Refusing to reconsider a position under any circumstances",
+      "Giving vague non-answers",
+      "Acting superior"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Presenting ideas with openness to new evidence and alternative viewpoints rather than dogmatism",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23975,
+    "question": "Media richness theory suggests that face-to-face communication is relatively high in richness because it offers:",
+    "options": [
+      "Immediate feedback, multiple cues (verbal and nonverbal), and personal focus",
+      "Zero cues and delayed replies only",
+      "Permanent archival searchability alone",
+      "Anonymity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Immediate feedback, multiple cues (verbal and nonverbal), and personal focus",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23976,
+    "question": "Asynchronous digital communication (such as discussion boards or email) is advantageous when:",
+    "options": [
+      "Participants work across time zones or benefit from time to reflect before replying",
+      "Urgent real-time crisis coordination is needed",
+      "Subtle facial cues are essential",
+      "Instantaneous back-and-forth is required"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Participants work across time zones or benefit from time to reflect before replying",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23977,
+    "question": "A major limitation of text-based digital messages is the loss of:",
+    "options": [
+      "Vocal tone, facial expression, and immediate contextual cues, increasing misinterpretation risk",
+      "Written record",
+      "Clarity of spelling",
+      "Delivery speed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Vocal tone, facial expression, and immediate contextual cues, increasing misinterpretation risk",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23978,
+    "question": "Audience analysis before presenting or writing primarily helps a communicator tailor:",
+    "options": [
+      "Language level, depth, relevance, examples, and structure to listeners' prior knowledge and needs",
+      "Microphone cord length",
+      "Attendance sheets",
+      "Room temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Language level, depth, relevance, examples, and structure to listeners' prior knowledge and needs",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23979,
+    "question": "Credibility (ethos) in communication is built over time through:",
+    "options": [
+      "Competence, integrity/honesty, and goodwill toward the audience",
+      "Speaking in monotone",
+      "Hiding sources",
+      "Contradicting oneself"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Competence, integrity/honesty, and goodwill toward the audience",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23980,
+    "question": "Logos in persuasion refers to appeals grounded in:",
+    "options": [
+      "Logic, evidence, reasoning, data, and clear structure",
+      "Emotional stories alone",
+      "Personal popularity",
+      "Loud volume"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Logic, evidence, reasoning, data, and clear structure",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23981,
+    "question": "Pathos in communication refers to appeals that engage:",
+    "options": [
+      "Emotions, values, empathy, and human connection",
+      "Statistical tables only",
+      "Formal definitions",
+      "Syllogisms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Emotions, values, empathy, and human connection",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23982,
+    "question": "Pseudolistening occurs when a listener:",
+    "options": [
+      "Appears attentive outwardly while mentally tuned out or distracted",
+      "Summarizes key points accurately",
+      "Asks thoughtful clarifying questions",
+      "Takes structured notes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Appears attentive outwardly while mentally tuned out or distracted",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23983,
+    "question": "Ambushing as a poor listening habit happens when someone listens primarily to:",
+    "options": [
+      "Gather ammunition to attack, criticize, or counterattack the speaker",
+      "Offer supportive encouragement",
+      "Understand feelings",
+      "Clarify instructions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Gather ammunition to attack, criticize, or counterattack the speaker",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23984,
+    "question": "Constructive feedback on performance is most effective when it focuses on:",
+    "options": [
+      "Observable behaviors and work outcomes that can be changed, rather than personal attacks",
+      "Unchangeable traits or insults",
+      "Vague generalizations",
+      "Public humiliation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Observable behaviors and work outcomes that can be changed, rather than personal attacks",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23985,
+    "question": "48. \"De-escalation\" in tense communication aims to:",
+    "options": [
+      "Lower emotional intensity and defensiveness through calm tone, active listening, and de-triggering language",
+      "Escalate volume and threats",
+      "Corner the other person",
+      "Ignore safety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Lower emotional intensity and defensiveness through calm tone, active listening, and de-triggering language",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23986,
+    "question": "In small-group communication, \"groupthink\" often arises when members:",
+    "options": [
+      "Prioritize consensus and harmony over critical evaluation, suppressing dissent or alternative options",
+      "Welcome diverse viewpoints",
+      "Test assumptions rigorously",
+      "Consult external evidence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Prioritize consensus and harmony over critical evaluation, suppressing dissent or alternative options",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23987,
+    "question": "Clear communication of expectations at the start of a task or project helps reduce:",
+    "options": [
+      "Role ambiguity, misunderstandings, and avoidable rework",
+      "Accountability",
+      "Alignment",
+      "Transparency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Role ambiguity, misunderstandings, and avoidable rework",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23988,
+    "question": "Relational maintenance in communication refers to behaviors used to:",
+    "options": [
+      "Sustain trust, openness, positivity, and shared understanding in ongoing relationships",
+      "Terminate contact abruptly",
+      "Avoid all accountability",
+      "Restrict information"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sustain trust, openness, positivity, and shared understanding in ongoing relationships",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23989,
+    "question": "Metacommunication is best defined as:",
+    "options": [
+      "Communication about communication—clarifying how a message or interaction is meant to be taken",
+      "Communicating across satellites",
+      "Speaking in two languages simultaneously",
+      "Reading silent thoughts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Communication about communication—clarifying how a message or interaction is meant to be taken",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23990,
+    "question": "When delivering bad or sensitive news professionally, effective communicators typically:",
+    "options": [
+      "Choose an appropriate private setting, be direct and compassionate, and avoid false promises",
+      "Post it publicly without context",
+      "Use ambiguous euphemisms that hide the core message",
+      "Refuse to answer questions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Choose an appropriate private setting, be direct and compassionate, and avoid false promises",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23991,
+    "question": "Cultural humility in communication differs from mastery because it emphasizes:",
+    "options": [
+      "Lifelong self-reflection, openness to learning from others, and recognizing power dynamics",
+      "Claiming complete expertise over every culture",
+      "Stereotyping groups",
+      "Ignoring one's own assumptions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Lifelong self-reflection, openness to learning from others, and recognizing power dynamics",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  },
+  {
+    "id": 23992,
+    "question": "The primary goal of effective communication in educational and professional settings is to:",
+    "options": [
+      "Achieve mutual understanding, shared purpose, and constructive action",
+      "Impress others with complex words",
+      "Dominate every turn of speech",
+      "Avoid feedback"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Achieve mutual understanding, shared purpose, and constructive action",
+    "tags": [
+      "subject_nedu_communication"
+    ]
+  }
+]

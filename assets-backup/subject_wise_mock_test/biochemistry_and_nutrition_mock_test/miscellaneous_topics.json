@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23301,
+    "question": "Arterial blood gas analysis of a patient with protracted vomiting shows pH 7.49, HCO3 − 36 mEq/L, and pCO2 48 mmHg. Which primary acid–base disorder is present?",
+    "options": [
+      "Uncompensated respiratory acidosis",
+      "Metabolic alkalosis with respiratory compensation",
+      "High-anion-gap metabolic acidosis",
+      "Acute respiratory alkalosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Elevated pH (> 7.45) and elevated HCO3 − indicate primary metabolic alkalosis; compensatory hypoventilation raises pCO2 above 40 mmHg.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23302,
+    "question": "A patient presents with diabetic ketoacidosis: pH 7.22, HCO3 − 11 mEq/L, Na+ 136 mEq/L, Cl− 98 mEq/L. What is the serum anion gap (AG = Na+ − [Cl− + HCO3 −])?",
+    "options": [
+      "12 mEq/L (normal)",
+      "27 mEq/L (high anion gap)",
+      "6 mEq/L (low anion gap)",
+      "16 mEq/L (borderline)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "AG = 136 − (98 + 11) = 136 − 109 = 27 mEq/L, reflecting unmeasured ketoacids (acetoacetate and β-hydroxybutyrate).",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23303,
+    "question": "Which of the following cause a high-anion-gap metabolic acidosis? (PGIMER multi-statement format) 1. Diabetic ketoacidosis. 2. Lactic acidosis. 3. Methanol or ethylene glycol poisoning. 4. Protracted nasogastric suctioning.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ketoacids, lactate, and organic acid metabolites from methanol/ethylene glycol increase unmeasured anions, whereas gastric acid loss causes metabolic alkalosis. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 1 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23304,
+    "question": "A patient takes an acetaminophen overdose. Which hepatic antioxidant molecule is rapidly depleted, leading to centrilobular hepatocellular necrosis unless replenished?",
+    "options": [
+      "Glutathione (GSH)",
+      "Ceruloplasmin",
+      "Bilirubin glucuronide",
+      "Uric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cytochrome P450 converts acetaminophen into the reactive metabolite NAPQI, which is normally detoxified by conjugation with reduced glutathione (GSH); N-acetylcysteine restores GSH precursors.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23305,
+    "question": "In xenobiotic metabolism, which reaction is characteristically a Phase II conjugation reaction rather than a Phase I functionalization reaction?",
+    "options": [
+      "Hydroxylation via cytochrome P450",
+      "Glucuronidation via UDP-glucuronosyltransferase",
+      "Oxidation via alcohol dehydrogenase",
+      "Epoxidation via monooxygenase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Phase I introduces or exposes polar groups (oxidation, reduction, hydrolysis), whereas Phase II attaches endogenous polar moieties (glucuronate, sulfate, glutathione, acetate, glycine) to increase water solubility for excretion.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23306,
+    "question": "Which enzyme converts superoxide radicals (O2 •−) into hydrogen peroxide (H2O2) and molecular oxygen (O2)?",
+    "options": [
+      "Superoxide dismutase (SOD)",
+      "Xanthine oxidase",
+      "Myeloperoxidase",
+      "Monoamine oxidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Superoxide dismutase catalyzes the dismutation of O2 •− to H2O2 and O2; catalase and glutathione peroxidase then detoxify H2O2 to water.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23307,
+    "question": "Which lipid-soluble antioxidant protects polyunsaturated fatty acids in cell membranes against free-radical lipid peroxidation?",
+    "options": [
+      "α-Tocopherol (Vitamin E)",
+      "Ascorbic acid (Vitamin C)",
+      "Thiamine (Vitamin B1)",
+      "Pyridoxine (Vitamin B6)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "α-Tocopherol resides within lipid bilayers and acts as a chain-breaking antioxidant by donating a hydrogen atom to lipid peroxyl radicals, halting propagation of lipid peroxidation. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 2 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23308,
+    "question": "A community nutritionist calculates Body Mass Index (BMI) for an adult weighing 72 kg with a height of 1.60 m. What is the BMI?",
+    "options": [
+      "22.5 kg/m2",
+      "28.1 kg/m2",
+      "45.0 kg/m2",
+      "18.0 kg/m2"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "BMI = weight (kg) / height (m)2 = 72 / (1.60 × 1.60) = 72 / 2.56 = 28.125 ≈ 28.1 kg/m2 .",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23309,
+    "question": "Why is serum albumin limited as a sole marker of acute nutritional status in hospitalized patients?",
+    "options": [
+      "It has a long half-life (~18–20 days) and decreases during inflammation, fluid shifts, or liver disease independent of intake",
+      "It has a half-life of only 2 hours",
+      "It is synthesized exclusively in skeletal muscle",
+      "It is unaffected by infection or stress"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Albumin's long half-life (~3 weeks) and negative acute-phase behavior during systemic inflammation or volume overload make it a poor indicator of rapid changes in protein-energy intake.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23310,
+    "question": "Compared with albumin, transthyretin (prealbumin) has a shorter half-life (~2 days) and smaller body pool, yet it is still influenced by:",
+    "options": [
+      "Acute inflammation, renal dysfunction, and liver status",
+      "Hair color and nail growth",
+      "ABO blood group antigens",
+      "Serum uric acid alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Although prealbumin responds faster to nutritional changes than albumin, inflammation suppresses hepatic synthesis and renal impairment can raise levels, so it must be interpreted alongside clinical context.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23311,
+    "question": "Stored grains and groundnuts improperly dried in warm humid conditions may be contaminated by Aspergillus flavus producing aflatoxin B1, which is primarily associated with:",
+    "options": [
+      "Hepatotoxicity and hepatocellular carcinoma",
+      "Primary osteosarcoma of the femur",
+      "Acute hemolytic crisis in G6PD deficiency only",
+      "Corneal calcification"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Aflatoxin B1 is metabolically activated by hepatic cytochrome P450 to an epoxide that binds DNA (including codon 249 of TP53), driving hepatocarcinogenesis, especially with chronic hepatitis B. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 3 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23312,
+    "question": "Lathyrism (spastic paraparesis) is historically linked to prolonged heavy consumption of Lathyrus sativus (khesari dal) due to which neurotoxin?",
+    "options": [
+      "β-N-oxalyl-L-α,β-diaminopropionic acid (β-ODAP)",
+      "Solanine",
+      "Gossypol",
+      "Amygdalin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "β-ODAP acts as an excitotoxic glutamate analog on AMPA receptors in motor neurons, causing irreversible spastic paraparesis when Lathyrus sativus forms a staple over months.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23313,
+    "question": "Which food-associated compound acts as a goitrogen by interfering with thyroid iodine uptake or hormone synthesis when consumed in excess alongside iodine deficiency?",
+    "options": [
+      "Thiocyanates / glucosinolates in cruciferous vegetables and cyanogenic glucosides in improperly processed cassava",
+      "Ascorbic acid in citrus fruits",
+      "Lycopene in tomatoes",
+      "Resveratrol in grapes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thiocyanate and related goitrogens can competitively inhibit sodium-iodide symporter (NIS) transport or thyroid peroxidase organification, exacerbating goiter when iodine intake is low.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23314,
+    "question": "Which statement(s) about dietary fiber are correct? (PGIMER format) 1. Soluble fiber dissolves in water and forms viscous gels that slow gastric emptying and can lower LDL cholesterol. 2. Insoluble fiber increases fecal bulk and speeds transit time. 3. Dietary fiber is fully digested by human small-intestinal disaccharidases. 4. Colonic fermentation of fermentable fiber yields short-chain fatty acids (acetate, propionate, butyrate).",
+    "options": [
+      "1, 2, and 4 only",
+      "1 and 3 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Humans lack enzymes to digest dietary fiber in the small intestine; colonic microbiota ferment soluble/fermentable fibers into short-chain fatty acids (butyrate is a key fuel for colonocytes).",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23315,
+    "question": "A patient with severe acute asthma hyperventilates (respiratory rate 32/min) with pH 7.51, pCO2 26 mmHg, and HCO3 − 22 mEq/L. What is the acid–base diagnosis?",
+    "options": [
+      "Respiratory alkalosis",
+      "Respiratory acidosis",
+      "Metabolic acidosis",
+      "Metabolic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hyperventilation blows off CO2, lowering pCO2 and raising arterial pH above 7.45 (respiratory alkalosis). Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 4 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23316,
+    "question": "In a balanced equation for glycolysis starting from one molecule of glucose in the cytoplasm, how many net molecules of ATP are generated directly by substrate- level phosphorylation?",
+    "options": [
+      "2 net ATP",
+      "4 net ATP",
+      "30–32 net ATP",
+      "0 ATP"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glycolysis consumes 2 ATP (hexokinase and phosphofructokinase-1) and produces 4 ATP via substrate-level phosphorylation (phosphoglycerate kinase and pyruvate kinase), yielding a net gain of 2 ATP plus 2 NADH.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23317,
+    "question": "Which organ relies almost exclusively on glucose (and ketone bodies during prolonged starvation) as its energy source under normal physiological conditions?",
+    "options": [
+      "Brain",
+      "Resting skeletal muscle",
+      "Adipose tissue",
+      "Mature erythrocytes (exclusively anaerobic glycolysis)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "While mature red blood cells lack mitochondria and rely solely on anaerobic glycolysis for ATP, the brain normally uses glucose as its primary fuel and shifts to ketone bodies during prolonged fasting/starvation.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23318,
+    "question": "Why can mature human erythrocytes not utilize fatty acids or ketone bodies for energy?",
+    "options": [
+      "They lack mitochondria (and thus lack β-oxidation and the citric acid cycle)",
+      "They lack glucose transporters",
+      "They contain no hemoglobin",
+      "They have a nucleus that blocks lipid entry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mature erythrocytes lose their nuclei and mitochondria during erythropoiesis; without mitochondria, they generate ATP exclusively through anaerobic glycolysis.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23319,
+    "question": "A child presents with hemolytic anemia after eating fava beans (broad beans). Deficiency of which enzyme in the pentose phosphate pathway is most commonly implicated?",
+    "options": [
+      "Glucose-6-phosphate dehydrogenase (G6PD)",
+      "Pyruvate kinase",
+      "Lactate dehydrogenase",
+      "Hexokinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "G6PD is the rate-limiting enzyme of the pentose phosphate pathway, generating NADPH needed to keep glutathione reduced; oxidative stressors (fava beans, infections, certain drugs) trigger hemolysis in G6PD-deficient red cells. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 5 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23320,
+    "question": "Which metabolic pathway is the primary source of NADPH for reductive biosynthesis (such as fatty acid and steroid synthesis) and glutathione reduction?",
+    "options": [
+      "Pentose phosphate pathway (hexose monophosphate shunt)",
+      "Urea cycle",
+      "Glycogenolysis",
+      "Beta-oxidation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The oxidative phase of the pentose phosphate pathway reduces NADP+ to NADPH and produces ribose-5-phosphate for nucleotide synthesis.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23321,
+    "question": "A newborn has hyperammonemia, respiratory alkalosis, and lethargy on day 2 of life. Which cycle detoxifies excess ammonia into urea in the liver?",
+    "options": [
+      "Urea cycle (Krebs–Henseleit ornithine cycle)",
+      "Cori cycle",
+      "Alanine–glucose cycle",
+      "Citric acid cycle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The urea cycle converts toxic ammonia (along with aspartate and bicarbonate) into water- soluble urea for renal excretion; defects cause hyperammonemic encephalopathy.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23322,
+    "question": "Which enzyme catalyzes the committed, rate-limiting step of the urea cycle in liver mitochondria?",
+    "options": [
+      "Carbamoyl phosphate synthetase I (CPS I), activated by N-acetylglutamate",
+      "Arginase I",
+      "Ornithine transcarbamylase",
+      "Argininosuccinate lyase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mitochondrial CPS I is the rate-limiting enzyme of the urea cycle and requires N- acetylglutamate as an essential allosteric activator.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23323,
+    "question": "Which statements about protein quality and amino acids are true? (PGIMER format) 1. Complete (high-biological-value) proteins provide all indispensable (essential) amino acids in proportions needed for human growth/maintenance. 2. Lysine is often a limiting amino acid in cereal grains. 3. Methionine/cysteine are often limiting in many legumes. 4. Complementing grains with legumes can provide a more balanced amino acid profile.",
+    "options": [
+      "1, 2, 3, and 4",
+      "1 and 2 only",
+      "2 and 4 only",
+      "1, 3, and 4 only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Combining complementary plant proteins—such as cereals (relatively lower in lysine, adequate in sulfur amino acids) with legumes (higher in lysine, lower in methionine)—improves overall amino acid utilization. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 6 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23324,
+    "question": "Which pair of amino acids is strictly ketogenic (degraded solely to acetyl-CoA and/or acetoacetyl-CoA, with no net glucose synthesis)?",
+    "options": [
+      "Leucine and lysine",
+      "Alanine and glutamine",
+      "Glycine and serine",
+      "Aspartate and glutamate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Leucine and lysine are purely ketogenic amino acids; isoleucine, phenylalanine, tyrosine, and tryptophan are both glucogenic and ketogenic, while the remainder are predominantly glucogenic.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23325,
+    "question": "A patient with severe sepsis has elevated blood lactate. Why does tissue hypoxia/hypoperfusion lead to lactic acidosis?",
+    "options": [
+      "Impaired oxidative phosphorylation increases NADH/NAD+ , shifting pyruvate to lactate via lactate dehydrogenase",
+      "Lactate is converted directly into urea in skeletal muscle",
+      "Hypoxia stops glycolysis completely",
+      "Lactate is an alkaline buffer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When oxygen delivery or mitochondrial utilization is limited, NADH accumulates and lactate dehydrogenase reduces pyruvate to lactate, regenerating NAD+ so limited glycolysis can continue.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23326,
+    "question": "Which hormone primarily promotes glycogen synthesis, lipogenesis, and protein anabolism in the fed state?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Epinephrine",
+      "Cortisol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Insulin rises after meals to facilitate glucose uptake via GLUT4 in muscle and adipose tissue, activate glycogen synthase and lipogenesis, and inhibit glycogenolysis, gluconeogenesis, and ketogenesis.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23327,
+    "question": "During fasting, which hormone stimulates hepatic glycogenolysis and gluconeogenesis to maintain euglycemia?",
+    "options": [
+      "Glucagon",
+      "Insulin",
+      "Aldosterone",
+      "Erythropoietin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucagon acts predominantly on the liver during fasting/hypoglycemia via cAMP/PKA signaling to promote glycogen breakdown and gluconeogenesis. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 7 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23328,
+    "question": "Glycemic index (GI) measures:",
+    "options": [
+      "How quickly and how much a carbohydrate-containing food raises blood glucose compared with a reference standard (glucose or white bread)",
+      "Total fat content of a food in grams",
+      "Micronutrient density per serving",
+      "Sodium-to-potassium ratio"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glycemic index compares the postprandial blood glucose area/response of an equal- carbohydrate portion of a food against a reference standard, whereas glycemic load accounts for both GI and the actual carbohydrate amount eaten.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23329,
+    "question": "Which lipoprotein is primarily responsible for transporting endogenous triglycerides from the liver to peripheral tissues?",
+    "options": [
+      "Very-low-density lipoprotein (VLDL)",
+      "Chylomicrons",
+      "High-density lipoprotein (HDL)",
+      "Lipoprotein(a)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatic VLDL carries endogenous triglycerides (and cholesterol esters), whereas chylomicrons carry dietary triglycerides and cholesterol from the intestine via lymphatics.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23330,
+    "question": "Which process describes high-density lipoprotein (HDL) collecting excess cholesterol from peripheral tissues/macrophages and returning it to the liver?",
+    "options": [
+      "Reverse cholesterol transport",
+      "Beta-oxidation",
+      "Transamination",
+      "Gluconeogenesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reverse cholesterol transport mediated by HDL (with apoA-I, ABCA1, and LCAT) moves peripheral cholesterol back to the liver for biliary excretion or bile acid synthesis.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23331,
+    "question": "Which statements regarding food fortification and enrichment are accurate? (PGIMER format) 1. Fortification adds micronutrients to foods to address public health deficiencies (e.g., iodized salt, iron/folic acid–fortified flour). 2. Enrichment restores nutrients lost during food processing such as milling. 3. Fortification replaces the need for breastfeeding in infancy. 4. Quality control and appropriate vehicle selection are essential for effectiveness.",
+    "options": [
+      "1, 2, and 4 only",
+      "1 and 3 only",
+      "2 and 3 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fortification and enrichment improve population micronutrient status when paired with suitable food vehicles and quality assurance, while exclusive breastfeeding remains recommended for the first 6 months. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 8 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23332,
+    "question": "A patient with chronic alcohol use disorder presents with confusion, ophthalmoplegia, and ataxia. Deficiency of which vitamin is classically responsible?",
+    "options": [
+      "Thiamine (Vitamin B1)",
+      "Riboflavin (Vitamin B2)",
+      "Pantothenic acid (Vitamin B5)",
+      "Biotin (Vitamin B7)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wernicke encephalopathy (confusion, ataxia, ocular abnormalities) is caused by thiamine deficiency, impairing pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, and transketolase.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23333,
+    "question": "A patient presents with dermatitis, diarrhea, and dementia (\"the three Ds\"). Deficiency of which vitamin causes pellagra?",
+    "options": [
+      "Niacin (Vitamin B3, nicotinic acid/nicotinamide)",
+      "Cobalamin (Vitamin B12)",
+      "Folic acid (Vitamin B9)",
+      "Pyridoxine (Vitamin B6)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Niacin deficiency causes pellagra, characterized by photosensitive dermatitis, diarrhea, and dementia; tryptophan can also serve as a niacin precursor.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23334,
+    "question": "Megaloblastic anemia with hypersegmented neutrophils and elevated serum methylmalonic acid (MMA) points specifically to deficiency of:",
+    "options": [
+      "Vitamin B12 (cobalamin)",
+      "Folate alone",
+      "Vitamin C alone",
+      "Biotin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both folate and B12 deficiencies impair thymidylate/DNA synthesis causing megaloblastic anemia, but B12 is uniquely required for methylmalonyl-CoA mutase; thus MMA rises in B12 deficiency (and neurological symptoms can occur).",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23335,
+    "question": "A patient with scurvy presents with petechiae, bleeding gums, perifollicular hemorrhage, and poor wound healing due to impaired hydroxylation of proline and lysine in collagen. Which vitamin is deficient?",
+    "options": [
+      "Ascorbic acid (Vitamin C)",
+      "Retinol (Vitamin A)",
+      "Cholecalciferol (Vitamin D)",
+      "Phylloquinone (Vitamin K)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin C maintains iron in its reduced Fe2+ state for prolyl and lysyl hydroxylases, which are essential for triple-helix stability and cross-linking of mature collagen. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 9 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23336,
+    "question": "Which vitamin deficiency classically causes nyctalopia (night blindness), xerophthalmia, and Bitot spots?",
+    "options": [
+      "Vitamin A",
+      "Vitamin E",
+      "Vitamin K",
+      "Vitamin B1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "11-cis-Retinal combines with opsin to form rhodopsin in rod photoreceptors, and retinoic acid maintains epithelial differentiation in the conjunctiva and cornea.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23337,
+    "question": "A child with rickets has bowed legs, rachitic rosary, and delayed fontanelle closure. Which hormone/vitamin pathway is central to intestinal calcium and phosphate absorption and bone mineralization?",
+    "options": [
+      "Vitamin D converted to 1,25-dihydroxyvitamin D (calcitriol)",
+      "Parathyroid hormone alone without vitamin D",
+      "Calcitonin deficiency",
+      "Growth hormone excess"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatic 25-hydroxylation and renal 1α-hydroxylation form active calcitriol (1,25- (OH)2D3), which increases intestinal calcium and phosphate absorption to support bone mineralization.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23338,
+    "question": "A newborn who did not receive prophylactic vitamin K at birth develops bleeding on day 3 of life with prolonged PT and normal platelet count. Which coagulation factors are vitamin K–dependent?",
+    "options": [
+      "Factors II, VII, IX, and X (along with proteins C and S)",
+      "Factors I, V, VIII, and XIII",
+      "Factor XII and prekallikrein",
+      "Von Willebrand factor alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin K is a cofactor for γ-glutamyl carboxylase, activating factors II (prothrombin), VII, IX, and X as well as anticoagulant proteins C and S.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23339,
+    "question": "Which statement(s) about trans fatty acids are true? (PGIMER format) 1. Industrially produced trans fats raise LDL cholesterol and lower HDL cholesterol. 2. Trans fat intake is associated with higher cardiovascular risk. 3. Major public health guidelines recommend minimizing or eliminating industrial trans fats. 4. Trans fats are required for vision in the retina.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Industrial trans fats adversely affect lipid profiles (raising LDL, lowering HDL) and endothelial/inflammatory pathways, increasing atherosclerotic cardiovascular risk. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 10 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23340,
+    "question": "Which enzyme catalyzes the conversion of pyruvate to acetyl-CoA in mitochondria, linking glycolysis to the citric acid cycle?",
+    "options": [
+      "Pyruvate dehydrogenase complex",
+      "Lactate dehydrogenase",
+      "Pyruvate carboxylase",
+      "Alanine aminotransferase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The pyruvate dehydrogenase complex performs oxidative decarboxylation of pyruvate into acetyl-CoA using thiamine pyrophosphate (B1), lipoic acid, FAD (B2), NAD+ (B3), and CoA (B5).",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23341,
+    "question": "Why is fasting blood glucose or HbA1c used alongside an oral glucose tolerance test (OGTT) in evaluating diabetes mellitus?",
+    "options": [
+      "They assess fasting glucose homeostasis and average ~2–3 month glycemic exposure respectively",
+      "HbA1c measures instant blood sugar over the past 5 minutes",
+      "Fasting glucose is unaffected by insulin",
+      "OGTT measures serum creatinine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fasting plasma glucose reflects basal glucose regulation, HbA1c reflects non-enzymatic glycation of hemoglobin over red cell lifespan (~8–12 weeks), and OGTT evaluates dynamic glucose tolerance.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23342,
+    "question": "A patient with severe hemolytic anemia has a falsely lowered HbA1c relative to average blood glucose because:",
+    "options": [
+      "Shorter red blood cell lifespan reduces time available for hemoglobin glycation",
+      "Hemolysis destroys all glucose in plasma",
+      "Hemolysis increases glycated hemoglobin synthesis",
+      "HbA1c is measured in urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conditions that shorten erythrocyte lifespan (such as hemolysis or recent blood loss/transfusion) decrease HbA1c because younger red cells spend less time exposed to ambient glucose.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23343,
+    "question": "Which amino acid is the primary precursor for nitric oxide (NO), an endogenous vasodilator?",
+    "options": [
+      "L-Arginine",
+      "L-Tryptophan",
+      "L-Histidine",
+      "L-Proline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nitric oxide synthase converts L-arginine to L-citrulline and nitric oxide, which activates guanylate cyclase and increases cyclic GMP to relax vascular smooth muscle. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 11 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23344,
+    "question": "Decarboxylation of histidine produces which vasoactive amine involved in allergic/inflammatory responses and gastric acid secretion?",
+    "options": [
+      "Histamine",
+      "Serotonin",
+      "Dopamine",
+      "GABA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Histidine decarboxylase converts histidine into histamine, which acts on H1 receptors (allergy, bronchoconstriction, vasodilation) and H2 receptors (gastric parietal cell acid secretion).",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23345,
+    "question": "Which statements about food preservatives and safety are correct? (PGIMER format) 1. Proper refrigeration and cold-chain maintenance slow microbial growth in perishable foods. 2. Cross-contamination occurs when pathogens transfer from raw foods (e.g., raw poultry) to ready-to-eat foods. 3. Reheating leftovers thoroughly helps reduce foodborne illness risk. 4. Leaving cooked rice at room temperature for many hours safely prevents Bacillus cereus toxin formation.",
+    "options": [
+      "1, 2, and 3 only",
+      "1 and 4 only",
+      "2 and 4 only",
+      "1, 2, 3, and 4"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Safe food handling relies on temperature control, preventing cross-contamination, and adequate cooking/reheating; leaving cooked rice at warm room temperature allows spore germination and enterotoxin production by Bacillus cereus.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23346,
+    "question": "What is the primary role of ATP in cellular bioenergetics?",
+    "options": [
+      "Serving as a central energy-transfer intermediate coupling exergonic catabolism to endergonic cellular work",
+      "Acting as a permanent structural lipid in cell membranes",
+      "Storing long-term genetic information",
+      "Functioning exclusively as a digestive enzyme"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hydrolysis of ATP's high-energy phosphoanhydride bonds releases free energy that drives active transport, biosynthesis, muscle contraction, and signaling.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23347,
+    "question": "Which molecule serves as the universal two-carbon acyl carrier connecting carbohydrate, fatty acid, and amino acid catabolism with the citric acid cycle?",
+    "options": [
+      "Acetyl-CoA",
+      "Oxaloacetate",
+      "Uric acid",
+      "Creatine phosphate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acetyl-CoA enters the citric acid cycle by condensing with oxaloacetate to form citrate and also provides two-carbon units for fatty acid and cholesterol synthesis. Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 12 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23348,
+    "question": "Why does prolonged fasting or uncontrolled diabetes lead to ketosis?",
+    "options": [
+      "Low insulin and high glucagon/lipolysis increase fatty acid delivery to the liver, where excess acetyl- CoA is diverted into ketone bodies",
+      "Ketone bodies are synthesized directly from dietary cellulose",
+      "Insulin levels rise to extreme highs during starvation",
+      "Ketosis only occurs when blood glucose is 400 mg/dL with normal insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "When insulin is low and counter-regulatory hormones drive lipolysis, hepatic β-oxidation generates acetyl-CoA faster than the TCA cycle/oxaloacetate pool processes it, increasing acetoacetate, β-hydroxybutyrate, and acetone.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23349,
+    "question": "In clinical biochemistry, why is a freshly collected venous blood sample for serum potassium ideally separated from cells promptly?",
+    "options": [
+      "Intracellular potassium concentration is much higher than extracellular potassium; hemolysis or delayed separation can cause pseudohyperkalemia",
+      "Red blood cells consume all potassium within 30 seconds",
+      "Potassium evaporates from exposed serum",
+      "Clotting converts potassium into calcium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because ~98% of body potassium is intracellular, hemolysis or prolonged contact with blood cells (especially in leukocytosis/thrombocytosis or cold storage) can falsely elevate measured serum potassium.",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  },
+  {
+    "id": 23350,
+    "question": "Mid-upper arm circumference (MUAC) measurement in children aged 6–59 months is widely used in community nutrition screening primarily to detect:",
+    "options": [
+      "Acute malnutrition (wasting) quickly and reliably during field/community screening",
+      "Genetic chromosomal abnormalities",
+      "Serum cholesterol levels",
+      "Bone mineral density"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MUAC is a simple, portable anthropometric screening tool used in children 6–59 months to identify acute wasting/malnutrition and guide referral for therapeutic or supplementary feeding. Quick Answer Key Q# Ans Q# Ans Q# Ans Q# Ans Q# Ans 1 B 11 A 21 A 31 A 41 A 2 B 12 A 22 A 32 A 42 A 3 A 13 A 23 A 33 A 43 A 4 A 14 A 24 A 34 A 44 A 5 B 15 A 25 A 35 A 45 A 6 A 16 A 26 A 36 A 46 A 7 A 17 A 27 A 37 A 47 A 8 B 18 A 28 A 38 A 48 A 9 A 19 A 29 A 39 A 49 A 10 A 20 A 30 A 40 A 50 A Biochemistry & Nutrition — Miscellaneous Topics (50 MCQs) Page 13 of 13",
+    "tags": [
+      "subject_biochem_miscellaneous"
+    ]
+  }
+]

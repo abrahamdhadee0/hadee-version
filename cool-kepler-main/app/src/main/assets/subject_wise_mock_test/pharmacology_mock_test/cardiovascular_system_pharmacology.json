@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12157,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prior to administering oral digoxin 0.25 mg to an adult patient, the nurse assesses an apical pulse of 52 beats/min. What is the priority nursing action?",
+    "options": [
+      "Administer the dose with food",
+      "Withhold the dose and notify the prescribing physician",
+      "Give half the prescribed tablet",
+      "Recheck radial pulse in 4 hours"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Withhold the dose and notify the prescribing physician\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12158,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which electrolyte imbalance strongly predisposes a patient taking digoxin to life-threatening digitalis toxicity and ventricular arrhythmias?",
+    "options": [
+      "Hypokalemia",
+      "Hypernatremia",
+      "Hypermagnesemia",
+      "Hypophosphatemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12159,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the therapeutic serum concentration range for digoxin in heart failure?",
+    "options": [
+      "0.5 to 0.8 ng/mL (up to 2.0 ng/mL max)",
+      "5.0 to 10.0 ng/mL",
+      "10 to 20 mcg/mL",
+      "0.6 to 1.2 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.5 to 0.8 ng/mL (up to 2.0 ng/mL max)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12160,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient on digoxin reports anorexia, nausea, blurred vision, and yellow-green halos around lights (xanthopsia). What specific antidote reverses severe digoxin toxicity?",
+    "options": [
+      "Digoxin immune Fab (Digibind)",
+      "Protamine sulfate",
+      "Flumazenil",
+      "Acetylcysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Digoxin immune Fab (Digibind)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12161,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does digoxin increase myocardial contractility (positive inotropy)?",
+    "options": [
+      "Inhibits Na+/K+-ATPase pump, raising intracellular Na+ and Ca2+",
+      "Stimulates beta-1 adrenergic receptors directly",
+      "Opens L-type calcium channels",
+      "Inhibits phosphodiesterase-3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibits Na+/K+-ATPase pump, raising intracellular Na+ and Ca2+\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12162,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A persistent, dry, hacking cough in a patient taking lisinopril is caused by accumulation of which endogenous peptide?",
+    "options": [
+      "Bradykinin and Substance P",
+      "Angiotensin II",
+      "Aldosterone",
+      "Atrial natriuretic peptide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bradykinin and Substance P\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12163,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antihypertensive class is substituted when a patient develops an ACE-inhibitor-induced dry cough or angioedema?",
+    "options": [
+      "Angiotensin II Receptor Blockers (ARBs, e.g., losartan)",
+      "Beta-blockers",
+      "Thiazide diuretics",
+      "Alpha-1 blockers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Angiotensin II Receptor Blockers (ARBs, e.g., losartan)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12164,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "ACE inhibitors and ARBs are strictly contraindicated in pregnancy because they cause:",
+    "options": [
+      "Fetal renal dysplasia, oligohydramnios, and skull hypoplasia",
+      "Ebstein anomaly",
+      "Gray baby syndrome",
+      "Kernicterus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fetal renal dysplasia, oligohydramnios, and skull hypoplasia\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12165,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antihypertensive drug is safe and preferred for chronic hypertension during pregnancy?",
+    "options": [
+      "Methyldopa, Labetalol, or Extended-release Nifedipine",
+      "Enalapril",
+      "Telmisartan",
+      "Aliskiren"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Methyldopa, Labetalol, or Extended-release Nifedipine\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12166,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is the drug of choice for preventing and treating eclamptic seizures in severe preeclampsia?",
+    "options": [
+      "Intravenous Magnesium Sulfate",
+      "Phenytoin",
+      "Diazepam",
+      "Mannitol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Magnesium Sulfate\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12167,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When administering sublingual nitroglycerin for acute angina, how many tablets may a patient take before calling emergency services if chest pain persists?",
+    "options": [
+      "1 tablet every 5 minutes up to a maximum of 3 tablets in 15 minutes",
+      "3 tablets simultaneously",
+      "1 tablet every 30 minutes up to 6 tablets",
+      "Swallow 2 tablets with water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1 tablet every 5 minutes up to a maximum of 3 tablets in 15 minutes\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12168,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Co-administration of nitroglycerin with sildenafil (phosphodiesterase-5 inhibitor) is strictly contraindicated due to:",
+    "options": [
+      "Synergistic cGMP accumulation causing profound, refractory hypotension",
+      "Severe hypertensive crisis",
+      "Acute renal failure",
+      "Torsades de pointes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Synergistic cGMP accumulation causing profound, refractory hypotension\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12169,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How should transdermal nitroglycerin patches be scheduled to prevent nitrate tolerance?",
+    "options": [
+      "Apply for 12–14 hours daily and remove for a 10–12 hour nitrate-free interval overnight",
+      "Wear continuously 24 hours a day without interruption",
+      "Apply two patches simultaneously",
+      "Change every 72 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply for 12–14 hours daily and remove for a 10–12 hour nitrate-free interval overnight\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12170,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are non-selective beta-blockers like propranolol contraindicated in patients with bronchial asthma?",
+    "options": [
+      "Beta-2 receptor blockade precipitates severe bronchospasm",
+      "Beta-1 stimulation causes pulmonary edema",
+      "They cause severe hypokalemia",
+      "They trigger anaphylaxis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Beta-2 receptor blockade precipitates severe bronchospasm\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12171,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In diabetic patients, beta-blockers must be used cautiously because they:",
+    "options": [
+      "Mask adrenergic warning signs of hypoglycemia (tachycardia, tremors) except diaphoresis",
+      "Cause severe hyperglycemia via glucagon release",
+      "Destroy pancreatic beta cells",
+      "Inactivate subcutaneous insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mask adrenergic warning signs of hypoglycemia (tachycardia, tremors) except diaphoresis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12172,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Abrupt cessation of long-term beta-blocker therapy can precipitate:",
+    "options": [
+      "Rebound hypertension, severe angina, and acute myocardial infarction",
+      "Profound bradycardia",
+      "Severe hypoglycemia",
+      "Myasthenic crisis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rebound hypertension, severe angina, and acute myocardial infarction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12173,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dihydropyridine calcium channel blocker causes prominent dose-dependent peripheral ankle edema due to preferential arteriolar dilation?",
+    "options": [
+      "Amlodipine (and Nifedipine)",
+      "Verapamil",
+      "Diltiazem",
+      "Digoxin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Amlodipine (and Nifedipine)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12174,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Non-dihydropyridine calcium channel blockers (verapamil, diltiazem) are contraindicated in patients with:",
+    "options": [
+      "Heart failure with reduced ejection fraction (HFrEF) and second/third-degree AV block",
+      "Supraventricular tachycardia",
+      "Prinzmetal variant angina",
+      "Essential hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Heart failure with reduced ejection fraction (HFrEF) and second/third-degree AV block\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12175,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which alpha-1 adrenergic blocker used for hypertension and BPH causes pronounced \"first-dose orthostatic hypotension\" and syncope?",
+    "options": [
+      "Prazosin (administer initial dose at bedtime)",
+      "Clonidine",
+      "Hydralazine",
+      "Losartan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prazosin (administer initial dose at bedtime)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12176,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sudden discontinuation of clonidine (central alpha-2 agonist) leads to:",
+    "options": [
+      "Severe rebound hypertensive crisis with tachycardia and agitation",
+      "Profound hypotension",
+      "Acute bronchospasm",
+      "Hypokalemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe rebound hypertensive crisis with tachycardia and agitation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12177,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Chronic high-dose hydralazine therapy is classically associated with which autoimmune adverse effect?",
+    "options": [
+      "Drug-induced systemic lupus erythematosus (SLE)",
+      "Pulmonary fibrosis",
+      "Hyperthyroidism",
+      "Pancreatitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Drug-induced systemic lupus erythematosus (SLE)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12178,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Long-term amiodarone therapy requires periodic monitoring of chest X-ray, PFTs, LFTs, and thyroid panel because it causes:",
+    "options": [
+      "Pulmonary fibrosis, hepatotoxicity, hypo/hyperthyroidism, and corneal microdeposits",
+      "Nephrogenic diabetes insipidus",
+      "Gingival hyperplasia",
+      "Hemolytic anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pulmonary fibrosis, hepatotoxicity, hypo/hyperthyroidism, and corneal microdeposits\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12179,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sacubitril/valsartan (ARNI) requires a mandatory 36-hour washout period when switching from an ACE inhibitor to prevent:",
+    "options": [
+      "Life-threatening angioedema",
+      "Severe hyperkalemia",
+      "Acute renal failure",
+      "Rebound hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Life-threatening angioedema\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12180,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Atorvastatin and rosuvastatin lower LDL cholesterol by inhibiting which rate-limiting hepatic enzyme?",
+    "options": [
+      "HMG-CoA reductase",
+      "Lipoprotein lipase",
+      "PCSK9",
+      "Cholesterol ester transfer protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HMG-CoA reductase\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12181,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient taking simvastatin reports unexplained diffuse muscle pain, tenderness, and dark tea-colored urine. Which laboratory test is priority?",
+    "options": [
+      "Serum Creatine Kinase (CK) to rule out statin-induced rhabdomyolysis",
+      "Serum amylase",
+      "Serum uric acid",
+      "Prothrombin time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serum Creatine Kinase (CK) to rule out statin-induced rhabdomyolysis\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12182,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ezetimibe lowers serum LDL cholesterol by inhibiting intestinal cholesterol absorption at the brush border via:",
+    "options": [
+      "NPC1L1 transporter",
+      "Bile acid sequestrant binding",
+      "PPAR-alpha activation",
+      "HMG-CoA reductase inhibition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NPC1L1 transporter\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12183,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bile acid sequestrants (cholestyramine) should be administered how many hours apart from other oral medications like digoxin or warfarin?",
+    "options": [
+      "At least 1 hour before or 4 hours after other medications",
+      "Simultaneously with all morning pills",
+      "10 minutes before",
+      "Only at midnight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 1 hour before or 4 hours after other medications\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12184,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Niacin (nicotinic acid) commonly causes intense cutaneous flushing and pruritus mediated by prostaglandins, which is prevented by pre-administering:",
+    "options": [
+      "Low-dose aspirin 30 minutes prior",
+      "Atropine",
+      "Vitamin K",
+      "Diphenhydramine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low-dose aspirin 30 minutes prior\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12185,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which class of drugs reduces mortality in patients with Heart Failure with Reduced Ejection Fraction (HFrEF)?",
+    "options": [
+      "ACE inhibitors/ARNIs, evidence-based beta-blockers (carvedilol, metoprolol succinate, bisoprolol), MRAs (spironolactone), and SGLT2 inhibitors",
+      "Digoxin and loop diuretics",
+      "Diltiazem and verapamil",
+      "Flecainide and propafenone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"ACE inhibitors/ARNIs, evidence-based beta-blockers (carvedilol, metoprolol succinate, bisoprolol), MRAs (spironolactone), and SGLT2 inhibitors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12186,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ivabradine slows heart rate in systolic heart failure without affecting contractility by selectively inhibiting which cardiac current?",
+    "options": [
+      "Funny (If) pacemaker current in the sinoatrial node",
+      "Rapid sodium influx",
+      "L-type calcium channels",
+      "Potassium efflux"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Funny (If) pacemaker current in the sinoatrial node\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12187,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ranolazine relieves chronic stable angina without altering heart rate or blood pressure by inhibiting:",
+    "options": [
+      "Late inward sodium current (INa) in ischemic myocytes",
+      "Beta-1 receptors",
+      "Angiotensin-converting enzyme",
+      "Platelet ADP receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Late inward sodium current (INa) in ischemic myocytes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12188,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiarrhythmic drug belongs to Vaughan-Williams Class IB and is used exclusively for ventricular arrhythmias (post-MI)?",
+    "options": [
+      "Lidocaine",
+      "Flecainide",
+      "Sotalol",
+      "Verapamil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lidocaine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12189,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Quinidine and procainamide (Class IA antiarrhythmics) carry a significant risk of inducing which arrhythmia?",
+    "options": [
+      "QT prolongation leading to Torsades de Pointes",
+      "Sinus bradycardia only",
+      "Atrial flutter",
+      "First-degree AV block"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"QT prolongation leading to Torsades de Pointes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12190,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which beta-blocker also possesses Class III potassium-channel blocking properties and requires QTc monitoring during initiation?",
+    "options": [
+      "Sotalol",
+      "Atenolol",
+      "Esmolol",
+      "Nebivolol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sotalol\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12191,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Nebivolol is a third-generation beta-1 selective blocker that causes vasodilation by stimulating endothelial release of:",
+    "options": [
+      "Nitric oxide (NO)",
+      "Endothelin-1",
+      "Thromboxane A2",
+      "Renin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nitric oxide (NO)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12192,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Carvedilol differs from metoprolol because carvedilol blocks:",
+    "options": [
+      "Alpha-1, beta-1, and beta-2 adrenergic receptors",
+      "Only beta-1 receptors",
+      "Angiotensin receptors",
+      "Calcium channels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alpha-1, beta-1, and beta-2 adrenergic receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12193,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a direct renin inhibitor used for hypertension that carries the same fetal toxicity warning as ACE inhibitors?",
+    "options": [
+      "Aliskiren",
+      "Minoxidil",
+      "Fenoldopam",
+      "Bosentan"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aliskiren\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12194,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oral minoxidil causes potent arteriolar vasodilation and is associated with which distinctive cosmetic side effect?",
+    "options": [
+      "Hypertrichosis (excessive hair growth)",
+      "Alopecia",
+      "Blue skin discoloration",
+      "Yellow nails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypertrichosis (excessive hair growth)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12195,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bosentan and ambrisentan treat Pulmonary Arterial Hypertension (PAH) by antagonizing which receptor?",
+    "options": [
+      "Endothelin-1 (ETA/ETB) receptors",
+      "Beta-2 receptors",
+      "Muscarinic M3 receptors",
+      "Histamine H2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Endothelin-1 (ETA/ETB) receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12196,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which prostacyclin analog is administered via continuous intravenous infusion for severe Pulmonary Arterial Hypertension?",
+    "options": [
+      "Epoprostenol",
+      "Alprostadil",
+      "Misoprostol",
+      "Latanoprost"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Epoprostenol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12197,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fenoldopam is a selective dopamine D1 receptor agonist used in hypertensive emergencies because it:",
+    "options": [
+      "Lowers blood pressure while increasing renal blood flow and natriuresis",
+      "Causes renal vasoconstriction",
+      "Increases intracranial pressure",
+      "Blocks beta receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lowers blood pressure while increasing renal blood flow and natriuresis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12198,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Nimodipine is a dihydropyridine calcium channel blocker specifically indicated after subarachnoid hemorrhage to:",
+    "options": [
+      "Prevent cerebral vasospasm and delayed ischemic neurologic deficits",
+      "Dissolve cerebral aneurysms",
+      "Lower intracranial pressure osmotically",
+      "Treat status epilepticus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prevent cerebral vasospasm and delayed ischemic neurologic deficits\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12199,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a PCSK9 inhibitor monoclonal antibody administered subcutaneously to dramatically lower LDL cholesterol?",
+    "options": [
+      "Evolocumab (or Alirocumab)",
+      "Fenofibrate",
+      "Gemfibrozil",
+      "Colesevelam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Evolocumab (or Alirocumab)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12200,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Combining gemfibrozil (a fibrate) with a statin markedly increases the risk of:",
+    "options": [
+      "Severe myopathy and rhabdomyolysis",
+      "Acute pancreatitis",
+      "Hypoglycemia",
+      "Hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe myopathy and rhabdomyolysis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12201,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fibrates (fenofibrate, gemfibrozil) are most effective for lowering which serum lipid fraction?",
+    "options": [
+      "Triglycerides (VLDL)",
+      "LDL cholesterol exclusively",
+      "Lp(a)",
+      "Chylomicron remnants only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Triglycerides (VLDL)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12202,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why should short-acting immediate-release nifedipine capsules NEVER be administered sublingually for hypertensive urgency?",
+    "options": [
+      "Causes precipitous, unpredictable blood pressure drops leading to cerebral and myocardial ischemia",
+      "Causes severe bradycardia",
+      "Causes hyperkalemia",
+      "Is completely unabsorbed sublingually"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Causes precipitous, unpredictable blood pressure drops leading to cerebral and myocardial ischemia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12203,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary instruction is essential for a patient prescribed spironolactone alongside lisinopril?",
+    "options": [
+      "Avoid potassium-rich salt substitutes and high-potassium foods due to severe hyperkalemia risk",
+      "Eat bananas and oranges daily to prevent hypokalemia",
+      "Increase sodium intake",
+      "Restrict fluid to 500 mL/day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Avoid potassium-rich salt substitutes and high-potassium foods due to severe hyperkalemia risk\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12204,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which ECG change is a classic benign \"digitalis effect\" (not necessarily toxicity) seen in patients taking digoxin?",
+    "options": [
+      "Downsloping ST-segment depression (\"Salvador Dali mustache\" / scooping) and shortened QT interval",
+      "ST-segment elevation in V1–V4",
+      "Prolonged QT interval",
+      "Delta waves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Downsloping ST-segment depression (\"Salvador Dali mustache\" / scooping) and shortened QT interval\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12205,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antiarrhythmic drug is a Class IC sodium channel blocker contraindicated in patients with structural heart disease or prior MI (CAST trial)?",
+    "options": [
+      "Flecainide (and Propafenone)",
+      "Amiodarone",
+      "Metoprolol",
+      "Diltiazem"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Flecainide (and Propafenone)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12206,
+    "examTags": [
+      "PHARM_CVS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When storing sublingual nitroglycerin tablets at home, the nurse instructs the patient to keep them in:",
+    "options": [
+      "Their original dark amber glass bottle tightly capped, away from heat and moisture",
+      "A weekly plastic pill organizer",
+      "The refrigerator freezer",
+      "A clear glass jar on a sunny windowsill"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Their original dark amber glass bottle tightly capped, away from heat and moisture\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

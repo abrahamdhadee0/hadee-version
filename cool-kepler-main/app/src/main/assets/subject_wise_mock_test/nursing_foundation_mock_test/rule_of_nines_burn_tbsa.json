@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18888,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient sustains burns involving the entire anterior trunk (chest and abdomen) and the entire anterior right arm. Using the adult Rule of Nines, what is the estimated Total Body Surface Area (TBSA) burned?",
+    "options": [
+      "22.5% TBSA (18% anterior trunk + 4.5% anterior right arm)",
+      "9% TBSA",
+      "36% TBSA",
+      "50% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"22.5% TBSA (18% anterior trunk + 4.5% anterior right arm)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18889,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient has burns over the entire head and neck and the entire posterior trunk. Using the adult Rule of Nines, what is the estimated TBSA burned?",
+    "options": [
+      "27% TBSA (9% head and neck + 18% posterior trunk)",
+      "9% TBSA",
+      "18% TBSA",
+      "45% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"27% TBSA (9% head and neck + 18% posterior trunk)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18890,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In the adult Rule of Nines, what percentage is assigned to the perineum/genitalia?",
+    "options": [
+      "1% TBSA",
+      "9% TBSA",
+      "18% TBSA",
+      "4.5% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"1% TBSA\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18891,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In the adult Rule of Nines, what percentage is assigned to an ENTIRE lower extremity (front and back of one leg combined)?",
+    "options": [
+      "18% TBSA (9% anterior leg + 9% posterior leg)",
+      "9% TBSA",
+      "4.5% TBSA",
+      "36% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA (9% anterior leg + 9% posterior leg)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18892,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How is the palmar surface of a patient's hand (palm plus fingers together) used when estimating scattered or irregular burns?",
+    "options": [
+      "Approximate ~1% TBSA of that individual patient, helpful for smaller or irregular burn patches",
+      "Equal to 25% TBSA",
+      "Used only for infants",
+      "Never used in burn assessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Approximate ~1% TBSA of that individual patient, helpful for smaller or irregular burn patches\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18893,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why does the pediatric Rule of Nines differ from the adult Rule of Nines (such as assigning a larger percentage to the head/neck and less to each leg in infants/young children)?",
+    "options": [
+      "Body surface proportions change with growth—infants and young children have a proportionally larger head and smaller lower extremities compared with adults",
+      "Children have fewer bones",
+      "Adults have larger heads proportionally",
+      "Proportions are identical at every age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Body surface proportions change with growth—infants and young children have a proportionally larger head and smaller lower extremities compared with adults\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 18894,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In a standard infant/pediatric Rule of Nines reference (e.g., infant head/neck = 18%, each leg = 14%, trunk front/back = 18% each, each arm = 9%), an infant has burns covering the entire head/neck and entire anterior trunk. What is the estimated TBSA?",
+    "options": [
+      "36% TBSA (18% head/neck + 18% anterior trunk)",
+      "18% TBSA",
+      "9% TBSA",
+      "54% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"36% TBSA (18% head/neck + 18% anterior trunk)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 18895,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When calculating TBSA for burn resuscitation using the Rule of Nines, which burn depths are generally included in standard TBSA burn extent calculations?",
+    "options": [
+      "Partial-thickness and full-thickness burns (excluding simple superficial/first-degree erythema in standard resuscitation TBSA formulas)",
+      "Only intact normal skin",
+      "Only fingernails",
+      "Hair alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Partial-thickness and full-thickness burns (excluding simple superficial/first-degree erythema in standard resuscitation TBSA formulas)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18896,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has facial burns, singed nasal hairs, hoarseness/stridor, and soot in sputum after an enclosed-space fire. What is the immediate nursing priority?",
+    "options": [
+      "Assess airway, breathing, and oxygenation immediately and prepare for early airway management/intubation—airway edema from inhalation injury can progress rapidly",
+      "Apply cool lotion to the face and wait 2 hours",
+      "Give oral food",
+      "Lower head flat"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess airway, breathing, and oxygenation immediately and prepare for early airway management/intubation—airway edema from inhalation injury can progress rapidly\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18897,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult has partial-thickness and full-thickness burns over both entire lower extremities (18% each) and the anterior trunk (18%). What is the estimated TBSA?",
+    "options": [
+      "54% TBSA (18% + 18% + 18%)",
+      "18% TBSA",
+      "27% TBSA",
+      "9% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"54% TBSA (18% + 18% + 18%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18898,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In an adult Rule of Nines calculation, what is the total percentage of the anterior chest and anterior abdomen combined (the entire anterior trunk)?",
+    "options": [
+      "18% TBSA (often taught as 9% chest + 9% abdomen anteriorly, totaling 18%)",
+      "9% TBSA",
+      "36% TBSA",
+      "4.5% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA (often taught as 9% chest + 9% abdomen anteriorly, totaling 18%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18899,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a thermal burn with dry, leathery, white/charred/brown appearance and painless/insensate center because nerve endings are damaged. Which burn depth does this describe?",
+    "options": [
+      "Full-thickness (third-degree) burn",
+      "Superficial (first-degree) burn",
+      "Normal skin",
+      "Mild sunburn"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Full-thickness (third-degree) burn\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18900,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a scalding burn with red, moist/blistered skin that is very painful and blanches with pressure. Which burn depth is this?",
+    "options": [
+      "Partial-thickness (second-degree) burn",
+      "Full-thickness (third-degree) burn",
+      "Healed scar",
+      "Dead bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Partial-thickness (second-degree) burn\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18901,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has mild redness/erythema and tenderness from brief sun exposure with no blisters or open skin. Which burn depth is this?",
+    "options": [
+      "Superficial (first-degree) burn",
+      "Full-thickness (third-degree) burn",
+      "Stage 4 pressure injury",
+      "Deep tissue injury"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Superficial (first-degree) burn\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18902,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is accurate TBSA estimation essential in major burns?",
+    "options": [
+      "Guides initial fluid resuscitation volume calculations, burn severity classification, transfer/specialty burn center criteria, and monitoring",
+      "Determines shoe size",
+      "Replaces vital signs",
+      "Only used for billing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Guides initial fluid resuscitation volume calculations, burn severity classification, transfer/specialty burn center criteria, and monitoring\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18903,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During the acute resuscitation phase of a major burn, why is monitoring hourly urine output so important?",
+    "options": [
+      "Urine output is a primary bedside indicator of end-organ/renal perfusion and fluid resuscitation adequacy (targeting ~0.5 mL/kg/hr in adults, or per clinical protocol/child targets)",
+      "Urine measures skin color",
+      "Urine stops forming in burns",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Urine output is a primary bedside indicator of end-organ/renal perfusion and fluid resuscitation adequacy (targeting ~0.5 mL/kg/hr in adults, or per clinical protocol/child targets)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18904,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is cooling a minor thermal burn on an adult. What is a safe first-aid cooling step?",
+    "options": [
+      "Cool with cool (not freezing/ice-cold) running water for a brief period per burn first-aid protocol, remove constrictive jewelry/rings early before swelling occurs, and avoid ice directly on tissue",
+      "Pack tightly with ice cubes",
+      "Apply butter or oil",
+      "Pop intact blisters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cool with cool (not freezing/ice-cold) running water for a brief period per burn first-aid protocol, remove constrictive jewelry/rings early before swelling occurs, and avoid ice directly on tissue\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18905,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should intact burn blisters generally not be deliberately popped or unroofed during initial nursing care?",
+    "options": [
+      "Intact blister skin acts as a natural sterile barrier protecting underlying healing dermis from infection and fluid loss",
+      "Popping blisters cures burns instantly",
+      "Blisters contain pure oxygen",
+      "No infection risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intact blister skin acts as a natural sterile barrier protecting underlying healing dermis from infection and fluid loss\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18906,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient has partial-thickness burns on the entire posterior right leg (9%) and entire anterior left leg (9%). What is the total TBSA?",
+    "options": [
+      "18% TBSA (9% + 9%)",
+      "36% TBSA",
+      "9% TBSA",
+      "4.5% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA (9% + 9%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18907,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient has burns over the entire left upper extremity (9%) and the entire head and neck (9%). What is the estimated TBSA?",
+    "options": [
+      "18% TBSA (9% + 9%)",
+      "9% TBSA",
+      "27% TBSA",
+      "4.5% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA (9% + 9%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18908,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is removing rings, watches, bracelets, or tight clothing near a burned extremity early important?",
+    "options": [
+      "Capillary leak and edema develop rapidly after burns, and tight items can act as a tourniquet and compromise distal circulation",
+      "Jewelry conducts electricity safely",
+      "Swelling never occurs",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Capillary leak and edema develop rapidly after burns, and tight items can act as a tourniquet and compromise distal circulation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18909,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should nurses avoid applying ice or iced water directly to burn wounds?",
+    "options": [
+      "Extreme cold causes vasoconstriction and additional cold/ischemic tissue injury and hypothermia",
+      "Ice heals full-thickness burns",
+      "Ice increases blood flow",
+      "No risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Extreme cold causes vasoconstriction and additional cold/ischemic tissue injury and hypothermia\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18910,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In a major burn (> 20% TBSA in adults), why does generalized/third-space fluid shifting and edema occur?",
+    "options": [
+      "Inflammatory mediators increase capillary permeability, allowing fluid, protein, and electrolytes to shift from intravascular space into interstitial tissues and burn edema",
+      "Blood turns into solid bone",
+      "Fluid disappears completely",
+      "No fluid shift occurs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inflammatory mediators increase capillary permeability, allowing fluid, protein, and electrolytes to shift from intravascular space into interstitial tissues and burn edema\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 18911,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient sustains circumferential full-thickness burns around a limb or chest. What is a critical complication to watch for?",
+    "options": [
+      "Compartment syndrome or restricted chest wall expansion/ventilation—monitor distal pulses/capillary refill/sensation/pain or breathing mechanics and notify provider urgently (for possible escharotomy evaluation)",
+      "Improved circulation",
+      "Normal breathing",
+      "No risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Compartment syndrome or restricted chest wall expansion/ventilation—monitor distal pulses/capillary refill/sensation/pain or breathing mechanics and notify provider urgently (for possible escharotomy evaluation)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18912,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When estimating burns with the adult Rule of Nines, what is the value of the entire posterior trunk (upper and lower back combined)?",
+    "options": [
+      "18% TBSA",
+      "9% TBSA",
+      "4.5% TBSA",
+      "36% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18913,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient has burns over the anterior right leg (9%) and posterior right leg (9%). What is the total TBSA?",
+    "options": [
+      "18% TBSA (the entire right leg)",
+      "9% TBSA",
+      "4.5% TBSA",
+      "27% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA (the entire right leg)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18914,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is keeping a major burn patient warm (preventing hypothermia) important during resuscitation and dressing care?",
+    "options": [
+      "Burned skin loses thermoregulatory function and evaporative/heat loss is high; hypothermia worsens coagulopathy, vasoconstriction, and metabolic stress",
+      "Hypothermia improves healing",
+      "Burn patients stay hot without help",
+      "Temperature does not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Burned skin loses thermoregulatory function and evaporative/heat loss is high; hypothermia worsens coagulopathy, vasoconstriction, and metabolic stress\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18915,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a chemical burn to the skin. What is the immediate priority nursing intervention?",
+    "options": [
+      "Brush off dry chemicals if applicable per protocol, remove contaminated clothing/jewelry carefully (wearing appropriate PPE), and irrigate/flush continuously with copious running water per chemical/facility protocol while notifying provider",
+      "Neutralize acid with a strong base on the skin",
+      "Cover with dry bandage without flushing",
+      "Ignore it"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Brush off dry chemicals if applicable per protocol, remove contaminated clothing/jewelry carefully (wearing appropriate PPE), and irrigate/flush continuously with copious running water per chemical/facility protocol while notifying provider\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18916,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is pain assessment and ordered analgesia important in burn care?",
+    "options": [
+      "Partial-thickness burns and wound care/dressing changes can be very painful; adequate pain management supports comfort, cooperation, and breathing/mobility",
+      "Burns are never painful",
+      "Pain medication is forbidden in burns",
+      "Pain does not affect healing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Partial-thickness burns and wound care/dressing changes can be very painful; adequate pain management supports comfort, cooperation, and breathing/mobility\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18917,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient has burns on the anterior surface of both arms (4.5% each) and the anterior surface of the head/neck (roughly half of 9% = 4.5%). What is the approximate TBSA?",
+    "options": [
+      "13.5% TBSA (4.5% + 4.5% + 4.5%)",
+      "9% TBSA",
+      "27% TBSA",
+      "45% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"13.5% TBSA (4.5% + 4.5% + 4.5%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18918,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which infection-prevention measure is essential when caring for burn wounds?",
+    "options": [
+      "Strict hand hygiene, appropriate PPE, and clean/sterile wound-care technique per burn protocol",
+      "Using unwashed hands",
+      "Reusing soiled dressings",
+      "Ignoring wound drainage or odor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strict hand hygiene, appropriate PPE, and clean/sterile wound-care technique per burn protocol\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18919,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should elevated extremities with partial-thickness burns often be supported/elevated (when not contraindicated)?",
+    "options": [
+      "Elevation helps reduce dependent edema and discomfort",
+      "Elevation stops blood flow completely",
+      "Elevation increases swelling",
+      "No effect exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevation helps reduce dependent edema and discomfort\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18920,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is an important limitation of the Rule of Nines in clinical practice?",
+    "options": [
+      "It is an estimation tool whose proportions differ in children vs. adults and can be less exact in obesity or irregular/patchy burns compared with detailed charts (such as Lund-Browder)",
+      "It is exact to 0.001% in every patient",
+      "It is only used for fractures",
+      "It never needs reassessment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It is an estimation tool whose proportions differ in children vs. adults and can be less exact in obesity or irregular/patchy burns compared with detailed charts (such as Lund-Browder)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18921,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient is brought in with electrical burn injuries. Why is cardiac rhythm monitoring and checking entry/exit wounds important?",
+    "options": [
+      "Electrical current can cause cardiac dysrhythmias and deeper internal muscle/tissue/vascular damage than surface skin appearance suggests",
+      "Electrical burns only affect skin surface",
+      "ECG is not needed",
+      "Internal injury never occurs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Electrical current can cause cardiac dysrhythmias and deeper internal muscle/tissue/vascular damage than surface skin appearance suggests\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18922,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In the adult Rule of Nines, what is the combined percentage of BOTH entire upper extremities?",
+    "options": [
+      "18% TBSA (9% for right arm + 9% for left arm)",
+      "9% TBSA",
+      "4.5% TBSA",
+      "36% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"18% TBSA (9% for right arm + 9% for left arm)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18923,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In the adult Rule of Nines, what is the combined percentage of the ENTIRE trunk (anterior and posterior combined)?",
+    "options": [
+      "36% TBSA (18% anterior trunk + 18% posterior trunk)",
+      "18% TBSA",
+      "9% TBSA",
+      "54% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"36% TBSA (18% anterior trunk + 18% posterior trunk)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18924,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is high nutritional support (protein and calories) critical after the acute resuscitation phase of major burns?",
+    "options": [
+      "Major burns create a profound hypermetabolic, catabolic state; high protein and calories support wound healing, immune function, and lean mass",
+      "Burns lower metabolic rate to zero",
+      "Starvation speeds healing",
+      "Nutrition has no role"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Major burns create a profound hypermetabolic, catabolic state; high protein and calories support wound healing, immune function, and lean mass\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18925,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has partial-thickness burns on the right anterior arm (4.5%) and right anterior leg (9%). What is the TBSA?",
+    "options": [
+      "13.5% TBSA (4.5% + 9%)",
+      "9% TBSA",
+      "4.5% TBSA",
+      "27% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"13.5% TBSA (4.5% + 9%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18926,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should nurses avoid applying topical home remedies (such as butter, oil, toothpaste, or turmeric/unapproved pastes) to burn wounds?",
+    "options": [
+      "They can trap heat, introduce bacteria/infection, irritate tissue, and complicate wound assessment and debridement",
+      "They make wounds sterile",
+      "They prevent scarring always",
+      "No risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They can trap heat, introduce bacteria/infection, irritate tissue, and complicate wound assessment and debridement\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18927,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which sign suggests possible inhalation injury in a fire/smoke-exposed burn patient even before severe hypoxia appears?",
+    "options": [
+      "Soot around nose/mouth or in sputum, singed nasal/facial hairs, hoarseness/voice change, stridor, wheezing, or enclosed-space fire history",
+      "Clear speech and no smoke exposure",
+      "Normal nail beds",
+      "Mild hunger"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Soot around nose/mouth or in sputum, singed nasal/facial hairs, hoarseness/voice change, stridor, wheezing, or enclosed-space fire history\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18928,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When assessing a burn patient, why is checking tetanus immunization status important?",
+    "options": [
+      "Devitalized/burned tissue can support *Clostridium tetani* growth—verify tetanus immunization status and administer tetanus prophylaxis per order/guidelines",
+      "Tetanus never affects burn patients",
+      "Burn wounds are immune to tetanus",
+      "No check is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Devitalized/burned tissue can support *Clostridium tetani* growth—verify tetanus immunization status and administer tetanus prophylaxis per order/guidelines\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 18929,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient has burns over the entire posterior trunk (18%) and the entire left lower extremity (18%). What is the estimated TBSA?",
+    "options": [
+      "36% TBSA (18% + 18%)",
+      "18% TBSA",
+      "9% TBSA",
+      "54% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"36% TBSA (18% + 18%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18930,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is passive/active range-of-motion exercises and proper splinting/positioning important in burn recovery?",
+    "options": [
+      "Helps prevent joint stiffness and contractures as burn scars mature and tighten",
+      "Contractures never occur after burns",
+      "Movement stops wound healing",
+      "No benefit exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Helps prevent joint stiffness and contractures as burn scars mature and tighten\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18931,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During initial burn fluid resuscitation, why is monitoring vital signs (HR, BP, RR, SpO2) alongside urine output crucial?",
+    "options": [
+      "Tachycardia and hypotension can reflect hypovolemia/shock, while respiratory changes can indicate inhalation injury or fluid overload",
+      "Vitals never change in burns",
+      "Only weight matters",
+      "No monitoring is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachycardia and hypotension can reflect hypovolemia/shock, while respiratory changes can indicate inhalation injury or fluid overload\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18932,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has an adult burn involving only the perineum (1%) and anterior right arm (4.5%). What is the TBSA?",
+    "options": [
+      "5.5% TBSA (1% + 4.5%)",
+      "10% TBSA",
+      "18% TBSA",
+      "9% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"5.5% TBSA (1% + 4.5%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18933,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why are burns involving the face, neck, hands, feet, genitalia/perineum, major joints, or circumferential areas considered clinically significant?",
+    "options": [
+      "They carry higher risks of airway compromise, functional/cosmetic disability, contracture, or infection and often warrant specialist/burn-center evaluation",
+      "They are always trivial with zero risk",
+      "They heal without any care",
+      "No special attention is needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They carry higher risks of airway compromise, functional/cosmetic disability, contracture, or infection and often warrant specialist/burn-center evaluation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18934,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When covering a burn wound temporarily before definitive dressing/transfer, what is generally preferred?",
+    "options": [
+      "Clean, dry, lint-free sterile sheet/dressing (or approved burn dressing per protocol), avoiding wet cold cloths that cause hypothermia",
+      "Dirty newspaper",
+      "Wet ice-cold towels left on for hours",
+      "Tight plastic wrap cutting off circulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clean, dry, lint-free sterile sheet/dressing (or approved burn dressing per protocol), avoiding wet cold cloths that cause hypothermia\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18935,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should nurses document burn depth and location for each affected area separately rather than lumping everything together?",
+    "options": [
+      "Different regions can have different depths (superficial vs. partial vs. full thickness), which affects TBSA calculation, wound care, and prognosis",
+      "All burn areas always have identical depth",
+      "Location does not matter",
+      "Documentation is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Different regions can have different depths (superficial vs. partial vs. full thickness), which affects TBSA calculation, wound care, and prognosis\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18936,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In an adult Rule of Nines calculation, if the entire anterior trunk (18%), entire posterior trunk (18%), and both entire lower extremities (18% + 18%) are burned, what is the total TBSA?",
+    "options": [
+      "72% TBSA (18% + 18% + 18% + 18%)",
+      "36% TBSA",
+      "54% TBSA",
+      "18% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"72% TBSA (18% + 18% + 18% + 18%)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18937,
+    "examTags": [
+      "NF_RULE_OF_NINES_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the core takeaway for NORCET questions on the Rule of Nines?",
+    "options": [
+      "Know the adult Rule of Nines (head/neck 9%, each arm 9% [4.5% front/back], anterior trunk 18%, posterior trunk 18%, each leg 18% [9% front/back], perineum 1%), palm ≈ 1%, pediatric proportion differences, and airway/fluid/hypothermia priorities",
+      "Every body region is 50%",
+      "Ignore inhalation signs",
+      "Use ice on burns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Know the adult Rule of Nines (head/neck 9%, each arm 9% [4.5% front/back], anterior trunk 18%, posterior trunk 18%, each leg 18% [9% front/back], perineum 1%), palm ≈ 1%, pediatric proportion differences, and airway/fluid/hypothermia priorities\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

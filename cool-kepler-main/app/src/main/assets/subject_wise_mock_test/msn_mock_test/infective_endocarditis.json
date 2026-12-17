@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 9005,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which microorganism is the most common cause of ACUTE infective endocarditis on previously normal heart valves?",
+    "options": [
+      "Streptococcus viridans",
+      "Staphylococcus aureus",
+      "Enterococcus faecalis",
+      "Candida albicans"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Staphylococcus aureus\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9006,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 26-year-old man with a history of intravenous heroin use presents with high fever, pleuritic chest pain, and a holosystolic murmur louder during inspiration. Chest CT shows multiple cavitary pulmonary nodules. Which heart valve is most likely affected?",
+    "options": [
+      "Aortic valve",
+      "Tricuspid valve",
+      "Mitral valve",
+      "Pulmonary valve"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Tricuspid valve\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9007,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which organism is the classic cause of SUBACUTE infective endocarditis following a dental procedure in a patient with rheumatic mitral valve disease?",
+    "options": [
+      "Viridans streptococci",
+      "Pseudomonas aeruginosa",
+      "Staphylococcus epidermidis",
+      "Klebsiella pneumoniae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Viridans streptococci\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9008,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 68-year-old man develops fever, malaise, and a new aortic regurgitation murmur 6 weeks after undergoing mechanical aortic valve replacement. Which organism is most commonly responsible for early prosthetic valve endocarditis (< 2 months post-op)?",
+    "options": [
+      "Staphylococcus epidermidis (coagulase-negative staphylococci)",
+      "Streptococcus pyogenes",
+      "Coxiella burnetii",
+      "Haemophilus influenzae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Staphylococcus epidermidis (coagulase-negative staphylococci)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9009,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Infective endocarditis caused by Streptococcus gallolyticus (formerly S. bovis) is strongly associated with which underlying condition?",
+    "options": [
+      "Colorectal carcinoma or colonic polyps",
+      "Pulmonary tuberculosis",
+      "Chronic renal calculi",
+      "Peptic ulcer disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Colorectal carcinoma or colonic polyps\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9010,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 72-year-old man develops subacute infective endocarditis 3 weeks after undergoing a transurethral resection of the prostate (TURP) for benign prostatic hyperplasia. Which organism is most likely responsible?",
+    "options": [
+      "Enterococcus faecalis",
+      "Viridans streptococci",
+      "Mycoplasma pneumoniae",
+      "Aspergillus fumigatus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enterococcus faecalis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9011,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which valve is MOST commonly affected in non-IV drug use (community-acquired) left-sided infective endocarditis?",
+    "options": [
+      "Tricuspid valve",
+      "Mitral valve (followed closely by aortic valve)",
+      "Pulmonary valve",
+      "Eustachian valve"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Mitral valve (followed closely by aortic valve)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9012,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with fever and a vegetation on echocardiography has persistently negative routine blood cultures after 5 days. The microbiology lab notes slow-growing, fastidious gram-negative bacilli. Which group of organisms does this represent?",
+    "options": [
+      "HACEK organisms",
+      "Enterobacteriaceae",
+      "Clostridia species",
+      "Mycobacterium avium complex"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HACEK organisms\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9013,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the initial pathological lesion on a heart valve that precedes bacterial colonization in infective endocarditis?",
+    "options": [
+      "Nonbacterial thrombotic endocarditis (sterile platelet-fibrin vegetation)",
+      "Calcific aortic stenosis",
+      "Aschoff bodies",
+      "Myxoma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nonbacterial thrombotic endocarditis (sterile platelet-fibrin vegetation)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9014,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 40-year-old immunocompromised patient with a long-term indwelling central venous catheter for total parenteral nutrition develops persistent fever and large, bulky valvular vegetations despite broad-spectrum antibacterial therapy. Which etiology should be suspected?",
+    "options": [
+      "Fungal endocarditis (Candida or Aspergillus)",
+      "Viral myocarditis",
+      "Rheumatic fever",
+      "Libman–Sacks endocarditis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fungal endocarditis (Candida or Aspergillus)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9015,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Libman–Sacks endocarditis (sterile verrucous vegetations on both surfaces of the mitral valve) is classically associated with which autoimmune disease?",
+    "options": [
+      "Systemic lupus erythematosus (SLE)",
+      "Rheumatoid arthritis",
+      "Graves disease",
+      "Ulcerative colitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Systemic lupus erythematosus (SLE)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9016,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 35-year-old sheep farmer presents with prolonged fever, hepatosplenomegaly, and culture-negative aortic valve endocarditis. Which zoonotic intracellular bacterium is the most likely cause?",
+    "options": [
+      "Coxiella burnetii (Q fever)",
+      "Vibrio cholerae",
+      "Treponema pallidum",
+      "Bordetella pertussis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Coxiella burnetii (Q fever)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9017,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which congenital heart defect carries a high turbulent jet risk for developing infective endocarditis if unrepaired?",
+    "options": [
+      "Unrepaired cyanotic congenital heart disease and small ventricular septal defect (VSD)",
+      "Isolated secundum atrial septal defect (ASD)",
+      "Patent foramen ovale",
+      "Dextrocardia with situs inversus alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unrepaired cyanotic congenital heart disease and small ventricular septal defect (VSD)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9018,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with a permanent pacemaker implanted 4 months ago presents with persistent fever and pocket erythema. Blood cultures grow Staphylococcus aureus. Which condition must be ruled out?",
+    "options": [
+      "Cardiac implantable electronic device (CIED)-related infective endocarditis",
+      "Pericardial tamponade only",
+      "Dressler syndrome",
+      "Prinzmetal angina"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiac implantable electronic device (CIED)-related infective endocarditis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9019,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why are vegetations in infective endocarditis difficult for host neutrophils and antibiotics to eradicate?",
+    "options": [
+      "Bacteria are embedded deep within avascular fibrin-platelet matrices (biofilms)",
+      "Heart valves have excessive lymphatic drainage",
+      "Vegetations are composed solely of calcium",
+      "Antibiotics cannot enter the left ventricle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bacteria are embedded deep within avascular fibrin-platelet matrices (biofilms)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9020,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are the two MOST common clinical features present in patients with infective endocarditis?",
+    "options": [
+      "Bradycardia and hypothermia",
+      "Fever and a new or changing regurgitant heart murmur",
+      "Ascites and asterixis",
+      "Exophthalmos and tremor"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Fever and a new or changing regurgitant heart murmur\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9021,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "While assessing a 44-year-old woman with subacute infective endocarditis, the nurse notes tender, pea-sized, erythematous nodules on the pads of her index finger and great toe. What are these lesions called, and what is their mechanism?",
+    "options": [
+      "Janeway lesions; septic microemboli",
+      "Osler nodes; immune-complex deposition",
+      "Roth spots; retinal vasculitis",
+      "Xanthomas; hyperlipidemia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Osler nodes; immune-complex deposition\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9022,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "How do Janeway lesions differ clinically from Osler nodes?",
+    "options": [
+      "Janeway lesions are painless, flat/macular, erythematous lesions on the palms and soles",
+      "Janeway lesions are painful nodules on the earlobes",
+      "Janeway lesions occur only on the conjunctiva",
+      "Janeway lesions are caused by vitamin C deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Janeway lesions are painless, flat/macular, erythematous lesions on the palms and soles\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9023,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 52-year-old man admitted for mitral valve infective endocarditis suddenly develops right-sided hemiparesis and expressive aphasia on Day 3 of hospitalization. What is the most likely cause?",
+    "options": [
+      "Systemic arterial septic embolus to the left middle cerebral artery (ischemic stroke)",
+      "Benign migraine aura",
+      "Hypoglycemia from antibiotics",
+      "Deep vein thrombosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Systemic arterial septic embolus to the left middle cerebral artery (ischemic stroke)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9024,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are Roth spots seen on fundoscopic examination in infective endocarditis?",
+    "options": [
+      "Oval retinal hemorrhages with pale/white centers",
+      "Cherry-red spot at the macula",
+      "Kayser–Fleischer rings",
+      "Papilledema only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oval retinal hemorrhages with pale/white centers\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9025,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with aortic valve infective endocarditis suddenly develops severe dyspnea, orthopnea, pink frothy sputum, and bilateral basal crackles. Blood pressure is 86/54 mmHg. Which complication has occurred?",
+    "options": [
+      "Acute valvular perforation/rupture leading to acute heart failure and pulmonary edema",
+      "Spontaneous pneumothorax",
+      "Mild upper respiratory infection",
+      "Constrictive pericarditis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute valvular perforation/rupture leading to acute heart failure and pulmonary edema\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9026,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cardiac conduction abnormality in aortic valve endocarditis strongly suggests extension of infection into the perivalvular myocardium (aortic root abscess)?",
+    "options": [
+      "Sinus arrhythmia",
+      "New-onset PR prolongation or complete (third-degree) AV block",
+      "U waves",
+      "Shortened QT interval"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"New-onset PR prolongation or complete (third-degree) AV block\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9027,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 48-year-old woman with left-sided infective endocarditis reports sudden left upper quadrant abdominal pain radiating to her left shoulder (Kehr sign), accompanied by a drop in hemoglobin. Which complication should the nurse suspect?",
+    "options": [
+      "Splenic infarction or splenic abscess/rupture from septic emboli",
+      "Acute appendicitis",
+      "Cholecystitis",
+      "Renal stone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Splenic infarction or splenic abscess/rupture from septic emboli\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9028,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What are splinter hemorrhages in infective endocarditis?",
+    "options": [
+      "Linear, dark-red streaks beneath the fingernails or toenails",
+      "Subcutaneous bleeding over the abdomen",
+      "Petechiae on the hard palate only",
+      "Hemarthrosis of the knee"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Linear, dark-red streaks beneath the fingernails or toenails\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9029,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with infective endocarditis develops sudden, severe right flank pain and gross hematuria. Which embolic complication has most likely occurred?",
+    "options": [
+      "Renal artery septic embolism causing renal infarction",
+      "Acute cystitis",
+      "Benign prostatic hyperplasia",
+      "Nephrotic syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Renal artery septic embolism causing renal infarction\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9030,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cerebrovascular complication is caused by septic embolization to the vasa vasorum of cerebral arteries in infective endocarditis?",
+    "options": [
+      "Mycotic (infectious) aneurysm, risking fatal subarachnoid/intracerebral hemorrhage",
+      "Lacunar infarct from hypertension only",
+      "Carotid body tumor",
+      "Trigeminal schwannoma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mycotic (infectious) aneurysm, risking fatal subarachnoid/intracerebral hemorrhage\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9031,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 31-year-old man with tricuspid valve endocarditis complains of sharp chest pain that worsens with deep inspiration, hemoptysis, and fever. What explains his pulmonary symptoms?",
+    "options": [
+      "Septic pulmonary emboli from the right-sided valve vegetation",
+      "Left ventricular failure",
+      "Aspiration of gastric contents",
+      "Idiopathic pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Septic pulmonary emboli from the right-sided valve vegetation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9032,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which musculoskeletal symptom is frequently reported early in subacute infective endocarditis?",
+    "options": [
+      "Arthralgias, myalgias, and low back pain (sometimes vertebral osteomyelitis/discitis)",
+      "Pathologic femur fractures",
+      "Carpal tunnel syndrome only",
+      "Gouty tophi"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Arthralgias, myalgias, and low back pain (sometimes vertebral osteomyelitis/discitis)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9033,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse examines a patient with infective endocarditis and notes pinpoint, non-blanching red spots on the conjunctiva and soft palate. What do these mucosal petechiae represent?",
+    "options": [
+      "Microvascular embolization and capillary fragility characteristic of IE",
+      "Allergic reaction to bedsheets",
+      "Oral candidiasis",
+      "Vitamin A toxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Microvascular embolization and capillary fragility characteristic of IE\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9034,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In which type of infective endocarditis is digital clubbing more likely to be observed?",
+    "options": [
+      "Long-standing subacute infective endocarditis",
+      "Hyperacute endocarditis of 24 hours duration",
+      "Post-op wound infection only",
+      "Drug-induced fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Long-standing subacute infective endocarditis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9035,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the single MOST important initial microbiological test to establish the diagnosis and guide therapy in suspected infective endocarditis?",
+    "options": [
+      "Throat swab culture",
+      "Three sets of blood cultures from separate venipuncture sites prior to antibiotics",
+      "Sputum Gram stain",
+      "Stool culture"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Three sets of blood cultures from separate venipuncture sites prior to antibiotics\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9036,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with suspected subacute infective endocarditis has a temperature of 37.6°C at admission. A junior nurse asks whether to wait until the patient spikes a high fever (> 39°C) before drawing blood cultures. What is the correct response?",
+    "options": [
+      "Do not wait for a fever spike; bacteremia in IE is continuous, so draw cultures promptly",
+      "Wait 48 hours for a rigors episode",
+      "Draw only 1 blood culture bottle",
+      "Start IV vancomycin first, then draw cultures 24 hours later"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do not wait for a fever spike; bacteremia in IE is continuous, so draw cultures promptly\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9037,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which imaging modality has the HIGHEST sensitivity (> 90–95%) for detecting small valvular vegetations, prosthetic valve dehiscence, and perivalvular abscesses?",
+    "options": [
+      "Chest X-ray",
+      "Transesophageal echocardiography (TEE)",
+      "Transthoracic echocardiography (TTE)",
+      "Abdominal ultrasound"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Transesophageal echocardiography (TEE)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9038,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 60-year-old man with a mechanical mitral valve has fever and two positive blood cultures for S. aureus, but his transthoracic echocardiogram (TTE) is negative for vegetations. What is the next diagnostic step?",
+    "options": [
+      "Rule out infective endocarditis completely",
+      "Perform a transesophageal echocardiogram (TEE)",
+      "Order a stress treadmill test",
+      "Repeat a chest X-ray"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Perform a transesophageal echocardiogram (TEE)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9039,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "According to the Modified Duke Criteria, what are the TWO MAJOR clinical criteria for diagnosing definite infective endocarditis?",
+    "options": [
+      "Fever > 38°C and Osler nodes",
+      "Typical microorganisms in ≥ 2 separate blood cultures AND echocardiographic evidence of endocardial involvement",
+      "Elevated ESR and splenomegaly",
+      "Janeway lesions and splinter hemorrhages"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Typical microorganisms in ≥ 2 separate blood cultures AND echocardiographic evidence of endocardial involvement\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9040,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient meets 1 Major criterion (echocardiogram showing a mitral vegetation) and 3 Minor criteria (fever 38.6°C, history of IV drug use, and Janeway lesions). How is this case classified under the Modified Duke Criteria?",
+    "options": [
+      "Definite infective endocarditis",
+      "Rejected infective endocarditis",
+      "Possible infective endocarditis",
+      "Unrelated fever of unknown origin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Definite infective endocarditis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9041,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which of the following is classified as a MINOR criterion in the Modified Duke Criteria?",
+    "options": [
+      "Echocardiogram showing oscillating intracardiac mass",
+      "Predisposing heart condition or IV drug use, fever ≥ 38.0°C, vascular phenomena, or immunologic phenomena",
+      "Two separate blood cultures positive for Viridans streptococci",
+      "New prosthetic valve dehiscence"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Predisposing heart condition or IV drug use, fever ≥ 38.0°C, vascular phenomena, or immunologic phenomena\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9042,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse prepares a patient for a transesophageal echocardiogram (TEE). Which pre-procedure and post-procedure nursing actions are essential?",
+    "options": [
+      "Keep NPO for 6–8 hours before TEE; withhold food/fluids afterward until the gag reflex returns",
+      "Give a full breakfast 1 hour prior to TEE",
+      "Allow hot liquids immediately upon waking from sedation",
+      "Administer oral laxatives before TEE"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep NPO for 6–8 hours before TEE; withhold food/fluids afterward until the gag reflex returns\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9043,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the most common reason for a \"false-negative\" blood culture in a patient with true infective endocarditis?",
+    "options": [
+      "Prior antibiotic administration before blood cultures were drawn",
+      "Drawing blood from the antecubital vein",
+      "Using both aerobic and anaerobic bottles",
+      "Elevated serum CRP"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prior antibiotic administration before blood cultures were drawn\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9044,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with subacute infective endocarditis has normocytic normochromic anemia (Hb 9.6 g/dL), elevated ESR (82 mm/hr), elevated CRP, positive rheumatoid factor, and microscopic hematuria. Why is rheumatoid factor positive in this patient?",
+    "options": [
+      "Chronic antigenic stimulation produces circulating immune complexes",
+      "The patient must have rheumatoid arthritis",
+      "Lab contamination with streptokinase",
+      "Severe dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chronic antigenic stimulation produces circulating immune complexes\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9045,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When drawing 3 sets of blood cultures for suspected subacute IE, what is the recommended blood volume per set in adults to maximize sensitivity?",
+    "options": [
+      "1–2 mL total",
+      "20 mL per set (10 mL aerobic + 10 mL anaerobic)",
+      "50 mL per bottle",
+      "0.5 mL capillary blood"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"20 mL per set (10 mL aerobic + 10 mL anaerobic)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9046,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is drawing blood cultures for a patient with suspected IE who has a peripheral IV line in the right arm. How should the nurse collect the 3 blood culture sets?",
+    "options": [
+      "Draw all 3 sets from the existing peripheral IV hub",
+      "Use strict aseptic skin prep (chlorhexidine) and draw each set from separate peripheral venipuncture sites",
+      "Draw 1 set from the Foley catheter",
+      "Wipe the skin with tap water only"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Use strict aseptic skin prep (chlorhexidine) and draw each set from separate peripheral venipuncture sites\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9047,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which echocardiographic feature of a vegetation carries the HIGHEST risk for systemic embolization?",
+    "options": [
+      "Small (< 3 mm) calcified, immobile lesion",
+      "Large (> 10 mm), highly mobile vegetation on the anterior mitral leaflet",
+      "Mild mitral annular calcification",
+      "Trace physiologic tricuspid regurgitation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Large (> 10 mm), highly mobile vegetation on the anterior mitral leaflet\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9048,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with infective endocarditis undergoes an ECG at admission and then daily. Why is serial ECG monitoring ordered even if the patient has no chest pain?",
+    "options": [
+      "To detect new AV blocks or conduction delays signaling perivalvular abscess extension",
+      "To measure serum antibiotic levels",
+      "To diagnose splenomegaly",
+      "To assess renal function"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To detect new AV blocks or conduction delays signaling perivalvular abscess extension\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 9049,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which imaging test is recommended before cardiac surgery in left-sided IE if the patient has focal neurological signs or headache to rule out mycotic aneurysm?",
+    "options": [
+      "Brain CT angiography / MRI or cerebral angiography",
+      "Plain skull X-ray",
+      "Carotid bruit auscultation alone",
+      "EEG only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Brain CT angiography / MRI or cerebral angiography\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9050,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the standard duration and route of antibiotic therapy for most cases of native-valve infective endocarditis?",
+    "options": [
+      "5–7 days of oral antibiotics",
+      "4–6 weeks of high-dose intravenous (IV) bactericidal antibiotics",
+      "Single intramuscular injection",
+      "3 days of topical ointment"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"4–6 weeks of high-dose intravenous (IV) bactericidal antibiotics\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9051,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with MRSA infective endocarditis is receiving IV Vancomycin 1 g every 12 hours. Thirty minutes into the infusion, the patient develops flushing of the face, neck, and upper torso with intense pruritus (\"Red Man Syndrome\"). What is the nurse's priority action?",
+    "options": [
+      "Stop/pause the infusion, administer an antihistamine (diphenhydramine) if ordered, and restart at a slower rate (≥ 60–90 min)",
+      "Document a true IgE anaphylactic allergy and permanently discontinue vancomycin",
+      "Increase the infusion rate to finish quickly",
+      "Administer IV epinephrine immediately"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop/pause the infusion, administer an antihistamine (diphenhydramine) if ordered, and restart at a slower rate (≥ 60–90 min)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9052,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which antibiotic regimen is used for synergistic bactericidal therapy in Enterococcus infective endocarditis, and what toxicities must the nurse monitor when using gentamicin?",
+    "options": [
+      "Ampicillin + Gentamicin; monitor for nephrotoxicity (creatinine) and ototoxicity (tinnitus/vertigo)",
+      "Amoxicillin alone; monitor for hyperglycemia",
+      "Clindamycin + Metronidazole; monitor for hyperkalemia",
+      "Azithromycin; monitor for hypocalcemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ampicillin + Gentamicin; monitor for nephrotoxicity (creatinine) and ototoxicity (tinnitus/vertigo)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9053,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 45-year-old woman with a prosthetic mitral valve is scheduled for a dental extraction. According to AHA guidelines, which antibiotic prophylaxis is indicated?",
+    "options": [
+      "Amoxicillin 2 g PO given 30–60 minutes before the procedure",
+      "No prophylaxis is needed for prosthetic valves",
+      "Ciprofloxacin 500 mg PO for 14 days after the procedure",
+      "IV vancomycin for 7 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Amoxicillin 2 g PO given 30–60 minutes before the procedure\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9054,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cardiac condition does NOT require routine antibiotic prophylaxis before dental procedures under current AHA guidelines?",
+    "options": [
+      "Mitral valve prolapse (MVP) without prior endocarditis",
+      "Prosthetic heart valve",
+      "Previous history of infective endocarditis",
+      "Unrepaired cyanotic congenital heart disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mitral valve prolapse (MVP) without prior endocarditis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9055,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with native-valve infective endocarditis asks why blood thinners (warfarin or heparin) are not being started to dissolve the vegetation on his mitral valve. What is the nurse's best explanation?",
+    "options": [
+      "Anticoagulants do not dissolve bacterial vegetations and significantly increase the risk of fatal hemorrhagic stroke",
+      "Anticoagulants cause vegetations to grow faster",
+      "Heparin inactivates all antibiotics",
+      "Warfarin causes tricuspid stenosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anticoagulants do not dissolve bacterial vegetations and significantly increase the risk of fatal hemorrhagic stroke\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 9056,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which of the following is an absolute indication for EARLY surgical valve replacement in infective endocarditis?",
+    "options": [
+      "Mild fever resolving on Day 2 of antibiotics",
+      "Acute heart failure from valve dysfunction, fungal IE, or perivalvular abscess",
+      "Small vegetation (< 4 mm) responding to penicillin",
+      "Positive rheumatoid factor"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Acute heart failure from valve dysfunction, fungal IE, or perivalvular abscess\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9057,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient receiving IV Vancomycin for infective endocarditis has a trough level drawn 30 minutes before the 4th dose. The result is 28 mcg/mL (target 15–20 mcg/mL), and serum creatinine rose from 0.9 to 1.8 mg/dL. What is the nurse's priority action?",
+    "options": [
+      "Hold the next scheduled vancomycin dose and notify the physician/pharmacist immediately",
+      "Administer the dose on schedule and recheck next week",
+      "Double the infusion rate",
+      "Give oral furosemide without an order"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold the next scheduled vancomycin dose and notify the physician/pharmacist immediately\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 9058,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When is a vancomycin trough level typically drawn to assess steady-state therapeutic dosing?",
+    "options": [
+      "Immediately after the 1st dose finishes",
+      "30 minutes before the 4th (or 5th) dose",
+      "Randomly at midnight",
+      "2 hours after the 1st dose"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"30 minutes before the 4th (or 5th) dose\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9059,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 55-year-old patient with infective endocarditis is being discharged home with a Peripherally Inserted Central Catheter (PICC) to complete 4 weeks of outpatient IV ceftriaxone. Which discharge teaching point is MOST critical?",
+    "options": [
+      "Maintain strict hand hygiene/asepsis with PICC care, complete the full antibiotic course, and report recurrent fever immediately",
+      "Remove the PICC line at home as soon as fever subsides",
+      "Submerge the PICC dressing in bathwater daily",
+      "Skip doses if feeling fatigued"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain strict hand hygiene/asepsis with PICC care, complete the full antibiotic course, and report recurrent fever immediately\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 9060,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which daily oral hygiene practice is recommended for patients at high risk for infective endocarditis to prevent transient bacteremia?",
+    "options": [
+      "Maintain good oral health with a soft-bristled toothbrush and regular dental checkups (avoiding aggressive flossing/irrigation if gums bleed)",
+      "Avoid brushing teeth altogether",
+      "Use a stiff-bristled brush vigorously",
+      "Routine daily prophylactic antibiotics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain good oral health with a soft-bristled toothbrush and regular dental checkups (avoiding aggressive flossing/irrigation if gums bleed)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9061,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is monitoring a patient with infective endocarditis who has been afebrile for 4 days on IV antibiotics. On Day 5, the patient's temperature spikes to 38.9°C again, and a new diastolic murmur is heard. What does persistent or recurrent fever on therapy indicate?",
+    "options": [
+      "Perivalvular abscess, drug fever, metastatic infection, or resistant organism requiring urgent re-evaluation",
+      "Normal healing response",
+      "Dehydration only",
+      "Successful eradication of bacteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perivalvular abscess, drug fever, metastatic infection, or resistant organism requiring urgent re-evaluation\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9062,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing assessment should be performed every 2–4 hours in a patient hospitalized with acute left-sided infective endocarditis?",
+    "options": [
+      "Focused neurological checks, cardiac/lung auscultation, peripheral pulses, and urine output/color",
+      "Daily height measurement",
+      "Weekly visual acuity only",
+      "Abdominal circumference once a week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Focused neurological checks, cardiac/lung auscultation, peripheral pulses, and urine output/color\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 9063,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with a history of infective endocarditis asks the nurse if she needs antibiotic prophylaxis before undergoing a routine screening colonoscopy without active GI infection. What is the correct teaching?",
+    "options": [
+      "Routine IE antibiotic prophylaxis is NOT recommended for GI or GU procedures (only for invasive dental procedures in highest-risk patients)",
+      "Yes, take 2 g amoxicillin before every colonoscopy",
+      "Yes, take IV gentamicin before all endoscopies",
+      "Colonoscopy is permanently contraindicated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Routine IE antibiotic prophylaxis is NOT recommended for GI or GU procedures (only for invasive dental procedures in highest-risk patients)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 9064,
+    "examTags": [
+      "MSN_INFECTIVE_ENDOCARDITIS_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 29-year-old man recovering from tricuspid valve infective endocarditis related to IV drug use is clinically stable and ready for discharge planning. Which multidisciplinary intervention is essential to prevent fatal recurrence?",
+    "options": [
+      "Substance use disorder counseling, addiction medicine referral, and safe-injection/harm-reduction education",
+      "Prescribing lifelong oral anticoagulants",
+      "Advising him to avoid all physical exercise permanently",
+      "Scheduling weekly chest X-rays for 5 years"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Substance use disorder counseling, addiction medicine referral, and safe-injection/harm-reduction education\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

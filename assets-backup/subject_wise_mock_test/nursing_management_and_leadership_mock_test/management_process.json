@@ -1,0 +1,827 @@
+[
+  {
+    "id": 24697,
+    "question": "Classic management functions (as in POSDCORB and management texts) include planning, organizing, staffing, directing/leading, and:",
+    "options": [
+      "Controlling",
+      "Guessing",
+      "Ignoring outcomes",
+      "Avoiding feedback"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Controlling",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24698,
+    "question": "In the POSDCORB acronym (Luther Gulick), Organizing, Staffing, Directing, Coordinating, Reporting, and: \"POSDCORB\" stands for Planning,",
+    "options": [
+      "Budgeting",
+      "Boarding",
+      "Bargaining",
+      "Broadcasting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Budgeting",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24699,
+    "question": "3. \"Planning\" as the foundational step of the management process involves:",
+    "options": [
+      "Defining goals/objectives, forecasting conditions, choosing courses of action, and establishing steps and resources",
+      "Acting without targets",
+      "Grading completed work only",
+      "Hiring staff without role definitions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Defining goals/objectives, forecasting conditions, choosing courses of action, and establishing steps and resources",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24700,
+    "question": "Strategic planning differs from operational planning because strategic planning typically focuses on:",
+    "options": [
+      "Long-term organizational direction, positioning, and major priorities, whereas operational planning details day-to-day/short-term execution",
+      "Daily supply checklists only",
+      "Replacing strategy with random tasks",
+      "Ignoring resource limits"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Long-term organizational direction, positioning, and major priorities, whereas operational planning details day-to-day/short-term execution",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24701,
+    "question": "Tactical (medium-range) planning generally bridges:",
+    "options": [
+      "High-level strategic goals and concrete unit-level operational schedules, budgets, and workflows",
+      "Past mistakes and zero action",
+      "Only personal hobbies",
+      "Unrelated departments"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: High-level strategic goals and concrete unit-level operational schedules, budgets, and workflows",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24702,
+    "question": "6. \"Standing plans\" in planning include policies, procedures, and:",
+    "options": [
+      "Rules (ongoing guides for recurring situations), whereas single-use plans cover one-time projects or budgets",
+      "One-time event budgets only",
+      "Unwritten rumors",
+      "Cancelled meetings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Rules (ongoing guides for recurring situations), whereas single-use plans cover one-time projects or budgets",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24703,
+    "question": "A \"policy\" differs from a \"procedure\" because a policy states:",
+    "options": [
+      "Broad guiding principles/intent for decision-making, whereas a procedure specifies step-by-step sequence of actions",
+      "A rigid step list with no purpose",
+      "Only financial numbers",
+      "An optional suggestion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Broad guiding principles/intent for decision-making, whereas a procedure specifies step-by-step sequence of actions",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24704,
+    "question": "8. \"Organizing\" in the management process centers on:",
+    "options": [
+      "Grouping tasks, defining roles and responsibilities, establishing reporting relationships, and allocating authority and resources",
+      "Writing final performance appraisals only",
+      "Setting mission statements without structure",
+      "Measuring variance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Grouping tasks, defining roles and responsibilities, establishing reporting relationships, and allocating authority and resources",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24705,
+    "question": "Departmentalization can be structured by function, service/program, geography, process, or:",
+    "options": [
+      "Client/patient/customer group",
+      "Alphabetical shoe size",
+      "Random chance",
+      "Wall color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Client/patient/customer group",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24706,
+    "question": "10. \"Staffing\" in the management process encompasses human resource planning, recruitment, selection, onboarding/orientation, scheduling, development, and:",
+    "options": [
+      "Retention and competency/performance support",
+      "Ignoring workload and skill mix",
+      "Arbitrary hiring without criteria",
+      "Skipping orientation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Retention and competency/performance support",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24707,
+    "question": "11. \"Skill mix\" in staffing refers to:",
+    "options": [
+      "The proportion and combination of different qualification/competency levels among personnel assigned to deliver care or work",
+      "Mixing coffee and tea",
+      "Total number of chairs",
+      "Overtime pay rates alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The proportion and combination of different qualification/competency levels among personnel assigned to deliver care or work",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24708,
+    "question": "12. \"Directing\" (or leading/actuating) in the management process focuses on:",
+    "options": [
+      "Guiding, motivating, supervising, and communicating with people to put plans into effective action",
+      "Drawing org charts in a vacuum",
+      "Closing books at year-end only",
+      "Avoiding human contact"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Guiding, motivating, supervising, and communicating with people to put plans into effective action",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24709,
+    "question": "Effective supervision during the directing phase balances task guidance with:",
+    "options": [
+      "Clear expectations, coaching/support, timely feedback, and safety oversight",
+      "Constant public criticism",
+      "Total neglect",
+      "Unclear rules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear expectations, coaching/support, timely feedback, and safety oversight",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24710,
+    "question": "14. \"Controlling\" in the management process involves three core steps: establishing standards, measuring actual performance, and:",
+    "options": [
+      "Comparing performance against standards and taking corrective or adaptive action",
+      "Firing everyone whenever a number varies",
+      "Hiding variance reports",
+      "Abolishing goals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Comparing performance against standards and taking corrective or adaptive action",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24711,
+    "question": "15. \"Feedforward (preliminary/preventive) control\" occurs:",
+    "options": [
+      "Before work begins or prior to an event—checking inputs, readiness, competencies, and safeguards upfront",
+      "Only after a project ends",
+      "While an error is already happening with no prevention",
+      "Never in management"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Before work begins or prior to an event—checking inputs, readiness, competencies, and safeguards upfront",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24712,
+    "question": "16. \"Concurrent (real-time) control\" takes place:",
+    "options": [
+      "During active execution/processes to monitor quality and adjust course promptly",
+      "Five years after closure",
+      "Before planning starts",
+      "Without observation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: During active execution/processes to monitor quality and adjust course promptly",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24713,
+    "question": "17. \"Feedback (post-action) control\" occurs after an activity is completed and is useful for:",
+    "options": [
+      "Evaluating outcomes, learning what worked or failed, and informing future planning and improvement",
+      "Preventing problems before they start",
+      "Replacing real-time safety checks",
+      "Skipping future cycles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Evaluating outcomes, learning what worked or failed, and informing future planning and improvement",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24714,
+    "question": "The management process is best viewed as:",
+    "options": [
+      "Continuous, iterative, and interconnected rather than a rigid one-time linear sequence",
+      "A single step done once per decade",
+      "Completely disconnected from feedback",
+      "Identical to one person's opinion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Continuous, iterative, and interconnected rather than a rigid one-time linear sequence",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24715,
+    "question": "In rational decision-making, defining the real problem accurately comes before generating solutions because:",
+    "options": [
+      "Solving a symptom rather than the root cause wastes effort and leaves the underlying problem intact",
+      "Problem definition is optional",
+      "Solutions never fail",
+      "Speed beats accuracy always"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Solving a symptom rather than the root cause wastes effort and leaves the underlying problem intact",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24716,
+    "question": "20. \"Root cause analysis\" (RCA) after an adverse event or recurring bottleneck aims to uncover:",
+    "options": [
+      "Underlying systemic, process, communication, or resource factors rather than stopping at surface blame",
+      "A convenient scapegoat only",
+      "Excuses to skip policy",
+      "Financial profit alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Underlying systemic, process, communication, or resource factors rather than stopping at surface blame",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24717,
+    "question": "SWOT analysis in planning examines internal Strengths and Weaknesses alongside external:",
+    "options": [
+      "Opportunities and Threats",
+      "Outputs and Targets",
+      "Orders and Taxes",
+      "Opinions and Trials"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Opportunities and Threats",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24718,
+    "question": "SMART objectives in planning are typically Specific, Measurable, Achievable, Relevant, and:",
+    "options": [
+      "Time-bound",
+      "Theoretical",
+      "Trivial",
+      "Tentative"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Time-bound",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24719,
+    "question": "23. \"Management by Objectives\" (MBO) emphasizes:",
+    "options": [
+      "Mutually agreed, clear objectives aligned across levels, participative planning, and periodic review of results",
+      "Secret targets hidden from staff",
+      "Zero review of outcomes",
+      "Ignoring individual roles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Mutually agreed, clear objectives aligned across levels, participative planning, and periodic review of results",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24720,
+    "question": "24. \"Budgeting\" in the management process serves as both:",
+    "options": [
+      "A financial/resource plan for allocating funds and a control benchmark for monitoring actual spending",
+      "A replacement for all clinical or operational judgment",
+      "A static document never reviewed",
+      "An optional wish list"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A financial/resource plan for allocating funds and a control benchmark for monitoring actual spending",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24721,
+    "question": "25. \"Variance\" in budget or performance control refers to:",
+    "options": [
+      "The difference between planned/budgeted/standard figures and actual performance",
+      "Total staff headcount",
+      "Building height",
+      "Holiday dates"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The difference between planned/budgeted/standard figures and actual performance",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24722,
+    "question": "26. \"Operating (recurrent) budgets\" generally cover:",
+    "options": [
+      "Ongoing day-to-day revenues and expenses such as salaries, supplies, utilities, and routine maintenance",
+      "Long-term major physical assets/equipment or construction only",
+      "Unrelated personal loans",
+      "Future decades"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Ongoing day-to-day revenues and expenses such as salaries, supplies, utilities, and routine maintenance",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24723,
+    "question": "27. \"Capital budgets\" typically plan for:",
+    "options": [
+      "Major long-lived assets, renovations, or high-cost equipment with multi-year useful life",
+      "Daily office pens",
+      "One-hour snacks",
+      "Petty cash receipts only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Major long-lived assets, renovations, or high-cost equipment with multi-year useful life",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24724,
+    "question": "28. \"Zero-based budgeting\" requires justifying expenses from:",
+    "options": [
+      "A zero base each cycle based on current needs and priorities rather than automatically rolling over prior budgets",
+      "Double last year's numbers automatically",
+      "Zero data",
+      "Guesswork"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A zero base each cycle based on current needs and priorities rather than automatically rolling over prior budgets",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24725,
+    "question": "29. \"Incremental budgeting\" typically starts from:",
+    "options": [
+      "The prior period's budget baseline and makes incremental adjustments for expected changes",
+      "Zero every day",
+      "Random numbers",
+      "Outside opinions only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: The prior period's budget baseline and makes incremental adjustments for expected changes",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24726,
+    "question": "The PDCA (Plan-Do-Study/Check-Act) cycle is widely used in process management to:",
+    "options": [
+      "Test changes on a small scale, study data/results, and standardize or adjust actions iteratively",
+      "Lock in flaws permanently",
+      "Avoid measurement",
+      "Skip planning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Test changes on a small scale, study data/results, and standardize or adjust actions iteratively",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24727,
+    "question": "31. \"Benchmarking\" in performance management involves:",
+    "options": [
+      "Comparing processes and metrics against high-performing peers, standards, or prior baselines to learn and improve",
+      "Marking benches in a park",
+      "Ignoring external best practices",
+      "Faking metrics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Comparing processes and metrics against high-performing peers, standards, or prior baselines to learn and improve",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24728,
+    "question": "32. \"Key Performance Indicators\" (KPIs) or quality metrics are most useful when they are:",
+    "options": [
+      "Meaningful, valid, reliably collected, tied to core goals, and paired with action rather than gaming",
+      "Arbitrary numbers collected and never used",
+      "Easy to game at the expense of quality",
+      "Unclear in definition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Meaningful, valid, reliably collected, tied to core goals, and paired with action rather than gaming",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24729,
+    "question": "33. \"Bottleneck\" in an operational process refers to:",
+    "options": [
+      "A step, resource, or constraint whose limited capacity restricts overall throughput of the process",
+      "A glass bottle",
+      "Extra unused capacity",
+      "Final celebration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A step, resource, or constraint whose limited capacity restricts overall throughput of the process",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24730,
+    "question": "34. \"Standard Operating Procedures\" (SOPs) help operational management by:",
+    "options": [
+      "Documenting consistent, safe, repeatable steps for routine or high-risk tasks",
+      "Replacing critical thinking when conditions change",
+      "Hiding instructions from staff",
+      "Increasing variation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Documenting consistent, safe, repeatable steps for routine or high-risk tasks",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24731,
+    "question": "35. \"Change management\" during a process or structural shift is critical because people often experience:",
+    "options": [
+      "Uncertainty, workflow disruption, or loss of familiarity unless communicated, supported, and co- navigated thoughtfully",
+      "Zero reaction to any change",
+      "Instant mastery without practice",
+      "No need for clarity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Uncertainty, workflow disruption, or loss of familiarity unless communicated, supported, and co- navigated thoughtfully",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24732,
+    "question": "Kurt Lewin's classic three-step change model outlines:",
+    "options": [
+      "Unfreezing, moving/changing, and refreezing",
+      "Planning, hiring, and firing",
+      "Budgeting, auditing, and closing",
+      "Talking, ignoring, and forgetting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Unfreezing, moving/changing, and refreezing",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24733,
+    "question": "37. \"Risk management\" in the management process involves identifying potential hazards, assessing likelihood and impact, and:",
+    "options": [
+      "Implementing controls/mitigation, monitoring risks, and maintaining contingency plans",
+      "Pretending risks do not exist",
+      "Ignoring incident reports",
+      "Eliminating all planning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Implementing controls/mitigation, monitoring risks, and maintaining contingency plans",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24734,
+    "question": "38. \"Scheduling\" and workload balancing in staffing help prevent:",
+    "options": [
+      "Chronic fatigue, coverage gaps, uneven burden, and safety compromises",
+      "Fair rest",
+      "Clear rosters",
+      "Skill matching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Chronic fatigue, coverage gaps, uneven burden, and safety compromises",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24735,
+    "question": "39. \"Orientation and onboarding\" for newly hired or transferred staff supports the management process by:",
+    "options": [
+      "Clarifying expectations, workflows, safety protocols, resources, and competency readiness",
+      "Throwing newcomers into complex duties unguided on day one",
+      "Skipping policies",
+      "Avoiding feedback"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clarifying expectations, workflows, safety protocols, resources, and competency readiness",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24736,
+    "question": "40. \"Performance appraisal / evaluation\" is most constructive when it uses:",
+    "options": [
+      "Clear, job-related criteria, ongoing coaching/evidence across the period, two-way dialogue, and development goals",
+      "Only one single vague impression at year-end",
+      "Personal bias",
+      "Secret criteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear, job-related criteria, ongoing coaching/evidence across the period, two-way dialogue, and development goals",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24737,
+    "question": "41. \"Matrix organization\" structures combine:",
+    "options": [
+      "Functional/departmental reporting lines with cross-functional project, program, or product/service lines",
+      "No reporting lines at all",
+      "Only temporary volunteers",
+      "Zero coordination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Functional/departmental reporting lines with cross-functional project, program, or product/service lines",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24738,
+    "question": "A potential challenge in a matrix structure is:",
+    "options": [
+      "Dual reporting ambiguity or competing priorities unless roles and decision rights are clearly negotiated",
+      "Too much clarity",
+      "Lack of cross-functional contact",
+      "Zero need for communication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Dual reporting ambiguity or competing priorities unless roles and decision rights are clearly negotiated",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24739,
+    "question": "43. \"Gantt charts\" and project milestones in planning help managers:",
+    "options": [
+      "Visualize task timelines, sequence/dependencies, target dates, and progress against schedule",
+      "Calculate profit margins",
+      "Write legal contracts",
+      "Replace team check-ins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Visualize task timelines, sequence/dependencies, target dates, and progress against schedule",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24740,
+    "question": "44. \"Contingency plans\" are prepared during planning to address:",
+    "options": [
+      "Plausible disruptions, surges, or unexpected setbacks so response is rapid and orderly",
+      "Only ideal zero-problem scenarios",
+      "Past history",
+      "Routine snacks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Plausible disruptions, surges, or unexpected setbacks so response is rapid and orderly",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24741,
+    "question": "45. \"Motivation\" in the directing/leading function is strengthened when managers align meaningful work with:",
+    "options": [
+      "Fair treatment, competence growth, autonomy within boundaries, recognition, and supportive conditions",
+      "Constant fear and disrespect",
+      "Unclear goals",
+      "Ignored effort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Fair treatment, competence growth, autonomy within boundaries, recognition, and supportive conditions",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24742,
+    "question": "46. \"Reporting\" in the management process is most useful when reports are:",
+    "options": [
+      "Accurate, timely, concise, focused on key trends/exceptions, and linked to decisions",
+      "Inflated or delayed until too late to act",
+      "Buried in raw data with no takeaway",
+      "Fabricated"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Accurate, timely, concise, focused on key trends/exceptions, and linked to decisions",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24743,
+    "question": "47. \"Inventory and supply management\" within operational control helps prevent both:",
+    "options": [
+      "Stockouts of essential items and costly waste from expiration, damage, or over-ordering",
+      "Accurate counts",
+      "Safe storage",
+      "Demand tracking"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Stockouts of essential items and costly waste from expiration, damage, or over-ordering",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24744,
+    "question": "48. \"Just-in-time\" or lean principles aim to reduce waste by:",
+    "options": [
+      "Eliminating non-value-adding steps, waiting, excess motion, and rework while safeguarding reliability",
+      "Adding extra unnecessary steps",
+      "Ignoring quality",
+      "Hiding delays"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Eliminating non-value-adding steps, waiting, excess motion, and rework while safeguarding reliability",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24745,
+    "question": "49. \"Escalation pathways\" in operational processes specify:",
+    "options": [
+      "When, how, and to whom urgent issues or out-of-range thresholds are raised for timely resolution",
+      "How to hide emergencies",
+      "How to delay critical help",
+      "Random phone calls"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: When, how, and to whom urgent issues or out-of-range thresholds are raised for timely resolution",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24746,
+    "question": "50. \"Audit\" and quality review in controlling are most effective when framed around:",
+    "options": [
+      "System learning, compliance with safety/quality standards, and constructive action plans rather than punitive witch-hunts alone",
+      "Fudging numbers to look good",
+      "Ignoring findings",
+      "One-time checklists with zero follow-up"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: System learning, compliance with safety/quality standards, and constructive action plans rather than punitive witch-hunts alone",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24747,
+    "question": "51. \"Resource allocation\" in planning and organizing requires weighing trade-offs because:",
+    "options": [
+      "Time, budget, space, and personnel are finite, so choosing one priority often shapes capacity for others",
+      "Resources are infinite",
+      "Priorities never compete",
+      "Trade-offs do not exist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Time, budget, space, and personnel are finite, so choosing one priority often shapes capacity for others",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24748,
+    "question": "52. \"Decision fatigue\" can affect managers when:",
+    "options": [
+      "Heavy streams of choices accumulate under stress, making routines, clear criteria, and pacing valuable",
+      "Decisions are simple and rare",
+      "Priorities are crystal clear",
+      "Rest is prioritized"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Heavy streams of choices accumulate under stress, making routines, clear criteria, and pacing valuable",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24749,
+    "question": "53. \"Satisficing\" (Herbert Simon) in decision-making describes choosing:",
+    "options": [
+      "An option that meets satisfactory/acceptable criteria under real-world time and information limits rather than endlessly searching for an elusive \"perfect\" option",
+      "A harmful option deliberately",
+      "No option at all",
+      "Unlimited search forever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: An option that meets satisfactory/acceptable criteria under real-world time and information limits rather than endlessly searching for an elusive \"perfect\" option",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24750,
+    "question": "When evaluating whether a management process is working well in practice, the strongest indicator is:",
+    "options": [
+      "Consistent, safe, equitable delivery of intended outcomes and continuous learning over time",
+      "Thick binders sitting unused on a shelf",
+      "Long meetings with no decisions",
+      "Unchecked errors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Consistent, safe, equitable delivery of intended outcomes and continuous learning over time",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  },
+  {
+    "id": 24751,
+    "question": "The overarching purpose of the management process is to:",
+    "options": [
+      "Mobilize people, resources, and workflows purposefully to achieve shared goals safely, effectively, and sustainably",
+      "Create bureaucracy for its own sake",
+      "Centralize all trivia",
+      "Avoid accountability"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Mobilize people, resources, and workflows purposefully to achieve shared goals safely, effectively, and sustainably",
+    "tags": [
+      "subject_nml_management_process"
+    ]
+  }
+]

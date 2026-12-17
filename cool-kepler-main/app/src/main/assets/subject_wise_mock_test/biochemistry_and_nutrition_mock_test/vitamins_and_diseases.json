@@ -1,0 +1,852 @@
+[
+  {
+    "id": 23551,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A 4-year-old child from a rural community presents with difficulty seeing in dim light, dry conjunctiva with foamy triangular patches on the sclera, and dry rough skin. Which vitamin deficiency is most likely?",
+    "options": [
+      "Vitamin A (Retinol)",
+      "Vitamin D (Cholecalciferol)",
+      "Vitamin E (Tocopherol)",
+      "Vitamin K (Phylloquinone)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Night blindness (nyctalopia), xerophthalmia, and Bitot spots (foamy triangular spots on the bulbar conjunctiva) are classic clinical manifestations of Vitamin A deficiency due to impaired rhodopsin regeneration and keratinization of epithelial tissues."
+  },
+  {
+    "id": 23552,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A pregnant woman in her first trimester is advised by the antenatal nurse to ensure adequate dietary intake of folic acid. Which statement accurately describes the role of Vitamin B9 (Folic Acid)?",
+    "options": [
+      "Prevents neural tube defects and supports DNA synthesis and erythropoiesis",
+      "Enhances calcium absorption from the small intestine",
+      "Acts as a cofactor in gamma-carboxylation of clotting factors II, VII, IX, and X",
+      "Prevents lipid peroxidation of cell membranes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Folic acid (Vitamin B9) is essential for one-carbon transfer reactions, purine/thymidylate synthesis, red blood cell maturation, and neural tube closure during early embryogenesis."
+  },
+  {
+    "id": 23553,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A chronic alcoholic is admitted to the emergency department with confusion, ophthalmoplegia, and ataxia. The nurse anticipates immediate IV administration of which vitamin prior to glucose infusion?",
+    "options": [
+      "Thiamine (Vitamin B1)",
+      "Riboflavin (Vitamin B2)",
+      "Pyridoxine (Vitamin B6)",
+      "Cyanocobalamin (Vitamin B12) Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 1 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thiamine pyrophosphate (TPP) is a required cofactor for pyruvate dehydrogenase and alpha- ketoglutarate dehydrogenase. Giving glucose without thiamine in thiamine-deficient patients precipitates acute Wernicke encephalopathy."
+  },
+  {
+    "id": 23554,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which clinical manifestations are characteristic of Pellagra caused by niacin (Vitamin B3) deficiency? Select all that apply.",
+    "options": [
+      "Photosensitive dermatitis (Casal necklace)",
+      "Diarrhea",
+      "Dementia",
+      "Bowed legs and rachitic rosary 5. Cheilosis and magenta tongue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Niacin (Vitamin B3, derived from tryptophan) deficiency causes Pellagra, classically remembered as the \"3 Ds\" (Dermatitis, Diarrhea, Dementia) and a 4th \"D\" (Death) if untreated. Bowed legs occur in rickets (Vitamin D), and cheilosis/magenta tongue occur in riboflavin (Vitamin B2) deficiency."
+  },
+  {
+    "id": 23555,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client receiving long-term isoniazid (INH) therapy for pulmonary tuberculosis develops peripheral neuropathy with numbness and tingling in the feet. Which vitamin should be co-administered to prevent or treat this condition?",
+    "options": [
+      "Pyridoxine (Vitamin B6)",
+      "Biotin (Vitamin B7)",
+      "Pantothenic acid (Vitamin B5)",
+      "Ascorbic acid (Vitamin C)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Isoniazid depletes pyridoxal phosphate (active Vitamin B6), impairing neurotransmitter synthesis and causing peripheral neuropathy; co-administration of pyridoxine prevents this adverse effect."
+  },
+  {
+    "id": 23556,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A strict vegan who has followed the diet for 6 years presents with macrocytic megaloblastic anemia, glossitis, and paresthesia without elevation of serum folate. Which deficiency is present?",
+    "options": [
+      "Cobalamin (Vitamin B12)",
+      "Ascorbic acid (Vitamin C)",
+      "Tocopherol (Vitamin E)",
+      "Phylloquinone (Vitamin K) Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 2 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin B12 is found almost exclusively in animal products; deficiency causes megaloblastic anemia and subacute combined degeneration of the spinal cord (demyelination), unlike folate deficiency which lacks neurological deficits."
+  },
+  {
+    "id": 23557,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A sailor on a long sea voyage with no access to fresh fruits or vegetables presents with spongy bleeding gums, petechiae, perifollicular hemorrhage, and poor wound healing. Which vitamin deficiency explains these findings?",
+    "options": [
+      "Vitamin C (Ascorbic acid)",
+      "Vitamin A (Retinol)",
+      "Vitamin D (Calciferol)",
+      "Vitamin K (Menaquinone)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ascorbic acid is required as a reducing agent for prolyl and lysyl hydroxylases during collagen synthesis; deficiency causes scurvy, characterized by fragile capillaries, bleeding gums, and impaired healing."
+  },
+  {
+    "id": 23558,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which biochemical role does Vitamin C play in facilitating iron absorption from plant-based (non-heme) foods?",
+    "options": [
+      "Reduces ferric iron (Fe3+) to the more soluble ferrous iron (Fe2+) in the intestinal lumen",
+      "Binds iron to albumin for transport in plasma",
+      "Converts hemoglobin into myoglobin in skeletal muscle",
+      "Inhibits hepcidin synthesis permanently in hepatocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin C maintains iron in the reduced ferrous (Fe2+) state and forms a soluble chelate with iron in the acidic environment of the stomach, enhancing non-heme iron absorption."
+  },
+  {
+    "id": 23559,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A 14-month-old infant exclusively breastfed without supplementation and living in an area with minimal sunlight exposure is brought to the clinic with craniotabes, widened wrists, and delayed closure of the anterior fontanelle. Which condition is present?",
+    "options": [
+      "Rickets due to Vitamin D deficiency",
+      "Osteoporosis due to Vitamin C deficiency",
+      "Beriberi due to Vitamin B1 deficiency",
+      "Kwashiorkor due to protein deficiency Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 3 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin D (1,25-dihydroxyvitamin D3) regulates calcium and phosphate homeostasis for bone mineralization; deficiency in growing children causes rickets, whereas in adults it causes osteomalacia."
+  },
+  {
+    "id": 23560,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which organ is responsible for the second hydroxylation step that converts 25- hydroxyvitamin D into the biologically active hormone calcitriol (1,25- dihydroxyvitamin D3)?",
+    "options": [
+      "Kidney (proximal renal tubule via 1-alpha-hydroxylase)",
+      "Spleen",
+      "Pancreas",
+      "Gallbladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholecalciferol is first hydroxylated in the liver to 25-hydroxyvitamin D (calcidiol) and then in the kidney by 1-alpha-hydroxylase (stimulated by PTH) to active 1,25-dihydroxyvitamin D3 (calcitriol)."
+  },
+  {
+    "id": 23561,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A newborn infant born at home who did not receive a postnatal intramuscular vitamin injection develops generalized bleeding and prolonged prothrombin time (PT) on day 4 of life. Which vitamin is deficient?",
+    "options": [
+      "Vitamin K",
+      "Vitamin E",
+      "Vitamin A",
+      "Vitamin B12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Newborns have sterile guts (lacking vitamin K-producing bacteria), low placental transfer of vitamin K, and low vitamin K content in breast milk, placing them at risk for hemorrhagic disease of the newborn without prophylactic vitamin K."
+  },
+  {
+    "id": 23562,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which coagulation factors and anticoagulant proteins require Vitamin K-dependent gamma-carboxylation of glutamate residues for biological activity? Select all that apply.",
+    "options": [
+      "Factors II, VII, IX, and X",
+      "Protein C and Protein S",
+      "Factor VIII and von Willebrand factor",
+      "Fibrinogen (Factor I)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin K is a cofactor for gamma-glutamyl carboxylase, which activates clotting factors II, VII, IX, and X as well as anticoagulant proteins C and S by enabling calcium binding to Gla domains. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 4 of 17"
+  },
+  {
+    "id": 23563,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A premature infant with fat malabsorption develops hemolytic anemia, edema, and ataxia. Which fat-soluble vitamin acts primarily as a chain-breaking antioxidant to protect polyunsaturated fatty acids in cell membranes?",
+    "options": [
+      "Vitamin E (Alpha-tocopherol)",
+      "Vitamin A (Beta-carotene)",
+      "Vitamin D2 (Ergocalciferol)",
+      "Vitamin K1 (Phylloquinone)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alpha-tocopherol (Vitamin E) scavenges free radicals and prevents lipid peroxidation of erythrocyte and neuronal membranes; deficiency in premature infants or fat malabsorption syndromes causes hemolytic anemia and spinocerebellar ataxia."
+  },
+  {
+    "id": 23564,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with celiac disease or chronic pancreatitis is at high risk for deficiencies of which group of vitamins?",
+    "options": [
+      "Fat-soluble vitamins (A, D, E, K)",
+      "Water-soluble vitamins (B1, B2, B6, C) exclusively",
+      "Only Vitamin B12 and Vitamin C",
+      "None, because vitamins do not require bile or micelles for absorption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamins A, D, E, and K are absorbed along with dietary lipids via micelle formation dependent on bile salts and pancreatic lipases; steatorrhea and fat malabsorption lead to deficiencies of these fat-soluble vitamins."
+  },
+  {
+    "id": 23565,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with pernicious anemia has an autoimmune destruction of gastric parietal cells. Why does oral Vitamin B12 fail to correct the deficiency in pernicious anemia?",
+    "options": [
+      "Lack of intrinsic factor prevents Vitamin B12 absorption in the terminal ileum",
+      "Stomach acid is required to convert Vitamin B12 into glucose",
+      "Pancreatic amylase destroys Vitamin B12 in the duodenum",
+      "The liver cannot store Vitamin B12 in pernicious anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Parietal cells secrete intrinsic factor, a glycoprotein required to bind dietary Vitamin B12 and facilitate its receptor-mediated uptake in the terminal ileum. Without intrinsic factor, parenteral or high- dose alternative routes are needed. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 5 of 17"
+  },
+  {
+    "id": 23566,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which vitamin deficiency is associated with angular cheilitis, stomatitis, seborrheic dermatitis around the nose, and corneal vascularization?",
+    "options": [
+      "Riboflavin (Vitamin B2)",
+      "Thiamine (Vitamin B1)",
+      "Niacin (Vitamin B3)",
+      "Biotin (Vitamin B7)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Riboflavin forms the active coenzymes FMN and FAD, essential for redox reactions and electron transport; deficiency (ariboflavinosis) produces cheilosis, glossitis, seborrheic dermatitis, and ocular changes."
+  },
+  {
+    "id": 23567,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client who consumes large quantities of raw egg whites daily for several months develops alopecia, scaly dermatitis, and lethargy. Which substance in raw egg whites binds to and prevents absorption of Vitamin B7 (Biotin)?",
+    "options": [
+      "Avidin",
+      "Intrinsic factor",
+      "Lactoferrin",
+      "Transferrin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Raw egg white contains avidin, a glycoprotein that binds tightly to biotin and blocks its intestinal absorption; cooking denatures avidin. Biotin is a cofactor for carboxylase enzymes (e.g., pyruvate carboxylase, acetyl-CoA carboxylase)."
+  },
+  {
+    "id": 23568,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which vitamin serves as a structural component of Coenzyme A (CoA) and acyl carrier protein (ACP), playing a central role in fatty acid synthesis and citric acid cycle entry?",
+    "options": [
+      "Pantothenic acid (Vitamin B5)",
+      "Pyridoxine (Vitamin B6)",
+      "Folic acid (Vitamin B9)",
+      "Cobalamin (Vitamin B12)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pantothenic acid (Vitamin B5) is incorporated into Coenzyme A (CoA) and phosphopantetheine of acyl carrier protein, vital for acyl group transfer in carbohydrate, lipid, and amino acid metabolism. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 6 of 17"
+  },
+  {
+    "id": 23569,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client taking warfarin (Coumadin) asks the nurse why sudden large increases in leafy green vegetables like spinach and kale can affect their anticoagulation therapy. What is the correct biochemical explanation?",
+    "options": [
+      "Leafy greens are rich in Vitamin K, which antagonizes warfarin by promoting synthesis of active clotting factors",
+      "Leafy greens inhibit platelet cyclooxygenase irreversibly",
+      "Leafy greens bind warfarin in the bloodstream and excrete it rapidly in urine",
+      "Leafy greens stimulate hepatic CYP2C9 metabolism of aspirin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), reducing active vitamin K needed for clotting factors II, VII, IX, and X. Large intake of vitamin K-rich foods counteracts warfarin's anticoagulant effect and lowers the INR."
+  },
+  {
+    "id": 23570,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is educating parents about preventing hypervitaminosis A in young children. Which practice poses a risk of Vitamin A toxicity?",
+    "options": [
+      "Administering excessive megadoses of preformed retinol supplements over weeks or months",
+      "Eating moderate amounts of carrots and sweet potatoes rich in beta-carotene",
+      "Consuming standard daily recommended amounts from fortified milk",
+      "Walking outdoors in the morning sunlight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preformed Vitamin A (retinol/retinyl esters) is fat-soluble, stored in hepatic stellate cells, and causes hepatotoxicity, increased intracranial pressure, bone pain, and teratogenicity when taken in excess. Beta-carotene conversion to retinol is tightly regulated and rarely causes toxicity (causing harmless carotenemia instead)."
+  },
+  {
+    "id": 23571,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which biochemical reaction requires Vitamin B12 (methylcobalamin) and folate (N5 -methyltetrahydrofolate) working together?",
+    "options": [
+      "Conversion of homocysteine to methionine via methionine synthase",
+      "Decarboxylation of pyruvate to acetyl-CoA",
+      "Hydroxylation of proline to hydroxyproline",
+      "Carboxylation of acetyl-CoA to malonyl-CoA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Methionine synthase requires methylcobalamin (Vitamin B12) to transfer a methyl group from N5 -methyltetrahydrofolate to homocysteine, forming methionine and regenerating tetrahydrofolate (THF) needed for DNA synthesis (\"folate trap\" in B12 deficiency). Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 7 of 17"
+  },
+  {
+    "id": 23572,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with a history of gastrectomy presents with weakness, pallor, and a smooth red beefy tongue. Laboratory tests show elevated serum methylmalonic acid and homocysteine levels. Which deficiency is confirmed?",
+    "options": [
+      "Vitamin B12 deficiency",
+      "Vitamin B1 deficiency",
+      "Vitamin C deficiency",
+      "Vitamin D deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin B12 is a cofactor for methylmalonyl-CoA mutase (converting methylmalonyl-CoA to succinyl-CoA) and methionine synthase. B12 deficiency elevates both methylmalonic acid and homocysteine, whereas folate deficiency elevates only homocysteine."
+  },
+  {
+    "id": 23573,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which vitamin acts as a coenzyme in transamination, decarboxylation of amino acids (such as synthesis of GABA, serotonin, dopamine, and histamine), and heme synthesis (ALA synthase)?",
+    "options": [
+      "Pyridoxal phosphate (Vitamin B6)",
+      "Thiamine pyrophosphate (Vitamin B1)",
+      "Riboflavin (Vitamin B2)",
+      "Biotin (Vitamin B7)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pyridoxal 5' -phosphate (PLP, active Vitamin B6) is essential for aminotransferases (transaminases), amino acid decarboxylases (neurotransmitter synthesis), glycogen phosphorylase, and delta-aminolevulinic acid (ALA) synthase in heme synthesis."
+  },
+  {
+    "id": 23574,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Wet beriberi and dry beriberi are clinical forms of deficiency of which vitamin?",
+    "options": [
+      "Thiamine (Vitamin B1)",
+      "Niacin (Vitamin B3)",
+      "Riboflavin (Vitamin B2)",
+      "Folate (Vitamin B9)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thiamine (Vitamin B1) deficiency causes beriberi: wet beriberi presents with high-output heart failure, cardiomegaly, and peripheral edema, while dry beriberi presents with symmetric peripheral neuropathy and muscle wasting. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 8 of 17"
+  },
+  {
+    "id": 23575,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with Hartnup disease has impaired intestinal and renal transport of neutral amino acids, including tryptophan. Which vitamin deficiency disease are they at risk of developing?",
+    "options": [
+      "Pellagra (Niacin / Vitamin B3 deficiency)",
+      "Scurvy (Vitamin C deficiency)",
+      "Rickets (Vitamin D deficiency)",
+      "Pernicious anemia (Vitamin B12 deficiency)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Approximately 60 mg of dietary tryptophan can be converted into 1 mg of niacin in the body. Impaired tryptophan absorption in Hartnup disease (or carcinoid syndrome where tryptophan is diverted to serotonin) can precipitate pellagra."
+  },
+  {
+    "id": 23576,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A community health nurse is planning a diet to prevent nutritional anemia in an adolescent girl. Which food combination maximizes iron absorption?",
+    "options": [
+      "Lentils and spinach served with lemon juice or bell peppers (Vitamin C)",
+      "Iron supplement taken together with a large cup of black tea or coffee",
+      "Iron supplement taken concurrently with calcium carbonate antacids",
+      "Whole-grain cereal eaten with large amounts of raw bran without vitamin C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin C enhances non-heme iron absorption. Conversely, tannins/polyphenols in tea and coffee, phytates in bran/grains, and excess calcium inhibit non-heme iron absorption."
+  },
+  {
+    "id": 23577,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statement accurately distinguishes water-soluble vitamins from fat-soluble vitamins?",
+    "options": [
+      "Water-soluble vitamins (B-complex and C) are generally not stored in large amounts (except B12) and excess is excreted in urine, whereas fat-soluble vitamins (A, D, E, K) are stored in adipose tissue and liver with higher toxicity potential.",
+      "Fat-soluble vitamins are rapidly excreted in urine every 4 hours.",
+      "Water-soluble vitamins require chylomicrons and bile salts for absorption.",
+      "Vitamin C and Vitamin D are both water-soluble vitamins."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "B-complex vitamins and Vitamin C are water-soluble and largely excreted in urine when intake exceeds body needs (with Vitamin B12 having significant hepatic stores). Vitamins A, D, E, and K are lipid-soluble, stored in fat/liver, and can accumulate to toxic levels. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 9 of 17"
+  },
+  {
+    "id": 23578,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with chronic kidney disease (stage 4) has elevated serum parathyroid hormone (PTH), hypocalcemia, and bone pain. Why is active Vitamin D therapy (calcitriol) often prescribed in chronic kidney disease?",
+    "options": [
+      "Diseased kidneys have reduced 1-alpha-hydroxylase activity, impairing conversion of calcidiol to active calcitriol needed for intestinal calcium absorption",
+      "The kidneys synthesize Vitamin A from Vitamin D",
+      "Calcitriol lowers blood glucose by stimulating insulin release",
+      "Calcitriol replaces erythropoietin in bone marrow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Damaged renal parenchyma loses the ability to convert 25-hydroxyvitamin D into active 1,25- dihydroxyvitamin D3 (calcitriol), leading to decreased intestinal calcium absorption and secondary hyperparathyroidism (renal osteodystrophy)."
+  },
+  {
+    "id": 23579,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with hypervitaminosis D presents with lethargy, polyuria, constipation, confusion, and kidney stones. Which electrolyte abnormality is primarily responsible for these symptoms?",
+    "options": [
+      "Hypercalcemia",
+      "Hypokalemia",
+      "Hyponatremia",
+      "Hypomagnesemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excess Vitamin D increases intestinal calcium absorption and bone resorption, causing hypercalcemia, which leads to polyuria (nephrogenic diabetes insipidus), nephrocalcinosis/renal calculi, constipation, and neuropsychiatric symptoms."
+  },
+  {
+    "id": 23580,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which vitamin deficiency is historically associated with \"burning feet syndrome\" and impaired coenzyme A function?",
+    "options": [
+      "Pantothenic acid (Vitamin B5)",
+      "Vitamin K",
+      "Vitamin D",
+      "Folic acid (Vitamin B9)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pantothenic acid (Vitamin B5) deficiency is rare in humans because it is widespread in foods, but experimentally and in severe malnutrition it has been linked to paresthesia (\"burning feet\"), fatigue, and impaired CoA-dependent metabolism. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 10 of 17"
+  },
+  {
+    "id": 23581,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is counseling a woman of childbearing age who takes carbamazepine or valproic acid for epilepsy and plans to become pregnant. Why is higher-dose folic acid supplementation commonly recommended prior to conception and in early pregnancy?",
+    "options": [
+      "Certain anticonvulsants interfere with folate metabolism and increase the risk of neural tube defects such as spina bifida and anencephaly",
+      "Folic acid prevents gestational diabetes mellitus",
+      "Folic acid stops all epileptic seizures during pregnancy",
+      "Folic acid increases birth weight in preterm infants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neural tube closure occurs within the first 28 days post-conception—often before a pregnancy is recognized. Adequate folate before conception and through the first trimester significantly reduces neural tube defects, especially in women taking folate-antagonizing antiepileptics."
+  },
+  {
+    "id": 23582,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which clinical signs suggest Vitamin A deficiency in a young child? Select all that apply.",
+    "options": [
+      "Night blindness",
+      "Conjunctival xerosis and Bitot spots",
+      "Keratomalacia / corneal softening",
+      "Increased susceptibility to respiratory and diarrheal infections 5. Bowed legs and frontal bossing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vitamin A maintains visual pigment (rhodopsin), epithelial integrity, and mucosal immunity; deficiency causes night blindness, xerophthalmia, Bitot spots, keratomalacia, and increased infection severity. Bowed legs and frontal bossing reflect rickets (Vitamin D)."
+  },
+  {
+    "id": 23583,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client who has undergone Roux-en-Y gastric bypass surgery is at risk for nutritional deficiencies. Which vitamins require lifelong monitoring and supplementation after bariatric surgery? Select all that apply.",
+    "options": [
+      "Vitamin B12",
+      "Thiamine (Vitamin B1)",
+      "Vitamin D",
+      "Vitamin A"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reduced gastric acid/intrinsic factor and bypass of the duodenum/proximal jejunum impair absorption of Vitamin B12, thiamine (especially with persistent vomiting), and fat-soluble vitamins (D, A, E, K). Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 11 of 17"
+  },
+  {
+    "id": 23584,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which vitamin serves as a cofactor for carboxylase enzymes involved in gluconeogenesis and fatty acid synthesis?",
+    "options": [
+      "Biotin (Vitamin B7)",
+      "Pyridoxine (Vitamin B6)",
+      "Cobalamin (Vitamin B12)",
+      "Ascorbic acid (Vitamin C)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Biotin acts as a mobile carboxyl carrier for carboxylases including pyruvate carboxylase (gluconeogenesis), acetyl-CoA carboxylase (fatty acid synthesis), and propionyl-CoA carboxylase."
+  },
+  {
+    "id": 23585,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Why is giving high-dose folic acid alone to a client with undiagnosed Vitamin B12 deficiency dangerous?",
+    "options": [
+      "Folic acid can partially correct the megaloblastic anemia while masking hematologic clues, allowing irreversible neurological damage from B12 deficiency to progress",
+      "Folic acid causes acute renal tubular necrosis in B12 deficiency",
+      "Folic acid precipitates severe hypoglycemia",
+      "Folic acid blocks oxygen binding to hemoglobin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Excess folate bypasses the \"methyl trap\" to support DNA synthesis and improve red blood cell counts temporarily, but it does not prevent or reverse B12-related demyelination and peripheral/spinal neuropathy."
+  },
+  {
+    "id": 23586,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which dietary sources are richest in preformed Vitamin A (retinol)?",
+    "options": [
+      "Liver, egg yolks, butter, and Vitamin A-fortified milk and dairy products",
+      "White polished rice and refined sugar",
+      "Plain distilled water and table salt",
+      "Sunflower oil only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preformed retinol is found in animal foods such as liver, fish liver oils, egg yolks, and fortified dairy products, whereas dark green leafy and orange/yellow vegetables provide provitamin A carotenoids (beta-carotene)."
+  },
+  {
+    "id": 23587,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with chronic alcohol use disorder has a diet consisting mainly of polished white rice and alcohol. Which deficiency disease is classically associated with polished rice consumption? Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 12 of 17",
+    "options": [
+      "Beriberi (Thiamine / Vitamin B1 deficiency)",
+      "Scurvy (Vitamin C deficiency)",
+      "Rickets (Vitamin D deficiency)",
+      "Pernicious anemia (Vitamin B12 deficiency)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Polishing/milling removes the thiamine-rich outer bran/germ layer of rice; populations subsisting largely on polished white rice without thiamine fortification are vulnerable to beriberi."
+  },
+  {
+    "id": 23588,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statement regarding sunlight exposure and Vitamin D synthesis is accurate?",
+    "options": [
+      "Ultraviolet B (UVB) radiation converts 7-dehydrocholesterol in the skin into previtamin D3, which isomerizes to cholecalciferol (Vitamin D3)",
+      "UVA radiation converts cholesterol into Vitamin K in sweat glands",
+      "Sunscreen with SPF 30 has no effect on cutaneous Vitamin D synthesis",
+      "Vitamin D synthesized in the skin requires no further hydroxylation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "UVB photons (290–315 nm) photolyze 7-dehydrocholesterol in epidermal keratinocytes to previtamin D3, followed by thermal isomerization to cholecalciferol, which is then hydroxylated in the liver and kidney."
+  },
+  {
+    "id": 23589,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with osteomalacia complains of diffuse bone aches, muscle weakness, and frequent fractures. Which vitamin and mineral deficiency is most closely linked to osteomalacia in adults?",
+    "options": [
+      "Vitamin D (and associated calcium/phosphate deficiency)",
+      "Vitamin C (Ascorbic acid)",
+      "Vitamin B12 (Cobalamin)",
+      "Biotin (Vitamin B7)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Osteomalacia is defective mineralization of newly formed bone osteoid in adults, primarily resulting from severe Vitamin D deficiency and impaired calcium/phosphate availability."
+  },
+  {
+    "id": 23590,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which laboratory parameter is most commonly measured to assess a client's overall Vitamin D status?",
+    "options": [
+      "Serum 25-hydroxyvitamin D [25(OH)D]",
+      "Serum thiamine pyrophosphate",
+      "Serum ascorbic acid",
+      "Serum phylloquinone Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 13 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serum 25-hydroxyvitamin D [25(OH)D] is the major circulating storage form with a half-life of about 2 to 3 weeks and is the standard clinical test for evaluating Vitamin D sufficiency, insufficiency, or deficiency."
+  },
+  {
+    "id": 23591,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is teaching a client about natural sources of Vitamin E. Which foods are good sources of Vitamin E?",
+    "options": [
+      "Vegetable oils (wheat germ, sunflower, safflower), nuts, and seeds",
+      "Skim milk and egg whites only",
+      "Refined white sugar and honey",
+      "Table salt and vinegar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Plant oils (especially wheat germ, sunflower, and safflower oils), almonds, hazelnuts, and seeds are rich dietary sources of alpha-tocopherol (Vitamin E)."
+  },
+  {
+    "id": 23592,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with prolonged broad-spectrum antibiotic therapy develops nosebleeds and easy bruising. Why can prolonged antibiotic use contribute to Vitamin K deficiency?",
+    "options": [
+      "Broad-spectrum antibiotics suppress intestinal gut flora that synthesize Vitamin K2 (menaquinones)",
+      "Antibiotics destroy Vitamin K in the kidneys",
+      "Antibiotics convert Vitamin K into Vitamin D",
+      "Antibiotics increase dietary absorption of Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Commensal bacteria in the colon synthesize menaquinones (Vitamin K2); prolonged broad- spectrum antibiotic therapy can reduce these bacteria, especially in clients with poor dietary intake or malabsorption."
+  },
+  {
+    "id": 23593,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which statement accurately describes the relationship between Vitamin C and collagen synthesis?",
+    "options": [
+      "Vitamin C is required for hydroxylation of proline and lysine residues to form hydroxyproline and hydroxylysine, stabilizing the collagen triple helix",
+      "Vitamin C breaks down collagen fibers in tendons and ligaments",
+      "Vitamin C replaces calcium in hydroxyapatite crystals",
+      "Vitamin C inhibits fibroblasts from producing extracellular matrix"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hydroxylation of proline and lysine by prolyl and lysyl hydroxylases requires ascorbic acid to keep iron in its reduced Fe2+ state; cross-linking and triple-helix stability fail without Vitamin C. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 14 of 17"
+  },
+  {
+    "id": 23594,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client with alcoholism has been on a \"tea and toast\" diet for weeks and presents with generalized weakness, poor wound healing, and ecchymoses. Which vitamin deficiency is most likely contributing alongside thiamine deficiency?",
+    "options": [
+      "Vitamin C (Ascorbic acid)",
+      "Vitamin D (Calciferol)",
+      "Vitamin K (Phylloquinone)",
+      "Biotin (Vitamin B7)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A restricted diet lacking fresh fruits and vegetables predisposes clients to scurvy (Vitamin C deficiency), presenting with petechiae, ecchymoses, bleeding gums, and impaired wound healing."
+  },
+  {
+    "id": 23595,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which coenzymes are derived from Niacin (Vitamin B3)?",
+    "options": [
+      "NAD+ and NADP+",
+      "FAD and FMN",
+      "TPP (Thiamine pyrophosphate)",
+      "PLP (Pyridoxal phosphate)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Niacin (nicotinic acid and nicotinamide) is the precursor for nicotinamide adenine dinucleotide (NAD+) and nicotinamide adenine dinucleotide phosphate (NADP+), key electron carriers in glycolysis, citric acid cycle, fatty acid oxidation, and pentose phosphate pathway."
+  },
+  {
+    "id": 23596,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A client taking high-dose nicotinic acid (niacin) to lower triglycerides and LDL cholesterol experiences flushing and warmth of the face and upper torso. What nursing advice helps minimize this side effect?",
+    "options": [
+      "Take niacin with meals and consider taking aspirin or an NSAID 30 minutes beforehand if approved by the health care provider",
+      "Take niacin on an empty stomach with hot coffee",
+      "Double the dose if flushing occurs",
+      "Discontinue the medication permanently without telling the provider"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Immediate-release nicotinic acid causes prostaglandin-mediated cutaneous vasodilation (flushing); taking it with food and low-dose aspirin (per provider order) reduces flushing. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 15 of 17"
+  },
+  {
+    "id": 23597,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which vitamin is essential for the regeneration of rhodopsin (visual purple) in retinal rod cells for vision in low light?",
+    "options": [
+      "Vitamin A (11-cis-retinal)",
+      "Vitamin E (Tocopherol)",
+      "Vitamin K (Phylloquinone)",
+      "Vitamin B12 (Cobalamin)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "11-cis-retinal binds opsin to form rhodopsin in rod photoreceptors; light isomerizes 11-cis- retinal to all-trans-retinal, initiating the visual signal cascade. Vitamin A deficiency impairs this cycle, causing night blindness."
+  },
+  {
+    "id": 23598,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "A nurse is reviewing laboratory findings of a client with suspected megaloblastic anemia. Which finding is expected in megaloblastic anemia?",
+    "options": [
+      "Elevated mean corpuscular volume (MCV > 100 fL) and hypersegmented neutrophils",
+      "Decreased MCV (< 80 fL) with microcytic hypochromic red cells",
+      "Elevated serum iron with low transferrin saturation only",
+      "Normal red blood cell size with spherocytes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Deficiencies of Vitamin B12 or folate impair nuclear DNA synthesis while cytoplasmic growth continues, resulting in large oval macrocytes (elevated MCV) and hypersegmented neutrophils on peripheral smear."
+  },
+  {
+    "id": 23599,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which group of individuals requires routine Vitamin D supplementation or monitoring due to increased risk of deficiency?",
+    "options": [
+      "Exclusively breastfed infants, older adults with limited sun exposure, individuals with dark skin living at high latitudes, and clients with fat malabsorption",
+      "Healthy adults eating a balanced diet with daily outdoor sun exposure",
+      "Individuals with hypercalcemia secondary to sarcoidosis",
+      "Clients taking high-dose calcitriol daily"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Breast milk has low Vitamin D content, melanin filters UVB radiation, aging decreases cutaneous 7-dehydrocholesterol synthesis, and malabsorption limits uptake—making these groups vulnerable to deficiency. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 16 of 17"
+  },
+  {
+    "id": 23600,
+    "examTags": [
+      "subject_biochem_vitamins",
+      "vitamins_and_diseases"
+    ],
+    "subject": "Biochemistry & Nutrition",
+    "text": "Which matched pair of vitamin and classic deficiency disorder is correct?",
+    "options": [
+      "Thiamine (B1) – Beriberi; Niacin (B3) – Pellagra; Ascorbic acid (C) – Scurvy; Calciferol (D) – Rickets/Osteomalacia",
+      "Thiamine (B1) – Scurvy; Niacin (B3) – Rickets; Ascorbic acid (C) – Pellagra; Calciferol (D) – Beriberi",
+      "Vitamin K – Night blindness; Vitamin A – Prolonged PT/bleeding; Vitamin B12 – Rickets; Vitamin E – Pellagra",
+      "Riboflavin (B2) – Hemorrhagic disease of the newborn; Folate (B9) – Scurvy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thiamine deficiency causes beriberi, niacin deficiency causes pellagra, ascorbic acid deficiency causes scurvy, and Vitamin D deficiency causes rickets in children and osteomalacia in adults. Biochemistry & Nutrition — Vitamins and their Diseases (50 MCQs) Page 17 of 17"
+  }
+]

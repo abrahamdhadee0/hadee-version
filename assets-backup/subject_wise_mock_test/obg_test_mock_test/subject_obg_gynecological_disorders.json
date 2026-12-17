@@ -1,0 +1,827 @@
+[
+  {
+    "id": 28707,
+    "question": "A 23-year-old sexually active woman presents with lower abdominal/pelvic pain, mucopurulent endocervical discharge, cervical motion tenderness (“chandelier sign”), uterine tenderness, and adnexal tenderness. What is the diagnosis, and why is prompt antibiotic therapy vital?",
+    "options": [
+      "Pelvic Inflammatory Disease (PID); prompt broad-spectrum antibiotics (such as ceftriaxone plus doxycycline and metronidazole) prevent tubo-ovarian abscess, chronic pelvic pain, tubal infertility, and ectopic pregnancy",
+      "Normal ovulation; no treatment needed",
+      "Acute appendicitis exclusively; antibiotics are contraindicated",
+      "Bacterial vaginosis of the ear"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PID is an ascending infection of the upper female genital tract (endometritis, salpingitis, tubo-ovarian abscess, pelvic peritonitis), most commonly involving Chlamydia trachomatis or Neisseria gonorrhoeae; pregnancy must always be ruled out first.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28708,
+    "question": "A woman presents with thin, grayish-white malodorous (“fishy”) vaginal discharge that worsens after intercourse, vaginal pH >4.5, clue cells on wet mount, and a positive “whiff test” with KOH, without prominent vulvar itching or erythema. Which condition is this?",
+    "options": [
+      "Bacterial Vaginosis (BV) (overgrowth of Gardnerella vaginalis / anaerobes with loss of lactobacilli), treated with metronidazole or clindamycin",
+      "Vulvovaginal candidiasis",
+      "Trichomoniasis",
+      "Primary genital herpes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clue cells (stippled vaginal epithelial cells coated with coccobacilli), pH >4.5, fishy amine odor on KOH, and thin homogeneous gray-white discharge characterize BV.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28709,
+    "question": "Which vaginal infection presents with thick, white, “cottage-cheese-like” discharge, intense vulvar/vaginal pruritus and erythema, normal vaginal pH (~4.0–4.5), and pseudohyphae/budding yeast on 10% KOH microscopy?",
+    "options": [
+      "Vulvovaginal Candidiasis (commonly Candida albicans), treated with topical or single-dose oral azoles (such as fluconazole in non-pregnant patients; topical azoles in pregnancy)",
+      "Bacterial vaginosis",
+      "Gonorrhea",
+      "Syphilis chancre"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unlike BV and trichomoniasis, candidiasis typically occurs at a normal acidic vaginal pH (<4.5) and is favored by pregnancy, diabetes, or broad-spectrum antibiotics. NORCET OBG Topic Bank — Disorders in Gynecology Page 1 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28710,
+    "question": "Which sexually transmitted protozoal vaginitis presents with frothy, yellow-green malodorous discharge, vulvar irritation/erythema, punctate “strawberry cervix” (colpitis macularis), vaginal pH >4.5, and motile flagellated organisms on saline wet mount?",
+    "options": [
+      "Trichomoniasis (Trichomonas vaginalis), treated with oral metronidazole or tinidazole (and partner treatment)",
+      "Candidiasis",
+      "Atrophic vaginitis",
+      "Bartholin duct cyst"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both the patient and sexual partner(s) should be treated to prevent reinfection, and patients are advised to abstain from intercourse until treatment is completed and symptoms resolve.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28711,
+    "question": "Which benign smooth-muscle tumor of the myometrium is the most common pelvic tumor in women, presents classically with menorrhagia (heavy menstrual bleeding), pelvic pressure/bulk symptoms, or anemia, and typically regresses after menopause?",
+    "options": [
+      "Uterine leiomyoma (fibroid)",
+      "Ovarian teratoma",
+      "Cervical squamous cell carcinoma",
+      "Bartholin abscess"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fibroids are estrogen- and progesterone-responsive benign myometrial tumors; submucosal fibroids most strongly cause heavy menstrual bleeding and cavity distortion.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28712,
+    "question": "Which diagnostic test is mandatory first in ANY reproductive-age woman presenting with abnormal uterine bleeding (AUB) or amenorrhea?",
+    "options": [
+      "Pregnancy test (urine or serum β-hCG)",
+      "Colonoscopy",
+      "Mammogram",
+      "Bone densitometry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pregnancy-related complications (miscarriage, ectopic pregnancy, trophoblastic disease) must always be excluded first in AUB of reproductive age.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28713,
+    "question": "In a postmenopausal woman (≥12 months of amenorrhea) who presents with new- onset postmenopausal vaginal bleeding, which evaluation is essential to rule out endometrial hyperplasia or endometrial carcinoma?",
+    "options": [
+      "Transvaginal ultrasonography (measuring endometrial thickness) and/or endometrial biopsy (e.g., Pipelle sampling or hysteroscopy with D&C)",
+      "Reassurance that postmenopausal bleeding is always normal",
+      "Oral iron supplements alone without biopsy",
+      "Urine pregnancy test only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Any postmenopausal bleeding requires prompt endometrial evaluation because endometrial cancer (most commonly endometrioid adenocarcinoma linked to unopposed estrogen/obesity/diabetes) typically presents early with bleeding. NORCET OBG Topic Bank — Disorders in Gynecology Page 2 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28714,
+    "question": "Which screening test is used for secondary prevention/early detection of cervical cancer by sampling squamous-columnar transformation zone cells of the cervix?",
+    "options": [
+      "Cervical cytology (Pap smear) and/or high-risk Human Papillomavirus (hrHPV) testing",
+      "CA-125 blood test",
+      "Endometrial curettage",
+      "CA 19-9"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Persistent infection with high-risk HPV genotypes (especially HPV 16 and 18) causes the vast majority of cervical carcinomas; HPV vaccination (primary prevention) and Pap/HPV screening (secondary prevention) markedly reduce incidence and mortality.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28715,
+    "question": "Why does epithelial ovarian cancer often present at an advanced stage (Stage III or IV) at diagnosis?",
+    "options": [
+      "Early-stage ovarian cancer usually causes vague, non-specific abdominal bloating, early satiety, pelvic/abdominal discomfort, or urinary frequency rather than early pathognomonic bleeding",
+      "Ovarian cancer never spreads beyond the ovary",
+      "Ovarian cancer causes severe pain on Day 1",
+      "Routine Pap smears detect all ovarian cancers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Persistent new-onset bloating, pelvic/abdominal pain, or early satiety warrants pelvic examination and transvaginal ultrasound/CA-125 evaluation.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28716,
+    "question": "Which structure is involved in a “Bartholin's gland duct cyst or abscess”?",
+    "options": [
+      "The greater vestibular glands located at the posterolateral aspect (4 o'clock and 8 o'clock positions) of the lower vaginal vestibule",
+      "The fallopian tube fimbriae",
+      "The uterine fundus",
+      "The mammary alveoli"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bartholin glands secrete lubricating mucus during sexual arousal; duct obstruction forms a cyst or abscess, commonly treated with Word catheter placement or marsupialization.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28717,
+    "question": "Which pelvic organ prolapse type involves descent of the anterior vaginal wall and urinary bladder into the vaginal canal, often presenting with a vaginal bulge, urinary frequency/urgency, or incomplete bladder emptying?",
+    "options": [
+      "Cystocele (anterior vaginal wall prolapse)",
+      "Rectocele (posterior vaginal wall prolapse)",
+      "Ectopic pregnancy",
+      "Hydatidiform mole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pelvic floor weakness/trauma can cause cystocele, rectocele, or uterine prolapse, managed conservatively with pelvic floor exercises or a vaginal pessary, or surgically when indicated.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28718,
+    "question": "When fitting or caring for a patient who uses a vaginal pessary for pelvic organ prolapse, what essential self-care instruction is given? NORCET OBG Topic Bank — Disorders in Gynecology Page 3 of 13",
+    "options": [
+      "Return for scheduled follow-up/cleaning/removal/reinsertion as advised, report foul/bloody discharge, pelvic pain, or difficulty voiding/defecating immediately, and maintain vaginal hygiene",
+      "Leave the pessary inside permanently for 10 years without removal or checks",
+      "Insert razor blades around the pessary",
+      "Ignore bleeding or sores"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neglected pessaries can cause vaginal ulceration, fistulae, or infection; regular follow-up prevents complications.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28719,
+    "question": "Which term describes absence of menstruation by age 15 in the presence of normal secondary sexual development (or by age 13 with no secondary sexual characteristics)?",
+    "options": [
+      "Primary amenorrhea",
+      "Secondary amenorrhea",
+      "Menorrhagia",
+      "Polymenorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Secondary amenorrhea is cessation of previously established menses for ≥3 months in a woman with prior regular cycles or ≥6 months in a woman with prior irregular cycles (after excluding pregnancy).",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28720,
+    "question": "Which classical symptom triad is associated with Endometriosis?",
+    "options": [
+      "Secondary dysmenorrhea (worsening pelvic pain before/during menses), deep dyspareunia (painful intercourse), and infertility (plus dyschezia/chronic pelvic pain)",
+      "High fever, strawberry cervix, and frothy green discharge",
+      "Painless vaginal bulge and urinary incontinence only",
+      "Postpartum chills and mastitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Endometriosis responds to hormonal suppression (combined oral contraceptives, progestins, GnRH analogs) and laparoscopic excision when indicated.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28721,
+    "question": "Which painful gynecological emergency presents with sudden severe unilateral lower abdominal pain, nausea/vomiting, and a tender adnexal mass due to twisting of the ovary and/or fallopian tube on its vascular pedicle?",
+    "options": [
+      "Ovarian torsion — a surgical emergency requiring prompt laparoscopic detorsion/preservation to prevent ovarian ischemia and necrosis",
+      "Normal ovulation pain (mittelschmerz)",
+      "Bacterial vaginosis",
+      "Physiological leukorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prompt surgical detorsion preserves ovarian tissue and fertility.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28722,
+    "question": "What is “Primary Dysmenorrhea”?",
+    "options": [
+      "Painful menstruation without identifiable pelvic pathology, typically beginning within 1–2 years of menarche (once ovulatory cycles establish) and driven by excess endometrial prostaglandin release causing uterine ischemia/contractions, relieved effectively by NSAIDs and/or hormonal contraception",
+      "Menstrual pain caused by endometriosis or fibroids",
+      "Pain occurring only during pregnancy",
+      "Absent periods for 2 years NORCET OBG Topic Bank — Disorders in Gynecology Page 4 of 13"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "NSAIDs inhibit cyclooxygenase and prostaglandin synthesis, making them first-line pharmacotherapy for primary dysmenorrhea.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28723,
+    "question": "Which symptom pattern characterizes “Premenstrual Syndrome (PMS)” or “Premenstrual Dysphoric Disorder (PMDD)”?",
+    "options": [
+      "Recurrent physical and mood/affective symptoms (irritability, mood swings, bloating, breast tenderness, fatigue) occurring during the luteal phase and resolving shortly after onset of menstruation",
+      "Constant severe symptoms throughout the entire month unaffected by the cycle",
+      "Symptoms occurring only after hysterectomy",
+      "High fever and rigors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cyclical luteal-phase timing with symptom-free follicular relief distinguishes PMS/PMDD from chronic mood or medical disorders.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28724,
+    "question": "Which clinical presentation suggests a “Tubo-Ovarian Abscess (TOA)” as a complication of PID?",
+    "options": [
+      "Fever, chills, lower abdominal/pelvic pain, and a palpable tender adnexal mass (often requiring inpatient IV antibiotics and drainage/surgery if ruptured or non-responsive)",
+      "Painless itching without discharge",
+      "Normal vital signs and negative exam",
+      "Clear milk secretion from the nipple"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A ruptured TOA can cause generalized peritonitis and septic shock and is a surgical emergency.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28725,
+    "question": "Which term in the FIGO PALM-COEIN classification of Abnormal Uterine Bleeding refers to structural uterine causes?",
+    "options": [
+      "PALM: Polyp, Adenomyosis, Leiomyoma, Malignancy and hyperplasia",
+      "COEIN: Coagulopathy, Ovulatory dysfunction, Endometrial, Iatrogenic, Not yet classified",
+      "Both A and B together form the complete PALM-COEIN framework",
+      "Neither A nor B"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "PALM groups structural causes (visualizable on imaging/histopathology) and COEIN groups non-structural causes.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28726,
+    "question": "What is “Adenomyosis”?",
+    "options": [
+      "Presence of ectopic endometrial glands and stroma within the myometrium, typically presenting with a uniformly enlarged globular tender uterus, menorrhagia, and dysmenorrhea",
+      "Malignant tumor of the cervix",
+      "Absence of fallopian tubes",
+      "Infection of the bladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adenomyosis often occurs in multiparous women in their late 30s–40s and causes heavy bleeding and dysmenorrhea. NORCET OBG Topic Bank — Disorders in Gynecology Page 5 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28727,
+    "question": "Why is unopposed estrogen therapy (estrogen given without a progestin) contraindicated in a woman who still has an intact uterus?",
+    "options": [
+      "Unopposed estrogen stimulates endometrial proliferation and increases the risk of endometrial hyperplasia and endometrial adenocarcinoma",
+      "Unopposed estrogen causes severe hypotension",
+      "Unopposed estrogen blocks calcium absorption",
+      "Unopposed estrogen causes lung fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Adding a progestin protects the endometrium in women with an intact uterus who receive systemic estrogen therapy.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28728,
+    "question": "Which genitourinary symptom occurs in postmenopausal women due to declining estrogen levels causing thinning and dryness of vaginal and urethral tissues (“genitourinary syndrome of menopause” / atrophic vaginitis)?",
+    "options": [
+      "Vaginal dryness, dyspareunia, burning, itching, dysuria, or urinary urgency",
+      "Profuse frothy green discharge with strawberry cervix",
+      "High fever and purulent cervical pus",
+      "Breast engorgement from lactation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-hormonal vaginal moisturizers/lubricants or low-dose local vaginal estrogen can relieve genitourinary menopausal symptoms.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28729,
+    "question": "Which vasomotor symptom of menopause is effectively relieved by systemic hormone therapy (when not contraindicated) or non-hormonal options like SSRIs/SNRIs/gabapentin/fezolinetant?",
+    "options": [
+      "Hot flashes (hot flushes) and night sweats",
+      "Acute appendicitis",
+      "Bacterial vaginosis",
+      "Ectopic pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systemic menopausal hormone therapy is the most effective treatment for moderate-to- severe vasomotor symptoms and also prevents bone loss, when individual risk-benefit profile is favorable.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28730,
+    "question": "What is a “Vesicovaginal Fistula (VVF)” vs. a “Rectovaginal Fistula (RVF)”?",
+    "options": [
+      "VVF is an abnormal tract between the urinary bladder and vagina causing continuous painless leakage of urine into the vagina; RVF is an abnormal tract between the rectum/anus and vagina causing passage of gas or stool through the vagina",
+      "VVF involves the gallbladder and stomach",
+      "RVF involves the fallopian tube and ear",
+      "Both are normal anatomical openings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Obstetric fistulae can follow prolonged obstructed labor with pressure necrosis, pelvic surgery, radiation, or malignancy. NORCET OBG Topic Bank — Disorders in Gynecology Page 6 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28731,
+    "question": "Which screening or diagnostic step is performed if a Pap smear shows high-grade squamous intraepithelial lesion (HSIL) or persistent high-risk HPV 16/18?",
+    "options": [
+      "Colposcopy with directed cervical biopsy (and endocervical sampling as indicated)",
+      "Immediate hysterectomy without tissue diagnosis in all cases",
+      "Oral antibiotics only",
+      "Urine pregnancy test only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Colposcopy magnifies the cervix with acetic acid/Lugol's iodine to guide targeted biopsy of acetowhite/dysplastic lesions.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28732,
+    "question": "Which term refers to involuntary leakage of urine during activities that increase intra-abdominal pressure—such as coughing, sneezing, laughing, or exercising?",
+    "options": [
+      "Stress urinary incontinence",
+      "Overflow urinary incontinence",
+      "Anuria",
+      "Hematuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stress incontinence results from weakened pelvic floor/urethral sphincter support; urge incontinence is associated with detrusor overactivity and sudden urgency.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28733,
+    "question": "Which benign ovarian tumor is the most common germ cell neoplasm in young women and typically contains mature tissues derived from all three germ layers (ectoderm, mesoderm, endoderm—such as sebaceous material, hair, teeth, or thyroid tissue)?",
+    "options": [
+      "Mature cystic teratoma (dermoid cyst)",
+      "Krukenberg tumor",
+      "Granulosa cell tumor",
+      "Brenner tumor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dermoid cysts are typically benign, may be bilateral in ~10–15% of cases, and carry a risk of ovarian torsion or rupture.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28734,
+    "question": "What is a “Krukenberg tumor”?",
+    "options": [
+      "Metastatic carcinoma to the ovary(ies) (characteristically bilateral), most commonly originating from a gastrointestinal primary such as signet-ring cell gastric adenocarcinoma",
+      "Benign uterine fibroid",
+      "Cervical nabothian cyst",
+      "Vaginal candidiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Krukenberg tumors represent metastatic spread to the ovaries rather than a primary benign cyst.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28735,
+    "question": "Which non-contraceptive gynecological benefit is commonly observed with combined hormonal contraceptives?",
+    "options": [
+      "More regular/lighter menstrual bleeding, less dysmenorrhea and iron-deficiency anemia, reduced ovarian/endometrial cancer risk, and improvement in acne/hirsutism",
+      "Increased risk of endometrial cancer",
+      "Worsening anemia",
+      "Permanent infertility NORCET OBG Topic Bank — Disorders in Gynecology Page 7 of 13"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Combined hormonal contraceptives offer well-established non-contraceptive benefits alongside pregnancy prevention.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28736,
+    "question": "Which condition is characterized by red degeneration (“carneous degeneration”) of a uterine fibroid, typically occurring during pregnancy or the puerperium due to hemorrhagic infarction?",
+    "options": [
+      "Acute localized abdominal pain over the fibroid, low-grade fever, and tenderness—managed conservatively with analgesia, hydration, and rest",
+      "Immediate mandatory hysterectomy during pregnancy",
+      "Cervical cancer",
+      "Ectopic pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Red degeneration of a fibroid in pregnancy is typically self-limiting and managed supportively.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28737,
+    "question": "Which infection causes a painless indurated genital ulcer (“chancre”) in its primary stage and, if untreated in pregnancy, can cause congenital syphilis?",
+    "options": [
+      "Syphilis (Treponema pallidum)",
+      "Vulvovaginal candidiasis",
+      "Bacterial vaginosis",
+      "Pinworm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Penicillin G is the treatment of choice for syphilis in pregnancy to prevent vertical transmission and congenital syphilis.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28738,
+    "question": "Which viral STI causes painful grouped vesicles on an erythematous base that rupture into shallow ulcers, and requires cesarean delivery if active lesions or prodromal symptoms are present at labor onset?",
+    "options": [
+      "Genital Herpes Simplex Virus (HSV-1 or HSV-2)",
+      "Trichomoniasis",
+      "Bacterial vaginosis",
+      "Chlamydia cervicitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Neonatal HSV carries high morbidity/mortality, so active genital lesions or prodrome at labor warrants cesarean delivery.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28739,
+    "question": "Which benign cervical lesion represents a mucus-filled retention cyst of the endocervical glands often seen on speculum exam or ultrasound?",
+    "options": [
+      "Nabothian cyst",
+      "Choriocarcinoma",
+      "Endometrial polyp",
+      "Cystocele"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nabothian cysts are common, benign cervical findings requiring no treatment unless symptomatic or diagnostic clarity is needed. NORCET OBG Topic Bank — Disorders in Gynecology Page 8 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28740,
+    "question": "Which symptom is most characteristic of “Menorrhagia” (heavy menstrual bleeding)?",
+    "options": [
+      "Excessively heavy or prolonged menstrual blood loss (such as soaking pads/tampons every 1–2 hours, passing large clots, or bleeding >7–8 days) interfering with physical/social quality of life",
+      "Complete absence of periods for 1 year",
+      "Spotting once every 6 months",
+      "Painful urination only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heavy menstrual bleeding can cause iron-deficiency anemia and warrants structured evaluation.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28741,
+    "question": "Which term describes “Metrorrhagia”?",
+    "options": [
+      "Irregular or intermenstrual uterine bleeding occurring between expected menstrual periods",
+      "Heavy regular periods",
+      "Absence of menarche by age 16",
+      "Painful intercourse"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intermenstrual bleeding requires evaluation to exclude polyps, fibroids, cervical/endometrial pathology, pregnancy, or contraceptive breakthrough bleeding.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28742,
+    "question": "Which test helps assess pelvic floor muscle strength and urinary bladder emptying during evaluation of pelvic organ prolapse or urinary incontinence?",
+    "options": [
+      "Pelvic examination (including POP-Q / prolapse staging) and post-void residual (PVR) urine measurement",
+      "Electrocardiogram",
+      "Chest X-ray",
+      "Serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Assessing post-void residual identifies incomplete bladder emptying from cystocele or voiding dysfunction.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28743,
+    "question": "Which condition is defined as absence of menarche (first menstrual period)?",
+    "options": [
+      "Primary amenorrhea",
+      "Menopause",
+      "Menorrhagia",
+      "Oligomenorrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Evaluation of primary amenorrhea assesses pubertal development, pelvic anatomy (e.g., imperforate hymen/transverse vaginal septum/Müllerian anomalies), and endocrine axes.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28744,
+    "question": "What is “Oligomenorrhea”?",
+    "options": [
+      "Infrequent menstrual cycles with intermenstrual intervals typically >35 days (fewer than 6–9 cycles per year)",
+      "Very frequent cycles every 15 days",
+      "Heavy bleeding for 10 days",
+      "Bleeding only after exercise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oligomenorrhea is commonly associated with PCOS, hyperprolactinemia, thyroid disease, or hypothalamic dysfunction. NORCET OBG Topic Bank — Disorders in Gynecology Page 9 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28745,
+    "question": "Why is screening for breast cancer (via mammography per age/risk guidelines) and clinical breast awareness important in gynecologic preventive care?",
+    "options": [
+      "Early detection of breast malignancies improves survival outcomes",
+      "Mammography prevents uterine fibroids",
+      "Breast exams replace Pap smears",
+      "Mammograms cure anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Preventive women's health integrates reproductive, cervical, breast, and metabolic screening.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28746,
+    "question": "Which non-pharmacological measure can help reduce mild primary dysmenorrhea?",
+    "options": [
+      "Application of continuous low-level heat to the lower abdomen, regular exercise, and stress reduction (alongside NSAIDs when needed)",
+      "Ice packs causing severe shivering",
+      "Strict bed rest in a cold room",
+      "Avoiding all fluids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heat therapy relaxes uterine smooth muscle and reduces cramping pain comparably to analgesics as an adjunct.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28747,
+    "question": "Which clinical sign suggests an “Ectopic Pregnancy” rather than routine PID in a woman of reproductive age with lower abdominal pain and vaginal spotting?",
+    "options": [
+      "A POSITIVE pregnancy test (β-hCG) with an empty uterus on transvaginal ultrasound or adnexal mass/free fluid",
+      "Negative β-hCG and normal menses",
+      "Postpartum lactation",
+      "Menopause at age 55"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Always check a pregnancy test first so ectopic pregnancy is not misdiagnosed as PID.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28748,
+    "question": "Why is “rectocele” (posterior vaginal wall prolapse) sometimes associated with straining at stool or needing to splint/press the posterior vaginal wall during defecation?",
+    "options": [
+      "Weakened rectovaginal fascia allows the anterior rectal wall to bulge into the vagina, trapping stool during evacuation",
+      "The rectum is removed",
+      "High blood pressure pushes stool backward",
+      "Excessive milk intake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fiber, hydration, stool softeners, and pelvic floor therapy help manage associated bowel symptoms.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28749,
+    "question": "Which sexually transmitted infection is frequently asymptomatic in women yet can cause cervicitis, PID, tubal infertility, and neonatal conjunctivitis/pneumonia?",
+    "options": [
+      "Chlamydia trachomatis (and Neisseria gonorrhoeae)",
+      "Candidiasis",
+      "Pinworm",
+      "Lactobacillus NORCET OBG Topic Bank — Disorders in Gynecology Page 10 of 13"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chlamydia screening in sexually active women at risk enables early treatment before upper-tract sequelae develop.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28750,
+    "question": "What is the purpose of “HPV vaccination” (such as quadrivalent or nonavalent recombinant HPV vaccine)?",
+    "options": [
+      "Primary prevention against high-risk oncogenic HPV types causing cervical, vaginal, vulvar, and anal cancers/dysplasia (and low-risk types causing genital warts in multi-type vaccines)",
+      "Treating established advanced stage IV cancer alone",
+      "Replacing contraception",
+      "Preventing iron-deficiency anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "HPV vaccination is most effective when given prior to HPV exposure (typically starting in adolescence/pre-adolescence).",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28751,
+    "question": "Which condition presents with cyclic pelvic pain and outflow obstruction due to an anatomical barrier such as an imperforate hymen or transverse vaginal septum?",
+    "options": [
+      "Cryptomenorrhea / hematocolpos (menstrual blood accumulating behind an obstructed outflow tract despite normal hormone cycles)",
+      "PCOS",
+      "Hyperthyroidism",
+      "Mastitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An imperforate hymen may appear as a bluish bulging membrane at the introitus in an adolescent with cyclic lower abdominal pain and primary amenorrhea.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28752,
+    "question": "Why should patients treated with oral metronidazole for bacterial vaginosis or trichomoniasis be counseled to avoid alcohol during therapy and for 24–48 hours afterward?",
+    "options": [
+      "To prevent a disulfiram-like reaction causing flushing, nausea, vomiting, palpitations, and headache",
+      "Because alcohol increases cure rate",
+      "Because alcohol turns urine green",
+      "Because alcohol cures yeast infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Counseling against alcohol prevents unpleasant adverse reactions during metronidazole treatment.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28753,
+    "question": "Which symptom is a classic warning sign of cervical cancer?",
+    "options": [
+      "Postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding, or blood-stained/foul- smelling vaginal discharge",
+      "Painless hair growth on the chin",
+      "Mild ankle swelling after standing",
+      "Increased milk supply"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abnormal vaginal bleeding—especially postcoital bleeding—warrants prompt cervical inspection and screening/colposcopy. NORCET OBG Topic Bank — Disorders in Gynecology Page 11 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28754,
+    "question": "What is “Polymenorrhea”?",
+    "options": [
+      "Frequent menstrual cycles occurring at intervals shorter than 21 days",
+      "Cycles longer than 45 days",
+      "Absence of periods for 6 months",
+      "Bleeding only once a year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Normal menstrual cycle length is generally 21 to 35 days.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28755,
+    "question": "Which gynecological procedure removes a small wedge or loop of abnormal cervical transformation-zone tissue under colposcopic guidance?",
+    "options": [
+      "LEEP (Loop Electrosurgical Excision Procedure) or cervical conization",
+      "Hysterosalpingography",
+      "Amniocentesis",
+      "Mammography"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LEEP/conization treats high-grade cervical dysplasia (CIN 2/3) and provides tissue for histopathological margin assessment.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28756,
+    "question": "Which clinical approach is best when a patient presents with vaginal discharge and pelvic pain?",
+    "options": [
+      "Obtain a pregnancy test, perform focused history and examination (or appropriate testing), treat targeted pathogens and sexual partners when indicated, and counsel on safe sexual practices",
+      "Prescribe random eye drops",
+      "Avoid examining the abdomen",
+      "Tell the patient discharge is never abnormal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate diagnosis and complete partner/patient education prevent recurrence and upper- tract complications.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28757,
+    "question": "Which ovarian malignancy is the most common histologic subtype of ovarian cancer in adults?",
+    "options": [
+      "Epithelial ovarian cancer (most commonly high-grade serous carcinoma)",
+      "Osteosarcoma",
+      "Medulloblastoma",
+      "Basal cell carcinoma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Epithelial tumors account for the majority of ovarian cancers, often associated with BRCA1/BRCA2 mutations in hereditary cases.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28758,
+    "question": "Which biomarker is frequently elevated in epithelial ovarian cancer and monitored during treatment/surveillance (though limited as a standalone screening test in low- risk women due to false positives from benign conditions like fibroids, endometriosis, or menstruation)?",
+    "options": [
+      "CA-125",
+      "Troponin I",
+      "Serum amylase",
+      "TSH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "CA-125 is useful alongside imaging and clinical evaluation in suspected or known epithelial ovarian cancer. NORCET OBG Topic Bank — Disorders in Gynecology Page 12 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28759,
+    "question": "What is “Dyspareunia”?",
+    "options": [
+      "Painful sexual intercourse (superficial/introital or deep pelvic pain)",
+      "Excessive thirst",
+      "Loss of smell",
+      "Night blindness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dyspareunia may stem from vaginal dryness/atrophy, infection, vaginismus/pelvic floor spasm, endometriosis, or pelvic congestion.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28760,
+    "question": "Which symptom indicates possible surgical emergency in a patient with a known ovarian cyst?",
+    "options": [
+      "Sudden severe abdominal pain, persistent vomiting, fever, dizziness/syncope, or signs of acute abdomen/hemorrhage",
+      "Mild awareness of a cyst on annual ultrasound without pain",
+      "Normal monthly period",
+      "Mild hair loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acute abdominal symptoms with an adnexal cyst require urgent evaluation for torsion, rupture, or hemorrhage.",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28761,
+    "question": "Which statement reflects essential gynecological nursing care?",
+    "options": [
+      "Providing respectful, confidential, trauma-informed care, clear patient education, timely symptom escalation, and preventive screening guidance",
+      "Judging patients based on symptoms",
+      "Sharing confidential test results publicly",
+      "Ignoring pain reports"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Confidentiality, empathy, and clinical vigilance are central to gynecological care. NORCET OBG Topic Bank — Disorders in Gynecology Page 13 of 13",
+    "subject": "Disorders in Gynecology",
+    "examTag": "Subject-OBG-Gynecology",
+    "difficulty": "MODERATE"
+  }
+]

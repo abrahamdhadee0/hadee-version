@@ -1,0 +1,902 @@
+[
+  {
+    "id": 16001,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How do acyanotic congenital heart defects with left-to-right shunts (such as VSD, ASD, or PDA) typically affect the lungs and growth in infants?",
+    "options": [
+      "Oxygenated blood shunts from the higher-pressure left heart into the lower-pressure right heart/pulmonary circulation, increasing pulmonary blood flow (pulmonary overcirculation)— which can cause tachypnea, feeding fatigue/sweating with feeds, poor weight gain/failure to thrive, recurrent respiratory infections, and heart failure if large",
+      "They always cause deep central cyanosis at birth without pulmonary overcirculation",
+      "They prevent blood from ever reaching the lungs",
+      "They cause high blood cholesterol and 4+ proteinuria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oxygenated blood shunts from the higher-pressure left heart into the lower-pressure right heart/pulmonary circulation, increasing pulmonary blood flow (pulmonary overcirculation)— which can cause tachypnea, feeding fatigue/sweating with feeds, poor weight gain/failure to thrive, recurrent respiratory infections, and heart failure if large\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16002,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What are the four classic anatomical components of Tetralogy of Fallot (TOF) (Pediatric Cardiovascular Disorders 1)?",
+    "options": [
+      "(1) Ventricular septal defect (VSD), (2) Right ventricular outflow tract obstruction / pulmonary stenosis (RVOTO/PS), (3) Overriding aorta, and (4) Right ventricular hypertrophy (RVH)",
+      "Coarctation of the aorta, bicuspid aortic valve, mitral stenosis, and atrial fibrillation",
+      "Absence of all four heart chambers",
+      "Single coronary artery with normal valves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(1) Ventricular septal defect (VSD), (2) Right ventricular outflow tract obstruction / pulmonary stenosis (RVOTO/PS), (3) Overriding aorta, and (4) Right ventricular hypertrophy (RVH)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16003,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is a hypercyanotic spell (\"Tet spell\") in an infant/child with Tetralogy of Fallot, and what immediate nursing actions help relieve it?",
+    "options": [
+      "A sudden episode of deepening cyanosis, hyperpnea/rapid deep breathing, irritability/crying, and decreasing murmur intensity caused by increased right-to-left shunting; immediately place the child in a KNEE-TO-CHEST position (or squatting in an older child) to increase systemic vascular resistance and decrease venous return from lower extremities, administer supplemental oxygen, calm/soothe the child, and notify the provider promptly for morphine/beta-blocker/fluid/IV therapy per protocol",
+      "Place the child standing upright and make them cry harder",
+      "Withhold oxygen and ignore worsening cyanosis",
+      "Give a large bolus of oral milk during severe cyanosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A sudden episode of deepening cyanosis, hyperpnea/rapid deep breathing, irritability/crying, and decreasing murmur intensity caused by increased right-to-left shunting; immediately place the child in a KNEE-TO-CHEST position (or squatting in an older child) to increase systemic vascular resistance and decrease venous return from lower extremities, administer supplemental oxygen, calm/soothe the child, and notify the provider promptly for morphine/beta-blocker/fluid/IV therapy per protocol\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16004,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which pulse and blood pressure finding is characteristic of Coarctation of the Aorta (narrowing of the aortic arch, typically near the ductus arteriosus)?",
+    "options": [
+      "Bounding/strong pulses and higher blood pressure in the upper extremities (arms/radial/brachial) compared with weak/thready or absent pulses and lower blood pressure in the lower extremities (femoral/popliteal/legs)",
+      "Bounding femoral pulses with absent radial pulses",
+      "Equal high blood pressure in toes and fingers in every case",
+      "Slow heart rate of 30 bpm with soft stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bounding/strong pulses and higher blood pressure in the upper extremities (arms/radial/brachial) compared with weak/thready or absent pulses and lower blood pressure in the lower extremities (femoral/popliteal/legs)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16005,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is maintaining ductal patency with Prostaglandin E1 (alprostadil) vital in certain ductal- dependent congenital heart defects in neonates?",
+    "options": [
+      "In ductal-dependent systemic blood flow (such as severe coarctation or hypoplastic left heart) or ductal-dependent pulmonary blood flow (such as severe pulmonary atresia/stenosis), the ductus arteriosus keeps life-sustaining systemic or pulmonary perfusion going until surgical/catheter intervention; apnea and hypotension are key side effects to monitor during PGE1 infusion",
+      "Prostaglandin E1 closes the ductus arteriosus immediately",
+      "PGE1 has no effect on neonatal circulation or breathing",
+      "Ductal closure is always helpful in severe coarctation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"In ductal-dependent systemic blood flow (such as severe coarctation or hypoplastic left heart) or ductal-dependent pulmonary blood flow (such as severe pulmonary atresia/stenosis), the ductus arteriosus keeps life-sustaining systemic or pulmonary perfusion going until surgical/catheter intervention; apnea and hypotension are key side effects to monitor during PGE1 infusion\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16006,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which signs in an infant suggest Heart Failure (cardiac decompensation)?",
+    "options": [
+      "Tachypnea (often the earliest sign), tachycardia, sweating/diaphoresis and tiring/dyspnea during feeding, poor weight gain/failure to thrive, periorbital/facial or dependent edema, hepatomegaly, cardiomegaly, and wheezing/crackles",
+      "Bradycardia with rapid weight gain of 1 kg/day and dry cool skin",
+      "High blood cholesterol with 4+ proteinuria",
+      "Currant jelly stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachypnea (often the earliest sign), tachycardia, sweating/diaphoresis and tiring/dyspnea during feeding, poor weight gain/failure to thrive, periorbital/facial or dependent edema, hepatomegaly, cardiomegaly, and wheezing/crackles\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16007,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing assessment is mandatory BEFORE giving Digoxin to a pediatric patient?",
+    "options": [
+      "Count a full 1-minute apical heart rate (and check rhythm/ECG if monitored), hold the dose and notify the physician immediately if the apical pulse is below the age-specific parameter (commonly <90–100 bpm in infants/young children or <60–70 bpm in older children per facility order/protocol), and check serum potassium/electrolytes and digoxin levels as ordered (hypokalemia increases digoxin toxicity risk)",
+      "Check only the radial pulse for 5 seconds and give digoxin even if heart rate is 48 bpm",
+      "Give digoxin without checking heart rate or orders",
+      "Mix digoxin into a large bottle of formula the infant may not finish"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Count a full 1-minute apical heart rate (and check rhythm/ECG if monitored), hold the dose and notify the physician immediately if the apical pulse is below the age-specific parameter (commonly <90–100 bpm in infants/young children or <60–70 bpm in older children per facility order/protocol), and check serum potassium/electrolytes and digoxin levels as ordered (hypokalemia increases digoxin toxicity risk)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16008,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are small, frequent, high-calorie feeds (with soft/small nipples or rest periods during feeding) helpful for an infant with heart failure or congenital heart disease?",
+    "options": [
+      "Feeding is strenuous work for an infant; smaller, more frequent, calorie-dense feeds reduce fatigue, sweating, and dyspnea during feeding while supporting weight gain without overtaxing cardiac/respiratory reserve",
+      "Forcing a huge bottle in one sitting prevents tiring",
+      "Infants with heart failure need zero calories",
+      "Nipples with tiny pinhole openings make feeding effortless"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Feeding is strenuous work for an infant; smaller, more frequent, calorie-dense feeds reduce fatigue, sweating, and dyspnea during feeding while supporting weight gain without overtaxing cardiac/respiratory reserve\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16009,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is Acute Rheumatic Fever (ARF), and which preceding infection triggers it?",
+    "options": [
+      "A post-infectious inflammatory disease occurring typically ~2–4 weeks after untreated or inadequately treated Group A Beta-Hemolytic Streptococcal (GAS) pharyngitis (strep throat), potentially causing carditis/valvulitis (most commonly mitral/aortic valves), migratory polyarthritis, Sydenham chorea, erythema marginatum, and subcutaneous nodules",
+      "A fungal infection of the toenails",
+      "A genetic defect present at conception",
+      "Caused by eating peanuts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A post-infectious inflammatory disease occurring typically ~2–4 weeks after untreated or inadequately treated Group A Beta-Hemolytic Streptococcal (GAS) pharyngitis (strep throat), potentially causing carditis/valvulitis (most commonly mitral/aortic valves), migratory polyarthritis, Sydenham chorea, erythema marginatum, and subcutaneous nodules\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16010,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is \"Sydenham chorea\" (St. Vitus dance) in Acute Rheumatic Fever?",
+    "options": [
+      "Involuntary, purposeless, irregular jerking movements of the limbs/face, emotional lability, and muscular weakness that typically resolve over weeks to months, often appearing later after GAS infection",
+      "Permanent paralysis of both legs from birth",
+      "Painless swelling of the scrotum",
+      "High blood sugar with ketones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Involuntary, purposeless, irregular jerking movements of the limbs/face, emotional lability, and muscular weakness that typically resolve over weeks to months, often appearing later after GAS infection\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16011,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding distinguishes \"clubbing\" of the fingernails/toenails in chronic cyanotic congenital heart disease from normal nails?",
+    "options": [
+      "Bulbous enlargement of the distal fingertips/toes with loss of the normal angle between the nail plate and proximal nail fold (often appearing after several months of chronic hypoxemia)",
+      "Tiny white spots on the nail from mild bump",
+      "Brittle nails from washing dishes",
+      "Sudden bruising from a hammer hit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bulbous enlargement of the distal fingertips/toes with loss of the normal angle between the nail plate and proximal nail fold (often appearing after several months of chronic hypoxemia)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16012,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical feature helps distinguish cyanotic CHD from respiratory distress in a newborn?",
+    "options": [
+      "Cyanotic CHD often presents with central cyanosis (blue/dusky tongue, lips, mucous membranes) that may respond poorly to oxygen alone and may be accompanied by heart murmurs, abnormal pulses, or hemodynamic instability",
+      "Cyanotic CHD always clears to bright pink with 25% oxygen alone",
+      "Heart defects never cause cyanosis",
+      "Respiratory distress never causes tachypnea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cyanotic CHD often presents with central cyanosis (blue/dusky tongue, lips, mucous membranes) that may respond poorly to oxygen alone and may be accompanied by heart murmurs, abnormal pulses, or hemodynamic instability\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16013,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is strict adherence to secondary antibiotic prophylaxis essential after Acute Rheumatic Fever?",
+    "options": [
+      "Recurrent Group A streptococcal infections can trigger repeat rheumatic fever episodes and cause progressive, permanent rheumatic heart valve damage (especially mitral stenosis/regurgitation)",
+      "One episode of rheumatic fever grants lifelong immunity against strep",
+      "Antibiotics are needed only if joint pain returns",
+      "Rheumatic heart disease never involves heart valves"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recurrent Group A streptococcal infections can trigger repeat rheumatic fever episodes and cause progressive, permanent rheumatic heart valve damage (especially mitral stenosis/regurgitation)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16014,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing assessment is vital after pediatric cardiac catheterization or heart surgery?",
+    "options": [
+      "Monitor vital signs, cardiac rhythm/ECG, and oxygenation; assess the catheterization/surgical insertion site frequently for bleeding, hematoma, or warmth/redness; and check distal pulses, skin color, temperature, and capillary refill in the affected extremity (avoiding hip flexion/ambulation until cleared post-catheterization)",
+      "Flex the catheterized leg tightly at the hip immediately after procedure",
+      "Ignore oozing or swelling at the groin puncture site",
+      "Skip distal pulse checks in the affected limb"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor vital signs, cardiac rhythm/ECG, and oxygenation; assess the catheterization/surgical insertion site frequently for bleeding, hematoma, or warmth/redness; and check distal pulses, skin color, temperature, and capillary refill in the affected extremity (avoiding hip flexion/ambulation until cleared post-catheterization)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16015,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding suggests infective endocarditis in a child with congenital or rheumatic heart disease?",
+    "options": [
+      "Persistent or unexplained fever, new or changing heart murmur, fatigue/malaise/anorexia, night sweats, petechiae/splinter hemorrhages, or embolic signs",
+      "Soft pliable abdomen with normal temperature",
+      "Clear normal urine and cheerful energy",
+      "Mild dry skin on knees"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistent or unexplained fever, new or changing heart murmur, fatigue/malaise/anorexia, night sweats, petechiae/splinter hemorrhages, or embolic signs\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16016,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should children with heart failure or fluid overload have strict intake and output (I&O) and daily weights monitored?",
+    "options": [
+      "Rapid weight gain or positive fluid balance signals fluid retention/worsening heart failure or diuretic response",
+      "Fluid balance has no effect on cardiac workload",
+      "Daily weights are useful only in adults",
+      "Urine output is irrelevant in heart failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid weight gain or positive fluid balance signals fluid retention/worsening heart failure or diuretic response\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16017,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which signs indicate possible Digoxin toxicity in a child?",
+    "options": [
+      "Gastrointestinal symptoms (anorexia, nausea, vomiting, abdominal pain) and cardiac/neurological changes (bradycardia, conduction blocks/arrhythmias, lethargy, visual disturbances)",
+      "Tachycardia of 190 bpm with high blood glucose",
+      "Clear normal stools with normal heart rate",
+      "Mild seasonal sneezing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gastrointestinal symptoms (anorexia, nausea, vomiting, abdominal pain) and cardiac/neurological changes (bradycardia, conduction blocks/arrhythmias, lethargy, visual disturbances)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16018,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is minimal handling and calm comfort care important for an infant with heart failure or cyanotic CHD?",
+    "options": [
+      "Crying and agitation increase heart rate, oxygen demand, and right-to-left shunting, worsening hypoxemia and cardiac workload",
+      "Agitation decreases oxygen consumption",
+      "Crying improves cyanosis in TOF",
+      "Comfort care increases heart failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Crying and agitation increase heart rate, oxygen demand, and right-to-left shunting, worsening hypoxemia and cardiac workload\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16019,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is a \"Patent Ductus Arteriosus (PDA)\" when it remains open after birth?",
+    "options": [
+      "Persistent communication between the aorta and pulmonary artery; when significant, it causes left-to-right shunting, increased pulmonary blood flow, bounding pulses, wide pulse pressure, and possible heart failure",
+      "Narrowing of the aortic arch with weak leg pulses",
+      "Four defects including VSD and overriding aorta",
+      "Obstruction of the pyloric canal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistent communication between the aorta and pulmonary artery; when significant, it causes left-to-right shunting, increased pulmonary blood flow, bounding pulses, wide pulse pressure, and possible heart failure\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16020,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding in a child with Acute Rheumatic Fever reflects joint involvement?",
+    "options": [
+      "Migratory polyarthritis—painful, swollen, warm, tender large joints (such as knees, ankles, elbows, wrists) that migrate from one joint to another over days and typically resolve without permanent joint deformity",
+      "Permanent fusion of finger joints with no heart involvement",
+      "Painless unilateral testicular swelling",
+      "Barking cough"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Migratory polyarthritis—painful, swollen, warm, tender large joints (such as knees, ankles, elbows, wrists) that migrate from one joint to another over days and typically resolve without permanent joint deformity\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16021,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is pulse oximetry screening for Critical Congenital Heart Disease (CCHD) performed on newborns?",
+    "options": [
+      "To screen for critical cyanotic/ductal-dependent congenital heart defects before discharge when infants might otherwise appear well or have subtle hypoxemia",
+      "To measure blood cholesterol",
+      "To diagnose cystic fibrosis",
+      "To check iron stores"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To screen for critical cyanotic/ductal-dependent congenital heart defects before discharge when infants might otherwise appear well or have subtle hypoxemia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16022,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which position helps reduce hypoxemia during a hypercyanotic (\"Tet\") spell in a toddler/child with Tetralogy of Fallot?",
+    "options": [
+      "Knee-to-chest position (or squatting)",
+      "Standing straight upright with legs extended",
+      "Trendelenburg head-down tilt",
+      "Prone with arms raised"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Knee-to-chest position (or squatting)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16023,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is checking serum potassium important in a child receiving diuretics AND digoxin for heart failure?",
+    "options": [
+      "Loop/thiazide diuretics can cause hypokalemia, and low serum potassium increases myocardial sensitivity to digoxin—raising the risk of serious digoxin-induced arrhythmias",
+      "Low potassium prevents digoxin toxicity",
+      "Diuretics do not affect electrolytes",
+      "Potassium has no effect on cardiac rhythm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Loop/thiazide diuretics can cause hypokalemia, and low serum potassium increases myocardial sensitivity to digoxin—raising the risk of serious digoxin-induced arrhythmias\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16024,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding in a newborn with Coarctation of the Aorta signals a critical systemic perfusion emergency?",
+    "options": [
+      "Weak/absent femoral pulses, lower-extremity hypoperfusion/acidosis, poor feeding/lethargy, tachypnea, or shock/heart failure as the ductus arteriosus constricts",
+      "Bounding femoral pulses with normal feeding and bright pink toes",
+      "Soft normal stools",
+      "Mild diaper rash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weak/absent femoral pulses, lower-extremity hypoperfusion/acidosis, poor feeding/lethargy, tachypnea, or shock/heart failure as the ductus arteriosus constricts\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16025,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How does a nurse support families of a child with congenital heart disease?",
+    "options": [
+      "Provide clear explanations of the defect and care plan, teach medication/feeding/red-flag monitoring (such as Tet spell positioning, digoxin pulse checks, or infection/endocarditis precautions), and offer emotional/multidisciplinary support",
+      "Use technical jargon without teaching safety steps",
+      "Dismiss parental anxiety",
+      "Omit discharge instructions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provide clear explanations of the defect and care plan, teach medication/feeding/red-flag monitoring (such as Tet spell positioning, digoxin pulse checks, or infection/endocarditis precautions), and offer emotional/multidisciplinary support\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16026,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which defects are classic examples of acyanotic left-to-right shunt lesions?",
+    "options": [
+      "Ventricular Septal Defect (VSD), Atrial Septal Defect (ASD), and Patent Ductus Arteriosus (PDA)",
+      "Tetralogy of Fallot with severe cyanosis",
+      "Hypoplastic left heart syndrome",
+      "Transposition of the great arteries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventricular Septal Defect (VSD), Atrial Septal Defect (ASD), and Patent Ductus Arteriosus (PDA)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16027,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which physiological effect explains why squatting or knee-to-chest positioning helps during a \"Tet spell\"?",
+    "options": [
+      "It kinks/compresses femoral arteries and increases systemic vascular resistance, pushing more blood into the pulmonary artery rather than across the VSD into the aorta",
+      "It lowers systemic blood pressure to zero",
+      "It stops breathing temporarily",
+      "It closes the VSD permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It kinks/compresses femoral arteries and increases systemic vascular resistance, pushing more blood into the pulmonary artery rather than across the VSD into the aorta\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16028,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which pulse comparison is essential when assessing for Coarctation of the Aorta?",
+    "options": [
+      "Comparing upper-extremity (radial/brachial) pulses and BP against lower-extremity (femoral/pedal) pulses and BP",
+      "Comparing left ear to right ear",
+      "Checking only finger capillary refill",
+      "Measuring waist circumference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Comparing upper-extremity (radial/brachial) pulses and BP against lower-extremity (femoral/pedal) pulses and BP\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16029,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which side effect requires close apnea and airway monitoring in a newborn receiving Prostaglandin E1 (alprostadil)?",
+    "options": [
+      "Apnea (especially in infants <2 kg or during initial infusion), along with hypotension, flushing, or fever",
+      "Constipation only",
+      "Excessive hair growth on palms",
+      "Hearing loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apnea (especially in infants <2 kg or during initial infusion), along with hypotension, flushing, or fever\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16030,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sign in an infant on Digoxin requires holding the dose and contacting the prescriber?",
+    "options": [
+      "Apical heart rate below the ordered age-specific threshold (or new vomiting/anorexia/arrhythmia)",
+      "Normal heart rate and alert feeding",
+      "Mild hunger before feed time",
+      "Soft normal diaper stool"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apical heart rate below the ordered age-specific threshold (or new vomiting/anorexia/arrhythmia)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16031,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which feeding modification helps an infant with heart failure avoid exhaustion?",
+    "options": [
+      "Small, frequent, high-calorie feedings with rest periods and a soft/appropriately sized nipple to reduce energy expenditure",
+      "Large volumes fed rapidly while lying flat",
+      "Starving the infant for 12 hours",
+      "Using a hard narrow nipple requiring intense suction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Small, frequent, high-calorie feedings with rest periods and a soft/appropriately sized nipple to reduce energy expenditure\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16032,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which organisms cause the initial throat infection preceding Acute Rheumatic Fever?",
+    "options": [
+      "Group A Beta-Hemolytic Streptococcus (Streptococcus pyogenes)",
+      "Rhinovirus",
+      "Rotavirus",
+      "Candida albicans"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Group A Beta-Hemolytic Streptococcus (Streptococcus pyogenes)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16033,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which valve is most commonly affected in rheumatic heart disease?",
+    "options": [
+      "Mitral valve (followed by the aortic valve)",
+      "Pulmonary valve only in every case",
+      "Tricuspid valve only in every case",
+      "No heart valves are affected"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mitral valve (followed by the aortic valve)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16034,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing assessment is essential after femoral cardiac catheterization in a child?",
+    "options": [
+      "Check the groin site for bleeding/hematoma, assess pedal/tibial pulses, warmth, color, and capillary refill in the affected leg, maintain ordered bedrest/straight-leg positioning, and monitor vital signs",
+      "Encourage running and jumping 15 minutes after removal",
+      "Ignore a expanding groin hematoma",
+      "Skip checking foot pulses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Check the groin site for bleeding/hematoma, assess pedal/tibial pulses, warmth, color, and capillary refill in the affected leg, maintain ordered bedrest/straight-leg positioning, and monitor vital signs\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16035,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is oral hygiene important in children with congenital or rheumatic heart disease?",
+    "options": [
+      "Good dental/oral hygiene and routine dental care reduce oral bacterial load and bacteremia risk that can contribute to infective endocarditis",
+      "Dental plaque protects heart valves",
+      "Toothbrushing causes heart failure",
+      "Oral care is unrelated to heart health"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Good dental/oral hygiene and routine dental care reduce oral bacterial load and bacteremia risk that can contribute to infective endocarditis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16036,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which finding suggests fluid overload in a child with heart failure?",
+    "options": [
+      "Rapid weight gain, edema (periorbital/facial/dependent), hepatomegaly, jugular venous distension, or crackles/tachypnea",
+      "Sudden weight loss of 15% with dry skin and flat neck veins",
+      "Clear normal breath sounds with zero weight change",
+      "Mild sneezing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid weight gain, edema (periorbital/facial/dependent), hepatomegaly, jugular venous distension, or crackles/tachypnea\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16037,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is calming a crying infant during a \"Tet spell\" important alongside knee-to-chest positioning and oxygen?",
+    "options": [
+      "Crying increases oxygen consumption and intrathoracic/systemic dynamics that can worsen hypoxemia",
+      "Crying lowers heart rate and oxygen demand",
+      "Crying cures pulmonary stenosis",
+      "Soothing is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Crying increases oxygen consumption and intrathoracic/systemic dynamics that can worsen hypoxemia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16038,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding in an infant with left-to-right shunt CHD suggests pulmonary overcirculation?",
+    "options": [
+      "Tachypnea, labored/tiring feeds, frequent lower respiratory infections, and poor growth",
+      "Normal breathing with zero fatigue and rapid weight gain",
+      "High blood cholesterol with 4+ proteinuria",
+      "Hard round stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachypnea, labored/tiring feeds, frequent lower respiratory infections, and poor growth\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16039,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which safety precaution applies to a child with Sydenham chorea?",
+    "options": [
+      "Pad bedrails/hard surfaces as needed, assist with ambulation/eating/self-care, maintain a calm low-stress environment, and administer prescribed medications safely",
+      "Leave the child unattended on high narrow ledges",
+      "Restrain jerky movements forcefully",
+      "Ignore fall risk"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pad bedrails/hard surfaces as needed, assist with ambulation/eating/self-care, maintain a calm low-stress environment, and administer prescribed medications safely\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16040,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is keeping a written record of prescribed cardiac medications (such as digoxin, diuretics, or prophylactic antibiotics) and double-checking doses essential?",
+    "options": [
+      "Pediatric cardiac medications have narrow safety margins or critical schedules, and accurate dosing prevents toxicity or missed prophylaxis",
+      "Doses can be estimated by eye",
+      "Missed heart medications never matter",
+      "Double-checking slows down care without benefit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pediatric cardiac medications have narrow safety margins or critical schedules, and accurate dosing prevents toxicity or missed prophylaxis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16041,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "An 8-month-old infant with Tetralogy of Fallot suddenly becomes deeply cyanotic, breathes rapidly and deeply, cries inconsolably, and appears limp. What is the nurse's FIRST action?",
+    "options": [
+      "Place the infant immediately in a knee-to-chest position, administer supplemental oxygen, calm/soothe gently, and notify the physician immediately for urgent medical/pharmacologic intervention",
+      "Place the infant standing upright and encourage vigorous crying",
+      "Feed a bottle of juice immediately",
+      "Leave the infant alone for 15 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place the infant immediately in a knee-to-chest position, administer supplemental oxygen, calm/soothe gently, and notify the physician immediately for urgent medical/pharmacologic intervention\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16042,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 4-month-old infant is prescribed oral Digoxin. Before giving the dose, the nurse counts the apical pulse for a full minute and finds a heart rate of 84 bpm (below the ordered hold threshold of <90 bpm). What should the nurse do?",
+    "options": [
+      "Hold the digoxin dose and notify the physician immediately, while assessing the infant's clinical status, rhythm/ECG, and electrolytes/digoxin level as ordered",
+      "Give the digoxin anyway and double the next dose",
+      "Check the wrist pulse for 5 seconds and give it if warm",
+      "Ignore the heart rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold the digoxin dose and notify the physician immediately, while assessing the infant's clinical status, rhythm/ECG, and electrolytes/digoxin level as ordered\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16043,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "On examining a newborn with suspected Coarctation of the Aorta, the nurse palpates strong bounding radial pulses in both arms but weak, diminished femoral pulses in both groins. What does this finding indicate?",
+    "options": [
+      "Decreased lower-body arterial perfusion consistent with coarctation of the aorta—requiring prompt provider notification and blood pressure/perfusion monitoring",
+      "Normal finding ruling out heart disease",
+      "Sign of iron-deficiency anemia",
+      "Sign of pyloric stenosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreased lower-body arterial perfusion consistent with coarctation of the aorta—requiring prompt provider notification and blood pressure/perfusion monitoring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16044,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which four defects make up Tetralogy of Fallot?",
+    "options": [
+      "Ventricular septal defect, pulmonary stenosis/RV outflow obstruction, overriding aorta, and right ventricular hypertrophy",
+      "ASD, coarctation, mitral prolapse, and left ventricular hypertrophy",
+      "Single atrium, normal valves, patent ductus, and bradycardia",
+      "VSD, aortic coarctation, tricuspid atresia, and normal RV"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventricular septal defect, pulmonary stenosis/RV outflow obstruction, overriding aorta, and right ventricular hypertrophy\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16045,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which symptom in a 2-month-old infant with a large VSD suggests early heart failure/pulmonary overcirculation?",
+    "options": [
+      "Tachypnea, sweating and tiring during feeds, and poor weight gain",
+      "Calm quiet feeding with rapid weight gain and zero tachypnea",
+      "Hard round stools with high hemoglobin",
+      "Painless unilateral scrotal swelling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachypnea, sweating and tiring during feeds, and poor weight gain\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16046,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is secondary antibiotic prophylaxis critical for a child who has had Acute Rheumatic Fever?",
+    "options": [
+      "It helps prevent recurrent Group A streptococcal infections and progressive rheumatic heart valve damage",
+      "It cures cyanotic heart defects permanently",
+      "It lowers serum cholesterol",
+      "It prevents seasonal allergies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It helps prevent recurrent Group A streptococcal infections and progressive rheumatic heart valve damage\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16047,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing assessment is priority after a cardiac catheterization via the right femoral artery in a 6-year-old child?",
+    "options": [
+      "Assess the right groin puncture site for bleeding/hematoma and check the right dorsalis pedis/posterior tibial pulses, warmth, color, and capillary refill alongside vital signs",
+      "Have the child run down the hall immediately",
+      "Flex the right hip to 90 degrees repeatedly",
+      "Ignore mild groin oozing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess the right groin puncture site for bleeding/hematoma and check the right dorsalis pedis/posterior tibial pulses, warmth, color, and capillary refill alongside vital signs\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16048,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which finding suggests possible Digoxin toxicity in a child receiving cardiac therapy?",
+    "options": [
+      "Persistent vomiting/anorexia and bradycardia or new cardiac arrhythmia",
+      "Happy energetic play with normal heart rate",
+      "Soft normal stools",
+      "Mild thirst after exercise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistent vomiting/anorexia and bradycardia or new cardiac arrhythmia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16049,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is small, frequent, high-calorie feeding recommended for an infant with heart failure?",
+    "options": [
+      "It provides adequate nutrition while reducing feeding fatigue and oxygen demand during sucking/swallowing",
+      "It makes the infant sleep for 16 hours without fluids",
+      "It increases cardiac workload",
+      "It replaces cardiac medications"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It provides adequate nutrition while reducing feeding fatigue and oxygen demand during sucking/swallowing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16050,
+    "examTags": [
+      "chn_pediatric_cardiovascular_disorders_1",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which principle summarizes safe nursing care for pediatric cardiovascular disorders?",
+    "options": [
+      "Recognize acyanotic shunt overcirculation vs. cyanotic defects; treat \"Tet\" spells promptly with knee-to-chest/squatting, oxygen, calming, and urgent medical care; compare upper vs. lower pulses/BP in coarctation; count a full 1-minute apical pulse before digoxin and watch for toxicity/hypokalemia; support feeding and fluid balance in heart failure; and maintain secondary prophylaxis after rheumatic fever",
+      "Give digoxin without checking heart rate or hold orders",
+      "Keep a child standing straight up during a \"Tet\" spell",
+      "Skip pulse checks after femoral cardiac catheterization"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recognize acyanotic shunt overcirculation vs. cyanotic defects; treat \"Tet\" spells promptly with knee-to-chest/squatting, oxygen, calming, and urgent medical care; compare upper vs. lower pulses/BP in coarctation; count a full 1-minute apical pulse before digoxin and watch for toxicity/hypokalemia; support feeding and fluid balance in heart failure; and maintain secondary prophylaxis after rheumatic fever\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

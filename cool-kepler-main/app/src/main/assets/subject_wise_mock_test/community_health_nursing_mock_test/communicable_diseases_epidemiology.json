@@ -1,0 +1,902 @@
+[
+  {
+    "id": 11549,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the National Tuberculosis Elimination Programme (NTEP), what is the standard daily fixed-dose combination (FDC) regimen for a newly diagnosed drug-sensitive Pulmonary Tuberculosis patient?",
+    "options": [
+      "2 HRZE + 4 HRE (2 months intensive phase with Isoniazid, Rifampicin, Pyrazinamide, Ethambutol + 4 months continuation with HRE)",
+      "2 HRZ + 4 HR",
+      "6 months Rifampicin monotherapy",
+      "2 SHRZ + 6 HE"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"2 HRZE + 4 HRE (2 months intensive phase with Isoniazid, Rifampicin, Pyrazinamide, Ethambutol + 4 months continuation with HRE)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11550,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which first-line anti-tubercular drug causes peripheral neuropathy (prevented by Pyridoxine 10–25 mg/day), while which causes red-orange discoloration of urine and tears?",
+    "options": [
+      "Ethambutol; Pyrazinamide",
+      "Isoniazid (INH); Rifampicin",
+      "Streptomycin; Ethambutol",
+      "Pyrazinamide; Isoniazid"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Isoniazid (INH); Rifampicin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11551,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which rapid molecular diagnostic test recommended by NTEP detects both Mycobacterium tuberculosis complex and Rifampicin resistance (rpoB gene mutation) within 2 hours?",
+    "options": [
+      "Mantoux tuberculin skin test",
+      "CBNAAT (Cartridge-Based Nucleic Acid Amplification Test / GeneXpert) and TrueNat",
+      "Ziehl-Neelsen sputum smear",
+      "Widal test"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"CBNAAT (Cartridge-Based Nucleic Acid Amplification Test / GeneXpert) and TrueNat\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11552,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In a Mantoux (Tuberculin) skin test using 1 TU of PPD RT-23 injected intradermally on the volar forearm, what induration diameter read at 48–72 hours is considered positive in a general immunocompetent adult?",
+    "options": [
+      "≥ 5 mm",
+      "≥ 10 mm (≥ 5 mm in HIV-infected or severely immunosuppressed individuals)",
+      "≥ 20 mm",
+      "Any erythema without induration"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"≥ 10 mm (≥ 5 mm in HIV-infected or severely immunosuppressed individuals)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11553,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which mosquito species is the primary vector of Urban Malaria in India, and which is the primary vector of Dengue and Chikungunya?",
+    "options": [
+      "Anopheles stephensi (Urban Malaria); Aedes aegypti (Dengue/Chikungunya)",
+      "Culex quinquefasciatus; Anopheles culicifacies",
+      "Mansonia; Phlebotomus",
+      "Aedes albopictus; Culex tritaeniorhynchus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anopheles stephensi (Urban Malaria); Aedes aegypti (Dengue/Chikungunya)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11554,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "According to the National Drug Policy on Malaria in India, what is the radical treatment for confirmed Plasmodium vivax malaria to prevent relapse from hepatic hypnozoites?",
+    "options": [
+      "Chloroquine for 3 days + Primaquine (0.25 mg/kg/day) for 14 days (after ruling out G6PD deficiency; contraindicated in pregnancy and infants <1 year)",
+      "Artesunate monotherapy for 1 day",
+      "Quinine for 14 days",
+      "Doxycycline for 3 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Chloroquine for 3 days + Primaquine (0.25 mg/kg/day) for 14 days (after ruling out G6PD deficiency; contraindicated in pregnancy and infants <1 year)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11555,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "A patient with Dengue fever develops severe abdominal pain, persistent vomiting, mucosal bleeding, lethargy, hepatomegaly >2 cm, and a rapid rise in hematocrit with falling platelets. How is this classified and managed?",
+    "options": [
+      "Dengue without warning signs — discharge on aspirin",
+      "Dengue with Warning Signs — admit for close hemodynamic monitoring and isotonic IV crystalloid therapy (avoid NSAIDs/Aspirin)",
+      "Uncomplicated viral fever",
+      "Malaria relapse"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Dengue with Warning Signs — admit for close hemodynamic monitoring and isotonic IV crystalloid therapy (avoid NSAIDs/Aspirin)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11556,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the National Leprosy Eradication Programme (NLEP), how are Paucibacillary (PB) and Multibacillary (MB) leprosy differentiated clinically?",
+    "options": [
+      "PB: 1–5 hypopigmented anesthetic skin patches, ≤1 nerve trunk, negative skin smear; MB: ≥6 skin patches, >1 nerve trunk, or positive slit-skin smear",
+      "PB has >10 patches; MB has 1 patch",
+      "Differentiated solely by fever duration",
+      "PB is caused by a virus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PB: 1–5 hypopigmented anesthetic skin patches, ≤1 nerve trunk, negative skin smear; MB: ≥6 skin patches, >1 nerve trunk, or positive slit-skin smear\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11557,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "A patient on Leprosy MDT develops sudden painful red nodules (Erythema Nodosum Leprosum) on the extensor surfaces with fever and arthralgia (Type 2 Lepra Reaction). Which drug is specifically used for severe ENL reaction?",
+    "options": [
+      "Prednisolone and Clofazimine (or Thalidomide in non-pregnant patients)",
+      "Stop MDT permanently",
+      "Isoniazid",
+      "Chloroquine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prednisolone and Clofazimine (or Thalidomide in non-pregnant patients)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11558,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "A child is bitten on the face by a stray dog, resulting in multiple deep transdermal bleeding wounds. According to WHO Rabies Post-Exposure Prophylaxis (PEP) guidelines, this is Category III exposure requiring:",
+    "options": [
+      "Wound washing only",
+      "Anti-rabies vaccine alone",
+      "Thorough soap-and-water wound washing for 15 minutes + Rabies Immunoglobulin (RIG) infiltrated into/around wounds + full course of Anti-Rabies Vaccine (Essen or Updated Thai Red Cross ID regimen)",
+      "Suturing the wound tightly immediately"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Thorough soap-and-water wound washing for 15 minutes + Rabies Immunoglobulin (RIG) infiltrated into/around wounds + full course of Anti-Rabies Vaccine (Essen or Updated Thai Red Cross ID regimen)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11559,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the correct intradermal (ID) schedule for modern cell-culture Anti-Rabies Vaccine under the Updated Thai Red Cross (2-2-2-0-2) regimen used in India?",
+    "options": [
+      "0.1 mL ID at 2 sites on Days 0, 3, 7, and 28",
+      "1.0 mL IM on Days 0, 3, 7, 14, and 28 (Essen IM regimen)",
+      "Single 0.5 mL dose on Day 0",
+      "0.1 mL SC on Days 0 and 14"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.1 mL ID at 2 sites on Days 0, 3, 7, and 28\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11560,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which pathognomonic enanthem appearing on the buccal mucosa opposite the lower molars 1–2 days before the maculopapular rash confirms Measles (Rubeola)?",
+    "options": [
+      "Forchheimer spots",
+      "Koplik’s spots (bluish-white grains of sand on erythematous base)",
+      "Strawberry tongue",
+      "Grey pseudomembrane"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Koplik’s spots (bluish-white grains of sand on erythematous base)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11561,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the single most common life-threatening complication causing mortality in children with Measles, and which vitamin supplementation significantly reduces measles mortality?",
+    "options": [
+      "Pneumonia (secondary bacterial/viral); Vitamin A (2,00,000 IU orally for ≥12 months on Days 0 and 1)",
+      "Myocarditis; Vitamin C",
+      "Nephritis; Vitamin D",
+      "Arthritis; Vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pneumonia (secondary bacterial/viral); Vitamin A (2,00,000 IU orally for ≥12 months on Days 0 and 1)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11562,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "How does the skin rash of Chickenpox (Varicella) differ clinically from that of Smallpox?",
+    "options": [
+      "Chickenpox rash is centrifugal and monomorphic",
+      "Chickenpox rash is centripetal (dense on trunk), pleomorphic (macules, papules, vesicles, crusts seen simultaneously), \"dewdrop on a rose petal\" superficial vesicles, and spares palms/soles",
+      "Chickenpox vesicles are deep-seated and multilocular",
+      "Chickenpox rash never itches"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Chickenpox rash is centripetal (dense on trunk), pleomorphic (macules, papules, vesicles, crusts seen simultaneously), \"dewdrop on a rose petal\" superficial vesicles, and spares palms/soles\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11563,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which diagnostic test is most sensitive in the FIRST week of Enteric (Typhoid) Fever, whereas the Widal test becomes positive in the SECOND week?",
+    "options": [
+      "Blood culture (first week: ~90% positive)",
+      "Stool culture (third week)",
+      "Urine culture (fourth week)",
+      "Sputum culture"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood culture (first week: ~90% positive)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11564,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In Cholera caused by Vibrio cholerae O1/O139, painless profuse \"rice-water stools\" occur due to cholera enterotoxin activating which intracellular enzyme?",
+    "options": [
+      "Adenylate cyclase (increasing cAMP and causing massive Cl−, Na+, and water secretion into intestinal lumen)",
+      "Monoamine oxidase",
+      "Acetylcholinesterase",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adenylate cyclase (increasing cAMP and causing massive Cl−, Na+, and water secretion into intestinal lumen)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11565,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which vector transmits Japanese Encephalitis (JE), and which animal acts as the primary amplifying host?",
+    "options": [
+      "Culex tritaeniorhynchus mosquito; Pigs (and Ardeid wading birds as maintenance hosts)",
+      "Aedes aegypti; Dogs",
+      "Sandfly; Rodents",
+      "Tsetse fly; Cattle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Culex tritaeniorhynchus mosquito; Pigs (and Ardeid wading birds as maintenance hosts)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11566,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Kala-azar (Visceral Leishmaniasis) caused by Leishmania donovani is transmitted in India by which vector?",
+    "options": [
+      "Female Phlebotomus argentipes (Sandfly)",
+      "Anopheles culicifacies",
+      "Culex quinquefasciatus",
+      "Xenopsylla cheopis (Rat flea)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Female Phlebotomus argentipes (Sandfly)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11567,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Lymphatic Filariasis (Wuchereria bancrofti) is transmitted by Culex quinquefasciatus. When should peripheral blood smears be collected to detect microfilariae?",
+    "options": [
+      "Between 10:00 AM and 2:00 PM",
+      "At night between 10:00 PM and 2:00 AM (due to nocturnal periodicity)",
+      "Immediately after meals",
+      "Early morning at 6:00 AM"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"At night between 10:00 PM and 2:00 AM (due to nocturnal periodicity)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11568,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under the National AIDS Control Programme (NACP), what is the recommended triple-drug first-line Antiretroviral Therapy (ART) regimen (TLD) for adults and pregnant women with HIV?",
+    "options": [
+      "Tenofovir (TDF) + Lamivudine (3TC) + Dolutegravir (DTG)",
+      "Zidovudine monotherapy",
+      "Stavudine + Didanosine + Indinavir",
+      "Nevirapine single dose only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tenofovir (TDF) + Lamivudine (3TC) + Dolutegravir (DTG)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 11569,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "To prevent Mother-to-Child Transmission (PPTCT) of HIV, what prophylaxis is given to an HIV-exposed newborn immediately after birth?",
+    "options": [
+      "Daily Syrup Nevirapine (or Zidovudine + Nevirapine in high-risk infants) for 6 to 12 weeks",
+      "Immediate BCG and OPV only",
+      "No prophylaxis until 18 months",
+      "Oral Chloroquine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Daily Syrup Nevirapine (or Zidovudine + Nevirapine in high-risk infants) for 6 to 12 weeks\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11570,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Following an accidental needle-stick injury from an HIV-positive source patient, within what optimal window should Post-Exposure Prophylaxis (PEP) be initiated?",
+    "options": [
+      "Within 2 hours (and no later than 72 hours) for 28 days",
+      "After 7 days",
+      "Only if ELISA turns positive at 3 months",
+      "For 3 days only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 2 hours (and no later than 72 hours) for 28 days\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11571,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which virus is transmitted predominantly via the fecal-oral route and carries a high maternal mortality rate (15–25%) due to fulminant hepatic failure when acquired during the third trimester of pregnancy?",
+    "options": [
+      "Hepatitis B Virus",
+      "Hepatitis E Virus (HEV)",
+      "Hepatitis C Virus",
+      "Hepatitis D Virus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Hepatitis E Virus (HEV)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 11572,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which serological marker of Hepatitis B infection indicates active viral replication and high infectivity (e.g., high vertical transmission risk from mother to newborn)?",
+    "options": [
+      "Anti-HBs",
+      "HBeAg (Hepatitis B envelope antigen)",
+      "IgG Anti-HBc",
+      "Anti-HAV"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"HBeAg (Hepatitis B envelope antigen)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 11573,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which zoonotic disease is caused by Rickettsia prowazekii and transmitted by the human body louse (Pediculus humanus corporis)?",
+    "options": [
+      "Scrub typhus",
+      "Epidemic typhus",
+      "Endemic (Murine) typhus",
+      "Q fever"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Epidemic typhus\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11574,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which bacterial zoonosis is acquired through contact with water or soil contaminated by infected rodent urine (Weil’s disease causing jaundice, renal failure, and hemorrhage)?",
+    "options": [
+      "Leptospirosis (Leptospira interrogans)",
+      "Brucellosis",
+      "Anthrax",
+      "Plague"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Leptospirosis (Leptospira interrogans)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11575,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the characteristic \"bull-neck\" appearance and tough grayish-white pseudomembrane over the tonsils/pharynx caused by?",
+    "options": [
+      "Corynebacterium diphtheriae",
+      "Bordetella pertussis",
+      "Streptococcus pyogenes",
+      "Haemophilus influenzae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Corynebacterium diphtheriae\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11576,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "During which stage of Pertussis (Whooping Cough, caused by Bordetella pertussis) is the patient MOST infectious, even though the characteristic inspiratory \"whoop\" has not yet appeared?",
+    "options": [
+      "Catarrhal stage (first 1–2 weeks)",
+      "Paroxysmal stage",
+      "Convalescent stage",
+      "Post-recovery phase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Catarrhal stage (first 1–2 weeks)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11577,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In Acute Flaccid Paralysis (AFP) surveillance for Poliomyelitis eradication, how many stool specimens must be collected from every AFP case under 15 years of age?",
+    "options": [
+      "1 stool specimen within 30 days",
+      "2 stool specimens collected 24–48 hours apart within 14 days of onset of paralysis, transported in reverse cold chain (+2°C to +8°C)",
+      "3 blood cultures",
+      "1 throat swab"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"2 stool specimens collected 24–48 hours apart within 14 days of onset of paralysis, transported in reverse cold chain (+2°C to +8°C)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11578,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Why is intramuscular injection strictly CONTRAINDICATED during the acute febrile stage of Poliomyelitis?",
+    "options": [
+      "It causes anaphylaxis",
+      "It precipitates paralytic poliomyelitis in the injected limb (provocation poliomyelitis)",
+      "It inactivates antibodies",
+      "It causes high fever"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"It precipitates paralytic poliomyelitis in the injected limb (provocation poliomyelitis)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11579,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which infection causes asymmetrical, flaccid paralysis with preserved sensory function and absent deep tendon reflexes?",
+    "options": [
+      "Poliomyelitis",
+      "Guillain-Barré Syndrome (symmetrical ascending paralysis)",
+      "Tetanus (spastic paralysis)",
+      "Transverse myelitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Poliomyelitis\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11580,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Trismus (lockjaw), risus sardonicus, and opisthotonos in Tetanus are caused by which neurotoxin blocking inhibitory neurotransmitters (GABA and glycine)?",
+    "options": [
+      "Tetanospasmin",
+      "Tetanolysin",
+      "Botulinum toxin",
+      "Alpha toxin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tetanospasmin\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11581,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which hemorrhagic fever is transmitted by the tick Haemaphysalis spinigera in the Western Ghats forests of Karnataka, India (\"Monkey Fever\")?",
+    "options": [
+      "Kyasanur Forest Disease (KFD)",
+      "Crimean-Congo Hemorrhagic Fever",
+      "Yellow Fever",
+      "Ebola"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Kyasanur Forest Disease (KFD)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11582,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which diagnostic criterion is used in the Integrated Management of Neonatal and Childhood Illness (IMNCI) to classify \"Pneumonia\" (Fast Breathing) in a child aged 12 months to 5 years?",
+    "options": [
+      "Respiratory rate ≥ 60 breaths/min",
+      "Respiratory rate ≥ 50 breaths/min",
+      "Respiratory rate ≥ 40 breaths/min",
+      "Respiratory rate ≥ 30 breaths/min"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Respiratory rate ≥ 40 breaths/min\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 11583,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under IMNCI, what is the first-line oral antibiotic prescribed for non-severe Pneumonia in children aged 2 months to 5 years?",
+    "options": [
+      "Oral Amoxicillin dispersible tablets for 5 days",
+      "Oral Ciprofloxacin",
+      "Oral Tetracycline",
+      "Oral Metronidazole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oral Amoxicillin dispersible tablets for 5 days\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 11584,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which vector transmits Bubonic Plague (Yersinia pestis) from infected wild/domestic rodents to humans?",
+    "options": [
+      "Oriental rat flea (Xenopsylla cheopis)",
+      "Body louse",
+      "Hard tick",
+      "Anopheles mosquito"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oriental rat flea (Xenopsylla cheopis)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11585,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which of the following is the MOST common cause of severe dehydrating acute watery diarrhea in infants and young children worldwide?",
+    "options": [
+      "Rotavirus",
+      "Entamoeba histolytica",
+      "Salmonella typhi",
+      "Shigella dysenteriae"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rotavirus\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11586,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "In addition to reduced-osmolarity ORS, what zinc supplementation regimen is recommended by WHO/IAP for children with acute diarrhea?",
+    "options": [
+      "20 mg elemental zinc daily for 14 days (10 mg/day for infants aged 2–6 months)",
+      "100 mg zinc single dose",
+      "5 mg zinc for 2 days",
+      "Zinc is contraindicated in diarrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"20 mg elemental zinc daily for 14 days (10 mg/day for infants aged 2–6 months)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11587,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the total osmolarity of the WHO-recommended Reduced-Osmolarity Oral Rehydration Salts (ORS) solution?",
+    "options": [
+      "311 mOsm/L",
+      "245 mOsm/L (Na+ 75, Glucose 75, Cl− 65, K+ 20, Citrate 10 mmol/L)",
+      "150 mOsm/L",
+      "400 mOsm/L"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"245 mOsm/L (Na+ 75, Glucose 75, Cl− 65, K+ 20, Citrate 10 mmol/L)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11588,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which type of transmission-based isolation precaution is required for a hospitalized patient with active sputum-positive Pulmonary Tuberculosis or Measles?",
+    "options": [
+      "Contact precautions only",
+      "Airborne precautions (negative-pressure AIIR room, fitted N95 respirator for staff, surgical mask on patient during transport)",
+      "Droplet precautions only",
+      "Standard precautions alone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Airborne precautions (negative-pressure AIIR room, fitted N95 respirator for staff, surgical mask on patient during transport)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11589,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which drug is used for chemoprophylaxis of close contacts of a patient with Meningococcal Meningitis (Neisseria meningitidis)?",
+    "options": [
+      "Rifampicin (600 mg every 12 hrs for 2 days), single-dose Ciprofloxacin, or single-dose IM Ceftriaxone",
+      "Chloroquine",
+      "Albendazole",
+      "Acyclovir"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rifampicin (600 mg every 12 hrs for 2 days), single-dose Ciprofloxacin, or single-dose IM Ceftriaxone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11590,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "What is the recommended mass drug administration (MDA) single dose of Albendazole for soil-transmitted helminth (deworming) control on National Deworming Day?",
+    "options": [
+      "400 mg for children ≥2 years (200 mg for children aged 1–2 years)",
+      "100 mg once weekly",
+      "800 mg daily for 5 days",
+      "50 mg single dose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"400 mg for children ≥2 years (200 mg for children aged 1–2 years)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 11591,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which parasitic infection is acquired by walking barefoot on soil contaminated with human feces, leading to chronic iron-deficiency anemia?",
+    "options": [
+      "Hookworm (Ancylostoma duodenale / Necator americanus — filariform larva penetrates skin)",
+      "Pinworm (Enterobius vermicularis)",
+      "Taenia solium",
+      "Giardia lamblia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hookworm (Ancylostoma duodenale / Necator americanus — filariform larva penetrates skin)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11592,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which congenital syndrome results from maternal infection during the first trimester, presenting with the classic triad of sensorineural deafness, cataracts, and patent ductus arteriosus (PDA)?",
+    "options": [
+      "Congenital Rubella Syndrome (CRS)",
+      "Congenital Toxoplasmosis",
+      "Congenital Syphilis",
+      "Neonatal Herpes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Congenital Rubella Syndrome (CRS)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11593,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which test is performed on sputum smear microscopy under NTEP to stain acid-fast bacilli (Mycobacterium tuberculosis)?",
+    "options": [
+      "Gram stain",
+      "Ziehl-Neelsen (ZN) stain (or Auramine-Rhodamine fluorescence stain)",
+      "Giemsa stain",
+      "India ink stain"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Ziehl-Neelsen (ZN) stain (or Auramine-Rhodamine fluorescence stain)\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 11594,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Under NTEP, how many sputum specimens are collected for presumptive pulmonary TB diagnosis, and when are they collected?",
+    "options": [
+      "2 sputum samples (one on-the-spot and one early morning sample)",
+      "5 samples over 5 days",
+      "1 evening sample only",
+      "3 samples after meals"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"2 sputum samples (one on-the-spot and one early morning sample)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11595,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which malaria species is associated with cerebral malaria, blackwater fever, and the highest mortality due to sequestration of infected RBCs in deep capillaries?",
+    "options": [
+      "Plasmodium falciparum",
+      "Plasmodium vivax",
+      "Plasmodium malariae",
+      "Plasmodium ovale"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Plasmodium falciparum\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11596,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which epidemiological index is used in Dengue/Aedes entomological surveillance to measure the percentage of water-holding containers positive for Aedes larvae/pupae?",
+    "options": [
+      "House Index",
+      "Container Index (Breteau Index = positive containers per 100 houses inspected)",
+      "Spleen Rate",
+      "Annual Parasite Incidence (API)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Container Index (Breteau Index = positive containers per 100 houses inspected)\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11597,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Annual Parasite Incidence (API) in malaria surveillance is calculated as:",
+    "options": [
+      "(Confirmed malaria cases in one year ÷ Population under surveillance) × 1,000",
+      "(Slides examined ÷ Population) × 100",
+      "(Positive slides ÷ Total slides examined) × 100",
+      "(Malaria deaths ÷ Total cases) × 100"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"(Confirmed malaria cases in one year ÷ Population under surveillance) × 1,000\". Standard Community Health Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 11598,
+    "examTags": [
+      "CHN_COMMUNICABLE_DISEASES_MOCK_1",
+      "CHN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Community Health Nursing",
+    "text": "Which clinical sign in severe dehydration due to acute diarrhea indicates the need for immediate intravenous Ringer’s Lactate infusion (Plan C)?",
+    "options": [
+      "Restless and irritable, drinks eagerly",
+      "Lethargic or unconscious, sunken eyes, unable to drink or drinks poorly, skin pinch goes back very slowly (>2 seconds)",
+      "Alert with normal skin turgor",
+      "Mild thirst only"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Lethargic or unconscious, sunken eyes, unable to drink or drinks poorly, skin pinch goes back very slowly (>2 seconds)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  }
+]

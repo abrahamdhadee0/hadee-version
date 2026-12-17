@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12857,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A farmer presents after accidental organophosphate pesticide exposure with profuse salivation, lacrimation, urination, diarrhea, bronchospasm, bradycardia, and pinpoint pupils (SLUDGE / DUMBBELLS). What are the TWO specific antidotes administered?",
+    "options": [
+      "Atropine sulfate (blocks muscarinic bronchospasm/secretions/bradycardia) PLUS Pralidoxime (2-PAM — regenerates phosphorylated acetylcholinesterase at nicotinic neuromuscular junctions)",
+      "Physostigmine and pilocarpine",
+      "Naloxone and flumazenil",
+      "Protamine and vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Atropine sulfate (blocks muscarinic bronchospasm/secretions/bradycardia) PLUS Pralidoxime (2-PAM — regenerates phosphorylated acetylcholinesterase at nicotinic neuromuscular junctions)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12858,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary clinical endpoint for titrating high-dose intravenous atropine in acute organophosphate poisoning?",
+    "options": [
+      "Drying of tracheobronchial secretions and resolution of bronchospasm/wheezing (pupillary dilation alone is NOT an adequate endpoint)",
+      "Heart rate > 160 bpm",
+      "Complete urinary retention",
+      "Fever > 39°C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Drying of tracheobronchial secretions and resolution of bronchospasm/wheezing (pupillary dilation alone is NOT an adequate endpoint)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12859,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is pralidoxime (2-PAM) generally NOT recommended in carbamate insecticide poisoning (e.g., carbaryl, neostigmine overdose)?",
+    "options": [
+      "Carbamates bind acetylcholinesterase reversibly and spontaneously dissociate within hours; atropine alone is sufficient",
+      "Pralidoxime causes immediate cardiac arrest in carbamate toxicity",
+      "Carbamates block muscarinic receptors",
+      "Pralidoxime is an oral drug only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Carbamates bind acetylcholinesterase reversibly and spontaneously dissociate within hours; atropine alone is sufficient\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12860,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient presents with \"hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter\" (hyperthermia, flushed dry skin, mydriasis, urinary retention, agitated delirium) after ingesting jimsonweed or diphenhydramine overdose. What is the specific central and peripheral antidote?",
+    "options": [
+      "Physostigmine salicylate (tertiary amine acetylcholinesterase inhibitor that crosses the blood-brain barrier; avoid if QRS is widened from TCA co-ingestion)",
+      "Neostigmine (quaternary amine — does not cross BBB)",
+      "Atropine",
+      "Naloxone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Physostigmine salicylate (tertiary amine acetylcholinesterase inhibitor that crosses the blood-brain barrier; avoid if QRS is widened from TCA co-ingestion)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12861,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific iron-chelating antidote administered intravenously or intramuscularly for acute iron tablet overdose in children?",
+    "options": [
+      "Deferoxamine mesylate (turns urine a characteristic \"vin rosé\" pink-orange color as ferrioxamine is excreted)",
+      "Dimercaprol (BAL)",
+      "Penicillamine",
+      "N-acetylcysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deferoxamine mesylate (turns urine a characteristic \"vin rosé\" pink-orange color as ferrioxamine is excreted)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12862,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is activated charcoal INEFFECTIVE in adsorbing iron, lithium, heavy metals (lead, mercury, arsenic), and alcohols (ethanol, methanol, ethylene glycol)?",
+    "options": [
+      "Small ionized metals and low-molecular-weight polar alcohols do not bind to activated charcoal surfaces (whole-bowel irrigation with PEG is used for iron/lithium)",
+      "Activated charcoal explodes with metals",
+      "Charcoal converts iron into cyanide",
+      "Charcoal is only effective for IV overdoses"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Small ionized metals and low-molecular-weight polar alcohols do not bind to activated charcoal surfaces (whole-bowel irrigation with PEG is used for iron/lithium)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12863,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is administered intravenously to treat toxic alcohol poisoning from Methanol (windshield washer fluid — causes optic nerve blindness) or Ethylene Glycol (antifreeze — causes calcium oxalate renal failure)?",
+    "options": [
+      "Fomepizole (competitive inhibitor of alcohol dehydrogenase) or Ethanol infusion, plus hemodialysis",
+      "Disulfiram",
+      "Naltrexone",
+      "Acamprosate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fomepizole (competitive inhibitor of alcohol dehydrogenase) or Ethanol infusion, plus hemodialysis\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12864,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which vitamin cofactors are co-administered in methanol and ethylene glycol poisoning respectively to promote non-toxic metabolite clearance?",
+    "options": [
+      "Folic acid / Leucovorin for Methanol (converts formic acid to CO2 + H2O); Pyridoxine (B6) and Thiamine (B1) for Ethylene Glycol (converts glyoxylic acid to glycine)",
+      "Vitamin K and Vitamin C",
+      "Vitamin D and Vitamin E",
+      "Biotin and Niacin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Folic acid / Leucovorin for Methanol (converts formic acid to CO2 + H2O); Pyridoxine (B6) and Thiamine (B1) for Ethylene Glycol (converts glyoxylic acid to glycine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12865,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A victim rescued from a house fire presents with severe lactic acidosis, altered mental status, and bright cherry-red venous blood due to cyanide inhalation. What is the safest, preferred first-line antidote?",
+    "options": [
+      "Hydroxocobalamin (Vitamin B12a — binds cyanide directly to form non-toxic cyanocobalamin/Vitamin B12 excreted in urine; safe in smoke inhalation with co-existing carbon monoxide)",
+      "Amyl nitrite and sodium nitrite (avoided in smoke inhalation because inducing methemoglobinemia worsens oxygen delivery alongside carboxyhemoglobin)",
+      "Methylene blue",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hydroxocobalamin (Vitamin B12a — binds cyanide directly to form non-toxic cyanocobalamin/Vitamin B12 excreted in urine; safe in smoke inhalation with co-existing carbon monoxide)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 12866,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the immediate treatment for acute Carbon Monoxide (CO) poisoning?",
+    "options": [
+      "100% normobaric oxygen via non-rebreather mask immediately (reduces COHb half-life from ~5 hours to 60–90 minutes), and hyperbaric oxygen therapy (HBOT) if severe (coma, syncope, pregnancy, COHb > 25%)",
+      "Room air observation",
+      "Methylene blue IV",
+      "Naloxone IV"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"100% normobaric oxygen via non-rebreather mask immediately (reduces COHb half-life from ~5 hours to 60–90 minutes), and hyperbaric oxygen therapy (HBOT) if severe (coma, syncope, pregnancy, COHb > 25%)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12867,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which chelating agent is the first-line oral treatment for Wilson's disease (hepatolenticular copper overload) and cystinuria?",
+    "options": [
+      "D-Penicillamine (or Trientine — co-administer Pyridoxine B6)",
+      "Deferoxamine",
+      "Calcium gluconate",
+      "Protamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"D-Penicillamine (or Trientine — co-administer Pyridoxine B6)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12868,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Succimer (DMSA) is an oral water-soluble analog of dimercaprol preferred for treating mild-to-moderate lead, mercury, and arsenic poisoning in children because:",
+    "options": [
+      "It can be given orally (capsules opened onto food) without painful IM peanut-oil injections (unlike BAL/dimercaprol, which is contraindicated in peanut allergy)",
+      "It is given intravenously once",
+      "It chelates calcium and causes tetany",
+      "It causes renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It can be given orally (capsules opened onto food) without painful IM peanut-oil injections (unlike BAL/dimercaprol, which is contraindicated in peanut allergy)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12869,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In severe lead encephalopathy (blood lead level > 70 mcg/dL), why must Dimercaprol (BAL) be administered 4 hours BEFORE Calcium Disodium EDTA (CaNa2EDTA)?",
+    "options": [
+      "CaNa2EDTA given alone mobilizes bone lead into blood and drives it across the blood-brain barrier, worsening cerebral edema; BAL crosses the BBB to bind brain lead first",
+      "EDTA inactivates BAL",
+      "BAL prevents EDTA-induced hypertension",
+      "EDTA is given orally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"CaNa2EDTA given alone mobilizes bone lead into blood and drives it across the blood-brain barrier, worsening cerebral edema; BAL crosses the BBB to bind brain lead first\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12870,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for severe Magnesium Sulfate toxicity (loss of patellar deep tendon reflexes, respiratory rate < 12/min, oliguria) in a preeclamptic patient?",
+    "options": [
+      "Calcium gluconate 10% (1 g / 10 mL IV slowly over 3–5 minutes)",
+      "Potassium chloride",
+      "Sodium bicarbonate",
+      "Protamine sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium gluconate 10% (1 g / 10 mL IV slowly over 3–5 minutes)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12871,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses severe bradycardia, hypotension, and cardiogenic shock caused by Calcium Channel Blocker (verapamil, diltiazem, amlodipine) overdose?",
+    "options": [
+      "High-dose Insulin Euglycemic Therapy (HIET — regular insulin 1 unit/kg bolus + 0.5–1 unit/kg/hr with dextrose), IV Calcium gluconate/chloride, and Glucagon",
+      "Flumazenil",
+      "Naloxone",
+      "N-acetylcysteine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-dose Insulin Euglycemic Therapy (HIET — regular insulin 1 unit/kg bolus + 0.5–1 unit/kg/hr with dextrose), IV Calcium gluconate/chloride, and Glucagon\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12872,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses life-threatening bleeding caused by fibrinolytic/thrombolytic overdose (alteplase, streptokinase)?",
+    "options": [
+      "Aminocaproic acid or Tranexamic acid (antifibrinolytics that inhibit plasminogen activation) plus cryoprecipitate/FFP",
+      "Protamine sulfate",
+      "Vitamin K",
+      "Idarucizumab"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aminocaproic acid or Tranexamic acid (antifibrinolytics that inhibit plasminogen activation) plus cryoprecipitate/FFP\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12873,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is administered for acute methotrexate overdose or accidental daily dosing toxicity to rescue normal bone marrow and mucosal cells?",
+    "options": [
+      "Leucovorin (folinic acid) or Glucarpidase (cleaves circulating methotrexate rapidly in renal failure)",
+      "Folic acid alone (cannot bypass blocked DHFR in acute overdose)",
+      "Mesna",
+      "Dexrazoxane"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Leucovorin (folinic acid) or Glucarpidase (cleaves circulating methotrexate rapidly in renal failure)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12874,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses drug-induced acute extrapyramidal dystonia (torticollis, oculogyric crisis) caused by haloperidol or metoclopramide?",
+    "options": [
+      "Benztropine (1–2 mg IV/IM) or Diphenhydramine (25–50 mg IV/IM)",
+      "Physostigmine",
+      "Flumazenil",
+      "Dantrolene"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Benztropine (1–2 mg IV/IM) or Diphenhydramine (25–50 mg IV/IM)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12875,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for severe bradycardia and hypotension caused by Clonidine or Dexmedetomidine (alpha-2 agonist) overdose in children?",
+    "options": [
+      "High-dose Naloxone (reverses clonidine-induced CNS/respiratory depression in many cases) and Atropine/vasopressors",
+      "Flumazenil",
+      "Phentolamine",
+      "Protamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-dose Naloxone (reverses clonidine-induced CNS/respiratory depression in many cases) and Atropine/vasopressors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12876,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is used to bind and eliminate radioactive Cesium-137 or Thallium (rat poison) in the gastrointestinal tract?",
+    "options": [
+      "Prussian blue (ferric hexacyanoferrate — exchanges potassium for cesium/thallium in the gut to interrupt enterohepatic circulation)",
+      "Methylene blue",
+      "Activated charcoal",
+      "Deferoxamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prussian blue (ferric hexacyanoferrate — exchanges potassium for cesium/thallium in the gut to interrupt enterohepatic circulation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12877,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which agent is the specific antidote for acute copper sulfate poisoning?",
+    "options": [
+      "D-Penicillamine (or Dimercaprol / Trientine)",
+      "Deferoxamine",
+      "Methylene blue",
+      "Fomepizole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"D-Penicillamine (or Dimercaprol / Trientine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12878,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Digoxin immune Fab (Digibind) is indicated in digoxin poisoning when which clinical findings are present?",
+    "options": [
+      "Life-threatening ventricular arrhythmias or severe heart block, serum potassium > 5.0–5.5 mEq/L in acute ingestion, or acute ingestion > 10 mg in adults (>4 mg in children)",
+      "Asymptomatic serum digoxin level of 1.1 ng/mL",
+      "Mild nausea with normal ECG and K+ 4.0 mEq/L",
+      "Mild yellow vision only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Life-threatening ventricular arrhythmias or severe heart block, serum potassium > 5.0–5.5 mEq/L in acute ingestion, or acute ingestion > 10 mg in adults (>4 mg in children)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12879,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "After administering Digoxin immune Fab, why will standard serum digoxin immunoassays read falsely elevated for several days?",
+    "options": [
+      "Standard assays measure both free digoxin and inactive Fab-bound digoxin complexes circulating in plasma before renal clearance (monitor ECG and serum potassium instead)",
+      "Digibind creates new digoxin",
+      "Kidneys stop excreting digoxin",
+      "Liver releases stored digoxin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Standard assays measure both free digoxin and inactive Fab-bound digoxin complexes circulating in plasma before renal clearance (monitor ECG and serum potassium instead)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12880,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must activated charcoal NEVER be administered to a patient with an unprotected airway (depressed gag reflex/coma without endotracheal intubation) or after caustic acid/alkali ingestion?",
+    "options": [
+      "Aspiration of charcoal causes severe, fatal chemical pneumonitis, and charcoal obscures endoscopic visualization after caustic ingestion",
+      "Charcoal neutralizes endotracheal tube plastic",
+      "Charcoal causes severe hypertension",
+      "Charcoal dissolves esophageal tissue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aspiration of charcoal causes severe, fatal chemical pneumonitis, and charcoal obscures endoscopic visualization after caustic ingestion\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12881,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Within what time window after oral drug ingestion is single-dose activated charcoal (1 g/kg) most effective at preventing systemic absorption?",
+    "options": [
+      "Within 1 hour of ingestion",
+      "12 to 24 hours after ingestion",
+      "48 hours after ingestion",
+      "Only after intravenous injection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Within 1 hour of ingestion\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12882,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for severe hypoglycemic coma caused by sulfonylurea (glyburide/glipizide) overdose refractory to initial IV dextrose boluses?",
+    "options": [
+      "Octreotide (50–100 mcg SC/IV every 6 hours — suppresses pancreatic beta-cell insulin release triggered by dextrose boluses) plus continuous dextrose infusion",
+      "Glucagon alone (stimulates further insulin release in sulfonylurea overdose)",
+      "Epinephrine",
+      "Metformin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Octreotide (50–100 mcg SC/IV every 6 hours — suppresses pancreatic beta-cell insulin release triggered by dextrose boluses) plus continuous dextrose infusion\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12883,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is administered for acute Isoniazid (INH) overdose presenting with refractory status epilepticus, severe lactic acidosis, and coma?",
+    "options": [
+      "Intravenous Pyridoxine (Vitamin B6 — gram-for-gram equal to ingested INH dose, or 5 g IV if unknown) plus benzodiazepines",
+      "Phenytoin alone (ineffective because INH depletes GABA synthesis)",
+      "Flumazenil",
+      "Naloxone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Pyridoxine (Vitamin B6 — gram-for-gram equal to ingested INH dose, or 5 g IV if unknown) plus benzodiazepines\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 12884,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Methylene blue is contraindicated as an antidote for methemoglobinemia in patients with:",
+    "options": [
+      "Severe G6PD deficiency (requires NADPH generated by G6PD to reduce methylene blue; otherwise causes severe hemolytic anemia — use high-dose Vitamin C / ascorbic acid instead) and patients on SSRIs (serotonin syndrome)",
+      "Benzocaine exposure",
+      "Dapsone toxicity",
+      "Nitrite poisoning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe G6PD deficiency (requires NADPH generated by G6PD to reduce methylene blue; otherwise causes severe hemolytic anemia — use high-dose Vitamin C / ascorbic acid instead) and patients on SSRIs (serotonin syndrome)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12885,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which intravenous lipid emulsion therapy (20% Intralipid) is the specific rescue antidote for Local Anesthetic Systemic Toxicity (LAST — bupivacaine-induced seizures and cardiac arrest)?",
+    "options": [
+      "20% Intravenous Lipid Emulsion (acts as a \"lipid sink\" to extract lipophilic bupivacaine from myocardial sodium channels)",
+      "Lidocaine IV bolus (strictly contraindicated in LAST!)",
+      "Vasopressin",
+      "Amiodarone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"20% Intravenous Lipid Emulsion (acts as a \"lipid sink\" to extract lipophilic bupivacaine from myocardial sodium channels)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12886,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses severe hypotension and myocardial depression from Beta-Blocker (propranolol, metoprolol) overdose?",
+    "options": [
+      "High-dose Intravenous Glucagon (activates myocardial Gs-coupled glucagon receptors to increase cAMP independently of blocked beta-1 receptors), High-Dose Insulin Euglycemic Therapy, and IV fluids/vasopressors",
+      "Protamine sulfate",
+      "Atropine alone",
+      "Flumazenil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-dose Intravenous Glucagon (activates myocardial Gs-coupled glucagon receptors to increase cAMP independently of blocked beta-1 receptors), High-Dose Insulin Euglycemic Therapy, and IV fluids/vasopressors\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12887,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is used for snakebite envenomation (viper/cobra) and must be preceded by readiness for acute anaphylaxis?",
+    "options": [
+      "Polyvalent Anti-Snake Venom (ASV) IV infusion (keep intramuscular epinephrine 1:1,000, hydrocortisone, and antihistamines at the bedside)",
+      "Incision and suction at the bite site",
+      "Tight arterial tourniquet",
+      "Ice pack directly over the fang marks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Polyvalent Anti-Snake Venom (ASV) IV infusion (keep intramuscular epinephrine 1:1,000, hydrocortisone, and antihistamines at the bedside)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12888,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for scorpion sting autonomic storm (pulmonary edema, hypertension, profuse sweating)?",
+    "options": [
+      "Prazosin (oral alpha-1 adrenergic blocker that reverses massive catecholamine-induced alpha-1 vasoconstriction and pulmonary edema) plus scorpion antivenom",
+      "Atropine",
+      "Epinephrine",
+      "Morphine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prazosin (oral alpha-1 adrenergic blocker that reverses massive catecholamine-induced alpha-1 vasoconstriction and pulmonary edema) plus scorpion antivenom\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12889,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is used to treat acute poisoning with cholinergic mushrooms (Inocybe / Clitocybe species containing muscarine)?",
+    "options": [
+      "Atropine sulfate",
+      "Physostigmine",
+      "N-acetylcysteine",
+      "Fomepizole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Atropine sulfate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12890,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote and hepatoprotective agent is used in amatoxin mushroom poisoning (Amanita phalloides — death cap)?",
+    "options": [
+      "Silibinin (silymarin/milk thistle extract — blocks OATP1B3 hepatic uptake of amatoxin), high-dose Penicillin G, and N-acetylcysteine",
+      "Atropine",
+      "Naloxone",
+      "Deferoxamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Silibinin (silymarin/milk thistle extract — blocks OATP1B3 hepatic uptake of amatoxin), high-dose Penicillin G, and N-acetylcysteine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12891,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses hyperkalemia-induced cardiac membrane excitability (peaked T waves, widened QRS) within 1–3 minutes, even though it does NOT lower serum potassium?",
+    "options": [
+      "Intravenous Calcium Gluconate 10% (stabilizes cardiac myocyte resting membrane potential; followed by IV Regular Insulin + Dextrose and albuterol to shift K+ intracellularly)",
+      "Sodium polystyrene sulfonate",
+      "Furosemide",
+      "Magnesium sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous Calcium Gluconate 10% (stabilizes cardiac myocyte resting membrane potential; followed by IV Regular Insulin + Dextrose and albuterol to shift K+ intracellularly)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12892,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the specific antidote for severe extrapyramidal or oculogyric crisis in a child who accidentally ingested metoclopramide or haloperidol?",
+    "options": [
+      "Diphenhydramine IV/IM or Benztropine IV/IM",
+      "Flumazenil",
+      "Naloxone",
+      "Physostigmine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diphenhydramine IV/IM or Benztropine IV/IM\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 12893,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is administered for acute nitroprusside-induced cyanide toxicity (metabolic acidosis, venous hyperoxia, confusion during prolonged high-dose infusion)?",
+    "options": [
+      "Stop nitroprusside immediately and administer Hydroxocobalamin (or Sodium Thiosulfate)",
+      "Increase nitroprusside infusion",
+      "Give protamine sulfate",
+      "Give vitamin K"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop nitroprusside immediately and administer Hydroxocobalamin (or Sodium Thiosulfate)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 12894,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which substance is used to neutralize skin exposure to hydrofluoric acid (HF — causes severe deep tissue necrosis and life-threatening hypocalcemia/hyperkalemia)?",
+    "options": [
+      "Topical Calcium Gluconate 2.5% gel (and subcutaneous/intra-arterial calcium gluconate for severe digital burns)",
+      "Sodium hydroxide",
+      "Concentrated hydrochloric acid",
+      "Alcohol swabs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Topical Calcium Gluconate 2.5% gel (and subcutaneous/intra-arterial calcium gluconate for severe digital burns)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12895,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is syrup of ipecac NO LONGER recommended for home or hospital gastric decontamination in acute poisoning?",
+    "options": [
+      "Causes protracted vomiting that delays oral antidotes (NAC, charcoal), risks aspiration pneumonia, and fails to improve clinical outcomes",
+      "Causes severe constipation",
+      "Is too expensive",
+      "Causes hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Causes protracted vomiting that delays oral antidotes (NAC, charcoal), risks aspiration pneumonia, and fails to improve clinical outcomes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12896,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses severe bleeding in a patient taking Dabigatran (direct thrombin inhibitor)?",
+    "options": [
+      "Idarucizumab (5 g IV given as two consecutive 2.5 g boluses)",
+      "Andexanet alfa",
+      "Protamine sulfate",
+      "Vitamin K1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Idarucizumab (5 g IV given as two consecutive 2.5 g boluses)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12897,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote reverses life-threatening bleeding in a patient taking Apixaban or Rivaroxaban (Factor Xa inhibitors)?",
+    "options": [
+      "Andexanet alfa (or 4-Factor Prothrombin Complex Concentrate, 4F-PCC)",
+      "Idarucizumab",
+      "Protamine sulfate",
+      "Tranexamic acid alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Andexanet alfa (or 4-Factor Prothrombin Complex Concentrate, 4F-PCC)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12898,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is used for acute theophylline or caffeine overdose causing refractory supraventricular tachycardia and hypotension (beta-2 vasodilation)?",
+    "options": [
+      "Esmolol or Propranolol (blocks excessive beta-1/beta-2 adrenergic stimulation) + benzodiazepines for seizures + hemodialysis/charcoal hemoperfusion if severe",
+      "Salbutamol",
+      "Epinephrine",
+      "Atropine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Esmolol or Propranolol (blocks excessive beta-1/beta-2 adrenergic stimulation) + benzodiazepines for seizures + hemodialysis/charcoal hemoperfusion if severe\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12899,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "In acute carbon monoxide poisoning, why is a standard pulse oximeter (SpO2) dangerously misleading?",
+    "options": [
+      "Standard two-wavelength pulse oximeters cannot distinguish carboxyhemoglobin (COHb) from oxyhemoglobin (O2Hb) and display a falsely normal SpO2 of 98%–100% despite severe cellular hypoxia (use co-oximetry)",
+      "It always reads 0%",
+      "It burns the patient's finger",
+      "CO increases arterial PaO2 to 500 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Standard two-wavelength pulse oximeters cannot distinguish carboxyhemoglobin (COHb) from oxyhemoglobin (O2Hb) and display a falsely normal SpO2 of 98%–100% despite severe cellular hypoxia (use co-oximetry)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12900,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which decontamination step is FIRST priority when a patient presents with dermal/ocular exposure to liquid organophosphate pesticide or caustic chemical?",
+    "options": [
+      "Staff don appropriate chemical-resistant PPE, remove all contaminated clothing immediately, and irrigate skin/eyes copiously with lukewarm water/normal saline for at least 15–20 minutes",
+      "Administer oral activated charcoal first",
+      "Apply oil-based ointment over the chemical",
+      "Draw blood cultures before washing eyes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Staff don appropriate chemical-resistant PPE, remove all contaminated clothing immediately, and irrigate skin/eyes copiously with lukewarm water/normal saline for at least 15–20 minutes\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12901,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which toxic ingestion produces a classic \"fruity/acetone\" breath odor vs. \"bitter almonds\" odor vs. \"garlic\" odor?",
+    "options": [
+      "Isopropanol/DKA (acetone), Cyanide (bitter almonds), and Organophosphates/Arsenic (garlic)",
+      "Acetaminophen (wintergreen)",
+      "Lithium (peppermint)",
+      "Digoxin (ammonia)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Isopropanol/DKA (acetone), Cyanide (bitter almonds), and Organophosphates/Arsenic (garlic)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12902,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Oil of wintergreen (methyl salicylate) is extremely dangerous to toddlers because just ONE teaspoon (5 mL) contains the salicylate equivalent of approximately:",
+    "options": [
+      "21 adult aspirin tablets (7,000 mg of salicylate — potentially fatal in a young child)",
+      "Half of one baby aspirin",
+      "100 mg of acetaminophen",
+      "Pure water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"21 adult aspirin tablets (7,000 mg of salicylate — potentially fatal in a young child)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12903,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is administered for acute fluorouracil (5-FU) or capecitabine overdose or severe early-onset toxicity (e.g., DPD enzyme deficiency)?",
+    "options": [
+      "Uridine triacetate (administered orally within 96 hours of overdose; competes with toxic 5-FU metabolites)",
+      "Leucovorin (leucovorin actually POTENTIATES 5-FU toxicity!)",
+      "Mesna",
+      "Dexrazoxane"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Uridine triacetate (administered orally within 96 hours of overdose; competes with toxic 5-FU metabolites)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12904,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Whole-bowel irrigation (WBI) using high-volume polyethylene glycol electrolyte solution via nasogastric tube is indicated for ingestions of:",
+    "options": [
+      "Sustained-release/enteric-coated tablets, iron, lithium, and illicit drug packets (\"body packers\")",
+      "Caustic lye ingestion",
+      "Perforated bowel",
+      "Benzodiazepine overdose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sustained-release/enteric-coated tablets, iron, lithium, and illicit drug packets (\"body packers\")\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12905,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which antidote is used for acute ethylene glycol poisoning when fomepizole is unavailable?",
+    "options": [
+      "Intravenous or oral Ethanol (maintaining serum ethanol concentration around 100 mg/dL, as ethanol has higher affinity for alcohol dehydrogenase than ethylene glycol)",
+      "Methanol",
+      "Isopropanol",
+      "Disulfiram"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intravenous or oral Ethanol (maintaining serum ethanol concentration around 100 mg/dL, as ethanol has higher affinity for alcohol dehydrogenase than ethylene glycol)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12906,
+    "examTags": [
+      "PHARM_TOXICOLOGY_ANTIDOTES_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the universal priority nursing assessment (\"ABCDEs\") for EVERY acutely poisoned or overdosed patient before searching for a specific antidote?",
+    "options": [
+      "Airway protection (intubate if GCS ≤ 8 or absent gag reflex), Breathing/oxygenation, Circulation/IV access/ECG, Disability/neurological check + bedside fingerstick blood glucose, and Exposure/decontamination",
+      "Administering a universal cocktail of all antidotes simultaneously",
+      "Obtaining psychiatric history first",
+      "Inducing vomiting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airway protection (intubate if GCS ≤ 8 or absent gag reflex), Breathing/oxygenation, Circulation/IV access/ECG, Disability/neurological check + bedside fingerstick blood glucose, and Exposure/decontamination\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

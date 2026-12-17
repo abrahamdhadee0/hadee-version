@@ -1,0 +1,938 @@
+[
+  {
+    "id": 12001,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Carbidopa is combined with levodopa in the treatment of Parkinson's disease primarily because carbidopa:",
+    "options": [
+      "Crosses the blood-brain barrier to stimulate D2 receptors directly",
+      "Inhibits peripheral DOPA decarboxylase, increasing CNS availability of levodopa",
+      "Blocks central monoamine oxidase-B (MAO-B) enzymes",
+      "Prevents acetylcholine degradation in the basal ganglia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Inhibits peripheral DOPA decarboxylase, increasing CNS availability of levodopa\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12002,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient taking levodopa-carbidopa should be instructed to avoid high-dose vitamin B6 (pyridoxine) supplements unless taking carbidopa because pyridoxine:",
+    "options": [
+      "Causes severe hypertensive crisis",
+      "Accelerates peripheral decarboxylation of levodopa, reducing its efficacy",
+      "Induces irreversible tardive dyskinesia",
+      "Blocks renal excretion of carbidopa"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Accelerates peripheral decarboxylation of levodopa, reducing its efficacy\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12003,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect is most characteristic of long-term levodopa therapy in Parkinson's disease?",
+    "options": [
+      "Severe bradycardia and heart block",
+      "\"On-off\" motor fluctuations and choreoathetoid dyskinesias",
+      "Pulmonary fibrosis and dry cough",
+      "Nephrogenic diabetes insipidus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"\"On-off\" motor fluctuations and choreoathetoid dyskinesias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12004,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A nurse educates a patient newly prescribed levodopa-carbidopa. Which dietary instruction is most important to prevent erratic drug absorption?",
+    "options": [
+      "Take the medication with a high-protein meal",
+      "Space protein-rich meals away from medication doses because amino acids compete for intestinal and BBB transport",
+      "Restrict all fluid intake to 1 liter per day",
+      "Consume aged cheeses to enhance dopamine synthesis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Space protein-rich meals away from medication doses because amino acids compete for intestinal and BBB transport\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12005,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which non-ergot dopamine receptor agonist is widely used as monotherapy in early Parkinson's disease and is also approved for Restless Legs Syndrome (RLS)?",
+    "options": [
+      "Pramipexole",
+      "Benztropine",
+      "Donepezil",
+      "Baclofen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pramipexole\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12006,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient taking pramipexole or ropinirole should be monitored closely for which unique behavioral adverse effect?",
+    "options": [
+      "Impulse control disorders (pathological gambling, hypersexuality) and sudden sleep attacks",
+      "Severe gingival hyperplasia",
+      "Ototoxicity and vestibular neuritis",
+      "Megaloblastic anemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impulse control disorders (pathological gambling, hypersexuality) and sudden sleep attacks\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12007,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Selegiline and rasagiline exert their therapeutic effect in Parkinson's disease by selectively inhibiting:",
+    "options": [
+      "Catechol-O-methyltransferase (COMT)",
+      "Monoamine oxidase type B (MAO-B)",
+      "Acetylcholinesterase",
+      "NMDA glutamate receptors"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Monoamine oxidase type B (MAO-B)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12008,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Entacapone and tolcapone are adjuncts to levodopa-carbidopa that prolong the \"on\" time by inhibiting which enzyme?",
+    "options": [
+      "DOPA decarboxylase",
+      "Catechol-O-methyltransferase (COMT)",
+      "Tyrosine hydroxylase",
+      "Gamma-aminobutyric acid transaminase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Catechol-O-methyltransferase (COMT)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12009,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication requires regular liver function test (LFT) monitoring due to the risk of fatal fulminant hepatotoxicity?",
+    "options": [
+      "Tolcapone",
+      "Amantadine",
+      "Trihexyphenidyl",
+      "Ropinirole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tolcapone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12010,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Amantadine, originally an antiviral drug, relieves Parkinsonian symptoms primarily by:",
+    "options": [
+      "Enhancing dopamine release and blocking NMDA glutamate receptors",
+      "Directly stimulating muscarinic M1 receptors",
+      "Inhibiting central serotonin reuptake",
+      "Increasing GABA synthesis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enhancing dopamine release and blocking NMDA glutamate receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12011,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which cutaneous adverse effect is classically associated with amantadine therapy?",
+    "options": [
+      "Stevens-Johnson syndrome",
+      "Livedo reticularis (mottled purplish skin discoloration on lower extremities)",
+      "Blue-gray skin pigmentation",
+      "Alopecia areata"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Livedo reticularis (mottled purplish skin discoloration on lower extremities)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12012,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Trihexyphenidyl and benztropine are central anticholinergic drugs primarily effective in Parkinson's disease for relieving:",
+    "options": [
+      "Bradykinesia and postural instability",
+      "Resting tremor and sialorrhea (drooling)",
+      "Orthostatic hypotension",
+      "Dementia and hallucinations"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Resting tremor and sialorrhea (drooling)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12013,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Central anticholinergic antiparkinsonian drugs are contraindicated in patients with which comorbid condition?",
+    "options": [
+      "Essential tremor",
+      "Narrow-angle (angle-closure) glaucoma",
+      "Hypothyroidism",
+      "Iron-deficiency anemia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Narrow-angle (angle-closure) glaucoma\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12014,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Donepezil, rivastigmine, and galantamine improve cognitive symptoms in Alzheimer's disease by:",
+    "options": [
+      "Blocking central dopamine receptors",
+      "Reversibly inhibiting central acetylcholinesterase to increase synaptic acetylcholine",
+      "Stimulating GABAA receptors",
+      "Chelating beta-amyloid plaques"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Reversibly inhibiting central acetylcholinesterase to increase synaptic acetylcholine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12015,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient receiving donepezil for Alzheimer's disease should be monitored for which cholinergic adverse effect?",
+    "options": [
+      "Severe tachycardia and urinary retention",
+      "Bradycardia, syncope, nausea, and diarrhea",
+      "Severe constipation and dry mouth",
+      "Mydriasis and blurred vision"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Bradycardia, syncope, nausea, and diarrhea\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12016,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Memantine is approved for moderate-to-severe Alzheimer's disease and acts as a non-competitive antagonist at which receptor?",
+    "options": [
+      "Muscarinic M2 receptor",
+      "NMDA glutamate receptor",
+      "Dopamine D2 receptor",
+      "Alpha-2 adrenergic receptor"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"NMDA glutamate receptor\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12017,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is the first-line disease-modifying therapy for acute relapses (exacerbations) of Multiple Sclerosis?",
+    "options": [
+      "High-dose intravenous methylprednisolone",
+      "Oral levodopa",
+      "Subcutaneous sumatriptan",
+      "Intravenous phenytoin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High-dose intravenous methylprednisolone\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12018,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Interferon beta-1a and glatiramer acetate are used in Relapsing-Remitting Multiple Sclerosis primarily to:",
+    "options": [
+      "Cure myelin destruction permanently",
+      "Reduce the frequency and severity of clinical relapses",
+      "Treat acute optic neuritis within 24 hours",
+      "Reverse spinal cord transection"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Reduce the frequency and severity of clinical relapses\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12019,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Baclofen relieves severe spasticity in spinal cord injury and multiple sclerosis by acting as an agonist at:",
+    "options": [
+      "GABAB receptors in the spinal cord",
+      "Nicotinic neuromuscular receptors",
+      "Mu-opioid receptors",
+      "Beta-2 adrenergic receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"GABAB receptors in the spinal cord\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12020,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Abrupt discontinuation of intrathecal baclofen therapy can precipitate a life-threatening withdrawal syndrome characterized by:",
+    "options": [
+      "Severe rebound spasticity, high fever, rhabdomyolysis, and multiorgan failure",
+      "Profound hypothermia and flaccid paralysis",
+      "Hypoglycemic coma",
+      "Acute renal tubular acidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe rebound spasticity, high fever, rhabdomyolysis, and multiorgan failure\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12021,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dantrolene sodium acts as a direct-acting skeletal muscle relaxant by inhibiting:",
+    "options": [
+      "Acetylcholine release at the neuromuscular junction",
+      "Calcium release from the sarcoplasmic reticulum via ryanodine (RyR1) receptors",
+      "Sodium influx across motor neuron axons",
+      "Central alpha-2 adrenergic receptors"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Calcium release from the sarcoplasmic reticulum via ryanodine (RyR1) receptors\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12022,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Besides spasticity, intravenous dantrolene is the specific life-saving treatment for which anesthetic emergency?",
+    "options": [
+      "Local anesthetic systemic toxicity",
+      "Malignant hyperthermia",
+      "Cholinergic crisis",
+      "Methemoglobinemia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Malignant hyperthermia\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12023,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tizanidine relieves muscle spasticity through which mechanism of action?",
+    "options": [
+      "Central alpha-2 adrenergic receptor agonism",
+      "Peripheral nicotinic receptor blockade",
+      "Direct inhibition of actin-myosin cross-bridging",
+      "Dopamine D1 receptor stimulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central alpha-2 adrenergic receptor agonism\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12024,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sumatriptan is the drug of choice for aborting acute moderate-to-severe migraine attacks. It acts as a selective agonist at:",
+    "options": [
+      "5-HT1B/1D serotonin receptors",
+      "5-HT3 serotonin receptors",
+      "Beta-1 adrenergic receptors",
+      "Histamine H1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"5-HT1B/1D serotonin receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12025,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sumatriptan is strictly contraindicated in patients with a history of:",
+    "options": [
+      "Peptic ulcer disease",
+      "Coronary artery disease, Prinzmetal angina, or uncontrolled hypertension",
+      "Bronchial asthma",
+      "Hypothyroidism"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Coronary artery disease, Prinzmetal angina, or uncontrolled hypertension\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12026,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which beta-blocker is most widely used as first-line prophylactic therapy to prevent frequent migraine headaches?",
+    "options": [
+      "Propranolol",
+      "Esmolol",
+      "Sotalol",
+      "Labetalol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Propranolol\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12027,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Methylphenidate is prescribed for Attention-Deficit/Hyperactivity Disorder (ADHD). Its primary mechanism of action is:",
+    "options": [
+      "Blocking reuptake of dopamine and norepinephrine in the CNS",
+      "Stimulating GABAA chloride channels",
+      "Blocking central histamine receptors",
+      "Inhibiting acetylcholinesterase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blocking reuptake of dopamine and norepinephrine in the CNS\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12028,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When teaching parents about administering methylphenidate to a child with ADHD, the nurse should advise giving the last daily dose:",
+    "options": [
+      "Immediately before bedtime",
+      "At least 6 hours before bedtime to prevent insomnia",
+      "Only when the child exhibits hyperactive behavior",
+      "With grapefruit juice"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"At least 6 hours before bedtime to prevent insomnia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 12029,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which non-stimulant medication is a selective norepinephrine reuptake inhibitor (NRI) approved for ADHD?",
+    "options": [
+      "Atomoxetine",
+      "Modafinil",
+      "Diazepam",
+      "Haloperidol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Atomoxetine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12030,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Modafinil is a wakefulness-promoting agent primarily indicated for the treatment of:",
+    "options": [
+      "Narcolepsy and shift-work sleep disorder",
+      "Generalized tonic-clonic seizures",
+      "Essential hypertension",
+      "Acute mania"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Narcolepsy and shift-work sleep disorder\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12031,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which of the following is the primary inhibitory neurotransmitter in the brain?",
+    "options": [
+      "Glutamate",
+      "Gamma-aminobutyric acid (GABA)",
+      "Aspartate",
+      "Substance P"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Gamma-aminobutyric acid (GABA)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12032,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which neurotransmitter acts as the major inhibitory mediator in the spinal cord, whose blockade by strychnine produces violent convulsions?",
+    "options": [
+      "Glycine",
+      "Dopamine",
+      "Histamine",
+      "Norepinephrine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Glycine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12033,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary excitatory neurotransmitter in the human central nervous system?",
+    "options": [
+      "GABA",
+      "Glutamate",
+      "Serotonin",
+      "Acetylcholine"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Glutamate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12034,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a CGRP (Calcitonin Gene-Related Peptide) receptor antagonist (\"gepant\") used for acute migraine treatment without causing vasoconstriction?",
+    "options": [
+      "Rimegepant",
+      "Ergotamine",
+      "Methysergide",
+      "Pizotifen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rimegepant\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12035,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Erenumab is a monoclonal antibody approved for migraine prevention that targets:",
+    "options": [
+      "Calcitonin gene-related peptide (CGRP) receptors",
+      "Tumor necrosis factor-alpha (TNF-α)",
+      "CD20 B-lymphocytes",
+      "Vascular endothelial growth factor (VEGF)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcitonin gene-related peptide (CGRP) receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12036,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Edaravone and riluzole are neuroprotective medications used to slow disease progression in:",
+    "options": [
+      "Amyotrophic Lateral Sclerosis (ALS)",
+      "Myasthenia Gravis",
+      "Huntington's Disease",
+      "Guillain-Barré Syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Amyotrophic Lateral Sclerosis (ALS)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12037,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Riluzole prolongs survival in Amyotrophic Lateral Sclerosis (ALS) primarily by:",
+    "options": [
+      "Inhibiting presynaptic glutamate release and blocking voltage-gated sodium channels",
+      "Stimulating dopamine D2 receptors",
+      "Increasing central acetylcholine synthesis",
+      "Blocking serotonin 5-HT2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibiting presynaptic glutamate release and blocking voltage-gated sodium channels\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12038,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tetrabenazine is indicated for treating chorea associated with Huntington's disease by inhibiting:",
+    "options": [
+      "Vesicular monoamine transporter 2 (VMAT2), depleting presynaptic dopamine",
+      "Acetylcholinesterase",
+      "GABA transaminase",
+      "Peripheral COMT"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vesicular monoamine transporter 2 (VMAT2), depleting presynaptic dopamine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12039,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which nursing assessment is mandatory prior to initiating tetrabenazine in a patient with Huntington's disease?",
+    "options": [
+      "Screening for depression and suicidal ideation",
+      "Checking serum uric acid levels",
+      "Performing a visual field perimetry test",
+      "Measuring peak expiratory flow rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Screening for depression and suicidal ideation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12040,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pyridostigmine is the mainstay oral treatment for Myasthenia Gravis because it:",
+    "options": [
+      "Reversibly inhibits acetylcholinesterase at the neuromuscular junction",
+      "Directly blocks nicotinic acetylcholine receptors",
+      "Destroys anti-AChR autoantibodies",
+      "Stimulates central dopamine receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reversibly inhibits acetylcholinesterase at the neuromuscular junction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12041,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Intravenous edrophonium (Tensilon) was historically used to differentiate between a myasthenic crisis and a cholinergic crisis. Which antidote must be immediately at the bedside during this test?",
+    "options": [
+      "Atropine sulfate",
+      "Naloxone",
+      "Flumazenil",
+      "Protamine sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Atropine sulfate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12042,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient with Myasthenia Gravis presents with severe muscle weakness, hypersalivation, miosis, bradycardia, and abdominal cramps. The nurse recognizes these findings as:",
+    "options": [
+      "Myasthenic crisis (under-medication)",
+      "Cholinergic crisis (over-medication with anticholinesterase)",
+      "Serotonin syndrome",
+      "Neuroleptic malignant syndrome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Cholinergic crisis (over-medication with anticholinesterase)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12043,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Natalizumab is a highly effective monoclonal antibody for Relapsing-Remitting Multiple Sclerosis that carries a black box warning for:",
+    "options": [
+      "Progressive Multifocal Leukoencephalopathy (PML) caused by JC virus reactivation",
+      "Acute hemorrhagic pancreatitis",
+      "Agranulocytosis",
+      "Pulmonary arterial hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Progressive Multifocal Leukoencephalopathy (PML) caused by JC virus reactivation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12044,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Fingolimod, an oral sphingosine-1-phosphate (S1P) receptor modulator for Multiple Sclerosis, requires 6-hour cardiac monitoring after the first dose due to the risk of:",
+    "options": [
+      "Severe first-dose bradycardia and AV conduction block",
+      "Hypertensive urgency",
+      "Torsades de pointes",
+      "Acute myocardial infarction"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe first-dose bradycardia and AV conduction block\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12045,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which centrally acting skeletal muscle relaxant is structurally related to tricyclic antidepressants and causes prominent anticholinergic sedation?",
+    "options": [
+      "Cyclobenzaprine",
+      "Baclofen",
+      "Dantrolene",
+      "Methocarbamol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cyclobenzaprine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12046,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ergotamine tartrate, used for refractory acute migraine, can cause severe peripheral ischemia (\"ergotism\") due to:",
+    "options": [
+      "Potent alpha-adrenergic and serotonergic vasoconstriction",
+      "Massive histamine release",
+      "Direct beta-2 vasodilation",
+      "Platelet aggregation inhibition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Potent alpha-adrenergic and serotonergic vasoconstriction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12047,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Topiramate is approved for migraine prophylaxis. Which adverse effect should the nurse monitor closely during therapy?",
+    "options": [
+      "Weight loss, paresthesia, cognitive slowing (\"word-finding difficulty\"), and nephrolithiasis",
+      "Severe weight gain and peripheral edema",
+      "Hirsutism and gingival hyperplasia",
+      "Hypokalemic metabolic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weight loss, paresthesia, cognitive slowing (\"word-finding difficulty\"), and nephrolithiasis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12048,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a selective dopamine D1/D2 agonist delivered via a once-daily transdermal patch for Parkinson's disease?",
+    "options": [
+      "Rotigotine",
+      "Apomorphine",
+      "Cabergoline",
+      "Pergolide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rotigotine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12049,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Subcutaneous apomorphine is used as \"rescue therapy\" for acute off-episodes in advanced Parkinson's disease. Which antiemetic must be given prior to apomorphine to prevent severe vomiting, while avoiding ondansetron?",
+    "options": [
+      "Trimethobenzamide (avoiding 5-HT3 antagonists like ondansetron due to profound hypotension)",
+      "Ondansetron",
+      "Metoclopramide",
+      "Prochlorperazine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Trimethobenzamide (avoiding 5-HT3 antagonists like ondansetron due to profound hypotension)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12050,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is metoclopramide strictly contraindicated in patients with Parkinson's disease?",
+    "options": [
+      "It blocks central D2 dopamine receptors, severely worsening Parkinsonian motor symptoms",
+      "It causes hypertensive crisis with levodopa",
+      "It induces severe hypoglycemia",
+      "It accelerates renal clearance of carbidopa"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It blocks central D2 dopamine receptors, severely worsening Parkinsonian motor symptoms\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12051,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which anthropometric parameter must be monitored regularly in children receiving long-term stimulant therapy (methylphenidate/amphetamines) for ADHD?",
+    "options": [
+      "Height, weight, blood pressure, and heart rate",
+      "Head circumference only",
+      "Abdominal girth",
+      "Bone mineral density via DEXA scan monthly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Height, weight, blood pressure, and heart rate\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12052,
+    "examTags": [
+      "PHARM_CNS_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rivastigmine is available as a transdermal patch for Alzheimer's and Parkinson's disease dementia. What is the key advantage of the transdermal patch over oral capsules?",
+    "options": [
+      "Significantly lower incidence of nausea and vomiting by avoiding peak plasma spikes",
+      "Complete reversal of brain atrophy",
+      "Once-monthly application",
+      "Elimination of all cholinergic side effects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Significantly lower incidence of nausea and vomiting by avoiding peak plasma spikes\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

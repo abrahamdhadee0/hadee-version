@@ -1,0 +1,902 @@
+[
+  {
+    "id": 16651,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which vaccines are administered at birth under the National Immunization Schedule (NIS)?",
+    "options": [
+      "BCG, Oral Polio Vaccine zero dose (OPV-0), and Hepatitis B birth dose (within 24 hours of birth)",
+      "MMR, Varicella, and Typhoid",
+      "DPT booster and Japanese Encephalitis",
+      "HPV and Td"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BCG, Oral Polio Vaccine zero dose (OPV-0), and Hepatitis B birth dose (within 24 hours of birth)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16652,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the correct route, anatomical site, and expected local reaction for the BCG vaccine in newborns/infants?",
+    "options": [
+      "Intradermal injection (0.05 mL up to 1 month; 0.1 mL after 1 month) in the left upper arm (deltoid insertion); forms a small wheal, followed weeks later by a small papule/ulcer that heals into a small permanent scar without applying antiseptic/ointment",
+      "Deep intramuscular injection in the gluteal muscle",
+      "Subcutaneous injection in the abdomen",
+      "Oral drops on the tongue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intradermal injection (0.05 mL up to 1 month; 0.1 mL after 1 month) in the left upper arm (deltoid insertion); forms a small wheal, followed weeks later by a small papule/ulcer that heals into a small permanent scar without applying antiseptic/ointment\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16653,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which five antigens are combined in the Pentavalent vaccine given at 6, 10, and 14 weeks of age under NIS?",
+    "options": [
+      "Diphtheria, Pertussis, Tetanus (DPT), Hepatitis B, and Haemophilus influenzae type b (Hib)",
+      "Measles, Mumps, Rubella, Varicella, and Polio",
+      "BCG, Rotavirus, PCV, Typhoid, and Hepatitis A",
+      "Influenza, HPV, Rabies, Yellow Fever, and Cholera"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diphtheria, Pertussis, Tetanus (DPT), Hepatitis B, and Haemophilus influenzae type b (Hib)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16654,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which anatomical site is the preferred safe location for intramuscular (IM) vaccine administration in infants and young toddlers?",
+    "options": [
+      "Anterolateral aspect of the thigh (vastus lateralis muscle)",
+      "Dorsogluteal (upper outer buttock) muscle",
+      "Forearm flexor surface",
+      "Intercostal space"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anterolateral aspect of the thigh (vastus lateralis muscle)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16655,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the required storage temperature range for most routine vaccines in the cold chain (such as Pentavalent, IPV, Hepatitis B, PCV, Rotavirus, BCG, and Measles-Rubella) at the peripheral health facility/ILR level?",
+    "options": [
+      "+2°C to +8°C",
+      "−25°C to −15°C for all liquid vaccines",
+      "+20°C to +25°C room temperature",
+      "+37°C incubator temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"+2°C to +8°C\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16656,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which field test is used to check whether a freeze-sensitive adsorbed vaccine (such as DPT, Td, or Hepatitis B) has been damaged by freezing?",
+    "options": [
+      "The Shake Test (comparing a suspected vial with an intentionally frozen-and-thawed control vial; rapid sedimentation leaving a clear upper layer indicates freeze damage—discard the vial)",
+      "Boiling the vial for 5 minutes",
+      "Adding alcohol to the vial",
+      "Checking pH with litmus paper"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The Shake Test (comparing a suspected vial with an intentionally frozen-and-thawed control vial; rapid sedimentation leaving a clear upper layer indicates freeze damage—discard the vial)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16657,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How is a Vaccine Vial Monitor (VVM) interpreted before administering a vaccine?",
+    "options": [
+      "If the inner square is lighter than the outer circle, the vaccine is usable (within expiry date); if the inner square matches or is darker than the outer circle, cumulative heat exposure has damaged the vaccine and it MUST be discarded",
+      "Use the vaccine only when the inner square turns completely black",
+      "VVM measures syringe needle sharpness",
+      "VVM replaces checking expiration dates"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"If the inner square is lighter than the outer circle, the vaccine is usable (within expiry date); if the inner square matches or is darker than the outer circle, cumulative heat exposure has damaged the vaccine and it MUST be discarded\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16658,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the open-vial policy time limit for reconstituted live vaccines such as BCG and Measles- Rubella (MR)?",
+    "options": [
+      "Must be used within 4 hours of reconstitution (kept at +2°C to +8°C protected from light) and discarded after 4 hours or at the end of the session, whichever comes first",
+      "May be kept open in the refrigerator for 28 days",
+      "May be stored at room temperature for 3 days",
+      "Can be frozen and thawed repeatedly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Must be used within 4 hours of reconstitution (kept at +2°C to +8°C protected from light) and discarded after 4 hours or at the end of the session, whichever comes first\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16659,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which diluent must be used to reconstitute lyophilized BCG or Measles-Rubella (MR) vaccine?",
+    "options": [
+      "Only the specific manufacturer-supplied diluent for that exact vaccine, cooled to +2°C to +8°C before mixing",
+      "Sterile water for injection from any random ampoule or dextrose solution",
+      "Warm tap water",
+      "Diluent from a different brand/vaccine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Only the specific manufacturer-supplied diluent for that exact vaccine, cooled to +2°C to +8°C before mixing\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16660,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which vaccines are live attenuated vaccines (requiring special screening for severe immunodeficiency and pregnancy)?",
+    "options": [
+      "BCG, OPV, Measles-Rubella (MR)/MMR, Varicella, Rotavirus, and live Japanese Encephalitis (SA 14-14-2)",
+      "Tetanus toxoid, Diphtheria toxoid, Hepatitis B, and IPV",
+      "Pneumococcal conjugate vaccine (PCV) and Hib",
+      "Inactivated injectable influenza vaccine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BCG, OPV, Measles-Rubella (MR)/MMR, Varicella, Rotavirus, and live Japanese Encephalitis (SA 14-14-2)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 16661,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "If two different live injectable vaccines (such as MMR and Varicella) are not administered on the exact same day, how long must they be spaced apart?",
+    "options": [
+      "At least 28 days (4 weeks) apart so the immune response to the first live virus does not interfere with replication of the second",
+      "24 hours apart",
+      "3 days apart",
+      "1 year apart"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At least 28 days (4 weeks) apart so the immune response to the first live virus does not interfere with replication of the second\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16662,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which conditions are TRUE contraindications to routine vaccination versus FALSE contraindications?",
+    "options": [
+      "Severe anaphylactic reaction to a previous dose or vaccine component (and encephalopathy within 7 days of pertussis vaccine for subsequent pertussis doses) are true contraindications; mild upper respiratory infection, low-grade fever, diarrhea, antibiotic therapy, prematurity, and breastfeeding are FALSE contraindications",
+      "Mild runny nose with temperature 37.6°C is a permanent contraindication to all vaccines",
+      "Breastfeeding is a contraindication to infant vaccines",
+      "Premature infants should wait until age 2 years to start vaccines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe anaphylactic reaction to a previous dose or vaccine component (and encephalopathy within 7 days of pertussis vaccine for subsequent pertussis doses) are true contraindications; mild upper respiratory infection, low-grade fever, diarrhea, antibiotic therapy, prematurity, and breastfeeding are FALSE contraindications\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16663,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are children observed at the clinic for 15–30 minutes after receiving a vaccine, and what is the first-line emergency treatment for vaccine-induced anaphylaxis?",
+    "options": [
+      "Most acute IgE-mediated anaphylactic reactions occur within 15–30 minutes; immediate intramuscular epinephrine (adrenaline 1:1000, 0.01 mg/kg in the mid-anterolateral thigh) is the first-line lifesaving treatment",
+      "Oral antihistamine alone without epinephrine",
+      "Sending the child home immediately while wheezing",
+      "Subcutaneous insulin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Most acute IgE-mediated anaphylactic reactions occur within 15–30 minutes; immediate intramuscular epinephrine (adrenaline 1:1000, 0.01 mg/kg in the mid-anterolateral thigh) is the first-line lifesaving treatment\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16664,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which vitamin supplement is administered alongside Measles-Rubella (MR) vaccination at 9 months (and every 6 months up to 5 years) under NIS to reduce measles complications and prevent xerophthalmia?",
+    "options": [
+      "Oral Vitamin A solution (100,000 IU at 9 months, followed by 200,000 IU every 6 months from 16–18 months up to 5 years)",
+      "High-dose Vitamin D injection",
+      "Intravenous Vitamin K",
+      "Oral Vitamin C tablets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oral Vitamin A solution (100,000 IU at 9 months, followed by 200,000 IU every 6 months from 16–18 months up to 5 years)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16665,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is Fractional Inactivated Polio Vaccine (fIPV) given intradermally at 6 weeks, 14 weeks, and 9 months alongside bivalent OPV under NIS?",
+    "options": [
+      "To provide systemic humoral immunity against all three poliovirus serotypes (types 1, 2, and 3) while OPV stimulates strong intestinal mucosal immunity",
+      "Because OPV causes paralysis in 50% of infants",
+      "To replace measles vaccine",
+      "To prevent rotavirus diarrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To provide systemic humoral immunity against all three poliovirus serotypes (types 1, 2, and 3) while OPV stimulates strong intestinal mucosal immunity\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16666,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which oral vaccine protects infants against severe dehydrating viral gastroenteritis and is given at 6, 10, and 14 weeks of age?",
+    "options": [
+      "Rotavirus vaccine (administered orally; do not repeat the dose if the infant spits or regurgitates part of it)",
+      "Typhoid conjugate vaccine",
+      "BCG vaccine",
+      "Hepatitis B vaccine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rotavirus vaccine (administered orally; do not repeat the dose if the infant spits or regurgitates part of it)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16667,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which infection-control practice is mandatory during vaccine preparation and administration?",
+    "options": [
+      "Use a new sterile auto-disable (AD) syringe and needle for every single injection, never recap used needles, and dispose of sharps immediately into a puncture-proof hub-cutter/sharps container",
+      "Reuse the same syringe with a changed needle for multiple infants",
+      "Pre-fill 20 syringes the night before the clinic",
+      "Recap needles with both hands"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Use a new sterile auto-disable (AD) syringe and needle for every single injection, never recap used needles, and dispose of sharps immediately into a puncture-proof hub-cutter/sharps container\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16668,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is passive immunity versus active immunity in pediatrics?",
+    "options": [
+      "Passive immunity provides immediate temporary protection via preformed antibodies (maternal transplacental IgG, breast milk IgA, or immune globulins like HBIG/TIG/RIG), whereas active immunity stimulates the child's own immune system to produce durable antibodies and memory cells (via vaccination or natural infection)",
+      "Passive immunity lasts permanently for 80 years",
+      "Active immunity works within 5 minutes of injection",
+      "Vaccines provide passive immunity only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Passive immunity provides immediate temporary protection via preformed antibodies (maternal transplacental IgG, breast milk IgA, or immune globulins like HBIG/TIG/RIG), whereas active immunity stimulates the child's own immune system to produce durable antibodies and memory cells (via vaccination or natural infection)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16669,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a newborn is born to a Hepatitis B surface antigen (HBsAg)-positive mother, what immediate immunoprophylaxis is required within 12–24 hours of birth?",
+    "options": [
+      "Both Hepatitis B vaccine (active) AND Hepatitis B Immune Globulin (HBIG, passive) administered intramuscularly at two different anterolateral thigh sites using separate syringes",
+      "Only Hepatitis B vaccine at 6 months of age",
+      "Mix HBIG and Hepatitis B vaccine into the exact same syringe",
+      "Avoid breastfeeding permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Both Hepatitis B vaccine (active) AND Hepatitis B Immune Globulin (HBIG, passive) administered intramuscularly at two different anterolateral thigh sites using separate syringes\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16670,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which non-pharmacologic comfort measures reduce injection pain during infant immunizations?",
+    "options": [
+      "Breastfeeding or giving oral sucrose (for young infants) during/just before injection, upright caregiver holding, distraction, rapid IM injection without unnecessary aspiration, and giving the most painful vaccine last",
+      "Giving prophylactic aspirin before every vaccine",
+      "Holding the infant flat on a cold exam table without parents",
+      "Slowly injecting over 60 seconds with prolonged needle aspiration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Breastfeeding or giving oral sucrose (for young infants) during/just before injection, upright caregiver holding, distraction, rapid IM injection without unnecessary aspiration, and giving the most painful vaccine last\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16671,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why are routine prophylactic antipyretics (such as giving paracetamol/ibuprofen before vaccination) generally NOT recommended?",
+    "options": [
+      "Prophylactic antipyretics before vaccination may slightly blunt antibody immune responses to some vaccines; treat discomfort or fever only if it develops afterward",
+      "Paracetamol causes anaphylaxis in all infants",
+      "Fever never occurs after vaccination",
+      "Antipyretics destroy vaccine needles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prophylactic antipyretics before vaccination may slightly blunt antibody immune responses to some vaccines; treat discomfort or fever only if it develops afterward\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16672,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is herd (community) immunity?",
+    "options": [
+      "Indirect protection of vulnerable individuals (such as newborns too young for vaccines or immunocompromised children) when a sufficiently high proportion of the population is immunized, interrupting disease transmission",
+      "Immunity gained by living near cattle",
+      "Complete elimination of the need for routine childhood vaccines",
+      "Temporary immunity lasting 2 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Indirect protection of vulnerable individuals (such as newborns too young for vaccines or immunocompromised children) when a sufficiently high proportion of the population is immunized, interrupting disease transmission\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16673,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which vaccine is recommended for adolescents (typically ages 9–14 years) to prevent cervical, anogenital, and oropharyngeal cancers?",
+    "options": [
+      "Human Papillomavirus (HPV) vaccine",
+      "BCG vaccine",
+      "Rotavirus vaccine",
+      "Yellow fever vaccine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Human Papillomavirus (HPV) vaccine\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16674,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is an Adverse Event Following Immunization (AEFI), and which serious events require immediate reporting and investigation?",
+    "options": [
+      "Any untoward medical occurrence following immunization; serious AEFIs (anaphylaxis, hospitalization, disability, death, cluster events, or toxic shock syndrome) must be reported immediately and managed promptly",
+      "Mild soreness at the injection site for 1 day",
+      "Normal sleepiness after feeding",
+      "A small scar 2 months after BCG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Any untoward medical occurrence following immunization; serious AEFIs (anaphylaxis, hospitalization, disability, death, cluster events, or toxic shock syndrome) must be reported immediately and managed promptly\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16675,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which prodromal \"3 Cs\" and pathognomonic oral spots precede the maculopapular rash in Measles (Rubeola)?",
+    "options": [
+      "Cough, Coryza (runny nose), and Conjunctivitis with high fever, followed by Koplik spots (tiny white/bluish-white spots on an erythematous base on the buccal mucosa opposite the molars) and a cephalocaudal blotchy maculopapular rash starting behind the ears/hairline",
+      "Barking cough, stridor, and hoarseness",
+      "Strawberry tongue and sandpaper rash",
+      "Dewdrop-on-a-rose-petal vesicles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cough, Coryza (runny nose), and Conjunctivitis with high fever, followed by Koplik spots (tiny white/bluish-white spots on an erythematous base on the buccal mucosa opposite the molars) and a cephalocaudal blotchy maculopapular rash starting behind the ears/hairline\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16676,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which transmission-based isolation precautions are required for a hospitalized child with Measles (Rubeola)?",
+    "options": [
+      "Airborne precautions (negative-pressure airborne infection isolation room [AIIR], fit-tested N95 respirator for staff, surgical mask on patient during essential transport) plus Standard precautions",
+      "Contact precautions only",
+      "No isolation precautions",
+      "Protective neutropenic isolation only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airborne precautions (negative-pressure airborne infection isolation room [AIIR], fit-tested N95 respirator for staff, surgical mask on patient during essential transport) plus Standard precautions\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16677,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How does the skin rash of Varicella (chickenpox) differ from that of Measles, and when is a child with chickenpox no longer contagious?",
+    "options": [
+      "Varicella presents with intensely pruritic lesions in multiple stages simultaneously (macules, papules, clear \"dewdrop-on-a-rose-petal\" vesicles, pustules, and crusts) concentrated centrally on the trunk/face; contagiousness ends only when ALL vesicles have crusted/scabbed over",
+      "All lesions are at the exact same stage on the palms and soles",
+      "Contagiousness ends as soon as the first vesicle appears",
+      "Varicella rash never itches"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Varicella presents with intensely pruritic lesions in multiple stages simultaneously (macules, papules, clear \"dewdrop-on-a-rose-petal\" vesicles, pustules, and crusts) concentrated centrally on the trunk/face; contagiousness ends only when ALL vesicles have crusted/scabbed over\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16678,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why must aspirin (acetylsalicylic acid) NEVER be given to children or adolescents with varicella (chickenpox) or influenza-like viral illnesses?",
+    "options": [
+      "Aspirin use during viral illnesses (especially varicella and influenza) is strongly associated with Reye syndrome (acute non-inflammatory encephalopathy and fatty liver degeneration/hepatic failure)",
+      "Aspirin turns chickenpox vesicles purple",
+      "Aspirin causes immediate hyperglycemia",
+      "Aspirin is ineffective for pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aspirin use during viral illnesses (especially varicella and influenza) is strongly associated with Reye syndrome (acute non-inflammatory encephalopathy and fatty liver degeneration/hepatic failure)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16679,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical presentation is classic for Mumps (infectious parotitis), and what potential complications are monitored?",
+    "options": [
+      "Fever, malaise, earache/jaw pain worsened by chewing or sour foods, and painful unilateral or bilateral parotid salivary gland swelling (obscuring the angle of the jaw); potential complications include aseptic meningitis, orchitis/epididymitis in post-pubertal males, oophoritis, and sensorineural deafness",
+      "Generalized vesicular rash on the trunk",
+      "Grayish pseudomembrane in the throat",
+      "Lockjaw and opisthotonos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fever, malaise, earache/jaw pain worsened by chewing or sour foods, and painful unilateral or bilateral parotid salivary gland swelling (obscuring the angle of the jaw); potential complications include aseptic meningitis, orchitis/epididymitis in post-pubertal males, oophoritis, and sensorineural deafness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16680,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which classic pharyngeal finding and cardiac/neurologic complications are associated with Diphtheria (Corynebacterium diphtheriae)?",
+    "options": [
+      "Adherent thick grayish-white tonsillopharyngeal pseudomembrane that bleeds easily if scraped, \"bull-neck\" cervical lymphadenopathy/edema, airway obstruction, and exotoxin-mediated myocarditis and peripheral neuritis/palatal paralysis",
+      "Painless white buccal Koplik spots",
+      "Parotid swelling without throat lesions",
+      "Isolated ankle edema"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adherent thick grayish-white tonsillopharyngeal pseudomembrane that bleeds easily if scraped, \"bull-neck\" cervical lymphadenopathy/edema, airway obstruction, and exotoxin-mediated myocarditis and peripheral neuritis/palatal paralysis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16681,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical features characterize Tetanus (Clostridium tetani), and what nursing environment is essential?",
+    "options": [
+      "Exotoxin (tetanospasmin) blocks inhibitory neurotransmitters, causing trismus (\"lockjaw\"), risus sardonicus (fixed grimace), painful generalized muscle rigidity, opisthotonos, and laryngospasm triggered by minor noise/light/touch—requiring a dark, quiet, minimal-stimulation ICU room, airway protection, TIG, metronidazole, and benzodiazepine muscle relaxation",
+      "Flaccid paralysis without muscle spasms",
+      "Bright lights and frequent loud stimulation",
+      "Mild sore throat only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exotoxin (tetanospasmin) blocks inhibitory neurotransmitters, causing trismus (\"lockjaw\"), risus sardonicus (fixed grimace), painful generalized muscle rigidity, opisthotonos, and laryngospasm triggered by minor noise/light/touch—requiring a dark, quiet, minimal-stimulation ICU room, airway protection, TIG, metronidazole, and benzodiazepine muscle relaxation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16682,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is Rubella (German measles) of major public health importance despite causing a relatively mild 3-day maculopapular rash and posterior auricular/suboccipital lymphadenopathy in children?",
+    "options": [
+      "Maternal rubella infection during pregnancy (especially first trimester) causes Congenital Rubella Syndrome (CRS: sensorineural deafness, cataracts/glaucoma, congenital heart defects like PDA, and intellectual disability)",
+      "Rubella has a 90% case-fatality rate in healthy 8-year-olds",
+      "Rubella causes severe necrotizing enterocolitis",
+      "Rubella is transmitted only by mosquitoes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maternal rubella infection during pregnancy (especially first trimester) causes Congenital Rubella Syndrome (CRS: sensorineural deafness, cataracts/glaucoma, congenital heart defects like PDA, and intellectual disability)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16683,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which bacterial illness caused by Group A beta-hemolytic Streptococcus presents with high fever, exudative pharyngitis, bright red \"strawberry tongue, \" and a fine blanching \"sandpaper\" rash?",
+    "options": [
+      "Scarlet fever (requiring Droplet precautions for the first 24 hours of effective antibiotic therapy and completing the full 10-day penicillin/amoxicillin course to prevent acute rheumatic fever)",
+      "Roseola infantum",
+      "Erythema infectiosum (fifth disease)",
+      "Hand-foot-and-mouth disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Scarlet fever (requiring Droplet precautions for the first 24 hours of effective antibiotic therapy and completing the full 10-day penicillin/amoxicillin course to prevent acute rheumatic fever)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16684,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which viral illness in infants/toddlers (caused by Human Herpesvirus 6) presents with 3–5 days of abrupt high fever (risking febrile seizures) in an otherwise relatively alert child, followed by appearance of a rose-pink maculopapular trunk rash ONLY AFTER the fever suddenly resolves?",
+    "options": [
+      "Roseola infantum (exanthem subitum)",
+      "Measles",
+      "Varicella",
+      "Scarlet fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Roseola infantum (exanthem subitum)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16685,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which childhood viral illness (caused by Parvovirus B19) presents with bright red \"slapped- cheek\" facial erythema followed by a lacy reticular rash on the trunk and extremities, and poses a risk of transient aplastic crisis in children with sickle cell disease?",
+    "options": [
+      "Erythema infectiosum (Fifth disease)",
+      "Diphtheria",
+      "Pertussis",
+      "Mumps"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Erythema infectiosum (Fifth disease)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16686,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which enteroviral illness (most often Coxsackievirus A16) presents with low-grade fever, painful oral vesicles/ulcers on the tongue and buccal mucosa, and maculopapular/vesicular lesions on the palms and soles?",
+    "options": [
+      "Hand-foot-and-mouth disease (HFMD)—managed supportively with hydration (cool non-acidic fluids/popsicles) and pain control while preventing dehydration from painful oral sores",
+      "Tetanus",
+      "Congenital rubella",
+      "Typhoid fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hand-foot-and-mouth disease (HFMD)—managed supportively with hydration (cool non-acidic fluids/popsicles) and pain control while preventing dehydration from painful oral sores\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16687,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which vector-borne viral illness in children requires close monitoring during the critical defervescence phase for warning signs (severe abdominal pain, persistent vomiting, mucosal bleeding, lethargy/restlessness, hepatomegaly, rising hematocrit with rapidly falling platelets)?",
+    "options": [
+      "Dengue fever (monitoring for plasma leakage and dengue shock syndrome; avoid aspirin and NSAIDs due to bleeding risk, using paracetamol and careful fluid management)",
+      "Simple allergic rhinitis",
+      "Roseola infantum",
+      "Mumps"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dengue fever (monitoring for plasma leakage and dengue shock syndrome; avoid aspirin and NSAIDs due to bleeding risk, using paracetamol and careful fluid management)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16688,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which infection-control precautions match the pathogens below?",
+    "options": [
+      "Airborne: Measles, Varicella (plus Contact), Pulmonary Tuberculosis; Droplet: Pertussis, Mumps, Rubella, Diphtheria, Meningococcal meningitis, Influenza; Contact: RSV, Rotavirus, Hepatitis A, MRSA, Scabies/Pediculosis",
+      "Airborne: Rotavirus and Scabies; Contact: Measles and Tuberculosis",
+      "Droplet: Tetanus; Airborne: Hepatitis B",
+      "All infectious diseases require identical precautions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airborne: Measles, Varicella (plus Contact), Pulmonary Tuberculosis; Droplet: Pertussis, Mumps, Rubella, Diphtheria, Meningococcal meningitis, Influenza; Contact: RSV, Rotavirus, Hepatitis A, MRSA, Scabies/Pediculosis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16689,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which parasitic infestation causes intense nocturnal perianal itching in school-age children and is diagnosed via the morning \"cellophane tape test\" before bathing or toileting?",
+    "options": [
+      "Enterobiasis (pinworm, Enterobius vermicularis)—treated with albendazole/mebendazole (repeated in 2 weeks) for the child and household contacts, plus morning showers, short fingernails, and hot-water washing of bedding/underwear",
+      "Hookworm anemia",
+      "Amoebic liver abscess",
+      "Malaria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enterobiasis (pinworm, Enterobius vermicularis)—treated with albendazole/mebendazole (repeated in 2 weeks) for the child and household contacts, plus morning showers, short fingernails, and hot-water washing of bedding/underwear\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16690,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which treatment principles apply to Pediculosis capitis (head lice) in school-age children?",
+    "options": [
+      "Apply approved pediculicide shampoo/lotion (such as permethrin 1%) according to exact directions on dry/damp hair (not in the bath), comb out nits with a fine-tooth nit comb, wash recently used hats/pillowcases/combs in hot water, and avoid sharing hairbrushes or hats",
+      "Apply kerosene or gasoline to the child's scalp",
+      "Shave every child's head in the classroom",
+      "Spray insecticide room foggers onto the child"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply approved pediculicide shampoo/lotion (such as permethrin 1%) according to exact directions on dry/damp hair (not in the bath), comb out nits with a fine-tooth nit comb, wash recently used hats/pillowcases/combs in hot water, and avoid sharing hairbrushes or hats\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16691,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 10-month-old infant is brought to the immunization clinic with a mild clear runny nose, no fever (37.1°C), and good appetite. The infant is due for Measles-Rubella (MR-1) and fIPV-3. What should the nurse do?",
+    "options": [
+      "Administer the scheduled MR-1 and fIPV-3 vaccines today after confirming no true contraindications",
+      "Defer all vaccines for 2 months because of mild rhinorrhea",
+      "Give half the normal vaccine dose",
+      "Prescribe broad-spectrum antibiotics before vaccinating"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Administer the scheduled MR-1 and fIPV-3 vaccines today after confirming no true contraindications\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16692,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "During an outreach immunization session, a nurse notices that the inner square of the VVM on a Pentavalent vaccine vial is darker than the outer circle. What is the correct action?",
+    "options": [
+      "Do NOT use the vial; quarantine and discard it according to biomedical waste/cold-chain policy and open a vial with an intact usable VVM",
+      "Use the vial quickly before it gets darker",
+      "Place the vial in the freezer for 1 hour to turn the square white again",
+      "Give a double dose from that vial"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do NOT use the vial; quarantine and discard it according to biomedical waste/cold-chain policy and open a vial with an intact usable VVM\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16693,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 6-year-old unvaccinated child is admitted with suspected measles (high fever, cough, conjunctivitis, Koplik spots, and maculopapular rash). Which isolation action takes immediate priority?",
+    "options": [
+      "Place a surgical mask on the child immediately, move the child directly into a negative-pressure Airborne Infection Isolation Room (AIIR) with the door closed, and require fit-tested N95 respirators for all entering staff",
+      "Have the child sit in the crowded general pediatric waiting room for 2 hours",
+      "Place the child in a shared 4-bed ward with immunocompromised oncology patients",
+      "Use gloves only without respiratory protection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Place a surgical mask on the child immediately, move the child directly into a negative-pressure Airborne Infection Isolation Room (AIIR) with the door closed, and require fit-tested N95 respirators for all entering staff\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16694,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 7-year-old recovering from chickenpox is given aspirin at home by a relative for fever and subsequently develops persistent vomiting, lethargy, confusion, and combativeness. Which condition should be suspected immediately?",
+    "options": [
+      "Reye syndrome—requiring immediate emergency hospitalization, ICU monitoring for cerebral edema/increased ICP, liver function/ammonia/glucose checks, and supportive critical care",
+      "Normal sleepiness after varicella",
+      "Simple constipation",
+      "Scarlet fever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reye syndrome—requiring immediate emergency hospitalization, ICU monitoring for cerebral edema/increased ICP, liver function/ammonia/glucose checks, and supportive critical care\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16695,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A child with dengue fever has defervesced on day 5 of illness and now presents with severe abdominal pain, persistent vomiting, cold clammy extremities, narrow pulse pressure (BP 88/74 mmHg), and hematocrit rising from 36% to 48%. What is happening?",
+    "options": [
+      "Critical phase plasma leakage progressing to dengue shock syndrome—requiring urgent controlled isotonic IV fluid resuscitation and close hemodynamic/hematocrit monitoring",
+      "Complete uncomplicated recovery ready for discharge",
+      "Simple iron deficiency",
+      "Acute appendicitis only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Critical phase plasma leakage progressing to dengue shock syndrome—requiring urgent controlled isotonic IV fluid resuscitation and close hemodynamic/hematocrit monitoring\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16696,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which post-exposure rabies prophylaxis (PEP) steps are required immediately after a child sustains a Category III (transdermal bite/scratch) dog bite?",
+    "options": [
+      "Immediate thorough washing and flushing of the wound with soap and running water for at least 15 minutes (plus povidone-iodine/virucidal antiseptic), infiltration of Rabies Immune Globulin (RIG) into and around the wound(s), and initiation of the multi-dose intramuscular or intradermal rabies vaccine series",
+      "Suturing the wound tightly immediately without washing",
+      "Waiting 10 days to observe the dog before washing the wound",
+      "Giving tetanus vaccine only without rabies prophylaxis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediate thorough washing and flushing of the wound with soap and running water for at least 15 minutes (plus povidone-iodine/virucidal antiseptic), infiltration of Rabies Immune Globulin (RIG) into and around the wound(s), and initiation of the multi-dose intramuscular or intradermal rabies vaccine series\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16697,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Where should vaccines be placed inside an Ice-Lined Refrigerator (ILR) at a health center?",
+    "options": [
+      "Inside the basket (never directly on the bottom or touching the freezing ice-lined walls), placing freeze-sensitive T-series vaccines (Pentavalent, DPT, Td, Hep B, IPV, PCV) in the upper warmer part of the basket and heat-sensitive vaccines (OPV, BCG, MR) lower down, with a calibrated thermometer/data logger",
+      "Packed directly against the frozen bottom floor",
+      "Stored in the clinic door pockets",
+      "Stored next to food and drinking water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inside the basket (never directly on the bottom or touching the freezing ice-lined walls), placing freeze-sensitive T-series vaccines (Pentavalent, DPT, Td, Hep B, IPV, PCV) in the upper warmer part of the basket and heat-sensitive vaccines (OPV, BCG, MR) lower down, with a calibrated thermometer/data logger\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16698,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How should a nurse counsel parents who express vaccine hesitancy due to online misinformation?",
+    "options": [
+      "Listen empathetically without judgment, validate their desire to protect their child, address specific questions clearly with accurate evidence-based facts, share real risks of vaccine- preventable diseases, and give a strong clear recommendation",
+      "Dismiss and ridicule the parents",
+      "Refuse to answer any questions",
+      "Agree that vaccines are unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Listen empathetically without judgment, validate their desire to protect their child, address specific questions clearly with accurate evidence-based facts, share real risks of vaccine- preventable diseases, and give a strong clear recommendation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16699,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which complication of pediatric tuberculosis (TB) is most dangerous in unvaccinated infants and young children, and how is it prevented?",
+    "options": [
+      "Disseminated miliary TB and tuberculous meningitis—prevented by neonatal BCG vaccination and prompt contact tracing/preventive therapy when exposed to an infectious adult TB case",
+      "Simple mild acne",
+      "Benign umbilical hernia",
+      "Transient tachypnea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Disseminated miliary TB and tuberculous meningitis—prevented by neonatal BCG vaccination and prompt contact tracing/preventive therapy when exposed to an infectious adult TB case\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16700,
+    "examTags": [
+      "chn_pediatric_immunization_communicable",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which principle summarizes safe nursing care in pediatric immunization and communicable diseases?",
+    "options": [
+      "Maintain strict cold chain (+2°C to +8°C, VVM/Shake Test checks), administer vaccines via safe sites/routes without missing valid opportunities, keep anaphylaxis treatment ready, enforce exact Airborne/Droplet/Contact precautions, avoid aspirin in viral fevers, and educate families on isolation and warning signs",
+      "Discard vaccines only when frozen solid into ice blocks",
+      "Use dorsogluteal injections in infants",
+      "Give aspirin for varicella and dengue fevers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain strict cold chain (+2°C to +8°C, VVM/Shake Test checks), administer vaccines via safe sites/routes without missing valid opportunities, keep anaphylaxis treatment ready, enforce exact Airborne/Droplet/Contact precautions, avoid aspirin in viral fevers, and educate families on isolation and warning signs\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

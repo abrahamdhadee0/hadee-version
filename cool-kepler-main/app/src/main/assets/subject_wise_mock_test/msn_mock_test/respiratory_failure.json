@@ -1,0 +1,902 @@
+[
+  {
+    "id": 10071,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Type I (hypoxemic) respiratory failure is classically characterized on arterial blood gas (ABG) analysis by:",
+    "options": [
+      "PaO2 < 60 mmHg with a normal or low PaCO2",
+      "PaCO2 > 65 mmHg with a normal PaO2 of 95 mmHg",
+      "pH of 7.65 with PaCO2 of 15 mmHg only",
+      "Normal PaO2 and normal PaCO2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PaO2 < 60 mmHg with a normal or low PaCO2\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10072,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Type II (hypercapnic/ventilatory) respiratory failure is classically defined by:",
+    "options": [
+      "Elevated PaCO2 (> 45–50 mmHg), often accompanied by hypoxemia and respiratory acidosis in acute settings",
+      "PaCO2 < 20 mmHg with metabolic alkalosis only",
+      "Isolated low hemoglobin of 11.5 g/dL",
+      "Normal respiratory rate with PaCO2 of 25 mmHg"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevated PaCO2 (> 45–50 mmHg), often accompanied by hypoxemia and respiratory acidosis in acute settings\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10073,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe pneumonia has SpO2 85% on room air, RR 30/min, HR 116/min, and an ABG showing pH 7.44, PaO2 52 mmHg, and PaCO2 34 mmHg. Which type of respiratory failure is present?",
+    "options": [
+      "Type I (hypoxemic) respiratory failure",
+      "Type II (hypercapnic) respiratory failure",
+      "Type IV (shock) respiratory failure only",
+      "Normal ABG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type I (hypoxemic) respiratory failure\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10074,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with advanced COPD presents with worsening wheezing, shallow rapid breaths, drowsiness, and an ABG showing pH 7.28, PaCO2 68 mmHg, PaO2 54 mmHg, and HCO3⁻ 29 mEq/L. What does this indicate?",
+    "options": [
+      "Type II (hypercapnic) respiratory failure with acute-on-chronic respiratory acidosis and hypoxemia",
+      "Pure metabolic alkalosis",
+      "Isolated Type I failure with low PaCO2",
+      "Normal ventilation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type II (hypercapnic) respiratory failure with acute-on-chronic respiratory acidosis and hypoxemia\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10075,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical condition is a classic example of Type I hypoxemic respiratory failure?",
+    "options": [
+      "Acute respiratory distress syndrome (ARDS), pneumonia, or cardiogenic pulmonary edema",
+      "Opioid overdose without lung edema",
+      "Guillain-Barré neuromuscular weakness alone",
+      "Myasthenia gravis crisis alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute respiratory distress syndrome (ARDS), pneumonia, or cardiogenic pulmonary edema\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10076,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical condition is a classic example of Type II hypercapnic respiratory failure?",
+    "options": [
+      "COPD exacerbation, severe asthma, opioid/sedative overdose, or neuromuscular respiratory muscle weakness",
+      "Mild anemia",
+      "Uncomplicated sinusitis",
+      "Superficial skin abrasion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"COPD exacerbation, severe asthma, opioid/sedative overdose, or neuromuscular respiratory muscle weakness\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10077,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Two hours after receiving an IV opioid analgesic, a postoperative patient has a respiratory rate of 6 breaths/min, pinpoint pupils, somnolence, and rising PaCO2. Which type of respiratory failure is developing?",
+    "options": [
+      "Type II (hypercapnic/ventilatory) respiratory failure due to CNS respiratory center depression",
+      "Type I failure from pulmonary embolism only",
+      "Metabolic acidosis from diarrhea",
+      "Normal postoperative recovery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type II (hypercapnic/ventilatory) respiratory failure due to CNS respiratory center depression\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10078,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Type III respiratory failure is most commonly associated with which clinical setting?",
+    "options": [
+      "Perioperative / postoperative period due to lung atelectasis and reduced functional residual capacity",
+      "Chronic autoimmune thyroiditis",
+      "Acute glomerulonephritis",
+      "Type 1 diabetes mellitus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Perioperative / postoperative period due to lung atelectasis and reduced functional residual capacity\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10079,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "After upper abdominal surgery, a patient avoids deep breaths due to incision pain, stays flat in bed, and develops bibasilar crackles with SpO2 88%. Which type of respiratory failure is this?",
+    "options": [
+      "Type III (perioperative/atelectatic) respiratory failure",
+      "Type IV septic shock failure",
+      "Chronic compensated metabolic alkalosis",
+      "Normal breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type III (perioperative/atelectatic) respiratory failure\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10080,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Type IV respiratory failure occurs primarily in the setting of:",
+    "options": [
+      "Shock and systemic hypoperfusion (such as septic, cardiogenic, or hypovolemic shock) with increased work of breathing and impending respiratory muscle fatigue",
+      "Seasonal allergic rhinitis",
+      "Mild iron deficiency",
+      "Simple hyperventilation from anxiety alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Shock and systemic hypoperfusion (such as septic, cardiogenic, or hypovolemic shock) with increased work of breathing and impending respiratory muscle fatigue\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10081,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in septic shock has BP 78/44 mmHg, HR 128/min, RR 34/min, warm/clammy skin, and rising lactate. Why is the patient at high risk for Type IV respiratory failure?",
+    "options": [
+      "Inadequate oxygen delivery/perfusion to respiratory muscles combined with high ventilatory workload can lead to muscle fatigue and ventilatory failure",
+      "Septic shock stops CO2 production completely",
+      "Low blood pressure cures tachypnea",
+      "Respiratory muscles need zero oxygen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inadequate oxygen delivery/perfusion to respiratory muscles combined with high ventilatory workload can lead to muscle fatigue and ventilatory failure\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10082,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which set of findings represents EARLY signs of hypoxia?",
+    "options": [
+      "Restlessness, anxiety, irritability, tachypnea, and tachycardia",
+      "Coma, central cyanosis, and bradycardia",
+      "Fixed dilated pupils and asystole",
+      "Complete absence of breathing effort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Restlessness, anxiety, irritability, tachypnea, and tachycardia\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10083,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A previously calm patient with acute respiratory distress suddenly becomes confused, lethargic, and has a heart rate dropping from 118 to 52/min with cyanotic lips. What does this signify?",
+    "options": [
+      "Late/severe hypoxia and impending respiratory/cardiac arrest requiring immediate emergency airway and ventilation support",
+      "Complete resolution of hypoxemia",
+      "Normal restful sleep",
+      "Mild dehydration only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Late/severe hypoxia and impending respiratory/cardiac arrest requiring immediate emergency airway and ventilation support\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10084,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the primary physiological mechanism of hypoxemia in acute respiratory distress syndrome (ARDS) and severe pneumonia?",
+    "options": [
+      "Intrapulmonary shunting (perfused alveoli that are fluid-filled or collapsed and not ventilated) and V/Q mismatch",
+      "Excessive renal potassium loss",
+      "High platelet count",
+      "Increased insulin secretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Intrapulmonary shunting (perfused alveoli that are fluid-filled or collapsed and not ventilated) and V/Q mismatch\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 10085,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Guillain-Barré syndrome has ascending muscle weakness and reports shortness of breath when lying flat, with a declining vital capacity. Which type of respiratory failure must the nurse monitor for?",
+    "options": [
+      "Type II (hypercapnic/ventilatory) respiratory failure from respiratory muscle weakness",
+      "Type I failure from gallstones",
+      "Metabolic alkalosis from vomiting",
+      "Normal pulmonary mechanics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type II (hypercapnic/ventilatory) respiratory failure from respiratory muscle weakness\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10086,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing position best supports chest expansion and oxygenation in a conscious patient with acute respiratory failure?",
+    "options": [
+      "High Fowler’s / upright sitting position (or tripod position if comfortable and safe)",
+      "Flat supine with knees extended",
+      "Trendelenburg position",
+      "Prone with face pressed into pillow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High Fowler’s / upright sitting position (or tripod position if comfortable and safe)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10087,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse cares for a patient with Type III perioperative respiratory failure after abdominal surgery. Which intervention helps prevent and reverse atelectasis?",
+    "options": [
+      "Pain control (to allow deep breathing), incentive spirometry, deep breathing/coughing, upright positioning, and early ambulation as ordered",
+      "Keeping the patient flat and withholding pain relief",
+      "Restricting all deep breaths",
+      "Ignoring oxygen saturation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pain control (to allow deep breathing), incentive spirometry, deep breathing/coughing, upright positioning, and early ambulation as ordered\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10088,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In chronic hypercapnic respiratory failure (such as stable COPD), why is serum bicarbonate (HCO3⁻) often elevated on ABG?",
+    "options": [
+      "Renal compensation retains bicarbonate over days to buffer chronically elevated PaCO2 and keep pH closer to normal",
+      "The lungs excrete bicarbonate in 5 seconds",
+      "High bicarbonate causes pneumonia",
+      "It indicates diabetic ketoacidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Renal compensation retains bicarbonate over days to buffer chronically elevated PaCO2 and keep pH closer to normal\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10089,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with known chronic CO2 retention is on low-flow oxygen and has a target SpO2 of 88–92% per physician order. SpO2 is 90%, RR is 18/min, and the patient is alert. What should the nurse do?",
+    "options": [
+      "Maintain the prescribed oxygen delivery, monitor SpO2, respiratory rate, and mental status closely, and follow provider orders",
+      "Turn off oxygen completely despite ordered therapy",
+      "Increase oxygen to 15 L/min non-rebreather without an order",
+      "Stop observing the patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain the prescribed oxygen delivery, monitor SpO2, respiratory rate, and mental status closely, and follow provider orders\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10090,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which physical sign suggests respiratory muscle fatigue in a patient with severe asthma or acute respiratory distress?",
+    "options": [
+      "Paradoxical thoracoabdominal movement, inability to speak full sentences, worsening exhaustion, or a \"quiet chest\" with rising PaCO2",
+      "Calm relaxed speech in full paragraphs",
+      "Slow deep sighing with normal gases",
+      "Pink warm dry skin with RR 14/min"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Paradoxical thoracoabdominal movement, inability to speak full sentences, worsening exhaustion, or a \"quiet chest\" with rising PaCO2\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 10091,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe acute asthma initially had PaCO2 of 30 mmHg (hyperventilation/respiratory alkalosis), and 2 hours later has PaCO2 of 46 mmHg while still tachypneic and tired. What does this trend mean?",
+    "options": [
+      "Impending ventilatory failure / tiring out (normalizing or rising PaCO2 during an acute asthma attack can signal worsening airway obstruction and fatigue)",
+      "Complete cure of the asthma attack",
+      "Normal healthy breathing",
+      "Metabolic alkalosis from antacids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Impending ventilatory failure / tiring out (normalizing or rising PaCO2 during an acute asthma attack can signal worsening airway obstruction and fatigue)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10092,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition is a classic example of hypoventilation causing Type II respiratory failure without primary parenchymal lung disease?",
+    "options": [
+      "Sedative/opioid drug overdose or neuromuscular disease (such as myasthenia gravis or ALS)",
+      "Pulmonary embolism",
+      "Left ventricular heart failure",
+      "Interstitial pulmonary fibrosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sedative/opioid drug overdose or neuromuscular disease (such as myasthenia gravis or ALS)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10093,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A trauma patient with multiple rib fractures and a flail chest segment has paradoxical inward movement of the flail segment on inspiration, severe pain, and hypoxemia. Which type(s) of respiratory failure can develop?",
+    "options": [
+      "Type I and/or Type II respiratory failure due to impaired chest wall mechanics, pain splinting, and underlying lung contusion/atelectasis",
+      "No respiratory risk",
+      "Only renal failure",
+      "Only hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type I and/or Type II respiratory failure due to impaired chest wall mechanics, pain splinting, and underlying lung contusion/atelectasis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10094,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"ventilation-perfusion (V/Q) mismatch\" mean?",
+    "options": [
+      "A mismatch between alveolar airflow (ventilation, V) and capillary blood flow (perfusion, Q), such as ventilated alveoli with poor blood flow (PE) or perfused alveoli with poor ventilation (pneumonia/atelectasis)",
+      "Equal air and blood everywhere in all cases",
+      "Blood flow through the spleen only",
+      "Air trapped in the stomach only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A mismatch between alveolar airflow (ventilation, V) and capillary blood flow (perfusion, Q), such as ventilated alveoli with poor blood flow (PE) or perfused alveoli with poor ventilation (pneumonia/atelectasis)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10095,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with a massive pulmonary embolism (PE) has sudden dyspnea, pleuritic chest pain, tachycardia, SpO2 86%, and low PaCO2. Why does hypoxemia occur?",
+    "options": [
+      "Ventilated alveoli lose blood flow (increased dead space / V/Q mismatch) and neurohumoral/shunt mechanisms impair oxygenation",
+      "Excessive insulin production",
+      "High serum potassium",
+      "Normal gas exchange"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventilated alveoli lose blood flow (increased dead space / V/Q mismatch) and neurohumoral/shunt mechanisms impair oxygenation\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10096,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which ABG pattern indicates uncompensated acute respiratory acidosis?",
+    "options": [
+      "Low pH (< 7.35) with elevated PaCO2 (> 45 mmHg) and normal HCO3⁻",
+      "High pH (> 7.45) with low PaCO2 (< 35 mmHg)",
+      "Low pH with low HCO3⁻ and normal/low PaCO2",
+      "High pH with high HCO3⁻"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Low pH (< 7.35) with elevated PaCO2 (> 45 mmHg) and normal HCO3⁻\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10097,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with cardiogenic shock has BP 80/48 mmHg, cool mottled skin, urine output 10 mL/hr, RR 32/min, and pulmonary edema. Which management priorities apply?",
+    "options": [
+      "Support oxygenation/ventilation, monitor hemodynamics and urine output closely, and collaborate on urgent medical therapy for shock and pulmonary congestion",
+      "Place flat with legs raised and give large rapid saline boluses without hemodynamic/pulmonary assessment",
+      "Stop oxygen and vitals",
+      "Discharge home"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Support oxygenation/ventilation, monitor hemodynamics and urine output closely, and collaborate on urgent medical therapy for shock and pulmonary congestion\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10098,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which device is used for non-invasive positive pressure ventilation (NIPPV) in selected patients with acute hypercapnic respiratory failure (such as COPD exacerbation)?",
+    "options": [
+      "BiPAP (Bilevel Positive Airway Pressure) via well-fitting mask (when patient is appropriate and cooperative with airway protection)",
+      "Urinary Foley catheter",
+      "Nasogastric feeding tube alone",
+      "Otoscope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BiPAP (Bilevel Positive Airway Pressure) via well-fitting mask (when patient is appropriate and cooperative with airway protection)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 10099,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient on BiPAP for acute hypercapnic respiratory failure becomes increasingly somnolent, has worsening acidosis, and is unable to protect the airway or clear secretions. What should the nurse anticipate?",
+    "options": [
+      "Immediate notification of the physician/respiratory team for possible endotracheal intubation and invasive mechanical ventilation",
+      "Continuing BiPAP indefinitely without assessment",
+      "Giving oral food by mouth",
+      "Turning off all monitors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediate notification of the physician/respiratory team for possible endotracheal intubation and invasive mechanical ventilation\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10100,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which nursing assessment is vital when a patient wears a BiPAP or CPAP mask?",
+    "options": [
+      "Skin integrity over the nasal bridge/face (preventing pressure injury), mask fit/air leak, synchrony, oxygenation, and mental status",
+      "Nail polish color only",
+      "Earwax buildup only",
+      "Knee reflex only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Skin integrity over the nasal bridge/face (preventing pressure injury), mask fit/air leak, synchrony, oxygenation, and mental status\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10101,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe pneumonia has PaO2 48 mmHg on supplemental oxygen and diffuse bilateral infiltrates. Why is pulse oximetry (SpO2) paired with ABG and clinical assessment?",
+    "options": [
+      "SpO2 estimates oxygen saturation non-invasively, whereas ABG measures exact PaO2, PaCO2, pH, and acid-base status",
+      "SpO2 measures PaCO2 directly",
+      "ABGs are never needed in respiratory failure",
+      "SpO2 is always accurate in severe shock or cold extremities"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"SpO2 estimates oxygen saturation non-invasively, whereas ABG measures exact PaO2, PaCO2, pH, and acid-base status\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10102,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition represents \"shunt\" physiology in respiratory failure?",
+    "options": [
+      "Blood passing through unventilated or collapsed/fluid-filled alveoli without taking up oxygen, causing hypoxemia often less responsive to simple low-flow oxygen alone",
+      "Air moving in and out of alveoli without blood flow only",
+      "Normal blood flow through healthy alveoli",
+      "High urine output"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood passing through unventilated or collapsed/fluid-filled alveoli without taking up oxygen, causing hypoxemia often less responsive to simple low-flow oxygen alone\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10103,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type I hypoxemic respiratory failure from bilateral pneumonia is placed in a prone or semi-prone/positioned regimen per critical care protocol. What is a primary physiological benefit?",
+    "options": [
+      "Improved dorsal lung recruitment and more homogeneous ventilation-perfusion matching, improving oxygenation",
+      "Lowered serum potassium to 1.5 mEq/L",
+      "Increased CO2 retention",
+      "Stopping lung perfusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Improved dorsal lung recruitment and more homogeneous ventilation-perfusion matching, improving oxygenation\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 10104,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which neuromuscular disorder can cause progressive ventilatory (Type II) respiratory failure due to diaphragm and accessory muscle weakness?",
+    "options": [
+      "Myasthenia gravis or Guillain-Barré syndrome or amyotrophic lateral sclerosis (ALS)",
+      "Seasonal hay fever",
+      "Simple myopia",
+      "Eczema"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Myasthenia gravis or Guillain-Barré syndrome or amyotrophic lateral sclerosis (ALS)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10105,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in hemorrhagic shock after trauma has lost significant blood volume, has BP 76/42 mmHg, HR 134/min, and RR 30/min. Which type of respiratory failure is most closely linked to this shock/hypoperfusion state?",
+    "options": [
+      "Type IV (shock/hypoperfusion) respiratory failure",
+      "Chronic stable Type II without shock",
+      "No risk of respiratory failure",
+      "Primary hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type IV (shock/hypoperfusion) respiratory failure\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10106,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"dead space\" ventilation refer to?",
+    "options": [
+      "Ventilated air/alveoli that do not participate in effective gas exchange (such as conducting airways or perfused-impaired alveoli in pulmonary embolism)",
+      "Oxygen dissolved in plasma",
+      "Urine stored in the bladder",
+      "Bile in the gallbladder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventilated air/alveoli that do not participate in effective gas exchange (such as conducting airways or perfused-impaired alveoli in pulmonary embolism)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10107,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type II respiratory failure has a PaCO2 of 62 mmHg and pH of 7.31. Which breathing pattern is commonly observed as the body attempts to clear CO2 or struggles with ventilatory load?",
+    "options": [
+      "Tachypnea or labored/shallow breathing depending on fatigue and underlying mechanics, with rising CO2 if alveolar ventilation is inadequate",
+      "Slow deep breathing with PaCO2 of 15 mmHg",
+      "Absence of any respiratory change",
+      "Bradycardia of 30/min in all early cases"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tachypnea or labored/shallow breathing depending on fatigue and underlying mechanics, with rising CO2 if alveolar ventilation is inadequate\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10108,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which diagnostic study is essential for confirming hypoxemia and hypercapnia and classifying acid-base status in respiratory failure?",
+    "options": [
+      "Arterial Blood Gas (ABG) analysis",
+      "Serum lipase",
+      "Bleeding time",
+      "Fasting lipid panel"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Arterial Blood Gas (ABG) analysis\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10109,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A postoperative patient after thoracic/abdominal surgery has shallow breathing, decreased breath sounds at both bases, and SpO2 87%. The nurse encourages incentive spirometry (10 breaths every hour while awake). What is the goal?",
+    "options": [
+      "Promote sustained maximal inspiration to expand alveoli and prevent/treat perioperative (Type III) atelectasis",
+      "Lower serum sodium",
+      "Increase blood pressure to 220/120 mmHg",
+      "Cause hyperventilation syncope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Promote sustained maximal inspiration to expand alveoli and prevent/treat perioperative (Type III) atelectasis\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10110,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which four-type classification is commonly used in critical care/medicine to categorize respiratory failure?",
+    "options": [
+      "Type I (Hypoxemic), Type II (Hypercapnic), Type III (Perioperative/Atelectatic), and Type IV (Shock/Hypoperfusion)",
+      "Type A, Type B, Type C, and Type D only",
+      "Stage 1 to Stage 10 only",
+      "Left and Right only without ABGs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type I (Hypoxemic), Type II (Hypercapnic), Type III (Perioperative/Atelectatic), and Type IV (Shock/Hypoperfusion)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10111,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute respiratory failure is restless, anxious, and pulling at their oxygen mask, with SpO2 85%. How should the nurse interpret this behavior?",
+    "options": [
+      "Restlessness and agitation can be early signs of hypoxia/air hunger; assess oxygenation, mask fit/comfort, and airway status calmly and promptly",
+      "Assume the patient is simply being uncooperative and ignore oxygenation",
+      "Sedate heavily without checking airway/oxygenation",
+      "Remove all oxygen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Restlessness and agitation can be early signs of hypoxia/air hunger; assess oxygenation, mask fit/comfort, and airway status calmly and promptly\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10112,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which factor can worsen Type III (perioperative) respiratory failure after surgery?",
+    "options": [
+      "Unrelieved incisional pain causing splinting, prolonged supine/immobile positioning, retained secretions, and diaphragmatic dysfunction",
+      "Early gentle mobilization as ordered",
+      "Upright positioning",
+      "Appropriate analgesia allowing deep breaths"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unrelieved incisional pain causing splinting, prolonged supine/immobile positioning, retained secretions, and diaphragmatic dysfunction\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10113,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type I respiratory failure from pulmonary edema has pink frothy sputum, crackles, and hypoxemia. Why does pulmonary edema impair oxygen transfer?",
+    "options": [
+      "Fluid in the alveoli and interstitium impairs gas diffusion and causes V/Q mismatch and intrapulmonary shunting",
+      "Fluid increases alveolar ventilation to normal",
+      "Pulmonary edema improves capillary oxygen uptake",
+      "It lowers pulmonary capillary pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluid in the alveoli and interstitium impairs gas diffusion and causes V/Q mismatch and intrapulmonary shunting\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10114,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In acute respiratory failure, what is the priority sequence of nursing assessment?",
+    "options": [
+      "Airway patency, breathing/work of breathing & oxygenation (RR, SpO2, breath sounds, mental status), and circulation/perfusion (BP, HR, skin, urine output)",
+      "Skin turgor, hair, and nails first",
+      "Stool routine first",
+      "Hearing test first"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airway patency, breathing/work of breathing & oxygenation (RR, SpO2, breath sounds, mental status), and circulation/perfusion (BP, HR, skin, urine output)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10115,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with Type II respiratory failure is receiving non-invasive ventilation and has an ABG showing pH 7.36, PaCO2 56 mmHg, and HCO3⁻ 31 mEq/L. What does this pattern suggest?",
+    "options": [
+      "Compensated / chronic hypercapnic state (elevated PaCO2 with elevated HCO3⁻ and near-normal pH), requiring ongoing correlation with acute symptoms",
+      "Uncompensated metabolic acidosis",
+      "Normal PaCO2 of 40 mmHg",
+      "Severe hypokalemic alkalosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Compensated / chronic hypercapnic state (elevated PaCO2 with elevated HCO3⁻ and near-normal pH), requiring ongoing correlation with acute symptoms\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 10116,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which respiratory parameter measures the amount of air moving into and out of the lungs with each normal quiet breath?",
+    "options": [
+      "Tidal volume (TV)",
+      "Residual volume",
+      "Cardiac output",
+      "Glomerular filtration rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tidal volume (TV)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10117,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient in cardiogenic shock (Type IV respiratory failure risk) is being stabilized. Why is treating the shock state alongside respiratory support critical?",
+    "options": [
+      "Restoring systemic perfusion and oxygen delivery relieves tissue hypoxia and supports respiratory muscle function",
+      "Shock never affects respiratory muscles",
+      "Oxygen alone fixes low cardiac output in all cases",
+      "Blood pressure does not affect tissue oxygen delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Restoring systemic perfusion and oxygen delivery relieves tissue hypoxia and supports respiratory muscle function\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 10118,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which sign indicates central cyanosis rather than simple peripheral coldness?",
+    "options": [
+      "Bluish discoloration of the tongue, oral mucosa, and lips",
+      "Coolness of fingertips in cold weather alone",
+      "Pale fingernails with warm pink tongue",
+      "Red flushed cheeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Bluish discoloration of the tongue, oral mucosa, and lips\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 10119,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe pneumonia and Type I respiratory failure has PaO2 50 mmHg despite supplemental oxygen via face mask. What should the nurse do?",
+    "options": [
+      "Assess airway, breathing, work of breathing, and vital signs immediately, stay with/monitor the patient closely, and notify the physician/critical care team promptly",
+      "Leave the patient alone for 1 hour",
+      "Give oral tablets while dyspneic",
+      "Disconnect pulse oximetry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess airway, breathing, work of breathing, and vital signs immediately, stay with/monitor the patient closely, and notify the physician/critical care team promptly\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 10120,
+    "examTags": [
+      "MSN_RESPIRATORY_FAILURE_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which summary pair correctly matches respiratory failure type with its primary ABG feature?",
+    "options": [
+      "Type I: Hypoxemia (low PaO2, normal/low PaCO2); Type II: Hypercapnia (elevated PaCO2, often with hypoxemia/acidosis)",
+      "Type I: High PaCO2 only; Type II: High PaO2 only",
+      "Type I: Normal PaO2 and high HCO3⁻ only; Type II: Low PaCO2 only",
+      "Type I and Type II have identical ABG definitions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type I: Hypoxemia (low PaO2, normal/low PaCO2); Type II: Hypercapnia (elevated PaCO2, often with hypoxemia/acidosis)\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  }
+]

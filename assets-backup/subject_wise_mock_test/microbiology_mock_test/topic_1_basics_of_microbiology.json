@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23601,
+    "question": "Who is universally recognized as the \"Father of Microbiology\" for being the first to observe and describe living microorganisms (\"animalcules\") using a single-lens microscope?",
+    "options": [
+      "Louis Pasteur",
+      "Robert Koch",
+      "Antonie van Leeuwenhoek",
+      "Joseph Lister"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Antonie van Leeuwenhoek crafted high-magnification single-lens microscopes (up to 300×) in the 1670s and provided the first accurate descriptions of bacteria and protozoa.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23602,
+    "question": "Which experiment by Louis Pasteur definitively disproved the theory of spontaneous generation?",
+    "options": [
+      "Agar plate streaking",
+      "Swan-neck flask experiment",
+      "Cowpox inoculation",
+      "Fractional sterilization"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Pasteur's swan-neck flasks allowed air to enter while trapping airborne dust and microbes in the curved neck, keeping boiled nutrient broth sterile until tilted.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23603,
+    "question": "Robert Koch received the Nobel Prize in Physiology or Medicine in 1905 primarily for his discoveries regarding which pathogen?",
+    "options": [
+      "Vibrio cholerae",
+      "Bacillus anthracis",
+      "Mycobacterium tuberculosis",
+      "Treponema pallidum"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Koch isolated and identified Mycobacterium tuberculosis in 1882 using specialized staining and solid serum media, earning the 1905 Nobel Prize.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23604,
+    "question": "Which of the following organisms does NOT fulfill Koch's postulates because it cannot be grown on artificial cell-free culture media?",
+    "options": [
+      "Staphylococcus aureus",
+      "Mycobacterium leprae",
+      "Escherichia coli",
+      "Bacillus anthracis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mycobacterium leprae (and Treponema pallidum, plus obligate intracellular viruses/chlamydiae) cannot be cultured on inanimate media, representing a classic exception to Koch's second postulate.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23605,
+    "question": "Who introduced carbolic acid (phenol) as an antiseptic in surgical practice to reduce postoperative wound sepsis?",
+    "options": [
+      "Ignaz Semmelweis",
+      "Joseph Lister",
+      "Edward Jenner",
+      "Paul Ehrlich"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Joseph Lister pioneered antiseptic surgery in 1867 by applying carbolic acid dressings and aerosol sprays to surgical wounds and instruments.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23606,
+    "question": "Agar-agar was introduced as a solidifying agent for microbiological culture media on the suggestion of:",
+    "options": [
+      "Julius Richard Petri",
+      "Fanny Hesse",
+      "Walther Hesse",
+      "Hans Christian Gram"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Fanny Hesse suggested using agar-agar (used in fruit jellies) to her husband Walther Hesse in Koch's lab because it remains solid at 37 °C and resists bacterial digestion.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23607,
+    "question": "Which pioneer is known as the \"Father of Chemotherapy\" for discovering Salvarsan (arsphenamine) against syphilis?",
+    "options": [
+      "Alexander Fleming",
+      "Gerhard Domagk",
+      "Paul Ehrlich",
+      "Selman Waksman"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Paul Ehrlich formulated the \"magic bullet\" concept of selective toxicity and synthesized Compound 606 (Salvarsan) in 1909 to treat syphilis.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23608,
+    "question": "Ignaz Semmelweis dramatically reduced maternal mortality from puerperal fever by mandating handwashing with:",
+    "options": [
+      "70% ethyl alcohol",
+      "Chlorinated lime solution",
+      "Povidone-iodine",
+      "Hexachlorophene"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In 1847 in Vienna, Semmelweis ordered medical students moving from autopsy rooms to maternity wards to wash hands in chlorinated lime solution.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23609,
+    "question": "Carl Woese divided all cellular life into three domains (Bacteria, Archaea, Eukarya) based on comparative sequencing of:",
+    "options": [
+      "Mitochondrial DNA",
+      "16S / 18S ribosomal RNA",
+      "Transfer RNA",
+      "Peptidoglycan cross-links"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Small-subunit ribosomal RNA (16S rRNA in prokaryotes, 18S rRNA in eukaryotes) is highly conserved yet contains variable regions ideal for phylogenetic classification.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23610,
+    "question": "In binomial nomenclature, which of the following formats is scientifically accurate?",
+    "options": [
+      "staphylococcus Aureus",
+      "Staphylococcus Aureus",
+      "Staphylococcus aureus",
+      "STAPHYLOCOCCUS aureus"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The genus name is capitalized, the species epithet is lowercase, and both are italicized (or underlined separately when handwritten).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23611,
+    "question": "Which structure is universally present in eukaryotic cells but ABSENT in prokaryotic bacteria?",
+    "options": [
+      "70S ribosomes",
+      "Circular double-stranded chromosome",
+      "Nuclear membrane and sterols in the cytoplasmic membrane",
+      "Peptidoglycan cell wall"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Prokaryotes lack a true membrane-bound nucleus and membrane sterols (with the sole exception of Mycoplasma, which incorporates host cholesterol).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23612,
+    "question": "Prokaryotic ribosomes have a total sedimentation coefficient of 70S, composed of which two subunits?",
+    "options": [
+      "40S and 30S",
+      "50S and 30S",
+      "60S and 40S",
+      "50S and 20S"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Prokaryotic 70S ribosomes consist of a 50S large subunit and a 30S small subunit (Svedberg units measure sedimentation rate, not additive mass).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23613,
+    "question": "Which infectious agent consists solely of an abnormally folded host protein devoid of any nucleic acid?",
+    "options": [
+      "Viroid",
+      "Prion",
+      "Bacteriophage",
+      "Chlamydia"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Prions (PrPSc) are proteinaceous infectious particles lacking DNA or RNA, causing transmissible spongiform encephalopathies (e.g., Creutzfeldt-Jakob disease).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23614,
+    "question": "What is the approximate limit of resolution of a standard bright-field compound light microscope using an oil-immersion objective?",
+    "options": [
+      "0.2 mm",
+      "0.2 µm (200 nm)",
+      "0.2 nm",
+      "2.0 µm"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Using visible light (λ ≈ 500 nm) and immersion oil (NA ≈ 1.25), the resolving power (d = 0.61λ / NA) reaches approximately 0.2 µm.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23615,
+    "question": "Why is cedarwood or synthetic immersion oil placed between the glass slide and the 100× objective lens?",
+    "options": [
+      "To stain unstained bacteria",
+      "To prevent refraction of light rays as they exit glass into air",
+      "To kill viable pathogens on the slide",
+      "To decrease numerical aperture"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Immersion oil has a refractive index (~1.515) nearly identical to glass (~1.52), preventing light loss by refraction and increasing numerical aperture.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23616,
+    "question": "Which type of microscopy is best suited for visualizing thin, delicate spirochetes such as Treponema pallidum in unstained wet mounts?",
+    "options": [
+      "Bright-field microscopy",
+      "Dark-field microscopy",
+      "Transmission electron microscopy",
+      "Confocal microscopy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Dark-field microscopy uses a special condenser that directs oblique light so only light scattered by slender spirochetes enters the objective against a black background.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23617,
+    "question": "Phase-contrast microscopy enhances contrast in living, unstained cells primarily by converting differences in:",
+    "options": [
+      "Fluorescence emission into color",
+      "Refractive index and cell thickness into variations in light intensity",
+      "Electron absorption into shadows",
+      "Infrared heat into visible light"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Phase-contrast optics shift the phase of diffracted light relative to direct light, translating minute differences in refractive index into visible brightness contrast.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23618,
+    "question": "Auramine-rhodamine staining used for rapid screening of Mycobacterium tuberculosis relies on which type of microscope?",
+    "options": [
+      "Dark-field microscope",
+      "Fluorescence microscope",
+      "Phase-contrast microscope",
+      "Scanning electron microscope"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Auramine-rhodamine is a fluorochrome that binds mycolic acids and fluoresces bright yellow-orange under ultraviolet/blue excitation light.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23619,
+    "question": "Which electron microscopy technique provides three-dimensional topographical images of intact microbial surfaces?",
+    "options": [
+      "Transmission electron microscopy (TEM)",
+      "Scanning electron microscopy (SEM)",
+      "Cryo-electron tomography",
+      "Atomic force microscopy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "SEM scans a focused electron beam across a metal-coated specimen surface and detects secondary electrons to render detailed 3D surface morphology.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23620,
+    "question": "Viroids differ from viruses because viroids consist exclusively of:",
+    "options": [
+      "Double-stranded DNA with a lipid envelope",
+      "Small, circular, single-stranded RNA without a protein capsid",
+      "Misfolded beta-sheet proteins",
+      "Naked ribosomes"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Viroids are naked, low-molecular-weight circular ssRNA pathogens of plants that lack a protein coat.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23621,
+    "question": "Basic dyes (such as methylene blue, crystal violet, and safranin) stain bacterial cells effectively because:",
+    "options": [
+      "Bacterial surfaces carry a net positive charge",
+      "Chromophores in basic dyes are positively charged and bind negatively charged nucleic acids and cell walls",
+      "Basic dyes dissolve bacterial lipids",
+      "They react only with peptidoglycan"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bacterial cell surfaces are negatively charged due to phosphate and carboxyl groups, attracting cationic (basic) chromophores.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23622,
+    "question": "India ink or nigrosin preparation is an example of negative staining, which is classically used to demonstrate:",
+    "options": [
+      "Endospores of Clostridium",
+      "Polysaccharide capsules such as Cryptococcus neoformans",
+      "Metachromatic granules",
+      "Bacterial flagella"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Acidic nigrosin/India ink particles are repelled by the negatively charged cell and fail to penetrate the capsule, leaving a clear unstained halo around the organism.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23623,
+    "question": "In Ziehl-Neelsen (acid-fast) staining, what concentration of sulfuric acid is standardly used as the decolorizer for Mycobacterium tuberculosis?",
+    "options": [
+      "0.5% sulfuric acid",
+      "5% sulfuric acid",
+      "20% sulfuric acid",
+      "50% sulfuric acid"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "M. tuberculosis resists decolorization by 20% H2SO4 (or 3% acid-alcohol) due to its high cell- wall mycolic acid content; M. leprae requires 5% H2SO4.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23624,
+    "question": "Albert's stain is specifically used to demonstrate volutin (metachromatic) granules in:",
+    "options": [
+      "Bacillus cereus",
+      "Corynebacterium diphtheriae",
+      "Yersinia pestis",
+      "Bordetella pertussis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Albert's stain (toluidine blue and malachite green) colors the cytoplasm light green and polymetaphosphate volutin granules bluish-black in C. diphtheriae.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23625,
+    "question": "What is the standard concentration of agar used to prepare routine solid nutrient agar plates?",
+    "options": [
+      "0.2% – 0.5%",
+      "1.5% – 2.0%",
+      "5.0% – 6.0%",
+      "10.0%"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Solid media require 1.5%–2% agar, whereas semisolid motility media use 0.2%–0.5% agar, and 6% agar is used to inhibit swarming of Proteus.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23626,
+    "question": "MacConkey agar is classified as both a selective and a differential medium because it contains:",
+    "options": [
+      "Sheep blood and bacitracin",
+      "Bile salts, crystal violet, lactose, and neutral red",
+      "Potassium tellurite and cystine",
+      "Malachite green and egg yolk"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Bile salts and crystal violet inhibit Gram-positive cocci (selective), while lactose and neutral red differentiate pink lactose fermenters from colorless non-fermenters.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23627,
+    "question": "Which liquid medium is used as an enrichment broth for isolating Salmonella and Shigella from stool specimens?",
+    "options": [
+      "Robertson's cooked meat medium",
+      "Selenite F broth",
+      "Alkaline peptone water",
+      "Stuart's medium"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Selenite F broth selectively inhibits commensal coliforms (E. coli) while permitting multiplication of Salmonella and Shigella.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23628,
+    "question": "Cary-Blair medium and Stuart's medium are examples of:",
+    "options": [
+      "Enriched media",
+      "Transport media",
+      "Indicator media",
+      "Anaerobic blood agars"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Transport media contain buffers and salts without nutrients to maintain viability of delicate pathogens without overgrowth of commensals during transit.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23629,
+    "question": "During which phase of the bacterial growth curve are bacteria metabolically active and increasing in cell size, but NOT dividing?",
+    "options": [
+      "Lag phase",
+      "Log (exponential) phase",
+      "Stationary phase",
+      "Death (decline) phase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In the lag phase, bacteria adapt to the new environment by synthesizing enzymes, ribosomes, and macromolecules prior to initiating binary fission.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23630,
+    "question": "Bacteria are most uniform in size, chemical composition, and susceptibility to cell- wall-active antibiotics during which growth phase?",
+    "options": [
+      "Lag phase",
+      "Log (exponential) phase",
+      "Stationary phase",
+      "Decline phase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Rapid, balanced cell division and active peptidoglycan synthesis during the log phase make cells physiologically uniform and maximally sensitive to β-lactams.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23631,
+    "question": "Endospore formation and secondary metabolite (antibiotic) production typically occur during which phase of bacterial growth?",
+    "options": [
+      "Lag phase",
+      "Early log phase",
+      "Stationary phase",
+      "Late death phase"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Nutrient depletion and toxic waste accumulation trigger sporulation and secondary metabolism when cell division rate equals death rate in the stationary phase.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23632,
+    "question": "Obligate anaerobes cannot survive in the presence of molecular oxygen primarily because they lack:",
+    "options": [
+      "DNA polymerase and helicase",
+      "Superoxide dismutase and catalase",
+      "Hexokinase and pyruvate kinase",
+      "RNA polymerase"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Without superoxide dismutase and catalase/peroxidase, obligate anaerobes cannot detoxify lethal reactive oxygen species (O2 •− and H2O2).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23633,
+    "question": "Capnophilic bacteria (such as Neisseria gonorrhoeae and Brucella abortus) require an atmosphere enriched with:",
+    "options": [
+      "5% – 10% carbon dioxide",
+      "21% oxygen",
+      "100% nitrogen",
+      "15% hydrogen sulfide"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Capnophiles grow best in elevated CO2 (5%–10%), which can be provided using a CO2 incubator or a candle jar (~3%–5% CO2).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23634,
+    "question": "Organisms that grow optimally at refrigeration temperatures (0 °C to 15 °C), such as Listeria monocytogenes, are termed:",
+    "options": [
+      "Thermophiles",
+      "Mesophiles",
+      "Psychrophiles / psychrotrophs",
+      "Hyperthermophiles"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Psychrophiles thrive at cold temperatures (≤15 °C), whereas human pathogens are predominantly mesophiles (optimal growth 35 °C–37 °C).",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23635,
+    "question": "Which bacterial species has one of the shortest generation times (~20 minutes under optimal laboratory conditions)?",
+    "options": [
+      "Mycobacterium tuberculosis",
+      "Mycobacterium leprae",
+      "Escherichia coli",
+      "Treponema pallidum"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "E. coli doubles every ~20 minutes, whereas M. tuberculosis requires 14–18 hours and M. leprae requires 12–14 days.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23636,
+    "question": "Which sequence accurately represents the six links in the Chain of Infection?",
+    "options": [
+      "Reservoir → Infectious agent → Portal of entry → Mode of transmission → Portal of exit → Susceptible host Susceptible host Portal of entry transmission",
+      "Infectious agent → Reservoir → Portal of exit → Mode of transmission → Portal of entry →",
+      "Infectious agent → Mode of transmission → Reservoir → Portal of exit → Susceptible host →",
+      "Susceptible host → Portal of entry → Infectious agent → Reservoir → Portal of exit → Mode of"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Breaking any single link—infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, or susceptible host—prevents infection.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23637,
+    "question": "What is the single most effective measure for preventing healthcare-associated infections (HAIs) and cross-transmission of pathogens?",
+    "options": [
+      "Routine fumigation of wards",
+      "Proper hand hygiene",
+      "Prophylactic broad-spectrum antibiotics",
+      "Wearing double shoe covers"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hand hygiene (alcohol-based hand rub or soap and water) performed at the WHO \"My 5 Moments for Hand Hygiene\" is the cornerstone of infection prevention.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23638,
+    "question": "Under which circumstance is handwashing with soap and water mandatory instead of using an alcohol-based hand rub (ABHR)?",
+    "options": [
+      "Before inserting a peripheral IV cannula",
+      "After removing sterile gloves following blood draw",
+      "When hands are visibly soiled or after caring for a patient with Clostridioides difficile",
+      "Before measuring blood pressure"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Alcohols do not penetrate organic dirt and are ineffective against bacterial spores (C. difficile) and non-enveloped viruses (norovirus), requiring mechanical washing with soap and water.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23639,
+    "question": "Standard Precautions apply to the care of:",
+    "options": [
+      "Only patients diagnosed with HIV or Hepatitis B",
+      "Only patients in intensive care units",
+      "All patients in all healthcare settings, regardless of suspected or confirmed infection status",
+      "Only patients with open bleeding wounds"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Standard Precautions treat all blood, body fluids (except sweat), non-intact skin, and mucous membranes as potentially infectious for every patient.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23640,
+    "question": "Which of the following infections requires Airborne Precautions, including placement in an Airborne Infection Isolation Room (AIIR) with negative pressure and N95 respirator use?",
+    "options": [
+      "Methicillin-resistant Staphylococcus aureus (MRSA)",
+      "Pulmonary tuberculosis, measles, and varicella",
+      "Meningococcal meningitis",
+      "Rotavirus gastroenteritis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Airborne transmission involves droplet nuclei (<5 µm) that remain suspended in air over long distances, requiring negative-pressure rooms (≥12 air changes/hour) and fit-tested N95 respirators.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23641,
+    "question": "Droplet Precautions are indicated for pathogens transmitted via large respiratory droplets (>5 µm) that typically travel within:",
+    "options": [
+      "1 to 2 meters (3 to 6 feet) of the patient",
+      "10 meters across the corridor",
+      "Ventilation ducts between floors",
+      "Contaminated water pipes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Large respiratory droplets (e.g., influenza, pertussis, meningococcus) settle rapidly within ~1–2 meters, requiring surgical masks within close proximity.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23642,
+    "question": "What is the correct sequence for donning (putting on) Personal Protective Equipment (PPE)? Precisely:",
+    "options": [
+      "Gloves → Gown → Mask → Goggles",
+      "Gown → Mask/Respirator → Goggles/Face shield → Gloves",
+      "Mask → Gloves → Gown → Face shield",
+      "Goggles → Gloves → Mask → Gown"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Donning starts with the gown, followed by mask/respirator, eye protection, and finally gloves pulled over the gown cuffs.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23643,
+    "question": "Which item of PPE is typically removed FIRST during standard doffing because it is the most heavily contaminated?",
+    "options": [
+      "Respirator / mask",
+      "Goggles",
+      "Gloves",
+      "Hair cap"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Gloves are removed first using the glove-in-glove/beak technique to avoid contaminating skin or clean surfaces, followed by eye protection, gown, and lastly mask/respirator outside the room.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23644,
+    "question": "A healthcare-associated infection (HAI / nosocomial infection) is classically defined as an infection that manifests:",
+    "options": [
+      "Within 6 hours of hospital admission",
+      "48 hours or more after hospital admission (not present or incubating at admission)",
+      "Only after surgical procedures",
+      "Exclusively in immunocompromised hosts"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Infections developing ≥48 hours post-admission (or within 30 days of surgery / 90 days with implants) are classified as HAIs.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23645,
+    "question": "Which organism is the most common cause of catheter-associated urinary tract infection (CAUTI) in hospitalized patients?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Escherichia coli",
+      "Clostridium tetani",
+      "Neisseria meningitidis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Uropathogenic Escherichia coli accounts for the majority of CAUTIs by ascending along the extraluminal or intraluminal catheter surface and forming biofilms.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23646,
+    "question": "In standard biomedical waste management color-coding, contaminated sharps (needles, scalpels, broken glass ampoules) must be discarded into:",
+    "options": [
+      "Yellow non-chlorinated plastic bag",
+      "Red recyclable plastic bag",
+      "White translucent puncture-proof, leak-proof container",
+      "Black general waste bin"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Metallic sharps go into puncture-proof white containers to prevent needlestick injuries, whereas anatomical/soiled waste goes in yellow and tubing/catheters go in red.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23647,
+    "question": "After a needlestick injury from a source patient with unknown serostatus, what is the immediate first-aid action?",
+    "options": [
+      "Squeeze the wound vigorously to force bleeding",
+      "Suck the wound and apply concentrated bleach",
+      "Wash the site immediately with soap and running water without squeezing or scrubbing",
+      "Apply a tight tourniquet above the puncture"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Gentle washing with soap and water reduces viral load; squeezing or applying caustic agents damages tissue and increases transmission risk.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23648,
+    "question": "Which bloodborne pathogen carries the highest risk of transmission following a single percutaneous needlestick injury from an infected source?",
+    "options": [
+      "Human Immunodeficiency Virus (HIV — ~0.3%)",
+      "Hepatitis C Virus (HCV — ~1.8%)",
+      "Hepatitis B Virus (HBV — ~6% to 30%)",
+      "Cytomegalovirus (CMV)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Following the \"Rule of 3s, \" percutaneous transmission risk is roughly 30% for HBeAg- positive HBV, 3% (1.8%) for HCV, and 0.3% for HIV.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23649,
+    "question": "An organism that normally resides on the skin or mucosa without causing harm, but produces disease when host defenses are breached or it enters sterile sites, is called a(n):",
+    "options": [
+      "Obligate pathogen",
+      "Opportunistic pathogen",
+      "Saprophyte",
+      "Autotroph"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Opportunistic pathogens (e.g., Staphylococcus epidermidis, Candida albicans, Pseudomonas aeruginosa) exploit compromised immunity or indwelling devices.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  },
+  {
+    "id": 23650,
+    "question": "Biosafety Level 3 (BSL-3) containment practices are required when handling indigenous or exotic agents that cause serious or potentially lethal disease via:",
+    "options": [
+      "Ingestion of contaminated food only",
+      "Aerosol inhalation (e.g., Mycobacterium tuberculosis, Bacillus anthracis)",
+      "Intact skin contact",
+      "Vector bites exclusively"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "BSL-3 laboratories feature controlled access, directional negative airflow, HEPA filtration, and Class II/III biosafety cabinets to contain infectious aerosols.",
+    "tags": [
+      "subject_micro_basics"
+    ]
+  }
+]

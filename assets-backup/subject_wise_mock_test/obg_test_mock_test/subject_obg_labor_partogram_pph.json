@@ -1,0 +1,902 @@
+[
+  {
+    "id": 28912,
+    "question": "A 26-year-old primigravida arrives at the labor triage unit reporting irregular contractions every 15–20 minutes that lessen when she walks around and stay localized in her lower abdomen. Vaginal exam shows a closed, posterior cervix. How should the nurse classify these contractions?",
+    "options": [
+      "True active labor contractions",
+      "False labor (Braxton Hicks contractions)",
+      "Tetanic uterine hyperstimulation",
+      "Second-stage expulsive contractions"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "False labor contractions are irregular, do not increase in frequency/intensity, subside with ambulation or hydration, and produce no progressive cervical effacement or dilatation.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28913,
+    "question": "During the first stage of labor, which clinical milestone marks the transition from the latent phase to the active phase under WHO Labor Care Guide and modern obstetric standards?",
+    "options": [
+      "1 cm cervical dilatation",
+      "5 cm cervical dilatation (4–6 cm range)",
+      "9 cm cervical dilatation",
+      "Complete 10 cm dilatation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Under current WHO intrapartum guidelines, the active first stage of labor begins at 5 cm of cervical dilatation and extends to full dilatation (10 cm).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28914,
+    "question": "In a left occiput anterior (LOA) vertex presentation, what is the correct sequence of the seven cardinal movements of labor?",
+    "options": [
+      "Engagement → Descent → Flexion → Internal rotation → Extension → Restitution/External rotation → Expulsion",
+      "Descent → Extension → Internal rotation → Flexion → Engagement → Expulsion → Restitution",
+      "Flexion → Extension → Engagement → External rotation → Internal rotation → Descent → Expulsion",
+      "Engagement → Internal rotation → Extension → Flexion → Descent → Expulsion → Restitution"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The fetal head engages, descends, flexes against pelvic resistance, internally rotates 45° to occiput anterior, extends beneath the symphysis pubis, undergoes restitution and external rotation to align with the shoulders, and delivers by expulsion. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 1 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28915,
+    "question": "During internal rotation in a left occiput transverse (LOT) position, through how many degrees does the fetal occiput rotate anteriorly to align beneath the subpubic arch?",
+    "options": [
+      "45 degrees",
+      "90 degrees",
+      "135 degrees",
+      "180 degrees"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "From a transverse position (LOT/ROT), the occiput rotates 90° anteriorly to reach the direct occiput anterior (OA) position (45° from LOA/ROA; 135° from LOP/ROP).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28916,
+    "question": "Which nursing maneuver performed as the fetal head crowns protects the maternal perineum and controls rapid extension of the fetal head?",
+    "options": [
+      "McRoberts maneuver",
+      "Modified Ritgen's maneuver",
+      "Mauriceau-Smellie-Veit maneuver",
+      "Zavanelli maneuver"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Ritgen's maneuver applies upward pressure on the fetal chin through the perineum near the coccyx while the other hand controls the occiput, favoring controlled extension and preventing perineal laceration.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28917,
+    "question": "Immediately after spontaneous rupture of membranes (SROM) in a laboring woman at −2 station, what is the nurse's first priority assessment?",
+    "options": [
+      "Check maternal blood glucose",
+      "Assess fetal heart rate (FHR) for at least 1 minute and inspect amniotic fluid color/odor",
+      "Perform Leopold's fourth maneuver",
+      "Administer an enema"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sudden gush of fluid with an unengaged presenting part risks umbilical cord prolapse; immediate FHR auscultation/monitoring detects variable decelerations or bradycardia, and fluid inspection screens for meconium.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28918,
+    "question": "During third-stage labor management, the nurse observes a sudden gush of dark blood from the vagina, lengthening of the umbilical cord outside the introitus, and the uterine fundus rising firmly and becoming globular. What do these classic signs indicate?",
+    "options": [
+      "Uterine rupture",
+      "Placental separation (Schultze or Duncan mechanism)",
+      "Cervical laceration",
+      "Uterine inversion"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Calkin's sign (globular firm fundus rising in the abdomen), lengthening of the umbilical cord, and a sudden gush of blood are the three classic clinical signs of placental separation. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 2 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28919,
+    "question": "Which intervention is the single most effective component of Active Management of the Third Stage of Labor (AMTSL) for preventing postpartum hemorrhage?",
+    "options": [
+      "Administering 10 IU of oxytocin IM or IV immediately after birth of the baby (within 1 minute)",
+      "Immediate umbilical cord clamping at 5 seconds",
+      "Vigorous fundal kneading before placental separation",
+      "Administering intravenous magnesium sulfate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prophylactic uterotonic administration (oxytocin 10 IU IM/IV within 1 minute of delivery) is the cornerstone of AMTSL, reducing PPH incidence by over 50–60%.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28920,
+    "question": "During delivery of the placenta by controlled cord traction (Brandt-Andrews maneuver), what must the clinician's non-pulling hand do simultaneously?",
+    "options": [
+      "Push the uterine fundus downward toward the vagina",
+      "Apply firm counter-traction upward (cephalad) on the uterine body just above the symphysis pubis",
+      "Massage the perineum",
+      "Compress the abdominal aorta"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Upward suprapubic counter-traction stabilizes the uterus and prevents acute puerperal uterine inversion during gentle downward cord traction.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28921,
+    "question": "A laboring client receiving an intravenous oxytocin augmentation infusion develops uterine tachysystole (7 contractions in 10 minutes) accompanied by repetitive late decelerations of the fetal heart rate. What is the nurse's immediate sequence of actions?",
+    "options": [
+      "Increase oxytocin rate, place supine, and prepare for forceps delivery",
+      "Stop the oxytocin infusion immediately, reposition the client to left lateral, administer IV fluid bolus, and apply oxygen if needed",
+      "Administer misoprostol 800 mcg sublingually",
+      "Perform immediate amniotomy"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Uterine tachysystole impairs uteroplacental perfusion; discontinuing exogenous oxytocin immediately halts excessive stimulation (plasma half-life ~3–5 min), while lateral positioning and IV hydration restore placental blood flow.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28922,
+    "question": "Which fetal heart rate deceleration pattern mirrors uterine contractions (onset, nadir, and recovery coincide with contraction onset, peak, and end) and is caused by benign fetal head compression?",
+    "options": [
+      "Early decelerations",
+      "Late decelerations",
+      "Variable decelerations",
+      "Prolonged decelerations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early decelerations are uniform, mirror contractions, result from vagal stimulation due to fetal head compression during active labor, and require no intervention (VEAL CHOP: Variable = Cord, Early = Head, Accelerations = Okay, Late = Placenta). NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 3 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28923,
+    "question": "Which fetal heart rate deceleration pattern shows an abrupt drop (≥15 bpm below baseline lasting ≥15 seconds) with variable timing relative to contractions, caused by umbilical cord compression?",
+    "options": [
+      "Early decelerations",
+      "Late decelerations",
+      "Variable decelerations",
+      "Sinusoidal pattern"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Variable decelerations reflect transient umbilical cord compression; initial nursing action is maternal position change (left/right lateral or knee-chest) to relieve cord pressure.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28924,
+    "question": "During vaginal delivery, the fetal head emerges and then retracts tightly against the maternal perineum (“turtle sign”), indicating shoulder dystocia. What is the first-line maneuver the nurse should assist the patient into?",
+    "options": [
+      "Trendelenburg position",
+      "McRoberts maneuver (sharp hyperflexion of maternal thighs onto abdomen) combined with suprapubic pressure",
+      "Fundal pressure applied directly over the uterine fundus",
+      "Lithotomy with legs extended straight"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "McRoberts maneuver plus suprapubic pressure resolves up to 40–50% of shoulder dystocia cases by flattening the sacral promontory and rotating the anterior shoulder under the symphysis. Fundal pressure is strictly contraindicated as it impacts the shoulder further and risks uterine rupture.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28925,
+    "question": "During a vaginal examination in labor, the nurse feels a pulsating umbilical cord prolapsing ahead of the presenting fetal head through a 6 cm dilated cervix. While calling for immediate emergency cesarean team assistance, what must the nurse do continuously?",
+    "options": [
+      "Attempt to push the cord back into the uterus",
+      "Keep the gloved examining hand in the vagina elevating the fetal presenting part off the cord and place the mother in knee-chest or deep Trendelenburg position",
+      "Clamp and cut the prolapsed cord immediately",
+      "Ambulate the patient to the operating room"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Mechanical elevation of the presenting part off the compressed cord must be maintained uninterrupted until surgical delivery, assisted by gravity-shifting knee-chest or Trendelenburg positioning.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28926,
+    "question": "What defines the fourth stage of labor, during which vigilant maternal vital sign and fundal checks every 15 minutes are mandatory?",
+    "options": [
+      "From full cervical dilatation to birth of the infant",
+      "From birth of the infant to expulsion of the placenta",
+      "The first 1 to 2 hours (up to 4 hours) immediately following delivery of the placenta",
+      "From 24 hours postpartum to 6 weeks postpartum"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The fourth stage is the critical immediate postpartum recovery period (first 1–2 hours after placental delivery) when uterine atony and hemorrhage risk peak. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 4 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28927,
+    "question": "Which analgesia side effect requires close nursing monitoring when a laboring woman receives a continuous lumbar epidural infusion?",
+    "options": [
+      "Maternal hypotension due to sympathetic blockade",
+      "Severe hypertension",
+      "Hyperglycemia",
+      "Tachycardia above 160 bpm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Epidural sympathetic blockade causes peripheral vasodilation and venous pooling, leading to maternal hypotension and secondary fetal late decelerations; IV prehydration and frequent BP checks are essential.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28928,
+    "question": "Which physiological phenomenon enables the placenta to detach cleanly from the uterine wall during the third stage of labor?",
+    "options": [
+      "Marked retraction and shortening of myometrial fibers after fetal expulsion, reducing placental site surface area",
+      "Sudden surge in maternal progesterone",
+      "Cervical dilatation from 8 cm to 10 cm",
+      "Relaxation of spiral arteries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the placenta is non-contractile, sharp reduction in uterine surface area as myometrial fibers retract shears the spongy layer of the decidua basalis.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28929,
+    "question": "A 32-year-old G2P1 with a previous low-transverse cesarean section undergoing trial of labor after cesarean (TOLAC) suddenly experiences severe suprapubic pain, loss of fetal station on vaginal exam, cessation of contractions, and prolonged fetal bradycardia. Which emergency is suspected?",
+    "options": [
+      "Normal transition phase",
+      "Uterine rupture",
+      "False labor",
+      "Vasa previa"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sudden acute pain, loss of station (recession of presenting part), easily palpable fetal parts abdominally, cessation of contractions, and acute fetal distress signal uterine rupture requiring immediate laparotomy.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28930,
+    "question": "What is the normal duration of the second stage of labor in a primigravida without regional (epidural) analgesia before prolonged second stage is diagnosed?",
+    "options": [
+      "Up to 30 minutes",
+      "Up to 2 hours (up to 3 hours with epidural)",
+      "Up to 8 hours",
+      "Up to 12 hours"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Traditional thresholds for prolonged second stage are >2 hours in nulliparas (>3 hours with epidural) and >1 hour in multiparas (>2 hours with epidural), provided fetal status remains reassuring. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 5 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28931,
+    "question": "When inspecting the delivered placenta and membranes, the nurse notes a blood vessel running across the fetal membranes to an accessory placental lobe, with a torn vessel end at the membrane margin. What anomaly is identified?",
+    "options": [
+      "Battledore placenta",
+      "Succenturiate lobe with potential retained placental tissue",
+      "Placenta accreta",
+      "Circumvallate placenta"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Torn fetal vessels at the edge of the membranes indicate a retained succenturiate (accessory) lobe inside the uterus, which must be explored and removed to prevent PPH and infection.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28932,
+    "question": "Which non-pharmacological comfort measure during active first-stage labor reduces sacral back pain caused by an occiput posterior fetal position?",
+    "options": [
+      "Firm sacral counter-pressure and hands-and-knees positioning",
+      "Continuous supine positioning",
+      "Cold ice packs on the abdomen",
+      "Restricting oral fluids completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Firm counter-pressure over the sacrum and hands-and-knees posture relieve pressure of the fetal occiput on the maternal sacral promontory and promote anterior rotation.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28933,
+    "question": "Why should a laboring woman be encouraged to void every 2 hours during labor?",
+    "options": [
+      "A distended bladder impedes fetal head descent and causes postpartum uterine atony",
+      "Voiding increases amniotic fluid volume",
+      "Frequent voiding prevents cervical dilatation",
+      "A full bladder accelerates the second stage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A full urinary bladder occupies pelvic space, obstructs fetal descent, and displaces the uterus upward postpartum, preventing effective myometrial contraction.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28934,
+    "question": "Which type of episiotomy incision has a lower risk of extending into the anal sphincter and rectal mucosa (third- and fourth-degree lacerations)?",
+    "options": [
+      "Mediolateral episiotomy",
+      "Median (midline) episiotomy",
+      "Anterior urethral incision",
+      "J-shaped cervical incision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A mediolateral episiotomy directs the incision at a 45°–60° angle away from the anal sphincter, substantially reducing sphincter tear extension compared with a midline episiotomy.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28935,
+    "question": "At what Montevideo unit (MVU) threshold on an intrauterine pressure catheter (IUPC) are uterine contractions considered adequate to achieve cervical dilatation in active labor?",
+    "options": [
+      "50 MVUs",
+      "100 MVUs",
+      "200 to 250 MVUs over a 10-minute window",
+      "500 MVUs"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Montevideo units (sum of peak contraction pressures minus resting tone over 10 minutes) of ≥200 MVUs indicate adequate uterine activity. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 6 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28936,
+    "question": "Which hormone surge near term upregulates myometrial oxytocin receptors and gap junctions (connexin-43), shifting the uterus from quiescence to coordinated contractility?",
+    "options": [
+      "Increased estrogen-to-progesterone ratio and prostaglandins",
+      "High progesterone dominance",
+      "Elevated prolactin",
+      "Elevated calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Functional progesterone withdrawal alongside rising estriol/estradiol promotes gap junction formation, prostaglandin synthesis, and oxytocin receptor sensitivity. Part B: Partogram & Bishop Score (Q26–Q42)",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28937,
+    "question": "On a standard modified WHO partograph, what rate of cervical dilatation is represented by the slope of the Alert Line?",
+    "options": [
+      "0.5 cm/hour",
+      "1.0 cm/hour",
+      "2.0 cm/hour",
+      "3.0 cm/hour"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The Alert Line starts at the onset of active labor and progresses at a benchmark rate of 1 cm/hour; crossing to the right of the Alert Line signals slow progress requiring close reassessment.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28938,
+    "question": "How many hours to the right of the Alert Line is the Action Line drawn on a modified WHO partograph?",
+    "options": [
+      "1 hour",
+      "2 hours",
+      "4 hours",
+      "6 hours"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "The Action Line runs parallel and 4 hours to the right of the Alert Line; reaching or crossing the Action Line mandates critical medical intervention (augmentation, amniotomy, or operative delivery).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28939,
+    "question": "When plotting amniotic fluid status on a partograph after membrane rupture, what do the standard letter codes “I” , “C” “M” , , and “B” denote?",
+    "options": [
+      "Induced, Cesarean, Maternal, Breech",
+      "Intact membranes, Clear fluid, Meconium-stained fluid, Blood-stained fluid",
+      "Internal, Cephalic, Midpelvis, Brow",
+      "Initial, Contraction, Moderate, Baseline"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Liquor status is charted at every vaginal exam as I (intact), C (clear), M (meconium- stained), or B (blood-stained).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28940,
+    "question": "On a partograph, fetal skull molding is graded “++” (2+). What anatomical finding does 2+ molding represent?",
+    "options": [
+      "Sutures are separated with bones apart",
+      "Sutures are apposed (touching)",
+      "Sutures are overlapped, but reducible with gentle digital pressure",
+      "Sutures are severely overlapped and irreducible NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 7 of 15"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Molding is scored 0 (bones separated), + (bones touching), ++ (overlapped but reducible), and +++ (overlapped and irreducible, a warning sign of cephalopelvic disproportion when combined with poor descent).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28941,
+    "question": "How frequently are fetal heart rate (FHR) and uterine contractions recorded on the WHO partograph during the active phase of the first stage of labor?",
+    "options": [
+      "Every 30 minutes",
+      "Every 2 hours",
+      "Every 4 hours",
+      "Once on admission only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In active first-stage labor, FHR, contractions (number in 10 min and duration), and maternal pulse are charted every 30 minutes, while cervical dilatation and descent are assessed every 4 hours.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28942,
+    "question": "A nurse charts uterine contractions on a partograph using stippled dots inside two squares in a 10-minute column. What contraction duration and frequency does this symbol represent?",
+    "options": [
+      "2 contractions in 10 minutes, each lasting less than 20 seconds",
+      "2 contractions in 10 minutes, each lasting 20 to 40 seconds",
+      "2 contractions in 10 minutes, each lasting more than 40 seconds",
+      "5 contractions in 10 minutes, each lasting 60 seconds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "On a partograph, dots indicate contractions <20 seconds, diagonal hatching indicates 20– 40 seconds, and solid shading indicates >40 seconds.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28943,
+    "question": "A primigravida at 41 weeks admitted for induction of labor has the following cervical exam: Dilatation 2 cm, Effacement 50%, Station −1, Consistency medium, and Position mid. What is her modified Bishop score?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Scoring: Dilatation 1–2 cm = 1; Effacement 40–50% = 1; Station −1 = 2 (in standard 0–13 scale: −3=0, −2=1, −1/0=2, +1/+2=3); Consistency medium = 1; Position mid = 1. Total = 1 + 1 + 2 + 1 + 1 = 6.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28944,
+    "question": "Which five clinical parameters comprise the Bishop pre-induction cervical scoring system?",
+    "options": [
+      "Dilatation, effacement, fetal station, cervical consistency, and cervical position",
+      "Heart rate, respiratory effort, muscle tone, reflex irritability, and color",
+      "Gravidity, parity, gestational age, fetal weight, and liquor volume",
+      "Blood pressure, proteinuria, edema, reflexes, and clonus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The Bishop score evaluates five pelvic/cervical readiness parameters: dilatation, effacement, station, consistency, and position (maximum score 13). NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 8 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28945,
+    "question": "A 39-week primigravida scheduled for induction has a Bishop score of 3 (firm, posterior, closed, uneffaced cervix at −3 station). Which pharmacological agent is indicated prior to starting intravenous oxytocin?",
+    "options": [
+      "Cervical ripening agent such as prostaglandin E2 (dinoprostone) or prostaglandin E1 (misoprostol)",
+      "Intravenous magnesium sulfate",
+      "Intramuscular ergometrine",
+      "Intravenous terbutaline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A Bishop score ≤4–5 (or <6) indicates an unfavorable cervix with high failed-induction risk if oxytocin is started directly; cervical ripening with prostaglandins or a transcervical Foley balloon is indicated first.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28946,
+    "question": "What Bishop score threshold generally predicts a high likelihood of successful vaginal birth following direct oxytocin induction comparable to spontaneous labor?",
+    "options": [
+      "Score of 2 or less",
+      "Score of 4",
+      "Score of 8 or greater",
+      "Score of 0"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "A Bishop score ≥8 indicates a favorable, ripe cervix with a high probability of successful vaginal delivery upon induction.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28947,
+    "question": "Which mechanical cervical ripening device works by applying direct hydrostatic pressure to the internal cervical os and stimulating endogenous prostaglandin F2α release without causing uterine tachysystole?",
+    "options": [
+      "Transcervical Foley balloon catheter (single or double balloon)",
+      "Bakri intrauterine tamponade balloon",
+      "B-Lynch compression suture",
+      "Vacuum extractor cup"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A transcervical Foley catheter (inflated with 30–60 mL saline above the internal os) mechanically dilates the cervix and stimulates local prostaglandins with minimal hyperstimulation risk —preferred in women with a prior uterine scar.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28948,
+    "question": "On the partograph, abdominal palpation of fetal head descent is recorded using the “fifths palpable above the symphysis pubis” rule. What plotting value indicates that the fetal head is engaged?",
+    "options": [
+      "5/5 palpable",
+      "4/5 palpable",
+      "2/5 or less palpable above the pelvic brim",
+      "6/5 palpable"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "When 2/5 or less of the fetal head is palpable abdominally above the symphysis pubis, the widest transverse diameter has passed through the pelvic inlet (engaged). NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 9 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28949,
+    "question": "A multipara's cervical dilatation plots at 6 cm at 08:00 AM on the Alert Line. At 12:00 PM (4 hours later), her cervix is still 6 cm with adequate contractions and 3+ skull molding. Where does her plot fall, and what condition is suspected?",
+    "options": [
+      "On the Alert Line; normal latent labor",
+      "On the Action Line; secondary arrest of dilatation suggestive of obstructed labor / cephalopelvic disproportion",
+      "To the left of the Alert Line; precipitous labor",
+      "Below 0 station; normal second stage"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Zero cervical change over 4 hours places the plot directly on the Action Line (4 hours right of Alert Line); combined with severe molding, this points to mechanical obstruction / CPD.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28950,
+    "question": "Which cervical ripening medication is strictly contraindicated in a pregnant woman with a previous cesarean scar due to a high risk of uterine rupture?",
+    "options": [
+      "Misoprostol (prostaglandin E1)",
+      "Transcervical Foley balloon catheter",
+      "Low-dose oxytocin infusion",
+      "Membrane sweeping"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prostaglandins—especially misoprostol (PGE1)—carry a significantly elevated risk of uterine scar rupture in women with a prior cesarean delivery or transmural myomectomy.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28951,
+    "question": "How is cervical effacement expressed clinically when performing a Bishop score assessment?",
+    "options": [
+      "As a percentage (0% to 100%) reflecting shortening and thinning of the cervical canal from ~2 cm to paper-thin",
+      "In millimeters of fetal biparietal diameter",
+      "In degrees of sacral inclination",
+      "In milliliters of amniotic fluid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Effacement quantifies progressive taking up (shortening and thinning) of the cervix into the lower uterine segment, scored 0 (0–30%), 1 (40–50%), 2 (60–70%), and 3 (≥80%).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28952,
+    "question": "What is the maximum total score achievable on the original 5-parameter Bishop scoring system?",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "15"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Dilatation (0–3), effacement (0–3), and station (0–3) each contribute up to 3 points (9 points), while consistency (0–2) and position (0–2) contribute up to 2 points each (4 points), totaling",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28953,
+    "question": "When using a partograph, which maternal parameters are monitored and recorded every 4 hours during active labor?",
+    "options": [
+      "Temperature, blood pressure, and urine output/ketones/protein",
+      "Only fetal heart rate",
+      "Only oxytocin drop rate",
+      "Serum bilirubin and amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "On the bottom section of the partograph, pulse is recorded every 30 minutes, while blood pressure, temperature, and urine volume/protein/acetone are recorded every 4 hours. Part C: Postpartum Hemorrhage (PPH) & Obstetric Emergencies (Q43–Q60)",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28954,
+    "question": "According to standard WHO definitions, what blood loss threshold defines primary Postpartum Hemorrhage (PPH) following a vaginal birth?",
+    "options": [
+      "Blood loss ≥250 mL within 24 hours",
+      "Blood loss ≥500 mL within 24 hours of birth (or ≥1,000 mL after cesarean birth, or any loss causing hemodynamic instability)",
+      "Blood loss ≥1,500 mL after 7 days",
+      "Blood loss ≥100 mL during placental delivery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Primary PPH occurs within the first 24 hours postpartum and is defined as ≥500 mL blood loss after vaginal delivery (≥1,000 mL after cesarean, or ≥1,000 mL regardless of route per ACOG), while secondary PPH occurs from 24 hours up to 12 weeks postpartum.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28955,
+    "question": "What is the single most common cause (“4 Ts”) of primary Postpartum Hemorrhage, accounting for approximately 70–80% of all cases?",
+    "options": [
+      "Trauma (cervical/vaginal lacerations)",
+      "Tone (uterine atony)",
+      "Tissue (retained placental fragments)",
+      "Thrombin (coagulopathy)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The “4 Ts” of PPH are Tone, Trauma, Tissue, and Thrombin; uterine atony (failure of myometrial living ligatures to compress spiral arteries) accounts for ~70–80% of cases.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28956,
+    "question": "Thirty minutes after delivering a 4,400-g macrosomic infant following prolonged oxytocin-augmented labor, a multipara has brisk vaginal bleeding. Palpation reveals a soft, boggy uterine fundus displaced above and to the right of the umbilicus. What is the nurse's immediate first action?",
+    "options": [
+      "Prepare the patient for immediate hysterectomy",
+      "Perform firm bimanual/fundal uterine massage while calling for help and administering ordered uterotonics",
+      "Insert a vaginal tampon",
+      "Place the patient in high Fowler's position"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A boggy, displaced fundus confirms uterine atony (and suggests a full bladder). Immediate firm fundal massage mechanically stimulates myometrial contraction while emergency help, IV access, bladder emptying, and uterotonics are initiated. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 11 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28957,
+    "question": "A woman experiencing severe atonic PPH has a history of severe chronic hypertension (BP 168/104 mmHg). Which uterotonic agent is strictly contraindicated?",
+    "options": [
+      "Oxytocin",
+      "Methylergometrine (Methergine)",
+      "Misoprostol",
+      "Tranexamic acid"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Ergot alkaloids (methylergometrine/ergometrine) cause potent generalized vasoconstriction and severe hypertensive crisis/stroke; they are contraindicated in hypertension and preeclampsia.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28958,
+    "question": "A patient with refractory uterine atony has a history of severe bronchial asthma. Which prostaglandin uterotonic medication is contraindicated because it induces severe bronchospasm?",
+    "options": [
+      "Carboprost tromethamine (15-methyl prostaglandin F2α / Hemabate)",
+      "Oxytocin",
+      "Tranexamic acid",
+      "Calcium gluconate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Carboprost (PGF2α) causes airway smooth muscle constriction and pulmonary hypertension; it is contraindicated in patients with active asthma.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28959,
+    "question": "Within what window after birth should intravenous tranexamic acid (TXA 1 g IV over 10 minutes) be administered to reduce mortality from Postpartum Hemorrhage (WOMAN trial protocol)?",
+    "options": [
+      "Within 3 hours of birth",
+      "Only after 24 hours postpartum",
+      "Only if platelets exceed 500,000/mm3",
+      "Prior to cord clamping in every uncomplicated delivery"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "WHO recommends early IV tranexamic acid (1 g within 3 hours of birth, with a second 1 g dose if bleeding continues after 30 min) for clinically diagnosed PPH to inhibit fibrinolysis.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28960,
+    "question": "Following a precipitous vacuum-assisted delivery, a primipara has continuous bright red vaginal bleeding despite a firmly contracted, midline uterine fundus. What is the most likely etiology?",
+    "options": [
+      "Uterine atony",
+      "Genital tract trauma (cervical, vaginal, or perineal laceration)",
+      "Secondary PPH from endometritis",
+      "Sheehan's syndrome"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Persistent bright red bleeding in the presence of a hard, well-contracted uterus points to genital tract lacerations (Trauma) or coagulopathy, requiring systematic speculum inspection and repair. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 12 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28961,
+    "question": "During refractory atonic PPH unresponsive to uterine massage and uterotonics, the clinician inserts a silicone intrauterine balloon catheter (Bakri balloon) and inflates it with sterile normal saline. How does this device control hemorrhage?",
+    "options": [
+      "Exerts inward-to-outward hydrostatic tamponade pressure against endometrial spiral arteries exceeding systemic arterial pressure",
+      "Dissolves fibrin clots in the myometrium",
+      "Blocks renal potassium excretion",
+      "Relaxes myometrial smooth muscle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intrauterine balloon tamponade (Bakri balloon or condom-catheter tamponade) compresses the placental bed vessels while its drainage lumen monitors ongoing blood loss.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28962,
+    "question": "Which external mechanical maneuver provides immediate temporary control of torrential postpartum hemorrhage while preparing for operating room transfer by compressing the abdominal aorta against the lumbar spine?",
+    "options": [
+      "External aortic compression just above the umbilicus using a closed fist",
+      "McRoberts maneuver",
+      "Leopold's first maneuver",
+      "Trendelenburg tilting alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pressing a closed fist firmly just above and slightly to the left of the umbilicus compresses the abdominal aorta against the L4 vertebra, halting pelvic arterial blood flow (confirmed by disappearance of the femoral pulse).",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28963,
+    "question": "During internal bimanual uterine compression for severe uterine atony, where are the clinician's two hands positioned?",
+    "options": [
+      "One closed fist in the anterior vaginal fornix pushing upward against the anterior uterine wall, and the abdominal hand pressing the posterior fundus downward onto the fist",
+      "Both hands placed on the maternal thighs",
+      "One hand in the rectum and one on the sternum",
+      "Both hands pulling downward on the cervix"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bimanual compression sandwiches the uterus between the vaginal fist in the anterior fornix and the abdominal hand behind the fundus, mechanically closing venous sinuses and spiral arteries.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28964,
+    "question": "Immediately following placental delivery, a woman develops sudden severe lower abdominal pain, profound neurogenic/hemorrhagic shock out of proportion to visible bleeding, and a smooth, pear-shaped mass protruding from the vagina with an absent abdominal fundus. What is the diagnosis and priority action?",
+    "options": [
+      "Acute uterine inversion; immediately attempt manual replacement (Johnson's maneuver) BEFORE removing an attached placenta, and avoid uterotonics until replaced",
+      "Complete cervical polyp; administer IV ergometrine immediately",
+      "Uterine atony; perform vigorous fundal massage",
+      "Normal fourth-stage involution; observe for 1 hour NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 13 of 15"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acute uterine inversion requires immediate manual replacement by pushing the fundus upward along the pelvic axis (Johnson's maneuver) while the uterus is relaxed (tocolytics if needed). Removing an attached placenta first causes catastrophic bleeding, and uterotonics are given only AFTER replacement.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28965,
+    "question": "Which surgical compression suture technique wraps vertical braces around the anterior and posterior uterine walls (“suspenders”) during laparotomy to compress an atonic uterus and preserve fertility?",
+    "options": [
+      "B-Lynch brace suture",
+      "Shirodkar cervical cerclage",
+      "Pomeroy tubal ligation",
+      "Pfannenstiel fascial closure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The B-Lynch uterine compression suture mechanically apposes the anterior and posterior uterine walls to control refractory atonic PPH without hysterectomy.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28966,
+    "question": "What is the Shock Index (SI) calculation, and what value in a postpartum woman serves as an early warning sign of significant concealed or overt hypovolemia?",
+    "options": [
+      "Systolic BP divided by Heart Rate; normal is >1.5",
+      "Heart Rate divided by Systolic Blood Pressure (HR / SBP); normal obstetric SI is 0.7–0.9, and ≥0.9–1.0 indicates severe hypovolemia requiring resuscitation",
+      "Diastolic BP multiplied by Respiratory Rate",
+      "Mean Arterial Pressure minus Central Venous Pressure"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Because young pregnant women compensate well and maintain normal BP until ~25–30% blood volume is lost, Shock Index (HR ÷ SBP) ≥0.9–1.0 identifies occult hemorrhagic shock earlier than vital signs alone.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28967,
+    "question": "A multipara presents 10 days after vaginal birth with sudden heavy vaginal bleeding, low-grade fever, foul-smelling lochia, and a tender, subinvoluted uterus. What is the most likely cause of this secondary PPH?",
+    "options": [
+      "Retained placental cotyledon/membranes with puerperal endometritis",
+      "Cervical laceration from delivery",
+      "Acute uterine inversion",
+      "Ectopic pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Secondary PPH (24 hours to 12 weeks postpartum) is most commonly caused by subinvolution of the placental site due to retained placental fragments and/or endometritis.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28968,
+    "question": "During massive transfusion protocol (MTP) resuscitation for severe obstetric hemorrhage (>1,500 mL blood loss with ongoing bleeding), what balanced blood product ratio is recommended to prevent dilutional coagulopathy?",
+    "options": [
+      "10 units Packed RBCs : 0 units FFP : 0 units Platelets",
+      "1 : 1 : 1 ratio of Packed Red Blood Cells, Fresh Frozen Plasma (FFP), and Platelets (plus cryoprecipitate if fibrinogen <200 mg/dL)",
+      "1 unit Packed RBCs : 5 units FFP",
+      "Crystalloids only until hemoglobin drops below 4 g/dL"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Balanced 1:1:1 transfusion alongside maintaining serum fibrinogen ≥200 mg/dL (critical in obstetric DIC) prevents lethal triad coagulopathy, hypothermia, and acidosis. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 14 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28969,
+    "question": "Which late endocrine complication can develop in a woman who survived severe hemorrhagic shock from Postpartum Hemorrhage, presenting months later with failure to lactate (agalactia), amenorrhea, and hypothyroidism?",
+    "options": [
+      "Sheehan's syndrome (postpartum anterior pituitary necrosis)",
+      "Graves' disease",
+      "Cushing's syndrome",
+      "Polycystic ovary syndrome"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Enlarged lactotroph cells make the anterior pituitary vulnerable to ischemic infarction during severe hypovolemic PPH shock (Sheehan's syndrome), causing panhypopituitarism.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28970,
+    "question": "Why is visual estimation of postpartum blood loss frequently inaccurate, and what method provides the most reliable bedside measurement?",
+    "options": [
+      "Visual estimation underestimates large-volume loss by 30–50%; quantitative measurement using calibrated under-buttock drapes and gravimetric weighing of blood-soaked pads (1 g = 1 mL) is superior",
+      "Visual estimation overestimates blood loss by 200%",
+      "Counting maternal respirations is more accurate than weighing pads",
+      "Measuring blood loss is unnecessary if the woman is awake"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Quantitative blood loss (QBL) via calibrated drapes and gravimetric weighing (dry weight subtracted from wet weight, 1 g ≈ 1 mL) detects PPH early before hemodynamic decompensation.",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28971,
+    "question": "A woman with a history of two previous cesarean deliveries and anterior placenta previa has ultrasound findings of loss of the retroplacental clear zone and placental lacunae invading into the myometrium (placenta accreta spectrum). What is the safest planned delivery strategy to prevent catastrophic PPH?",
+    "options": [
+      "Vaginal induction at 41 weeks followed by manual placental removal",
+      "Scheduled multidisciplinary cesarean hysterectomy at 34–35+6 weeks leaving the placenta undisturbed in situ without attempting manual separation",
+      "Outpatient home delivery with oral misoprostol",
+      "Routine Curettage immediately after vaginal birth"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Attempting to separate an abnormally adherent placenta (accreta/increta/percreta) triggers massive life-threatening hemorrhage; planned cesarean hysterectomy at a tertiary center without disturbing the placenta is standard management. NORCET OBG Scenario Bank — Set 4: Labor, Partogram, Bishop Score & PPH Page 15 of 15",
+    "subject": "Labor, Partogram & Postpartum Hemorrhage",
+    "examTag": "Subject-OBG-Labor-PPH",
+    "difficulty": "MODERATE"
+  }
+]

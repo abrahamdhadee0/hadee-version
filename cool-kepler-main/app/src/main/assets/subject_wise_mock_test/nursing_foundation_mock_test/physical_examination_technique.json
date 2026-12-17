@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18838,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is performing a physical examination on a patient with acute abdominal pain. What is the standard sequence of examination techniques for the abdomen?",
+    "options": [
+      "Inspection, then Auscultation, then Percussion, then Palpation (I–A–P–P)",
+      "Palpation first, then Percussion, then Auscultation, then Inspection",
+      "Percussion first, then Palpation, then Inspection",
+      "Auscultation last after deep palpation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspection, then Auscultation, then Percussion, then Palpation (I–A–P–P)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18839,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "For general physical examination of most body systems outside the abdomen (such as thorax or extremities), what is the classic sequence of physical examination techniques?",
+    "options": [
+      "Inspection, Palpation, Percussion, and Auscultation",
+      "Auscultation, Palpation, Inspection, Percussion",
+      "Percussion, Auscultation, Palpation, Inspection",
+      "Palpation, Auscultation, Inspection, Percussion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspection, Palpation, Percussion, and Auscultation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18840,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When auscultating heart sounds with a stethoscope, which part of the chestpiece is best suited for hearing low-pitched sounds (such as extra heart sounds like S3 or S4 or murmurs of low pitch)?",
+    "options": [
+      "The bell (applied lightly without pressing hard enough to stretch the skin into a diaphragm)",
+      "The earpieces alone",
+      "The tubing",
+      "No stethoscope needed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The bell (applied lightly without pressing hard enough to stretch the skin into a diaphragm)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18841,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When auscultating breath sounds (such as vesicular, bronchovesicular, or bronchial sounds) or normal heart sounds (S1 and S2), which part of the stethoscope chestpiece is typically used?",
+    "options": [
+      "The diaphragm (pressed firmly against the skin)",
+      "The open bell held 10 cm away",
+      "The ear tips held in hand",
+      "Only over clothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The diaphragm (pressed firmly against the skin)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18842,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should auscultation of the chest and abdomen be performed directly against bare skin rather than over a gown or heavy clothing when possible?",
+    "options": [
+      "Clothing friction/rustling can muffle or mimic sounds and obscure subtle breath, heart, or bowel findings",
+      "Fabric makes heart sounds louder clearly",
+      "Clothing increases accuracy",
+      "No difference exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clothing friction/rustling can muffle or mimic sounds and obscure subtle breath, heart, or bowel findings\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18843,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During percussion of a healthy, air-filled adult lung field, what percussion sound is typically heard?",
+    "options": [
+      "Resonance (a hollow, clear, moderate-pitch sound over normal air-filled lung)",
+      "Flatness (like over dense muscle/bone)",
+      "Tympany (drum-like over gas-filled stomach/bowel)",
+      "Absent sound"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Resonance (a hollow, clear, moderate-pitch sound over normal air-filled lung)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18844,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During abdominal percussion over a gas-filled stomach or intestine, which percussion sound is commonly heard?",
+    "options": [
+      "Tympany (musical, drum-like sound over air-filled hollow viscera)",
+      "Bone flatness",
+      "Stone dullness",
+      "Silent void"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tympany (musical, drum-like sound over air-filled hollow viscera)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18845,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Over a dense organ like the liver or over a large pleural effusion/consolidation, what percussion note is typically found?",
+    "options": [
+      "Dullness (or flatness over extremely dense/fluid-filled areas)",
+      "Normal lung resonance",
+      "Hyperresonance everywhere",
+      "Tympany"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dullness (or flatness over extremely dense/fluid-filled areas)\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 18846,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which part of the hand is most sensitive for assessing skin temperature (such as warmth over an inflamed joint or IV site)?",
+    "options": [
+      "The dorsal (back) surface of the hand/fingers, where skin is thinner and more sensitive to temperature changes",
+      "The thick heel of the palm",
+      "The elbow",
+      "The fingernail"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The dorsal (back) surface of the hand/fingers, where skin is thinner and more sensitive to temperature changes\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18847,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which part of the hand is best for palpating fine texture, shape, consistency/firmness, or subtle masses?",
+    "options": [
+      "The palmar surface and pads of the fingers",
+      "The elbow",
+      "The dorsal hair",
+      "The wrist watch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The palmar surface and pads of the fingers\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18848,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which part of the hand/palm is commonly used to feel vibrations such as tactile fremitus on the chest wall or a thrill over a vessel/precordium?",
+    "options": [
+      "The palmar base of the fingers / ball of the hand (ulnar or palmar surface per technique)",
+      "The earlobe",
+      "The heel of the foot",
+      "A stethoscope ear tip"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The palmar base of the fingers / ball of the hand (ulnar or palmar surface per technique)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18849,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When performing indirect percussion (tapping the pleximeter finger of the non- dominant hand with the middle finger of the dominant hand), how should the striking finger move?",
+    "options": [
+      "Quick, crisp flick from the wrist—lifting the striking finger immediately so it does not dampen the vibration—while keeping the pleximeter finger's distal joint/pad in firm contact",
+      "Slowly pushing down with the whole arm and holding the finger on the skin",
+      "Hitting with a closed fist",
+      "Tapping with fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Quick, crisp flick from the wrist—lifting the striking finger immediately so it does not dampen the vibration—while keeping the pleximeter finger's distal joint/pad in firm contact\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18850,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is examining an abdomen with right lower quadrant pain and rebound tenderness/guarding. How should palpation be performed?",
+    "options": [
+      "Start gently with light palpation (about 1 cm depth) away from the painful area first, saving tender areas and any deeper palpation for last while watching the patient's face for pain",
+      "Press deeply and forcefully directly on the most painful spot first",
+      "Skip looking at the patient's face",
+      "Use heavy weight on the abdomen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Start gently with light palpation (about 1 cm depth) away from the painful area first, saving tender areas and any deeper palpation for last while watching the patient's face for pain\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18851,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should the nurse watch a patient's facial expression during abdominal palpation?",
+    "options": [
+      "Facial grimacing or wincing can reveal tenderness or discomfort even if the patient is stoic or hesitant to speak",
+      "Faces do not show pain",
+      "To check eye makeup",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Facial grimacing or wincing can reveal tenderness or discomfort even if the patient is stoic or hesitant to speak\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18852,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When auscultating bowel sounds in the abdomen, how long might the nurse listen in a quadrant if no sounds are heard right away before concluding bowel sounds are absent?",
+    "options": [
+      "Listen for a full period (commonly up to several minutes, e.g., up to 5 minutes per quadrant/abdomen per clinical teaching/protocol) before documenting absent bowel sounds",
+      "0.5 seconds",
+      "Never listen",
+      "Listen only once a week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Listen for a full period (commonly up to several minutes, e.g., up to 5 minutes per quadrant/abdomen per clinical teaching/protocol) before documenting absent bowel sounds\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18853,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is comparing symmetrical body parts side-to-side (such as left vs. right lung fields, extremities, or pulses) an important physical examination principle?",
+    "options": [
+      "Each person has individual baseline variations, so side-to-side comparison highlights unilateral abnormalities (such as unilateral edema, reduced breath sounds, or pulse asymmetry)",
+      "Symmetry never varies",
+      "Only one side of the body exists",
+      "Comparison wastes time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Each person has individual baseline variations, so side-to-side comparison highlights unilateral abnormalities (such as unilateral edema, reduced breath sounds, or pulse asymmetry)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18854,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When assessing peripheral arterial pulses (such as radial, dorsalis pedis, or posterior tibial), what characteristics are evaluated?",
+    "options": [
+      "Rate, rhythm, amplitude/strength/quality (e.g., bounding, normal, thready/weak, or absent), and symmetry",
+      "Only color",
+      "Temperature of the room",
+      "Blood sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rate, rhythm, amplitude/strength/quality (e.g., bounding, normal, thready/weak, or absent), and symmetry\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18855,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When grading pitting edema in a lower extremity, what does pressing a thumb firmly into the skin over the tibia or dorsum of the foot for several seconds assess?",
+    "options": [
+      "Whether an indentation (pit) remains after releasing pressure and how deep or persistent it is",
+      "Bone density",
+      "Heart rate",
+      "Pupil size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Whether an indentation (pit) remains after releasing pressure and how deep or persistent it is\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18856,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is good lighting and warm hands/stethoscope important during a physical examination?",
+    "options": [
+      "Good lighting reveals subtle color/skin/movement findings, and warm hands/equipment prevent muscle tensing/shivering and patient discomfort",
+      "Cold hands relax muscles better",
+      "Dark rooms improve inspection",
+      "Comfort does not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Good lighting reveals subtle color/skin/movement findings, and warm hands/equipment prevent muscle tensing/shivering and patient discomfort\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18857,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When auscultating lung sounds anteriorly and posteriorly, why should the nurse move side-to-side in a systematic pattern rather than listening only at one spot?",
+    "options": [
+      "To compare symmetry across upper, middle, and lower lung fields and detect focal crackles, wheezes, rhonchi, or diminished/absent air entry",
+      "One spot represents the whole lung",
+      "Lung sounds are identical everywhere",
+      "To save time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To compare symmetry across upper, middle, and lower lung fields and detect focal crackles, wheezes, rhonchi, or diminished/absent air entry\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18858,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What are \"crackles\" (rales) heard on lung auscultation often associated with?",
+    "options": [
+      "Air moving through fluid/secretions or opening of small airways/alveoli (such as in pulmonary edema, pneumonia, or atelectasis)",
+      "Normal hair movement",
+      "Normal swallowing",
+      "Healthy skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Air moving through fluid/secretions or opening of small airways/alveoli (such as in pulmonary edema, pneumonia, or atelectasis)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18859,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What are \"wheezes\" heard on lung auscultation often associated with?",
+    "options": [
+      "Airflow through narrowed/constricted airways (such as bronchospasm in asthma or COPD)",
+      "Normal quiet breathing",
+      "Strong radial pulse",
+      "Healthy urine output"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Airflow through narrowed/constricted airways (such as bronchospasm in asthma or COPD)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18860,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is \"stridor\" and why does it require urgent attention?",
+    "options": [
+      "A high-pitched crowing/harsh inspiratory (or biphasic) sound often indicating upper airway obstruction or laryngeal/tracheal narrowing—assess airway and escalate immediately",
+      "A normal bowel sound",
+      "A gentle foot tap",
+      "A sign of deep sleep"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A high-pitched crowing/harsh inspiratory (or biphasic) sound often indicating upper airway obstruction or laryngeal/tracheal narrowing—assess airway and escalate immediately\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18861,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When inspecting jugular venous distention (JVD) to estimate central venous pressure/volume status, how is the patient typically positioned?",
+    "options": [
+      "Semi-Fowler's / reclining at roughly 30 to 45 degrees (adjusted gently to see the top of the venous pulsation column clearly without neck flexion)",
+      "Standing upside down",
+      "Lying prone face down",
+      "Sitting in a deep slouch with neck kinked"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Semi-Fowler's / reclining at roughly 30 to 45 degrees (adjusted gently to see the top of the venous pulsation column clearly without neck flexion)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18862,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is asking a patient to take a breath or cough sometimes part of a focused respiratory or abdominal assessment?",
+    "options": [
+      "Helps evaluate chest expansion, fremitus, adventitious sounds that clear or shift with coughing, or abdominal tenderness/rebound as clinically appropriate",
+      "Coughing cures all diseases",
+      "Breathing stops during exam",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Helps evaluate chest expansion, fremitus, adventitious sounds that clear or shift with coughing, or abdominal tenderness/rebound as clinically appropriate\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18863,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When examining a patient's extremities for capillary refill time, where is pressure commonly applied and what is a typical normal refill time in a warm environment?",
+    "options": [
+      "Pressing gently on a fingernail bed (or toe/skin per protocol) and releasing—typically returning to baseline color in < 2 seconds (or per clinical reference, noting warmth/temperature and lighting affect it)",
+      "More than 30 seconds",
+      "Never returning",
+      "1 minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pressing gently on a fingernail bed (or toe/skin per protocol) and releasing—typically returning to baseline color in < 2 seconds (or per clinical reference, noting warmth/temperature and lighting affect it)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18864,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse clean the stethoscope earpieces and chestpiece between patients?",
+    "options": [
+      "Stethoscopes contact skin and can transmit microorganisms between patients if not disinfected per infection-control policy",
+      "Cleaning makes the bell heavier",
+      "Stethoscopes are single-use gold",
+      "No infection risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stethoscopes contact skin and can transmit microorganisms between patients if not disinfected per infection-control policy\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18865,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When assessing a patient's neurological status/level of consciousness during physical exam, what does \"oriented × 3\" or \"oriented × 4\" typically refer to?",
+    "options": [
+      "Orientation to person, place, and time (and situation/events when \"× 4\" is used)",
+      "Height, weight, age, and shoe size",
+      "Heart rate, BP, RR, and SpO2",
+      "Pupil size only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Orientation to person, place, and time (and situation/events when \"× 4\" is used)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18866,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When examining pupils with a penlight (PERRLA), what does \"pupils equal, round, reactive to light\" assess?",
+    "options": [
+      "Pupil size symmetry, circular shape, and brisk pupillary constriction/light response (alongside accommodation when assessed)",
+      "Hearing ability",
+      "Lung sounds",
+      "Bowel motility"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pupil size symmetry, circular shape, and brisk pupillary constriction/light response (alongside accommodation when assessed)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18867,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is asking open-ended questions first during a health history/physical assessment helpful?",
+    "options": [
+      "Allows the patient to describe symptoms and concerns in their own words before narrowing to focused questions",
+      "Forces \"yes\" or \"no\" only",
+      "Shortens the interview to 2 seconds",
+      "Replaces physical exam"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Allows the patient to describe symptoms and concerns in their own words before narrowing to focused questions\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18868,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During cardiac auscultation, where is the apical impulse (point of maximal impulse, PMI) typically located in a normal adult?",
+    "options": [
+      "Around the 5th intercostal space at the left midclavicular line (though location can shift with body habitus, pregnancy, or cardiomegaly)",
+      "At the right sternal border 2nd intercostal space",
+      "Over the umbilicus",
+      "On the back of the neck"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Around the 5th intercostal space at the left midclavicular line (though location can shift with body habitus, pregnancy, or cardiomegaly)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18869,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What does \"hyperresonance\" on chest percussion suggest?",
+    "options": [
+      "Increased air/hyperinflation in the chest (such as in emphysema/COPD or pneumothorax)— correlate with clinical assessment and breathing status",
+      "Normal solid liver",
+      "Fluid-filled pleural space",
+      "Bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased air/hyperinflation in the chest (such as in emphysema/COPD or pneumothorax)— correlate with clinical assessment and breathing status\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18870,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is asking the patient to empty their bladder before an abdominal or pelvic examination helpful?",
+    "options": [
+      "A distended bladder can cause discomfort, mimic a mass, or interfere with accurate abdominal/pelvic palpation",
+      "Bladder fullness improves abdominal relaxation",
+      "Urine has no effect on palpation",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A distended bladder can cause discomfort, mimic a mass, or interfere with accurate abdominal/pelvic palpation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18871,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When inspecting skin lesions or rashes during physical examination, what key features should be noted?",
+    "options": [
+      "Location and distribution, size/shape/configuration, color, border/margin, surface/texture/elevation, and associated symptoms (itching, pain, warmth, drainage)",
+      "Only color",
+      "Only room temperature",
+      "Nothing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Location and distribution, size/shape/configuration, color, border/margin, surface/texture/elevation, and associated symptoms (itching, pain, warmth, drainage)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18872,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse avoid using forceful percussion over an area of severe acute pain or suspected fracture/injury?",
+    "options": [
+      "Forceful tapping over tender or injured tissue increases pain, muscle guarding, and risk of aggravating injury",
+      "Forceful tapping heals fractures",
+      "Pain never increases with tapping",
+      "No risk exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Forceful tapping over tender or injured tissue increases pain, muscle guarding, and risk of aggravating injury\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18873,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is \"tactile fremitus\"?",
+    "options": [
+      "Palpable vibration transmitted through the bronchopulmonary tree to the chest wall when the patient speaks (such as saying \"ninety-nine\")",
+      "A heart murmur",
+      "A bowel sound",
+      "A skin rash"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Palpable vibration transmitted through the bronchopulmonary tree to the chest wall when the patient speaks (such as saying \"ninety-nine\")\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18874,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When auscultating a patient's abdomen, what is a \"bruit\"?",
+    "options": [
+      "A blowing or whooshing vascular sound caused by turbulent blood flow through a narrowed or dilated artery (such as the aorta or renal/iliac arteries)",
+      "Normal intestinal gurgling",
+      "A normal heart sound",
+      "A lung crackle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A blowing or whooshing vascular sound caused by turbulent blood flow through a narrowed or dilated artery (such as the aorta or renal/iliac arteries)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18875,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is observing a patient's gait, posture, and ability to move when entering the room valuable?",
+    "options": [
+      "Provides early visual clues about balance, mobility, pain, neurological status, respiratory effort, and fall risk",
+      "Walking has no diagnostic value",
+      "Only vital signs matter",
+      "Observation is only done in bed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provides early visual clues about balance, mobility, pain, neurological status, respiratory effort, and fall risk\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18876,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When assessing muscle strength in the upper or lower extremities, how is strength typically graded or compared?",
+    "options": [
+      "Comparing left and right sides and assessing movement against gravity and against gentle resistance (per standard clinical grading scale)",
+      "By measuring blood pressure",
+      "By shining a flashlight in the ear",
+      "By counting breaths"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Comparing left and right sides and assessing movement against gravity and against gentle resistance (per standard clinical grading scale)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18877,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why should a nurse explain each step of the physical examination before touching the patient?",
+    "options": [
+      "Builds trust, reduces anxiety and startle response, supports consent/cooperation, and helps patients understand what to expect",
+      "Slows down the exam for no reason",
+      "Replaces infection control",
+      "Prevents asking questions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Builds trust, reduces anxiety and startle response, supports consent/cooperation, and helps patients understand what to expect\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18878,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What does \"flatness\" on percussion sound like compared with tympany?",
+    "options": [
+      "Flatness is a soft, high-pitched, short/dull sound over extremely dense tissue/fluid (like thigh muscle or large effusion), whereas tympany is loud/drum-like over air/gas",
+      "They sound identical",
+      "Flatness is heard over normal air-filled lung",
+      "Tympany is heard over bone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Flatness is a soft, high-pitched, short/dull sound over extremely dense tissue/fluid (like thigh muscle or large effusion), whereas tympany is loud/drum-like over air/gas\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18879,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When examining a patient's mouth and throat, why is using a tongue blade/depressor and good light helpful?",
+    "options": [
+      "Allows clear visual inspection of oral mucosa, tongue, teeth/gums, tonsils, and posterior pharynx while minimizing gagging when placed gently",
+      "Replaces hand hygiene",
+      "Measures heart rate",
+      "Tests hearing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Allows clear visual inspection of oral mucosa, tongue, teeth/gums, tonsils, and posterior pharynx while minimizing gagging when placed gently\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18880,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a nurse hears diminished or absent breath sounds over one lung base in a post- operative patient, what should be assessed?",
+    "options": [
+      "Respiratory rate, work of breathing, SpO2, chest expansion/symmetry, pain, and potential atelectasis, effusion, or pneumothorax—and report findings promptly",
+      "Ignore it because one lung does not matter",
+      "Give oral water",
+      "Turn off SpO2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Respiratory rate, work of breathing, SpO2, chest expansion/symmetry, pain, and potential atelectasis, effusion, or pneumothorax—and report findings promptly\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18881,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is performing hand hygiene before and after a physical examination essential?",
+    "options": [
+      "Prevents transferring microorganisms between the nurse, patient, and environment",
+      "Makes hands smell nice only",
+      "Replaces gloves",
+      "No reason exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prevents transferring microorganisms between the nurse, patient, and environment\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18882,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When assessing a patient's abdomen, why is dividing the abdomen into four quadrants (RUQ, LUQ, RLQ, LLQ) helpful?",
+    "options": [
+      "Provides a standardized anatomical map to localize symptoms, tenderness, bowel sounds, or findings clearly in notes and handoffs",
+      "Divides the patient's weight",
+      "Replaces palpation",
+      "No anatomical purpose exists"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provides a standardized anatomical map to localize symptoms, tenderness, bowel sounds, or findings clearly in notes and handoffs\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18883,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What does \"guarding\" during abdominal palpation mean?",
+    "options": [
+      "Voluntary or involuntary tightening/contraction of abdominal muscles (often to protect an underlying tender/inflamed area)",
+      "Relaxed soft abdomen",
+      "Normal deep breathing",
+      "Clear lung sounds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Voluntary or involuntary tightening/contraction of abdominal muscles (often to protect an underlying tender/inflamed area)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18884,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Why is checking both sides of the body for skin warmth and pulse amplitude important when evaluating suspected peripheral arterial disease?",
+    "options": [
+      "Reduced arterial perfusion can cause cool skin, pallor/cyanosis, hair loss/skin changes, or diminished/absent pulses compared with the unaffected side",
+      "Arterial disease only affects hair color",
+      "Pulses are always equal in severe ischemia",
+      "Warmth never changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduced arterial perfusion can cause cool skin, pallor/cyanosis, hair loss/skin changes, or diminished/absent pulses compared with the unaffected side\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18885,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When documenting physical examination findings, why should nurses record objective observations rather than vague labels alone?",
+    "options": [
+      "Specific objective findings (such as exact location, sound/quality, measurements, and patient response) create an accurate clinical baseline and track changes reliably",
+      "Vague notes are more accurate",
+      "Objective details waste space",
+      "Documentation is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Specific objective findings (such as exact location, sound/quality, measurements, and patient response) create an accurate clinical baseline and track changes reliably\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18886,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "If a patient becomes fatigued, dizzy, or short of breath during a lengthy head-to- toe physical examination, what should the nurse do?",
+    "options": [
+      "Pause or pace the examination, support comfortable positioning and oxygenation/safety, and prioritize essential assessments",
+      "Force the patient to stand and finish every test immediately",
+      "Leave the room",
+      "Ignore symptoms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pause or pace the examination, support comfortable positioning and oxygenation/safety, and prioritize essential assessments\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18887,
+    "examTags": [
+      "NF_PHYSICAL_EXAM_TECHNIQUE_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the key takeaway for NORCET questions on physical examination technique?",
+    "options": [
+      "Use Inspection → Auscultation → Percussion → Palpation for the abdomen (and I–Pa–Pe–A generally elsewhere), match stethoscope bell/diaphragm and hand surfaces to the finding, compare symmetrically, and assess gently",
+      "Palpate the abdomen forcefully before auscultating",
+      "Use the bell only for every lung sound",
+      "Skip side-to-side comparison"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Use Inspection → Auscultation → Percussion → Palpation for the abdomen (and I–Pa–Pe–A generally elsewhere), match stethoscope bell/diaphragm and hand surfaces to the finding, compare symmetrically, and assess gently\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  }
+]

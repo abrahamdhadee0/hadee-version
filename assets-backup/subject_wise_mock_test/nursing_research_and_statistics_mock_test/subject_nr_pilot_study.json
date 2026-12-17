@@ -1,0 +1,752 @@
+[
+  {
+    "id": 29434,
+    "question": "Before launching a main study of 240 postpartum mothers on breastfeeding self- efficacy, a nurse researcher conducts a small trial run with 20 eligible mothers to check how long the questionnaire takes, whether any questions confuse mothers, and how clinic flow works. What is this preliminary trial called?",
+    "options": [
+      "Pilot study",
+      "Meta-analysis",
+      "Case-control study",
+      "Final policy review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A pilot study is a small-scale feasibility/preliminary test run of procedures, tools, and logistics before the full main study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29435,
+    "question": "One-liner: What is the primary purpose of conducting a “Pilot Study”?",
+    "options": [
+      "To test feasibility, refine instruments/procedures/recruitment/time/cost estimates, and identify practical flaws before investing in the full-scale study",
+      "To prove final statistical efficacy with a tiny sample",
+      "To bypass ethics committee approval",
+      "To replace data collection in the main study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies evaluate practicality and process rather than serving as definitive hypothesis- testing trials.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29436,
+    "question": "During a pilot study of a structured diabetic-foot care checklist, three participants find Item 7 ambiguous and completion takes 35 minutes instead of 15 minutes. What should the researcher do next?",
+    "options": [
+      "Revise the ambiguous item, streamline administration/workflow as appropriate, re-check clarity, and update the main-study plan accordingly",
+      "Ignore the confusion and keep the flawed item unchanged",
+      "Cancel the main study immediately without reason",
+      "Fabricate completed answers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Catching wording confusion and timing/workflow bottlenecks early is a key practical benefit of pilot testing.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29437,
+    "question": "One-liner: Are pilot-study participants typically included in the final main-study statistical sample if major changes are made to the tool or procedure after the pilot? NORCET & PGI Topic Bank — Pilot Study Page 1 of 11",
+    "options": [
+      "No — pilot data are generally kept separate from main-study hypothesis-testing data (especially when procedures/tools are refined based on pilot feedback)",
+      "Yes — always mixed together with zero note",
+      "Pilot studies have no participants",
+      "Pilot data replaces all main data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Keeping pilot data separate avoids mixing refined and unrefined procedures/tools in the main dataset.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29438,
+    "question": "Which practical aspect can a pilot study help evaluate before full deployment?",
+    "options": [
+      "Eligibility screening rate, willingness/recruitment rate, time required per subject, equipment/tool clarity, data-entry workflow, and resource/cost feasibility",
+      "Final national population census",
+      "Elimination of all potential bias forever",
+      "Guarantee of p < 0.001"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies test operational feasibility across recruitment, measurement, and workflow steps.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29439,
+    "question": "One-liner: Does a pilot study require ethics committee approval and informed consent from pilot participants?",
+    "options": [
+      "Yes — human participants in a pilot study still require ethical review/approval and voluntary informed consent just like main-study participants",
+      "No — pilot studies are exempt from ethics and consent",
+      "Only if sample size exceeds 500",
+      "Only in non-nursing studies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethical protection of human subjects applies to pilot testing as well as the main study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29440,
+    "question": "Why should a researcher avoid over-interpreting statistical significance (p-values) from a very small pilot study?",
+    "options": [
+      "Small pilot samples have low statistical power and wide uncertainty, risking false negatives (Type II error) or unstable/unreliable effect estimates",
+      "Small pilot samples prove treatment effectiveness with 100% certainty",
+      "p-values cannot be calculated on small samples",
+      "Pilot studies always have massive power"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies are sized for feasibility and process learning rather than definitive hypothesis testing.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29441,
+    "question": "One-liner: What is the difference between a “Pilot Study” and a “Feasibility Study” in research terminology?",
+    "options": [
+      "Both assess whether a study can be done practically, though a feasibility study often asks broader questions about whether/how full work can proceed and a pilot study often mirrors a miniature run-through of planned procedures/tools",
+      "They have opposite meanings",
+      "A pilot study never uses questionnaires",
+      "A feasibility study requires 10,000 subjects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Both focus on practical readiness and process refinement prior to full-scale execution. NORCET & PGI Topic Bank — Pilot Study Page 2 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29442,
+    "question": "Suppose a nurse plans a study on rural home visits, and during the pilot study discovers that transport time per home visit takes 90 minutes instead of 20 minutes. How does this insight help?",
+    "options": [
+      "It allows realistic adjustment of study timeline, daily visit targets, budget, or recruitment window before the main study stalls mid-way",
+      "It proves home visits are impossible forever",
+      "It requires skipping data collection",
+      "It changes the research question to astronomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Realistic time and logistics estimates prevent costly mid-study bottlenecks.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29443,
+    "question": "One-liner: Which statement about pilot study sample size is most accurate?",
+    "options": [
+      "Pilot sample size is typically a modest subset (e.g., ~10–30 or ~10% of planned sample depending on context) chosen to test feasibility, clarity, and logistics rather than a full power-driven sample",
+      "Pilot sample size must always equal the entire target population",
+      "Pilot sample size must always be 1",
+      "Sample size never varies by study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Size is guided by practical feasibility goals, instrument testing, and setting capacity.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29444,
+    "question": "Which of the following is a major benefit of conducting a pilot study?",
+    "options": [
+      "Uncovering unclear instructions, missing response options, equipment/workflow snags, or recruitment barriers early when fixes are inexpensive",
+      "Eliminating the need for a research design",
+      "Guaranteeing zero attrition in the main study",
+      "Replacing statistical analysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early problem detection saves time, effort, and resources during the main study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29445,
+    "question": "One-liner: When is a pilot study especially helpful before a main study?",
+    "options": [
+      "When using a newly developed/translated tool, unfamiliar clinical intervention workflow, complex data collection steps, or a new setting",
+      "Only after the final thesis is bound and submitted",
+      "Never in nursing research",
+      "Only when there are zero participants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "New or adapted tools and workflows benefit substantially from pilot testing.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29446,
+    "question": "If pilot participants point out an item that feels intrusive or confusing, what does that reveal?",
+    "options": [
+      "Potential respondent burden, ambiguity, or non-response risk that can be improved before full rollout",
+      "That participants should be forced to answer anyway",
+      "That questionnaires are never useful",
+      "That ethics review is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot feedback helps refine wording and flow for better comprehension and acceptability. NORCET & PGI Topic Bank — Pilot Study Page 3 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29447,
+    "question": "One-liner: What should a researcher do if major protocol changes are made after a pilot study?",
+    "options": [
+      "Document the changes transparently and obtain any required ethics/supervisor/protocol amendment approval before starting the main study",
+      "Hide all changes",
+      "Skip ethics notification when changing major procedures",
+      "Delete the study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Protocol transparency and appropriate approvals keep the main study compliant and rigorous.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29448,
+    "question": "Why is testing the data-entry and coding sheet during a pilot study helpful?",
+    "options": [
+      "It verifies that every item on the data collection tool maps cleanly to a code/variable without missing codes or ambiguous entries",
+      "Data coding is only thought of after collecting 500 forms",
+      "Coding sheets are optional",
+      "Pilot data never uses codes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Testing coding and entry during the pilot prevents downstream data-cleaning headaches.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29449,
+    "question": "One-liner: What is a “Pretest” of a questionnaire/tool closely related to?",
+    "options": [
+      "Trial administration of a data collection instrument to a small group similar to the target sample to check clarity, comprehension, timing, and layout prior to main data collection",
+      "Final exam grading",
+      "Blood grouping",
+      "Discharge planning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pretesting instruments is often a core component of a pilot study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29450,
+    "question": "Can a pilot study help estimate recruitment and eligibility rates for the main study?",
+    "options": [
+      "Yes — seeing how many screened patients meet criteria and consent helps judge whether the planned sample size is achievable within the study timeframe",
+      "Recruitment rates never vary",
+      "Pilot studies cannot observe eligibility",
+      "Timeframes are always infinite"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Real-world eligibility and consent rates during a pilot inform realistic sample timeline planning.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29451,
+    "question": "One-liner: What is a common mistake beginners make with pilot study results?",
+    "options": [
+      "Treating a small, underpowered pilot study's p-value as definitive proof that an intervention works or fails",
+      "Checking item clarity",
+      "Estimating time per interview",
+      "Obtaining informed consent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies test feasibility and refine methods rather than serving as definitive efficacy trials. NORCET & PGI Topic Bank — Pilot Study Page 4 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29452,
+    "question": "When reporting a pilot study or main study that included a pilot phase, why is stating what changed from the pilot helpful?",
+    "options": [
+      "It shows transparently how pilot findings improved instrument clarity, procedures, or feasibility for the main study",
+      "Changes should be kept secret",
+      "Methodology does not need clarity",
+      "Readers never care about methods"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Transparent reporting of pilot refinements strengthens methodological clarity.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29453,
+    "question": "One-liner: Which phase comes BEFORE the full-scale main study execution?",
+    "options": [
+      "Pilot study",
+      "Final publication",
+      "Post-study audit",
+      "Archiving closed records"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot testing precedes full main-study data collection.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29454,
+    "question": "Why should pilot participants meet the same basic inclusion/exclusion profile as the planned main sample (except usually being excluded from the main sample itself)?",
+    "options": [
+      "So tool comprehension, burden, and clinic workflow are tested on realistic respondents representative of the intended study group",
+      "Testing on unrelated subjects gives better insight into the target group",
+      "Inclusion criteria do not matter in pilots",
+      "Pilot subjects are never human"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Testing on similar subjects makes feedback on wording, burden, and feasibility realistic.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29455,
+    "question": "One-liner: What does a pilot study evaluate regarding “Feasibility”?",
+    "options": [
+      "Whether procedures, instruments, recruitment, time, staff/equipment, and budget work smoothly in practice",
+      "Whether the author has a pen",
+      "Whether a table has borders",
+      "Whether p < 0.05"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Feasibility checks practical viability before full commitment.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29456,
+    "question": "If a pilot study shows that participants feel fatigued after a 60-item questionnaire, what practical adjustment is sensible?",
+    "options": [
+      "Streamline redundant items or split/pace administration appropriately (while preserving construct/scoring integrity) to reduce respondent fatigue",
+      "Add 100 more questions",
+      "Ignore fatigue",
+      "Skip the main study without explanation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reducing unnecessary respondent burden improves completion quality and response rates. NORCET & PGI Topic Bank — Pilot Study Page 5 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29457,
+    "question": "One-liner: Does a pilot study eliminate all possible problems in a larger main study?",
+    "options": [
+      "No — while a pilot study catches many practical and instrument issues early, unforeseen challenges can still arise in a larger sample or longer timeframe",
+      "Yes — 100% of problems disappear forever",
+      "Yes — no monitoring is needed afterward",
+      "Pilot studies predict every future event"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ongoing quality monitoring remains important during the main study too.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29458,
+    "question": "Why is obtaining informed consent from pilot participants essential?",
+    "options": [
+      "Voluntary participation, clear explanation of the pilot purpose/procedures, privacy protection, and freedom to decline/withdraw apply ethically to pilot subjects too",
+      "Consent is only needed for samples over 100",
+      "Pilot subjects are not real participants",
+      "Ethics rules start only in the main study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethical obligations apply whenever human subjects participate in research activities.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29459,
+    "question": "One-liner: What is a “Small-Scale Trial Run” of research procedures and instruments called?",
+    "options": [
+      "Pilot study",
+      "Meta-analysis",
+      "Systematic review",
+      "Census"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A pilot study is a small-scale trial run prior to full-scale execution.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29460,
+    "question": "In a pilot study of a new bedside nursing intervention, what can observing staff workflow reveal?",
+    "options": [
+      "Whether steps fit shift routines, whether supplies/equipment are readily accessible, and whether protocol instructions need clearer steps",
+      "Workflow never affects intervention delivery",
+      "Supplies are never needed",
+      "Staff routines do not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Observing real workflow helps ensure intervention fidelity during the main study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29461,
+    "question": "One-liner: Why are pilot studies often called a “Dress Rehearsal” for the main study?",
+    "options": [
+      "Because they rehearse recruitment, consent, data collection, tool administration, and logistics on a smaller scale before the full performance/main study",
+      "Because participants wear costumes",
+      "Because it is a theater play",
+      "Because no data is recorded"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "“Dress rehearsal” captures the preparatory, practical testing role of a pilot study. NORCET & PGI Topic Bank — Pilot Study Page 6 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29462,
+    "question": "If a pilot study reveals that a translated questionnaire term sounds unnatural to local speakers, what is the appropriate action?",
+    "options": [
+      "Refine the translation/wording with linguistic/subject-matter review so it sounds natural, clear, and equivalent in meaning before main data collection",
+      "Leave confusing phrasing as-is",
+      "Delete the entire construct",
+      "Guess randomly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Refining wording based on pilot comprehension improves measurement clarity.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29463,
+    "question": "One-liner: What does a pilot study help estimate regarding study logistics?",
+    "options": [
+      "Time required per participant, staffing/effort needs, supply/printing/travel costs, and recruitment pace",
+      "Final national election results",
+      "Exact future disease cure rates",
+      "Hospital building height"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Practical resource and time estimates help keep the main study realistic.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29464,
+    "question": "Why is keeping pilot data separate from main-study analysis especially important if items or procedures were revised after the pilot?",
+    "options": [
+      "Because data collected under revised wording/procedures are not identical to data collected under the earlier unrevised version",
+      "Separation is never needed",
+      "All versions produce identical numbers",
+      "Pilot data must always be published as a main RCT"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Consistency of measurement and procedure within the main dataset supports clean analysis.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29465,
+    "question": "One-liner: Which purpose is NOT a primary goal of a pilot study?",
+    "options": [
+      "Serving as a definitive, high-powered final proof of clinical efficacy with a tiny pilot sample",
+      "Testing tool clarity and completion time",
+      "Checking recruitment and practical feasibility",
+      "Identifying workflow/logistics bottlenecks early"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies inform and prepare the main study rather than substituting for a properly powered definitive study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29466,
+    "question": "How does a pilot study support “Quality Assurance” in data collection?",
+    "options": [
+      "It tests instructions, scoring clarity, observer consistency, and data-entry checks before widespread collection begins",
+      "Quality assurance happens only after publishing",
+      "Pilot studies ignore data quality",
+      "Entry errors are encouraged in pilots"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Early quality checks catch systematic tool or scoring ambiguities before they affect hundreds of records. NORCET & PGI Topic Bank — Pilot Study Page 7 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29467,
+    "question": "One-liner: What does “Pretesting” a tool during a pilot study check?",
+    "options": [
+      "Item clarity, wording, layout, sequence, completion time, and respondent understanding",
+      "Blood pressure calibration only",
+      "Surgical instrument sterilization only",
+      "Final statistical p-value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pretesting checks practical usability and comprehension of the tool.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29468,
+    "question": "Why is recording notes/observations during a pilot study (such as where participants pause or ask questions) valuable?",
+    "options": [
+      "Pauses or questions pinpoint exact items or instructions that need clearer phrasing or layout",
+      "Participant questions should be ignored",
+      "Notes are useless in pilots",
+      "Confusion improves validity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Observing real-time reactions during pilot administration gives concrete clues for improvement.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29469,
+    "question": "One-liner: When is a pilot study conducted relative to the main study?",
+    "options": [
+      "Before the main study (after protocol/ethics approval and prior to full data collection)",
+      "After the main study is completely finished and published",
+      "Never",
+      "During final exam grading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot testing occurs after ethics approval and before launching full main-study collection.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29470,
+    "question": "If a pilot study reveals that a planned eligibility criterion excludes almost every patient in the ward, what should the researcher consider?",
+    "options": [
+      "Review whether the criterion is overly restrictive or if additional study sites/time are needed so recruitment is feasible while keeping safety/validity intact",
+      "Pretend eligibility is 100%",
+      "Delete ethics approval",
+      "Stop reading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Catching over-restrictive criteria early helps prevent severe recruitment delays in the main study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29471,
+    "question": "One-liner: What is a key ethical rule for pilot studies involving human subjects?",
+    "options": [
+      "Obtain required ethics committee clearance, informed consent, and confidentiality safeguards just as in the main study",
+      "Skip consent because sample size is small",
+      "Share raw names publicly",
+      "Ignore participant safety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Human-subjects ethics apply across all research stages. NORCET & PGI Topic Bank — Pilot Study Page 8 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29472,
+    "question": "Why should a researcher avoid making unapproved major changes to intervention safety or eligibility during or after a pilot without proper oversight?",
+    "options": [
+      "Participant safety, scientific validity, and ethics committee approval require proper oversight of substantive protocol changes",
+      "Safety does not matter in pilot studies",
+      "Ethics rules apply only to large trials",
+      "Major changes never affect safety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Responsible oversight protects participants and keeps the study aligned with ethical standards.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29473,
+    "question": "One-liner: What does a pilot study help refine before full-scale execution?",
+    "options": [
+      "Instruments, procedures, logistics, time/cost planning, and data collection workflow",
+      "Final national laws",
+      "Historical birth dates",
+      "Textbook prices"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Practical refinement is the core payoff of a pilot study.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29474,
+    "question": "If 15 out of 18 pilot respondents understand all items clearly and complete the form in 12 minutes, what does that indicate?",
+    "options": [
+      "Good preliminary practical feasibility and clarity of the tool/timing, while still reviewing the few items that caused any friction",
+      "Definitive proof of national drug efficacy",
+      "No need for a main study",
+      "Zero possibility of error anywhere"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot findings support practical readiness while distinguishing feasibility from main-study evidence.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29475,
+    "question": "One-liner: Why is a pilot study valuable for novice nurse researchers?",
+    "options": [
+      "It builds hands-on familiarity with consent, tool administration, fieldwork pacing, and data organization before handling the full main sample",
+      "It replaces learning research methods",
+      "It eliminates all mistakes permanently",
+      "It skips supervision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Practical rehearsal strengthens confidence and execution quality.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29476,
+    "question": "When describing a pilot study in a research proposal or thesis, what should be included?",
+    "options": [
+      "Pilot sample size/setting, what feasibility/tool/process aspects were tested, key practical findings/refinements made, and how it informed the main study",
+      "Invented final statistical conclusions",
+      "Unrelated hospital gossip",
+      "Blank pages"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear reporting shows how the pilot study strengthened the main study design. NORCET & PGI Topic Bank — Pilot Study Page 9 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29477,
+    "question": "One-liner: What is the main limitation of relying on pilot data to judge statistical significance?",
+    "options": [
+      "Small sample size gives low statistical power and wide sampling error, so pilot p-values are unreliable for definitive inference",
+      "Pilot studies have too many participants",
+      "p-values are always exact in small samples",
+      "Pilot studies never have numbers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot studies are not designed or powered as definitive hypothesis-testing trials.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29478,
+    "question": "Why is checking whether response options cover likely answers during a pilot helpful?",
+    "options": [
+      "It identifies missing categories or awkward options early so closed-ended items capture responses accurately in the main study",
+      "Response options never need checking",
+      "Missing options improve accuracy",
+      "Respondents enjoy unclear choices"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pilot testing helps ensure response choices are clear and workable.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29479,
+    "question": "One-liner: What is “Pilot Study” in one phrase?",
+    "options": [
+      "A small-scale preliminary trial run to test feasibility, tools, and procedures before the main study",
+      "A final meta-analysis",
+      "A post-mortem report",
+      "A blood transfusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A pilot study prepares and refines the main study in practice.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29480,
+    "question": "Why does a well-executed pilot study save time and resources overall?",
+    "options": [
+      "Catching unclear items, flawed logistics, or unrealistic timelines on a small group prevents costly rework across a much larger main sample",
+      "Pilot studies cost billions of dollars",
+      "Rework is easier after collecting 1,000 flawed forms",
+      "Resources do not matter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fixing flaws early on a small scale protects larger-scale investment.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29481,
+    "question": "One-liner: Should ethics approval be obtained before starting a pilot study?",
+    "options": [
+      "Yes — prior ethical approval and informed consent are required before enrolling pilot participants",
+      "No — ethics approval comes after finishing the entire thesis",
+      "Only in non-clinical studies",
+      "Only if payment is given"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethical clearance precedes human participant recruitment in pilot and main studies alike. NORCET & PGI Topic Bank — Pilot Study Page 10 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29482,
+    "question": "Which principle unites all aspects of a pilot study?",
+    "options": [
+      "Test feasibility, clarity, and workflow ethically on a small scale before full rollout, refine what needs improvement, and keep pilot findings distinct from main-study proof",
+      "Treat small pilot results as final proof",
+      "Skip consent in small groups",
+      "Ignore workflow problems"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Disciplined pilot testing strengthens main-study execution and scientific rigor.",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29483,
+    "question": "Which summary rule best guides NORCET/PGI questions on Pilot Study?",
+    "options": [
+      "Pilot study = small-scale preliminary trial run before the main study to test feasibility, tool clarity, timing, and logistics; requires ethics approval & consent; kept separate from main hypothesis- testing dataset and not treated as definitive statistical proof",
+      "Treat pilot study as final statistical proof",
+      "Skip informed consent for small pilot groups",
+      "Mix unrefined pilot data into main results without care"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "These core pilot-study rules directly answer exam questions on purpose, ethics, tool refinement, and limitations. NORCET & PGI Topic Bank — Pilot Study Page 11 of 11",
+    "subject": "Pilot Study",
+    "examTag": "Subject-NR-Pilot-Study",
+    "difficulty": "MODERATE"
+  }
+]

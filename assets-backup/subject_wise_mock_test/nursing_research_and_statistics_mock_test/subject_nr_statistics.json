@@ -1,0 +1,752 @@
+[
+  {
+    "id": 29534,
+    "question": "A nurse compares mean pain scores (normally distributed interval/ratio data) between two independent groups of patients: Group A (structured breathing) and Group B (routine care). Which statistical test is most appropriate?",
+    "options": [
+      "Independent-samples t-test (unpaired t-test)",
+      "Paired t-test",
+      "Chi-square test",
+      "Spearman rank correlation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Independent-samples t-test compares means of a continuous variable across two separate/independent groups.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29535,
+    "question": "A nurse measures blood glucose in the SAME group of patients before a meal (pretest) and 2 hours after a meal (posttest), assuming normally distributed differences. Which test is most appropriate?",
+    "options": [
+      "Paired t-test (dependent / matched-pair t-test)",
+      "Independent-samples t-test",
+      "One-way ANOVA",
+      "Chi-square test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Paired t-test evaluates mean change across two related/matched measurements on the same subjects.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29536,
+    "question": "One-liner: Which parametric test compares means of a continuous variable across THREE or more independent groups (e.g., Ward 1, Ward 2, and Ward 3)?",
+    "options": [
+      "One-way ANOVA (Analysis of Variance)",
+      "Paired t-test",
+      "Chi-square test",
+      "Mann-Whitney U test (non-parametric)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "One-way ANOVA compares means across 3+ independent groups; if significant, post-hoc tests identify which specific pairs differ.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29537,
+    "question": "A researcher tests whether proportions/frequencies of “Hand-Hygiene Compliance (Compliant vs. Non-Compliant)” differ across three hospital shifts (Morning, Evening, Night). Which test is appropriate?",
+    "options": [
+      "Chi-square test (χ2 test of independence/association for categorical frequencies)",
+      "Paired t-test",
+      "Pearson correlation",
+      "Paired Wilcoxon test NORCET & PGI Topic Bank — Statistics Page 1 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chi-square tests association/independence between categorical variables using observed vs. expected frequencies.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29538,
+    "question": "One-liner: What is the non-parametric counterpart of the “Independent-Samples t- test” for comparing two independent groups on ordinal or skewed non-normal data?",
+    "options": [
+      "Mann-Whitney U test (Wilcoxon rank-sum test)",
+      "Wilcoxon signed-rank test",
+      "Kruskal-Wallis test",
+      "Friedman test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mann-Whitney U compares two independent groups using ranks when parametric t-test assumptions are not met.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29539,
+    "question": "One-liner: What is the non-parametric counterpart of the “Paired t-test” for two related/matched observations on skewed or ordinal data?",
+    "options": [
+      "Wilcoxon signed-rank test",
+      "Mann-Whitney U test",
+      "Kruskal-Wallis test",
+      "Chi-square test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wilcoxon signed-rank test compares paired/matched observations without assuming normal distribution of differences.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29540,
+    "question": "One-liner: What is the non-parametric counterpart of “One-Way ANOVA” for comparing 3 or more independent groups on ordinal or skewed data?",
+    "options": [
+      "Kruskal-Wallis test",
+      "Mann-Whitney U test",
+      "Wilcoxon signed-rank test",
+      "Pearson r"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Kruskal-Wallis extends rank-based comparison to three or more independent groups.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29541,
+    "question": "One-liner: What is the non-parametric test for 3 or more related/repeated measurements (repeated-measures ANOVA counterpart) on ordinal/skewed data?",
+    "options": [
+      "Friedman test",
+      "Mann-Whitney U test",
+      "Independent t-test",
+      "Chi-square test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Friedman test analyzes repeated ranked measures across multiple time points/conditions on the same subjects.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29542,
+    "question": "Which test measures linear correlation between two continuous variables when both follow approximately normal distributions?",
+    "options": [
+      "Pearson product-moment correlation coefficient (r)",
+      "Spearman rank correlation (ρ / rs)",
+      "Chi-square test",
+      "Mann-Whitney U test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pearson r assesses linear association for continuous variables, whereas Spearman rank correlation assesses monotonic rank association for ordinal or skewed data. NORCET & PGI Topic Bank — Statistics Page 2 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29543,
+    "question": "One-liner: What is the “Mode” of a dataset?",
+    "options": [
+      "The value or category that occurs most frequently in the dataset (the only central measure applicable to nominal data)",
+      "The arithmetic average",
+      "The middle value of sorted data",
+      "Maximum minus minimum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A distribution can be unimodal, bimodal, or multimodal.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29544,
+    "question": "One-liner: What is the “Median” of a dataset?",
+    "options": [
+      "The middle value dividing an ordered (sorted) dataset into two equal halves (50th percentile)",
+      "Sum of all values divided by n",
+      "Most frequent value",
+      "Square root of variance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "If n is odd, the median is the middle ordered observation; if n is even, it is the average of the two middle ordered observations.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29545,
+    "question": "One-liner: What is the “Arithmetic Mean (x̄ )”?",
+    "options": [
+      "The sum of all observations divided by the total number of observations (`∑x / n`)",
+      "The middle observation",
+      "The most common category",
+      "The largest score minus smallest score"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The mean uses every value in its calculation and is sensitive to extreme outliers.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29546,
+    "question": "A researcher predicts a continuous outcome (e.g., systolic BP) from one continuous predictor (e.g., age) using a straight-line equation `Ŷ = a + bX` . Which statistical technique is this?",
+    "options": [
+      "Simple linear regression",
+      "Chi-square test",
+      "Friedman test",
+      "Mann-Whitney U test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Regression models how a dependent/outcome variable changes as predictor variable(s) change.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29547,
+    "question": "One-liner: What is “Multiple Regression (or Multivariable Regression)”?",
+    "options": [
+      "A regression model examining how an outcome relates to TWO or more predictor/explanatory variables simultaneously (helping adjust for confounding)",
+      "Calculating one mean",
+      "Drawing a pie chart",
+      "Counting subjects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Multivariable regression (such as linear or logistic regression) evaluates multiple predictors simultaneously. NORCET & PGI Topic Bank — Statistics Page 3 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29548,
+    "question": "When a 2×2 chi-square table has small expected cell counts (for example, expected count < 5 in a cell), what alternative exact test is often used for small sample sizes?",
+    "options": [
+      "Fisher's exact test",
+      "One-way ANOVA",
+      "Pearson correlation",
+      "Paired t-test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fisher's exact test computes exact probabilities for 2×2 tables when expected frequencies are small.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29549,
+    "question": "One-liner: What is “Degrees of Freedom (df)” in statistics?",
+    "options": [
+      "The number of independent pieces of information/values free to vary in a calculation given constraints (such as `df = n − 1` for one sample mean, or `(r − 1)(c − 1)` for an r×c contingency table)",
+      "Total number of pages in a report",
+      "Number of hospital beds",
+      "Confidence interval width"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Degrees of freedom parameterize t, χ2 , and F distributions.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29550,
+    "question": "Which test is used when comparing a binary categorical outcome (e.g., “Passed vs. Failed” or “Yes vs. No”) across TWO related/paired time points on the SAME subjects (before vs. after training)?",
+    "options": [
+      "McNemar's test",
+      "Independent-samples t-test",
+      "One-way ANOVA",
+      "Spearman correlation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "McNemar's test evaluates paired dichotomous/binary changes on the same subjects.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29551,
+    "question": "One-liner: Which test is used to assess correlation between two ordinal variables or skewed continuous variables using ranks?",
+    "options": [
+      "Spearman rank correlation",
+      "Paired t-test",
+      "One-way ANOVA",
+      "Chi-square test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Spearman rank correlation operates on ranked values rather than raw parametric assumptions. Tests”?",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29552,
+    "question": "What is the key difference between “Parametric Tests” and “Non-Parametric",
+    "options": [
+      "Parametric tests generally assume interval/ratio data from approximately normal distributions (and often equal variances) and test population parameters; non-parametric tests make fewer distributional assumptions and suit ordinal, skewed, or small non-normal data",
+      "Non-parametric tests require normal bell curves",
+      "Parametric tests work only on nominal categories like blood group",
+      "They never differ in assumptions NORCET & PGI Topic Bank — Statistics Page 4 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Selecting a statistical test depends on variable measurement level, group independence/pairing, and distributional assumptions.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29553,
+    "question": "One-liner: What is “Coefficient of Variation (CV)”?",
+    "options": [
+      "Relative dispersion expressed as `(SD / Mean) × 100%` variables with different units or different mean magnitudes",
+      "The median score , useful for comparing variability across",
+      "The p-value",
+      "The sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Expressing SD as a percentage of the mean makes relative variability comparable across scales.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29554,
+    "question": "If a dataset has 5 scores: 10, 12, 14, 16, 18, what is the arithmetic mean?",
+    "options": [
+      "(10 + 12 + 14 + 16 + 18) / 5 = 70 / 5 = 14",
+      "12",
+      "18",
+      "70"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sum of values (70) divided by count (5) equals 14.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29555,
+    "question": "For the ordered dataset 4, 7, 9, 12, 15, what is the median?",
+    "options": [
+      "9 (the middle third score out of five ordered scores)",
+      "7",
+      "12",
+      "15"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In five ordered scores, the 3rd value (9) is the median.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29556,
+    "question": "One-liner: What is the “Mode” of the scores: 5, 8, 5, 10, 12, 5, 9?",
+    "options": [
+      "5 (appears three times, more often than any other value)",
+      "8",
+      "9",
+      "12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The mode is the most frequently occurring value.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29557,
+    "question": "Why is “Post-Hoc Testing” (such as Tukey's or Bonferroni-adjusted pairwise comparisons) performed after a statistically significant One-Way ANOVA?",
+    "options": [
+      "Because ANOVA tests whether at least one group differs across 3+ groups overall, while post-hoc tests pinpoint which specific group pairs differ while controlling Type I error inflation",
+      "Because ANOVA cannot compare 3 groups",
+      "Post-hoc tests replace raw data",
+      "Post-hoc tests are only for one person"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An overall significant F-test tells us differences exist somewhere among the groups, not which exact pairs differ. NORCET & PGI Topic Bank — Statistics Page 5 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29558,
+    "question": "One-liner: Which test statistic is used in Analysis of Variance (ANOVA)?",
+    "options": [
+      "F-ratio (ratio of between-group variance to within-group/error variance)",
+      "Pearson r",
+      "Spearman ρ",
+      "Odds ratio"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Larger between-group variation relative to within-group variation yields a larger F-ratio.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29559,
+    "question": "Which test is most appropriate for comparing mean hemoglobin across 4 independent antenatal clinics (Clinic A, B, C, D) assuming normal distribution and equal variances?",
+    "options": [
+      "One-way ANOVA",
+      "Paired t-test",
+      "Mann-Whitney U test",
+      "McNemar's test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Four independent groups with a continuous outcome call for one-way ANOVA (or Kruskal- Wallis if non-normal).",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29560,
+    "question": "One-liner: What does “Logistic Regression” model?",
+    "options": [
+      "A binary/categorical outcome (such as disease present vs. absent, readmission yes vs. no) as a function of one or more predictor variables, producing adjusted odds ratios",
+      "Continuous height only",
+      "A pie chart",
+      "A blood pressure cuff"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Logistic regression is widely used in clinical/nursing research for binary outcomes.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29561,
+    "question": "When comparing a skewed variable like “days of mechanical ventilation” between two independent ICU groups (Protocol X vs. Protocol Y), which test is preferred over an independent t-test?",
+    "options": [
+      "Mann-Whitney U test (with median and IQR reported)",
+      "Paired t-test",
+      "One-way ANOVA",
+      "Pearson correlation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mann-Whitney U is appropriate for two independent groups when data are skewed or non- normal.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29562,
+    "question": "One-liner: What does a “Bimodal Distribution” have?",
+    "options": [
+      "Two distinct peaks/modes in its frequency distribution",
+      "Zero values",
+      "Only one single observation",
+      "A p-value of 1.0"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bimodal distributions often signal two distinct underlying subgroups (e.g., two age clusters or two clinical phenotypes). NORCET & PGI Topic Bank — Statistics Page 6 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29563,
+    "question": "Which measure of central tendency is affected by EVERY value in the dataset?",
+    "options": [
+      "Arithmetic mean",
+      "Median",
+      "Mode",
+      "Interquartile range"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because every score enters the sum `∑x ` , changing any single value changes the arithmetic mean.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29564,
+    "question": "One-liner: What is “Percentile (e.g., 75th percentile / P75)”?",
+    "options": [
+      "The score/value below which a given percentage of ordered observations fall (for P75, 75% of values are at or below it)",
+      "A p-value",
+      "A standard deviation",
+      "A correlation coefficient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Percentiles divide ordered data into hundredths (the 50th percentile is the median; P25 is Q1; P75 is Q3).",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29565,
+    "question": "Why is “Descriptive Statistics” typically presented before “Inferential Statistics” in a research report or table?",
+    "options": [
+      "Describing sample demographics and variable distributions first establishes who was studied and how data behave before testing group differences or associations",
+      "Inferential statistics cannot be printed",
+      "Descriptive statistics is optional",
+      "Order never matters"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Baseline and descriptive summaries orient the reader to the sample and outcome distributions.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29566,
+    "question": "One-liner: What does “Homogeneity of Variance (Equal Variances)” mean?",
+    "options": [
+      "The compared groups have approximately equal variability/spread on the outcome variable (an assumption for standard parametric t-test/ANOVA)",
+      "All patients have the exact same age",
+      "Every p-value equals 0.05",
+      "Sample size is 1"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checking variance equality helps choose standard or Welch/adjusted versions of t/ANOVA.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29567,
+    "question": "Which test assesses linear association between “Serum Creatinine (mg/dL)” and “Estimated Glomerular Filtration Rate (mL/min)” across patients when both variables are continuous?",
+    "options": [
+      "Correlation analysis (such as Pearson r or Spearman ρ depending on distribution)",
+      "Paired t-test",
+      "Chi-square test",
+      "McNemar's test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correlation quantifies strength and direction of relationship between two continuous variables. NORCET & PGI Topic Bank — Statistics Page 7 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29568,
+    "question": "One-liner: What is the formula for “Standard Error of the Mean (SEM)”?",
+    "options": [
+      "`SEM = SD / √n` (sample standard deviation divided by the square root of sample size n)",
+      "`SEM = SD × n`",
+      "`SEM = Mean / SD`",
+      "`SEM = n / SD`"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Larger n reduces SEM because `√n` increases in the denominator.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29569,
+    "question": "If a study compares “Smoking Status (Current, Former, Never)” against “COPD Stage (Mild, Moderate, Severe)” using counts in a table, which test is primary?",
+    "options": [
+      "Chi-square test of association for contingency tables",
+      "Paired t-test",
+      "Simple linear regression",
+      "Wilcoxon signed-rank test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Categorical frequency tables are tested with chi-square (or exact tests when expected counts are small).",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29570,
+    "question": "One-liner: When is a “Paired t-test” used instead of an “Independent-Samples t- test”?",
+    "options": [
+      "When observations are paired/matched—such as before-and-after measurements on the same patients or matched pairs",
+      "When comparing two unrelated wards of different patients",
+      "When data are nominal blood groups",
+      "When there are 5 independent groups"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pairing links two measurements on the same unit or matched pair.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29571,
+    "question": "What is the relationship between “Standard Deviation (SD)” and “Variance”?",
+    "options": [
+      "Standard deviation is the positive square root of variance (`SD = √Variance`), and variance is the square of standard deviation (`Variance = SD2`)",
+      "Variance is the square root of SD",
+      "They are unrelated",
+      "Variance is always negative"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Taking the square root of variance returns dispersion to the original measurement unit.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29572,
+    "question": "One-liner: Which central tendency measure should be used for a “Nominal” variable such as religion, blood group, or ward name?",
+    "options": [
+      "Mode (along with frequency counts and percentages)",
+      "Arithmetic mean",
+      "Median",
+      "Standard deviation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nominal categories lack numerical order or intervals, so mean and median are inappropriate. NORCET & PGI Topic Bank — Statistics Page 8 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29573,
+    "question": "Which central tendency measure is generally best for “Ordinal” data (such as Likert agreement or pain grades) or skewed continuous data?",
+    "options": [
+      "Median (typically reported with IQR or range)",
+      "Arithmetic mean only",
+      "Variance only",
+      "Standard error only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Median resists outliers and suits ranked/ordinal or skewed distributions.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29574,
+    "question": "One-liner: What does “ANOVA” stand for?",
+    "options": [
+      "Analysis of Variance",
+      "Average Number of Variables",
+      "Analysis of Vital Outcomes",
+      "Alternative Null Value"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ANOVA partitions total variance into between-group and within-group components to compare group means.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29575,
+    "question": "If a nurse compares pain scores at 3 time points (baseline, 2 hours, 6 hours) in the SAME group of patients with normal differences, which test fits best?",
+    "options": [
+      "Repeated-measures ANOVA (or Friedman test if non-parametric/ordinal)",
+      "Independent-samples t-test",
+      "Chi-square test",
+      "Pearson r"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Repeated measurements on the same subjects across 3+ time points require repeated- measures ANOVA or Friedman's test.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29576,
+    "question": "One-liner: What does a “χ2 (Chi-Square) statistic” compare in a contingency table?",
+    "options": [
+      "Observed frequencies (O) in each cell against expected frequencies (E) calculated under independence/null hypothesis (`χ2 = ∑ [(O − E)2 / E]`)",
+      "Sample means and SDs",
+      "Medians and IQRs",
+      "Correlation slopes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Larger discrepancies between observed and expected counts yield a larger χ2 value.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29577,
+    "question": "Why is checking data distribution before choosing between parametric and non- parametric tests good statistical practice?",
+    "options": [
+      "Choosing a test suited to measurement scale, independence, and distribution protects valid p- values and accurate summary measures",
+      "Assumptions never matter",
+      "Every test works identically on every dataset",
+      "Distributions do not exist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Matching test choice to data properties improves reliability of statistical inference. NORCET & PGI Topic Bank — Statistics Page 9 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29578,
+    "question": "One-liner: Which measure of dispersion is most sensitive to a single extreme outlier?",
+    "options": [
+      "Range (and SD/variance to a lesser extent than range, whereas IQR is resistant to extreme tail values)",
+      "Interquartile range (IQR)",
+      "Mode",
+      "Median"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the range uses only the maximum and minimum values, an extreme value immediately stretches it.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29579,
+    "question": "In a simple linear regression equation `Ŷ = 50 + 2.5X` , what does `2.5` represent?",
+    "options": [
+      "The regression slope — the average expected change in predicted Y for each 1-unit increase in X",
+      "The p-value",
+      "The sample size",
+      "The standard deviation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The slope b indicates expected change in outcome Y per unit change in predictor X, while intercept `a` is predicted Y when X = 0.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29580,
+    "question": "One-liner: Which statistical test is used to test association between two categorical variables in a contingency table?",
+    "options": [
+      "Chi-square test (or Fisher's exact test for small 2×2 expected counts)",
+      "Paired t-test",
+      "One-way ANOVA",
+      "Wilcoxon signed-rank test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chi-square is the classic test for categorical cross-tabulations.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29581,
+    "question": "Why should statistics be viewed as a tool to aid scientific reasoning rather than a substitute for sound study design and clinical judgment?",
+    "options": [
+      "Statistics cannot rescue a biased sample, confounded design, or unethical study, nor replace clinical judgment about patient care",
+      "Statistics fixes every design flaw automatically",
+      "Clinical judgment is unnecessary",
+      "Design never affects results"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Strong design, ethical conduct, sound statistics, and clinical wisdom work together.",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29582,
+    "question": "One-liner: Which central tendency measure is best for symmetric interval/ratio data without extreme outliers?",
+    "options": [
+      "Arithmetic mean (paired with standard deviation)",
+      "Mode",
+      "Nominal category",
+      "Range alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mean and SD pair naturally for symmetric continuous distributions. NORCET & PGI Topic Bank — Statistics Page 10 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29583,
+    "question": "Which summary rule best guides NORCET/PGI questions on Statistics?",
+    "options": [
+      "Parametric: Independent t-test (2 independent groups), Paired t-test (2 paired/before-after), One- way ANOVA (3+ independent groups), Pearson r; Non-parametric: Mann-Whitney U (2 independent), Wilcoxon signed-rank (2 paired), Kruskal-Wallis (3+ independent), Friedman (3+ repeated), Spearman ρ; Categorical: Chi-square / Fisher's exact",
+      "Confuse Mann-Whitney U with Wilcoxon signed-rank",
+      "Use ANOVA for 2 nominal categories",
+      "Forget that SD = √Variance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mapping each test to its data type, group structure, and parametric/non-parametric status solves core exam questions cleanly. NORCET & PGI Topic Bank — Statistics Page 11 of 11",
+    "subject": "Statistics",
+    "examTag": "Subject-NR-Statistics",
+    "difficulty": "MODERATE"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12257,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the therapeutic serum lithium level for maintenance treatment of Bipolar I Disorder?",
+    "options": [
+      "0.6 to 1.2 mEq/L (up to 1.5 mEq/L in acute mania)",
+      "2.0 to 3.5 mEq/L",
+      "10 to 20 mcg/mL",
+      "50 to 100 mcg/mL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"0.6 to 1.2 mEq/L (up to 1.5 mEq/L in acute mania)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12258,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which dietary and fluid instruction is vital for a patient stabilized on lithium carbonate to prevent toxicity?",
+    "options": [
+      "Maintain consistent normal dietary sodium intake and drink 2.5 to 3 liters of fluid daily",
+      "Follow a strict salt-free diet",
+      "Restrict fluid intake to 1 liter/day",
+      "Take lithium on an empty stomach"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain consistent normal dietary sodium intake and drink 2.5 to 3 liters of fluid daily\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12259,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Hyponatremia, dehydration, thiazide diuretics, and NSAIDs precipitate lithium toxicity because:",
+    "options": [
+      "The kidneys reabsorb lithium alongside sodium in the proximal convoluted tubule when sodium is depleted",
+      "They induce hepatic metabolism of lithium",
+      "They displace lithium from plasma albumin",
+      "They increase intestinal absorption of lithium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The kidneys reabsorb lithium alongside sodium in the proximal convoluted tubule when sodium is depleted\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12260,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient taking lithium has a serum level of 2.1 mEq/L and exhibits coarse hand tremors, ataxia, slurred speech, and persistent diarrhea. What is the priority nursing intervention?",
+    "options": [
+      "Hold the next lithium dose immediately, notify the provider, and prepare for IV normal saline hydration (or hemodialysis if >2.5 mEq/L)",
+      "Administer benztropine 2 mg IM",
+      "Reassure the patient that coarse tremors are harmless",
+      "Administer furosemide 40 mg IV"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold the next lithium dose immediately, notify the provider, and prepare for IV normal saline hydration (or hemodialysis if >2.5 mEq/L)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12261,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Long-term lithium therapy commonly causes which endocrine and renal adverse effects?",
+    "options": [
+      "Hypothyroidism (goiter) and nephrogenic diabetes insipidus (polyuria/polydipsia)",
+      "Hyperthyroidism and SIADH",
+      "Cushing syndrome and renal calculi",
+      "Hyperparathyroidism exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypothyroidism (goiter) and nephrogenic diabetes insipidus (polyuria/polydipsia)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12262,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How is lithium-induced nephrogenic diabetes insipidus managed if lithium must be continued?",
+    "options": [
+      "Amiloride (blocks lithium entry into collecting duct principal cells)",
+      "Desmopressin (DDAVP)",
+      "High-dose furosemide",
+      "Mannitol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Amiloride (blocks lithium entry into collecting duct principal cells)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12263,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Maternal use of lithium during the first trimester of pregnancy is associated with which congenital cardiac malformation?",
+    "options": [
+      "Ebstein's anomaly (apical displacement of the tricuspid valve)",
+      "Tetralogy of Fallot",
+      "Patent ductus arteriosus",
+      "Coarctation of the aorta"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ebstein's anomaly (apical displacement of the tricuspid valve)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12264,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Because lithium requires 1 to 3 weeks to achieve full antimanic efficacy, which medication is commonly co-administered during the first week of acute mania?",
+    "options": [
+      "An atypical antipsychotic (olanzapine/risperidone) or benzodiazepine (lorazepam)",
+      "Fluoxetine",
+      "Amitriptyline",
+      "Levodopa"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"An atypical antipsychotic (olanzapine/risperidone) or benzodiazepine (lorazepam)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12265,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which mood stabilizer is preferred over lithium in rapid-cycling bipolar disorder and mixed episodes?",
+    "options": [
+      "Sodium valproate (Divalproex) or Carbamazepine",
+      "Haloperidol",
+      "Buspirone",
+      "Phenobarbital"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sodium valproate (Divalproex) or Carbamazepine\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12266,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "First-generation (typical) antipsychotics like haloperidol and chlorpromazine exert their antipsychotic action primarily by blocking:",
+    "options": [
+      "Mesolimbic dopamine D2 receptors",
+      "Serotonin 5-HT1A receptors",
+      "GABAA receptors",
+      "NMDA glutamate receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mesolimbic dopamine D2 receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12267,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which extrapyramidal symptom (EPS) appears earliest (within hours to days) after starting haloperidol and presents with oculogyric crisis, torticollis, and laryngospasm?",
+    "options": [
+      "Acute dystonia",
+      "Tardive dyskinesia",
+      "Akathisia",
+      "Pseudoparkinsonism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute dystonia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12268,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient receiving risperidone paces continuously, rocks back and forth, and reports an intense inner sense of restlessness. How is akathisia best treated?",
+    "options": [
+      "Propranolol (beta-blocker) or a benzodiazepine (lorazepam), plus dose reduction",
+      "High-dose haloperidol",
+      "Levodopa",
+      "Fluoxetine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Propranolol (beta-blocker) or a benzodiazepine (lorazepam), plus dose reduction\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12269,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Tardive dyskinesia (TD), characterized by involuntary lip-smacking, tongue protrusion, and choreoathetoid movements after months/years of antipsychotic therapy, is caused by:",
+    "options": [
+      "Supersensitivity and upregulation of nigrostriatal dopamine D2 receptors",
+      "Acute acetylcholine deficiency",
+      "Serotonin depletion",
+      "GABA excess"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Supersensitivity and upregulation of nigrostriatal dopamine D2 receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12270,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are anticholinergics like benztropine CONTRAINDICATED in tardive dyskinesia?",
+    "options": [
+      "Anticholinergics worsen tardive dyskinesia symptoms (use VMAT2 inhibitors like valbenazine or deutetrabenazine instead)",
+      "They cause malignant hyperthermia",
+      "They induce agranulocytosis",
+      "They cause acute renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Anticholinergics worsen tardive dyskinesia symptoms (use VMAT2 inhibitors like valbenazine or deutetrabenazine instead)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12271,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "A patient on haloperidol develops a temperature of 40.4°C, severe \"lead-pipe\" muscle rigidity, autonomic instability, diaphoresis, and elevated serum creatine kinase (CK). What is the diagnosis and priority treatment?",
+    "options": [
+      "Neuroleptic Malignant Syndrome (NMS): stop antipsychotic immediately, initiate aggressive cooling/hydration, and administer dantrolene or bromocriptine",
+      "Serotonin syndrome: give cyproheptadine",
+      "Acute dystonia: give benztropine",
+      "Anticholinergic toxicity: give physostigmine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neuroleptic Malignant Syndrome (NMS): stop antipsychotic immediately, initiate aggressive cooling/hydration, and administer dantrolene or bromocriptine\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 12272,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Second-generation (atypical) antipsychotics treat both positive and negative symptoms of schizophrenia with lower EPS risk because they antagonize:",
+    "options": [
+      "Both serotonin 5-HT2A and dopamine D2 receptors",
+      "Only muscarinic receptors",
+      "Only alpha-1 receptors",
+      "Monoamine oxidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Both serotonin 5-HT2A and dopamine D2 receptors\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12273,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Clozapine is reserved for treatment-resistant schizophrenia because it carries a black box warning for which potentially fatal hematologic complication?",
+    "options": [
+      "Severe neutropenia / agranulocytosis (requires mandatory ANC monitoring)",
+      "Polycythemia vera",
+      "Hemophilia",
+      "Thrombocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe neutropenia / agranulocytosis (requires mandatory ANC monitoring)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12274,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "At what Absolute Neutrophil Count (ANC) threshold must clozapine be immediately interrupted?",
+    "options": [
+      "ANC < 1,000/mm3 (or < 500/mm3 in Benign Ethnic Neutropenia)",
+      "ANC < 4,500/mm3",
+      "ANC > 10,000/mm3",
+      "ANC < 8,000/mm3"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"ANC < 1,000/mm3 (or < 500/mm3 in Benign Ethnic Neutropenia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12275,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Besides agranulocytosis, clozapine carries black box warnings for which serious adverse effects?",
+    "options": [
+      "Myocarditis/cardiomyopathy, seizures (dose-dependent), and severe orthostatic hypotension",
+      "Pulmonary fibrosis",
+      "Nephrolithiasis",
+      "Optic neuritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Myocarditis/cardiomyopathy, seizures (dose-dependent), and severe orthostatic hypotension\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12276,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which atypical antipsychotics carry the highest risk of metabolic syndrome (significant weight gain, hyperglycemia/diabetes, and dyslipidemia)?",
+    "options": [
+      "Clozapine and Olanzapine",
+      "Aripiprazole and Ziprasidone",
+      "Lurasidone and Haloperidol",
+      "Brexpiprazole"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clozapine and Olanzapine\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 12277,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which atypical antipsychotic causes the highest elevation of serum prolactin (galactorrhea, amenorrhea, gynecomastia) due to tight tuberoinfundibular D2 blockade?",
+    "options": [
+      "Risperidone (and Paliperidone)",
+      "Aripiprazole",
+      "Quetiapine",
+      "Clozapine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Risperidone (and Paliperidone)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12278,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Aripiprazole is distinct among atypical antipsychotics because it acts as a:",
+    "options": [
+      "Partial agonist at dopamine D2 and serotonin 5-HT1A receptors",
+      "Pure D2 antagonist",
+      "Selective serotonin reuptake inhibitor",
+      "GABA agonist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Partial agonist at dopamine D2 and serotonin 5-HT1A receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12279,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which atypical antipsychotic requires administration with a meal of at least 350 calories to ensure adequate oral absorption?",
+    "options": [
+      "Lurasidone (and Ziprasidone with ≥500 kcal)",
+      "Olanzapine",
+      "Quetiapine",
+      "Clozapine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lurasidone (and Ziprasidone with ≥500 kcal)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12280,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ziprasidone requires a baseline ECG and serum potassium/magnesium check because it significantly prolongs which ECG interval?",
+    "options": [
+      "QTc interval (risk of Torsades de Pointes)",
+      "PR interval only",
+      "QRS duration only",
+      "ST segment"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"QTc interval (risk of Torsades de Pointes)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12281,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Low-potency typical antipsychotics like chlorpromazine are most strongly associated with which adverse effects?",
+    "options": [
+      "Pronounced sedation, orthostatic hypotension (alpha-1 blockade), anticholinergic effects, and photosensitivity",
+      "Severe extrapyramidal symptoms exclusively",
+      "Weight loss",
+      "Insomnia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pronounced sedation, orthostatic hypotension (alpha-1 blockade), anticholinergic effects, and photosensitivity\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12282,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Thioridazine is rarely used today due to dose-dependent irreversible pigmentary retinopathy and:",
+    "options": [
+      "Severe QTc prolongation and fatal arrhythmias",
+      "Renal failure",
+      "Agranulocytosis",
+      "Pulmonary embolism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Severe QTc prolongation and fatal arrhythmias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12283,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the primary clinical advantage of Long-Acting Injectable (LAI) depot antipsychotics (e.g., haloperidol decanoate, paliperidone palmitate)?",
+    "options": [
+      "Ensures medication adherence and reduces relapse rates in patients with poor oral compliance",
+      "Eliminates all extrapyramidal side effects",
+      "Works within 5 minutes for acute agitation",
+      "Requires no dose titration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ensures medication adherence and reduces relapse rates in patients with poor oral compliance\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12284,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Olanzapine pamoate long-acting injection requires 3-hour post-injection observation in a healthcare facility due to the risk of:",
+    "options": [
+      "Post-injection delirium/sedation syndrome (PDSS) from accidental intravascular entry",
+      "Anaphylactic shock",
+      "Hypertensive crisis",
+      "Acute hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Post-injection delirium/sedation syndrome (PDSS) from accidental intravascular entry\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12285,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which nursing assessment tool is standardized for early detection of Tardive Dyskinesia every 3–6 months in patients on antipsychotics?",
+    "options": [
+      "Abnormal Involuntary Movement Scale (AIMS)",
+      "Glasgow Coma Scale",
+      "Braden Scale",
+      "CIWA-Ar Scale"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abnormal Involuntary Movement Scale (AIMS)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12286,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Smoking cigarettes induces CYP1A2, which significantly decreases plasma levels of which two antipsychotics?",
+    "options": [
+      "Clozapine and Olanzapine",
+      "Risperidone and Paliperidone",
+      "Aripiprazole and Quetiapine",
+      "Haloperidol and Fluphenazine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clozapine and Olanzapine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12287,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which atypical antipsychotic is FDA-approved for treating Parkinson's disease psychosis because it has negligible dopamine D2 affinity (acting as a selective 5-HT2A inverse agonist)?",
+    "options": [
+      "Pimavanserin",
+      "Haloperidol",
+      "Risperidone",
+      "Fluphenazine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Pimavanserin\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12288,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Quetiapine is uniquely favored for psychosis in Parkinson's disease or Lewy body dementia because it has:",
+    "options": [
+      "Very low D2 affinity and rapid dissociation, causing minimal motor worsening",
+      "Potent D2 agonism",
+      "Strong anticholinergic stimulation",
+      "Zero sedative effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Very low D2 affinity and rapid dissociation, causing minimal motor worsening\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12289,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect is frequently reported by patients starting clozapine, particularly at night?",
+    "options": [
+      "Sialorrhea (hypersalivation/drooling) and severe constipation",
+      "Severe xerostomia and diarrhea",
+      "Insomnia and weight loss",
+      "Hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sialorrhea (hypersalivation/drooling) and severe constipation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12290,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why must severe constipation in a patient taking clozapine be treated aggressively?",
+    "options": [
+      "Clozapine's potent anticholinergic/antiserotonergic gut hypomotility can progress to fatal paralytic ileus and bowel ischemia",
+      "Constipation lowers clozapine blood levels",
+      "It causes agranulocytosis",
+      "It triggers mania"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clozapine's potent anticholinergic/antiserotonergic gut hypomotility can progress to fatal paralytic ileus and bowel ischemia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12291,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "All antipsychotics carry an FDA black box warning against use in elderly patients with dementia-related psychosis due to:",
+    "options": [
+      "Increased mortality (primarily from cardiovascular events and infections)",
+      "Accelerated memory recovery",
+      "Severe hypoglycemia",
+      "Hypothyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Increased mortality (primarily from cardiovascular events and infections)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12292,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When drawing a blood sample for serum lithium concentration, the nurse should collect the specimen:",
+    "options": [
+      "As a trough level, 12 hours after the last evening dose",
+      "30 minutes after the morning dose",
+      "Immediately after lunch",
+      "Randomly at any time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"As a trough level, 12 hours after the last evening dose\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12293,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Benign, fine postural hand tremor occurring early in lithium therapy is best managed by:",
+    "options": [
+      "Reassurance, dose division/sustained-release formulation, or low-dose propranolol (after ruling out toxic lithium levels)",
+      "Immediate hemodialysis",
+      "Administering benztropine",
+      "Stopping lithium permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reassurance, dose division/sustained-release formulation, or low-dose propranolol (after ruling out toxic lithium levels)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12294,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which drug is a combination of olanzapine and samidorphan approved to mitigate olanzapine-induced weight gain?",
+    "options": [
+      "Olanzapine/samidorphan (samidorphan is a mu-opioid antagonist)",
+      "Olanzapine/fluoxetine",
+      "Risperidone/benztropine",
+      "Clozapine/lithium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Olanzapine/samidorphan (samidorphan is a mu-opioid antagonist)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12295,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pseudoparkinsonism caused by typical antipsychotics presents with bradykinesia, cogwheel rigidity, and pill-rolling tremor, and is treated with:",
+    "options": [
+      "Benztropine or Trihexyphenidyl (central anticholinergics) or Amantadine",
+      "Levodopa (avoided because it worsens psychosis)",
+      "Haloperidol",
+      "Lithium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Benztropine or Trihexyphenidyl (central anticholinergics) or Amantadine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12296,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which baseline and periodic metabolic parameters must be monitored in all patients taking second-generation antipsychotics?",
+    "options": [
+      "Weight/BMI, waist circumference, fasting blood glucose/HbA1c, and fasting lipid panel",
+      "Serum iron and ferritin only",
+      "Serum ammonia only",
+      "Coagulation profile"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weight/BMI, waist circumference, fasting blood glucose/HbA1c, and fasting lipid panel\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12297,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the mechanism of action of lithium in bipolar disorder?",
+    "options": [
+      "Inhibits inositol monophosphatase (depleting PIP2) and inhibits glycogen synthase kinase-3 beta (GSK-3β)",
+      "Blocks dopamine D2 receptors",
+      "Stimulates GABAA receptors",
+      "Inhibits monoamine oxidase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibits inositol monophosphatase (depleting PIP2) and inhibits glycogen synthase kinase-3 beta (GSK-3β)\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12298,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which anticonvulsant mood stabilizer is especially effective for acute bipolar depression and maintenance therapy without causing weight gain, but requires slow titration to prevent Stevens-Johnson syndrome?",
+    "options": [
+      "Lamotrigine",
+      "Valproate",
+      "Topiramate",
+      "Gabapentin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lamotrigine\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12299,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which symptom in a patient taking clozapine requires an immediate STAT Complete Blood Count (CBC) with differential?",
+    "options": [
+      "Fever, sore throat, mouth ulcers, or flu-like symptoms (signs of infection from neutropenia)",
+      "Mild daytime drowsiness",
+      "Increased appetite",
+      "Nocturnal drooling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fever, sore throat, mouth ulcers, or flu-like symptoms (signs of infection from neutropenia)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12300,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cariprazine and brexpiprazole belong to which pharmacological subclass of antipsychotics?",
+    "options": [
+      "Dopamine D2/D3 receptor partial agonists",
+      "First-generation phenothiazines",
+      "Butyrophenones",
+      "Tricyclic antidepressants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dopamine D2/D3 receptor partial agonists\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12301,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Chlorpromazine was historically used to treat intractable hiccups due to its inhibitory action on:",
+    "options": [
+      "Central dopamine and medullary emetic/phrenic reflex pathways",
+      "Gastric parietal cells",
+      "Diaphragmatic nicotinic receptors",
+      "Carotid baroreceptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central dopamine and medullary emetic/phrenic reflex pathways\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12302,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which symptom distinguishes Neuroleptic Malignant Syndrome (NMS) from Serotonin Syndrome?",
+    "options": [
+      "NMS presents with severe \"lead-pipe\" rigidity and hyporeflexia/bradykinesia, whereas Serotonin Syndrome presents with hyperreflexia, clonus, and myoclonus",
+      "NMS causes hypothermia",
+      "Serotonin syndrome has normal reflexes",
+      "NMS has normal creatine kinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NMS presents with severe \"lead-pipe\" rigidity and hyporeflexia/bradykinesia, whereas Serotonin Syndrome presents with hyperreflexia, clonus, and myoclonus\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12303,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Asenapine is an atypical antipsychotic administered exclusively via which route because swallowing it results in <2% bioavailability due to extensive first-pass metabolism?",
+    "options": [
+      "Sublingual tablet (do not eat or drink for 10 minutes after placement)",
+      "Intramuscular",
+      "Transdermal patch",
+      "Oral enteric-coated capsule"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sublingual tablet (do not eat or drink for 10 minutes after placement)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12304,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which laboratory tests are mandatory before initiating lithium therapy?",
+    "options": [
+      "Renal function tests (BUN, creatinine), Thyroid function tests (TSH), electrolytes, ECG (if >40 yrs), and pregnancy test",
+      "Serum uric acid and amylase",
+      "Sputum culture",
+      "Bone marrow biopsy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Renal function tests (BUN, creatinine), Thyroid function tests (TSH), electrolytes, ECG (if >40 yrs), and pregnancy test\". Psychiatric nursing prioritizes patient safety, non-judgmental therapeutic communication, reality orientation, and close monitoring for medication toxicity."
+  },
+  {
+    "id": 12305,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "High-potency typical antipsychotics (haloperidol, fluphenazine) have high affinity for D2 receptors and low affinity for M1/H1/alpha-1 receptors, resulting in:",
+    "options": [
+      "High incidence of extrapyramidal symptoms (EPS) and minimal sedation/anticholinergic effects",
+      "Severe sedation and minimal EPS",
+      "Severe weight gain",
+      "Severe hypotension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High incidence of extrapyramidal symptoms (EPS) and minimal sedation/anticholinergic effects\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12306,
+    "examTags": [
+      "PHARM_ANTIMANIC_ANTIPSYCHOTIC_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which FDA-approved medication treats tardive dyskinesia by reversibly inhibiting Vesicular Monoamine Transporter 2 (VMAT2)?",
+    "options": [
+      "Valbenazine (or Deutetrabenazine)",
+      "Benztropine",
+      "Trihexyphenidyl",
+      "Propranolol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Valbenazine (or Deutetrabenazine)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  }
+]

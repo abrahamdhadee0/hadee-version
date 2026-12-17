@@ -1,0 +1,902 @@
+[
+  {
+    "id": 25487,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "An abrasion (scrape/graze) is produced primarily by:",
+    "options": [
+      "Friction or tangential/crushing mechanical contact removing or flattening superficial epidermis",
+      "High-voltage electrical current alone",
+      "Submersion in warm water",
+      "Bacterial fermentation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abrasions involve disruption of the superficial epidermis from tangential sliding or direct crushing contact.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25488,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is an abrasion often valuable in forensic injury interpretation?",
+    "options": [
+      "Its direction, pattern, or embedded foreign material can indicate direction of force or the object involved",
+      "It always indicates death from poisoning",
+      "It penetrates deep into bone marrow",
+      "It is identical to a surgical incision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abrasions frequently preserve directionality (such as epidermal tagging) and patterned imprints of the impacting surface.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25489,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A contusion (bruise) results mainly from:",
+    "options": [
+      "Rupture of small blood vessels in the skin, subcutaneous tissue, or deeper structures with extravasation of blood into surrounding tissues",
+      "Complete severing of the spinal cord",
+      "Inhalation of steam",
+      "Loss of hair follicles only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blunt trauma ruptures small vessels, allowing blood to infiltrate tissues without necessarily breaking the overlying skin.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25490,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is visually \"dating\" a bruise by color alone limited in forensic practice?",
+    "options": [
+      "Color evolution varies widely between individuals, bruise depth, and sites, and multiple hues can coexist in one bruise",
+      "Bruises never change color",
+      "Color tells the exact minute of injury in every case",
+      "Bruises only occur after death"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hemoglobin breakdown varies across people and tissues, so color-based age estimates are approximate and best combined with histology when needed. Forensic Traumatology — 50 Multiple Choice Questions Page 1 of 12",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25491,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A laceration (tear) differs from an incised wound primarily in that a laceration:",
+    "options": [
+      "Is caused by blunt tearing/crushing/stretching forces, with irregular/bruised margins, tissue bridges across the floor, and abraded edges",
+      "Is caused by a sharp blade with smooth, unbruised margins and no tissue bridges",
+      "Never bleeds",
+      "Only occurs on the palms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blunt force stretches or crushes skin beyond its tensile limit, producing ragged/bruised edges and bridging vessels/nerves/fibers.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25492,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What are \"tissue bridges\" in a wound, and which wound type typically shows them?",
+    "options": [
+      "Intact strands of blood vessels, nerves, or fibrous tissue spanning across the wound base/walls, characteristic of lacerations rather than sharp incised wounds",
+      "Metal clips placed by surgeons",
+      "Dry scabs over a rash",
+      "Calcified plaques in arteries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sharp blades cleanly divide tissue strands in their path, whereas blunt tearing leaves stretched strands (\"bridges\") across lacerations.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25493,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "An incised wound (cut) characteristically has:",
+    "options": [
+      "Clean, smooth, unbruised margins, absence of tissue bridges, and length greater than depth",
+      "Heavy surrounding bruising, ragged edges, and abundant tissue bridges",
+      "A circular burnt collar with soot",
+      "A fractured femur"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A sharp edge cleanly severs skin and underlying tissues along its path.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25494,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A stab wound (puncture-incised wound) is distinguished by:",
+    "options": [
+      "Depth exceeding its length on the skin surface, produced by a pointed/bladed or thrusting instrument",
+      "Width of 50 cm with depth of 1 mm",
+      "Absence of any penetration",
+      "Origin solely from lightning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Stab wounds penetrate deeper than their surface length and track into underlying tissues or cavities.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25495,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Hesitation marks\" (hesitation cuts/wounds) are classically seen:",
+    "options": [
+      "Near self-inflicted (often suicidal) sharp-force wounds as superficial, parallel, less forceful cuts or scratches",
+      "Only on the back between the shoulder blades in every homicide",
+      "Inside the stomach lining",
+      "In accidental falls downstairs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Superficial parallel cuts near a deeper fatal sharp-force wound can suggest hesitation or repeated attempts in self-inflicted injury, though context is always assessed. Forensic Traumatology — 50 Multiple Choice Questions Page 2 of 12",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25496,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Defensive wounds (active or passive) are most commonly located on:",
+    "options": [
+      "Ulnar borders of forearms, backs/palms of hands, fingers, and sometimes lateral/posterior limbs as a victim tries to shield against or grab a weapon/assailant",
+      "The tip of the nose only",
+      "The soles of shoes",
+      "The middle of the tongue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Raising arms or grasping a blade/object commonly injures hands, wrists, and forearms during assault.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25497,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In close-range firearm discharge (contact or near-contact gunshot wound), what may be seen around an entrance wound?",
+    "options": [
+      "Muzzle imprint/contusion, soot/blackening, singeing/scorching of hair or skin, and gunpowder stippling (tattooing) depending on range",
+      "Absence of any wound tract",
+      "Healed scar tissue from ten years ago",
+      "Frostbite"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Discharge residue (flame/heat, soot, unburnt/burning propellant particles) varies with muzzle-to- target distance and clothing layers.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25498,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Gunpowder stippling\" (tattooing) differs from soot blackening in that stippling:",
+    "options": [
+      "Is caused by tiny burning/unburnt propellant particles embedding into the epidermis and cannot be wiped away easily with a wet sponge",
+      "Washes off completely with plain water",
+      "Only occurs at 100 meters distance",
+      "Is caused by water droplets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Embedded gunpowder grains produce punctate abrasions/staining that resist simple wiping, indicating intermediate/close range.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25499,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A classic feature of many entrance gunshot wounds on bare skin is:",
+    "options": [
+      "An abrasion collar (abrasion rim) around the defect caused by bullet indentation and friction against the skin",
+      "A large everted tag of fat protruding outward in every case",
+      "Absence of any defect",
+      "Green moss growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "As the bullet indents and perforates skin, it abrades the margin immediately adjacent to the hole, forming an abrasion collar.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25500,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Exit gunshot wounds compared with entrance wounds are often:",
+    "options": [
+      "More irregular or stellate/everted without soot or stippling, though they can vary widely if the bullet is deformed, fragments, or the exit site is supported against a hard surface",
+      "Always smaller and surrounded by gunpowder stippling",
+      "Always circular with a 5 mm soot ring",
+      "Impossible when a bullet passes through the body Forensic Traumatology — 50 Multiple Choice Questions Page 3 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Exit wounds frequently show everted margins and lack gunshot residue, but shored exit sites or tumbling/fragmenting projectiles can alter appearance.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25501,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is a \"shored\" exit wound?",
+    "options": [
+      "An exit wound whose skin is supported against a firm surface (such as tight clothing, a wall, or a seat back), producing an abrasion around the exiting defect",
+      "A wound caused by a boat anchor",
+      "A wound on the shore of a lake",
+      "A wound that does not exit"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Resistance from an opposing surface presses skin against the exiting projectile, creating an abraded border around the exit wound.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25502,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is tracking the internal wound path (trajectory) through organs and bones vital in gunshot cases?",
+    "options": [
+      "It establishes direction of travel, identifies injured vital structures/cause of death, and helps correlate with scene/position accounts",
+      "It determines blood type",
+      "It replaces X-rays or CT scans",
+      "It predicts weather"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tracing the wound tract links external wounds to internal lethal damage and bullet path/direction.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25503,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In thermal burns, which depth involves the full thickness of the epidermis and dermis, often appearing leathery, white/charred, or painless due to nerve destruction?",
+    "options": [
+      "Full-thickness (third-degree) burn",
+      "Superficial (first-degree) erythema alone",
+      "Simple sun-tanning without erythema",
+      "Benign freckle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Full-thickness burns destroy the entire dermis and dermal nerve endings, producing insensate, leathery or charred eschar.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25504,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Scalds differ from flame burns in that scalds are caused by:",
+    "options": [
+      "Hot liquids or steam rather than dry flame/radiant heat",
+      "X-rays",
+      "Subzero temperatures",
+      "Electric shock alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Scalds result from hot fluids or steam and often show flow/drip patterns or immersion demarcations. Forensic Traumatology — 50 Multiple Choice Questions Page 4 of 12",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25505,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Pugilistic attitude\" (boxing posture) in a severely burned body is caused by:",
+    "options": [
+      "Heat-induced coagulation and shortening/contraction of muscle fibers (stronger flexors than extensors), and can occur in both antemortem and postmortem fire exposure",
+      "Voluntary self-defense right before death in every case",
+      "Rigor mortis from cold water",
+      "Fracture of all ribs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thermal muscle contraction flexes elbows, hips, and knees; it is a heat artifact and does not prove the person was alive when burned.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25506,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Heat epidural hematoma (thermal epidural hematoma) at autopsy of a burned body occurs due to:",
+    "options": [
+      "Heat expansion and extrusion of blood/fluid from dural sinuses/diploe into the epidural space, typically with a characteristic brownish/chocolate appearance and absence of overlying skull fracture",
+      "A massive blow from a hammer",
+      "Vitamin K deficiency",
+      "Hypertension alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intense head heat can shrink dura and extrude blood into the epidural space without blunt cranial fracture.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25507,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Electrical burns (Joule burns) at the point of contact may show:",
+    "options": [
+      "Pale/blanched or charred skin with a raised rim, central depression, or metallization/blistering, alongside potential internal/cardiac/respiratory effects",
+      "Only a broken fingernail",
+      "Sudden hair straightening",
+      "No effect on heart rhythm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Electrical current generates Joule heat and cell membrane injury, with fatal risk mainly from ventricular fibrillation or respiratory arrest.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25508,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "with: \"Arborescent\" (fern-like / Lichtenberg) skin markings are classically associated",
+    "options": [
+      "Lightning strike",
+      "Simple paper cut",
+      "Sunburn",
+      "Mild dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fern-leaf/arborescent skin patterns are transient superficial marks linked to lightning strikes.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25509,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Vital reaction\" in forensic pathology refers to:",
+    "options": [
+      "Tissue or systemic responses indicating that an injury was inflicted while the person was alive (such as significant hemorrhage/infiltration, inflammation, or early repair)",
+      "Decomposition after two weeks",
+      "Color of clothing",
+      "Room temperature Forensic Traumatology — 50 Multiple Choice Questions Page 5 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vital reactions reflect active circulation and cellular response at the time of injury, though borderline cases require careful microscopic correlation.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25510,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is distinguishing antemortem injuries from postmortem damage critical?",
+    "options": [
+      "Postmortem handling, animal scavenging, or transport can damage a body after death and must not be mistaken for injuries contributing to death",
+      "Postmortem marks always bleed heavily",
+      "Antemortem wounds never heal",
+      "There is no legal difference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurately separating antemortem trauma from postmortem changes prevents misattributing cause or mechanism of death.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25511,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Gaping\" of a sharp wound is influenced primarily by:",
+    "options": [
+      "Severing of elastic skin fibers (Langer/cleavage lines) and underlying muscle contraction",
+      "Atmospheric pressure on Mars",
+      "Presence of a wristwatch",
+      "Eye color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elastic tension in skin and divided muscle fibers pull wound edges apart, especially when cut perpendicular to tension lines.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25512,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Tailing\" of an incised wound often indicates:",
+    "options": [
+      "A shallower trailing extension at the end of the blade's path as the knife exits or lifts from the skin (interpreted cautiously with other signs)",
+      "A tail growing from the spine",
+      "A gunshot exit",
+      "A second victim"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A shallow trailing scrape/cut can occur toward the terminal part of a slash/incised stroke.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25513,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In blunt pedestrian-vehicle collisions, estimate: \"bumper fractures\" of the tibia/fibula help",
+    "options": [
+      "Approximate height of vehicle impact on the lower leg (and potential direction/stance when correlated with clothing/vehicle damage)",
+      "Exact age of the car in years",
+      "Driver's favorite color",
+      "Blood alcohol of a bystander"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lower-leg impact fractures correspond to bumper height and help reconstruct pedestrian-vehicle contact mechanics. Forensic Traumatology — 50 Multiple Choice Questions Page 6 of 12",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25514,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Patterned injuries\" are forensic injuries that:",
+    "options": [
+      "Reproduce the shape, texture, or dimensions of the causative object or surface (such as tread patterns, belts, knuckles, or wire)",
+      "Appear randomly with no relationship to force",
+      "Occur only in dreams",
+      "Are invisible on examination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Patterned abrasions or contusions can match specific tools, weapons, or surfaces.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25515,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A \"degloving\" injury involves:",
+    "options": [
+      "Avulsion/stripping of a large flap of skin and subcutaneous tissue away from underlying fascia/muscle, often from shearing or rotational forces",
+      "Putting on two pairs of gloves",
+      "A tiny pinprick",
+      "Mild scaling of the scalp"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Shearing forces can detach skin and subcutaneous tissue from deeper planes, risking tissue necrosis and blood loss.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25516,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Fat embolism syndrome after long-bone fractures typically presents after a lucid/free interval with:",
+    "options": [
+      "Respiratory distress/hypoxemia, neurological changes/confusion, and a petechial rash (often over chest/axillae/conjunctivae)",
+      "Isolated toothache",
+      "Immediate hair regrowth",
+      "Chronic constipation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fat globules and inflammatory mediators from marrow/trauma can cause pulmonary, cerebral, and cutaneous petechial manifestations.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25517,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which sharp-force wound characteristic helps estimate minimum blade width?",
+    "options": [
+      "Surface wound length (noting skin elasticity/gaping and movement during thrust/withdrawal can make the wound slightly narrower or wider than the blade)",
+      "Color of the hospital wall",
+      "Victim's shoe size",
+      "Heart rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wound dimensions reflect blade geometry modified by skin elasticity, thrust angle, and movement, so experts state ranges/consistency rather than exact certainty.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25518,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is examining all clothing before removal important in trauma and gunshot cases?",
+    "options": [
+      "Clothing preserves tear/cut alignment, soot/stippling filtration patterns, trace fibers/glass/paint, and gunshot residue",
+      "Clothes are never relevant in forensic cases",
+      "Removing clothes randomly destroys nothing",
+      "Clothing changes bone density Forensic Traumatology — 50 Multiple Choice Questions Page 7 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clothing can trap gunshot residue, show whether a garment protected skin from stippling, and align with wound locations.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25519,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is a \"chop wound\"?",
+    "options": [
+      "A deep wound produced by a heavy instrument with a sharp or edged blade (such as an axe, cleaver, or machete) combining sharp cutting and heavy blunt force, often with underlying bone grooving/fracture",
+      "A tiny mosquito bite",
+      "A sunburn on the shoulder",
+      "A mild bruise on the toe"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chop wounds reflect high kinetic energy from a heavy edged implement, frequently marking or fracturing underlying bone.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25520,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In sharp-force trauma, a single-edged blade versus a double-edged blade may leave:",
+    "options": [
+      "One sharper/pointed end and one blunter/squared or rounded/fishtail end for single-edged blades, versus two sharper/pointed ends for double-edged blades (subject to skin tension/movement)",
+      "Identical marks in every wound regardless of mechanics",
+      "Only circular holes",
+      "No wound at all"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Blade edge geometry influences wound angles, though skin elasticity and blade rotation/withdrawal can modify appearances.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25521,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Contrecoup\" injury in blunt head trauma refers to:",
+    "options": [
+      "Brain injury occurring on the side opposite to the site of impact",
+      "An injury to the big toe",
+      "A burn on the forearm",
+      "A fractured rib"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acceleration/deceleration forces cause the brain to strike or experience shear/tensile stress opposite the impact site (\"contrecoup\") as well as at the impact site (\"coup\").",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25522,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is thorough documentation of wound location using anatomical landmarks and measurements essential?",
+    "options": [
+      "It allows accurate localization, comparison across examinations, and reconstruction independent of subjective labels",
+      "Measurements are purely decorative",
+      "Landmarks are identical on every millimeter of skin",
+      "Descriptions replace diagrams"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Precise dimensions (length, width, depth/tract) and fixed anatomical landmarks provide clear, verifiable records. Forensic Traumatology — 50 Multiple Choice Questions Page 8 of 12",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25523,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In blunt abdominal trauma, which solid organs are particularly prone to laceration or subcapsular hematoma?",
+    "options": [
+      "Spleen and liver (as well as kidneys)",
+      "Cornea and lens",
+      "Fingernails",
+      "Eardrum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "The spleen and liver are relatively large, friable solid organs vulnerable to blunt deceleration and compression forces.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25524,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "\"Graze\" or \"tangential\" gunshot wounds occur when:",
+    "options": [
+      "A projectile skims obliquely across the skin surface, producing an elongated shallow abrasion/groove rather than a deep perforating hole",
+      "A bullet stops inside the heel",
+      "No projectile is fired",
+      "A knife is used"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tangential passage abrades/grooves the skin along the path of the grazing bullet.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25525,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is postmortem radiography (X-ray or CT) valuable in gunshot and blast trauma?",
+    "options": [
+      "It locates retained projectiles/fragments, tracks bullet paths, identifies fractures, and helps avoid needle/scalpel hazards during autopsy",
+      "It replaces internal examination completely",
+      "It removes bullets automatically",
+      "It prevents decomposition"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Imaging maps retained metallic fragments and fractures before dissection, aiding recovery and examiner safety.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25526,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Hypothermia (cold exposure) in trauma or outdoor settings can lead to:",
+    "options": [
+      "Shivering followed by lethargy/confusion, paradoxical undressing or terminal burrowing in some cases, dysrhythmias, and frostbite/non-freezing cold injury",
+      "Immediate sweating and sunburn",
+      "Increased muscle strength",
+      "Hyperglycemia only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progressive cooling depresses central nervous and cardiac function and can cause peripheral cold injuries.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25527,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is a \"penetrating\" wound versus a \"perforating\" wound?",
+    "options": [
+      "A penetrating wound enters an organ or body cavity without exiting the other side; a perforating wound passes completely through (entering and exiting)",
+      "They mean the exact opposite in every textbook",
+      "Perforating wounds never enter skin",
+      "Penetrating wounds only occur on fingernails Forensic Traumatology — 50 Multiple Choice Questions Page 9 of 12"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Penetration enters into a structure/cavity, whereas perforation passes all the way through with an entrance and exit.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25528,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why is severe hemorrhage a major cause of early death in trauma?",
+    "options": [
+      "Rapid blood loss reduces intravascular volume and oxygen delivery, causing hypovolemic/hemorrhagic shock and organ hypoperfusion",
+      "Blood loss increases oxygen delivery",
+      "Hemorrhage only affects hair color",
+      "Bleeding stops instantly in all large vessels"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Loss of circulating blood volume compromises cardiac output and tissue perfusion, leading to hemorrhagic shock.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25529,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "In a fall from height, which factors influence injury patterns?",
+    "options": [
+      "Height of fall, landing surface firmness/slope, body orientation at impact, intermediate impacts, and individual factors such as age and bone density",
+      "Color of the sky alone",
+      "Victim's favorite music",
+      "Number of buttons on a shirt"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impact mechanics, surface properties, posture on landing, and victim characteristics shape fracture and organ injury patterns.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25530,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is an \"abrasion-contusion\"?",
+    "options": [
+      "A blunt injury combining superficial epidermal abrasion with underlying dermal/subcutaneous hemorrhage (bruising)",
+      "A purely fungal skin infection",
+      "A healed bone callous",
+      "A normal birthmark"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Direct blunt impact frequently abrades the surface while bruising deeper tissues beneath.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25531,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Why should a forensic pathologist avoid over-interpreting exact weapon dimensions from a single wound?",
+    "options": [
+      "Tissue elasticity, stretching, movement, angle of entry, and post-injury changes influence wound shape and size",
+      "Wounds always measure to the exact tenth of a millimeter of the blade",
+      "Weapons never bend or move",
+      "Measurements have no limits"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Biomechanical factors and tissue dynamics affect wound dimensions, requiring cautious, bounded interpretation. Forensic Traumatology — 50 Multiple Choice Questions Page 10 of 12",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25532,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "A \"bite mark\" in forensic trauma evaluation requires:",
+    "options": [
+      "Careful documentation, swabbing for saliva/DNA where appropriate, and cautious specialist evaluation recognizing tissue distortion and limitations",
+      "Assuming every semicircular mark is a human bite",
+      "Swabbing after washing with bleach",
+      "Ignoring dental/medical context"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Skin elasticity and curvature distort bite impressions; DNA swabbing and cautious scientific assessment are essential.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25533,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "What is \"delayed death\" following trauma?",
+    "options": [
+      "Death occurring days, weeks, or longer after the initial injury due to complications such as infection/sepsis, thromboembolism, organ failure, or hemorrhage",
+      "Death occurring before the injury",
+      "Death caused by no event at all",
+      "A typographical error on a certificate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Establishing a causal link between initial trauma and delayed fatal complications requires careful clinical and pathological review.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25534,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "Which wound feature is characteristic of a sharp incised/stab wound as opposed to a blunt laceration?",
+    "options": [
+      "Smooth, clean edges without crushing/bridging across the wound floor",
+      "Ragged margins with intact bridging vessels and nerves",
+      "Extensive surrounding crush bruising in every superficial cut",
+      "Powder tattooing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sharp instruments divide tissue cleanly rather than tearing around intact bridges.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25535,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "When documenting multiple injuries on a body, why is numbering or mapping each injury systematically important?",
+    "options": [
+      "It prevents confusion or omission and allows clear cross-referencing between written notes, diagrams, photographs, and internal findings",
+      "It makes the report longer for no reason",
+      "Numbers replace descriptions",
+      "It is only done for fingernails"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systematic numbering/mapping keeps complex trauma records organized and traceable.",
+    "topic": "Forensic Traumatology"
+  },
+  {
+    "id": 25536,
+    "examTags": [
+      "subject_forensic_traumatology",
+      "forensic_traumatology_mock_test"
+    ],
+    "subject": "Forensic Nursing & Indian Laws",
+    "text": "The core task of forensic traumatology is to:",
+    "options": [
+      "Characterize injuries accurately, determine their mechanism and timing/vitality where possible, evaluate contribution to cause of death, and communicate objective findings clearly",
+      "Assign criminal blame on behalf of the court",
+      "Alter findings to fit a preferred story",
+      "Omit negative or normal findings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Objective characterization, mechanism/causality evaluation, and clear reporting are central to forensic traumatology. Forensic Traumatology — 50 Multiple Choice Questions Page 11 of 12 Wound Type Comparison Injury Type Typical Mechanism Key Distinguishing Features Abrasion Tangential friction or crushing contact Superficial epidermal loss/scrape; directionality & patterned imprints Contusion Blunt force rupturing small vessels Subcutaneous/deep blood extravasation; color/tissue changes over time Laceration Blunt tearing/stretching/crushing Irregular/bruised margins, abraded edges, intact tissue bridges Incised / Stab Wound Sharp blade or pointed/cutting object Clean/unbruised edges, no tissue bridges; stab depth > surface length Forensic Traumatology — 50 Multiple Choice Questions Page 12 of 12",
+    "topic": "Forensic Traumatology"
+  }
+]

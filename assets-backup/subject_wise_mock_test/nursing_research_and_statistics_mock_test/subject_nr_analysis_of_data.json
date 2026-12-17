@@ -1,0 +1,752 @@
+[
+  {
+    "id": 29484,
+    "question": "After collecting 150 questionnaires on hand-hygiene knowledge, a nurse researcher checks every sheet for skipped pages, illegible handwriting, out-of-range codes, and inconsistent responses before entering data into the spreadsheet. What step is this?",
+    "options": [
+      "Data editing and cleaning (data preparation/verification)",
+      "Formulating the research problem",
+      "Random assignment",
+      "Literature searching"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Data editing and cleaning catch errors, inconsistencies, and completeness issues before statistical analysis begins.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29485,
+    "question": "One-liner: What is “Coding” in quantitative data analysis?",
+    "options": [
+      "Assigning numerical codes or structured category labels to responses/variables (e.g., Male = 1, Female = 2; Yes = 1, No = 0) so data can be organized, entered, and analyzed systematically",
+      "Encrypting hospital doors",
+      "Writing a surgical consent note",
+      "Measuring blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "A codebook documents variable names, code values, missing-value codes, and measurement scales consistently.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29486,
+    "question": "In a survey of 200 antenatal mothers, 12 participants left the item on “monthly family income” blank. How should missing values be handled during data entry and analysis?",
+    "options": [
+      "Assign a distinct missing-value code (rather than typing “0” which could be mistaken for zero rupees), report missing counts transparently, and choose an appropriate missing-data approach",
+      "Type “0” for every blank cell so every row has a number",
+      "Invent average numbers to hide blanks without mentioning them",
+      "Delete the entire study"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Conflating missing data with zero distorts averages and counts; transparent reporting of missingness is essential.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29487,
+    "question": "One-liner: What is a “Master Chart (Master Data Sheet)” in nursing research?",
+    "options": [
+      "A comprehensive row-by-column summary table/matrix compiling all coded variables across all study subjects (each row typically representing one subject/case and each column one variable)",
+      "A nursing shift duty roster",
+      "An ECG strip",
+      "A medication administration chart NORCET & PGI Topic Bank — Analysis of Data Page 1 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Master charts organize raw coded data systematically for verification and statistical computation.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29488,
+    "question": "What is the difference between a “Frequency Distribution Table” and a “Cross- Tabulation (Contingency Table)”?",
+    "options": [
+      "A frequency table displays counts and percentages for ONE variable at a time; a cross-tabulation displays joint counts/percentages across TWO (or more) variables simultaneously (e.g., qualification vs. hand-hygiene compliance)",
+      "Cross-tabulation works only for one single number",
+      "Frequency tables cannot show percentages",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cross-tabulations examine bivariate or multivariable distributions and often pair with chi- square testing for categorical data.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29489,
+    "question": "One-liner: What is “Thematic Analysis” in qualitative data analysis?",
+    "options": [
+      "A systematic method of familiarizing oneself with narrative data (such as interview transcripts), generating codes, grouping codes into broader categories/themes, and reviewing/defining themes capturing core meanings",
+      "Calculating mean and standard deviation",
+      "Drawing a normal bell curve",
+      "Running a t-test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thematic analysis identifies recurring patterns of meaning across qualitative accounts while preserving participant context.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29490,
+    "question": "One-liner: What is “Qualitative Content Analysis”?",
+    "options": [
+      "Systematic classification and coding of textual, visual, or verbal communication into content categories (manifest/explicit content and/or latent/underlying meaning)",
+      "Measuring serum sodium",
+      "Counting pulse rate",
+      "Calibrating a glucometer"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Content analysis organizes text/documents/transcripts into structured categories systematically.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29491,
+    "question": "Why should data entry be verified (such as double data entry or range/consistency checks) before running inferential statistics?",
+    "options": [
+      "Typographical or transcription errors during manual entry can distort means, percentages, correlations, or p-values",
+      "Entry errors always cancel out to zero",
+      "Verification is only needed for 1-subject studies",
+      "Statistics corrects typos automatically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clean, accurately entered data is the foundation of valid statistical results (“garbage in, garbage out”). NORCET & PGI Topic Bank — Analysis of Data Page 2 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29492,
+    "question": "One-liner: What is a “Codebook” in quantitative research?",
+    "options": [
+      "A reference guide listing every variable, its exact question/item link, permitted codes/units, scale level, and missing-data code conventions",
+      "A hospital pharmacy catalog",
+      "A patient discharge summary",
+      "An ethics approval letter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Codebooks ensure consistent coding across team members and statistical software files.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29493,
+    "question": "When grouping continuous ages (e.g., 18 to 75 years) into class intervals for a grouped frequency table, which rule is essential?",
+    "options": [
+      "Class intervals should be mutually exclusive (non-overlapping, e.g., 20–29, 30–39) and exhaustive so every value falls cleanly into one category without ambiguity",
+      "Intervals should overlap arbitrarily like 20–30 and 25–35 with unclear placement",
+      "Leave out half the patients",
+      "Use random unstated boundaries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Mutually exclusive and exhaustive categories prevent double-counting or unclassifiable observations.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29494,
+    "question": "One-liner: What does “Percentage (%)” represent in descriptive data presentation?",
+    "options": [
+      "A proportion expressed per 100 (`(part / total) × 100`), always best reported alongside the raw numerator and denominator (n/N) so sample size is transparent",
+      "A p-value",
+      "A standard deviation",
+      "A correlation coefficient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reporting both n and % (e.g., `18/30, 60.0%`) avoids misinterpreting percentages from very small denominators.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29495,
+    "question": "Which data-analysis step comes FIRST after data collection is completed?",
+    "options": [
+      "Data preparation/cleaning, verification, coding, and tabulation",
+      "Writing final clinical policy without examining data",
+      "Destroying raw data",
+      "Publishing before checking accuracy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Organizing, editing, coding, and tabulating precede descriptive and inferential analysis.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29496,
+    "question": "One-liner: What is “Reverse Coding (Reverse Scoring)” on a Likert scale?",
+    "options": [
+      "Flipping score values on negatively worded items (e.g., 1 ↔ 5, 2 ↔ 4 on a 1–5 scale) before summing or averaging so all items align in the same conceptual direction",
+      "Deleting negative items",
+      "Multiplying all scores by 100",
+      "Changing participant names"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reversing negatively phrased items prevents combining opposite directions into an erroneous total score. NORCET & PGI Topic Bank — Analysis of Data Page 3 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29497,
+    "question": "In qualitative analysis, what is an “In-Vivo Code”?",
+    "options": [
+      "A code label taken directly from a participant's own exact word or short phrase (such as “living on a machine” or “constant worry”)",
+      "A blood pressure reading",
+      "A statistical p-value",
+      "A hospital bed code"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In-vivo codes stay close to participants' actual language during early coding.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29498,
+    "question": "One-liner: Why is “Independent Dual Coding (or Consensus Coding)” valuable in qualitative analysis?",
+    "options": [
+      "Having more than one researcher code transcripts independently and discuss differences strengthens reflexivity, analytical depth, and coding consistency/dependability",
+      "It replaces reading transcripts",
+      "It guarantees identical numbers",
+      "It eliminates themes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Comparing independent coding reduces single-person blind spots during qualitative theme building.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29499,
+    "question": "What is an “Outlier” in a quantitative dataset?",
+    "options": [
+      "An observation lying far away from the majority of other values in the dataset (which may represent a true extreme case or a data-entry/measurement error)",
+      "The exact median of every variable",
+      "A missing category label",
+      "A sample size of 100"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Checking outliers verifies whether an extreme value is genuine or an entry error, and guides whether mean or median is more appropriate.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29500,
+    "question": "One-liner: What does “Descriptive Analysis” do?",
+    "options": [
+      "Summarizes, organizes, and describes sample characteristics and variable distributions (using counts, percentages, central tendency, dispersion, tables, and charts)",
+      "Tests population hypotheses using p-values and confidence intervals",
+      "Assigns interventions randomly",
+      "Obtains informed consent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Descriptive analysis characterizes the data at hand, whereas inferential analysis draws conclusions/estimates about a wider population.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29501,
+    "question": "One-liner: What does “Inferential Analysis” do?",
+    "options": [
+      "Uses sample data (via estimation/confidence intervals and hypothesis tests) to make inferences, comparisons, or predictions about a broader population",
+      "Counts questionnaires only",
+      "Checks spelling only",
+      "Prints cover pages"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Inferential statistics quantifies uncertainty when generalizing from a sample to a population. NORCET & PGI Topic Bank — Analysis of Data Page 4 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29502,
+    "question": "When creating a clean table for a research report, which practice improves clarity?",
+    "options": [
+      "Give a clear, self-explanatory title and table number, label rows/columns and units clearly, report sample size (N or n), and avoid cluttering with redundant duplicates of every number",
+      "Leave column headers blank",
+      "Mix unrelated units in one cell without labels",
+      "Use tiny unreadable text"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Well-structured tables make quantitative findings easy to scan and verify.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29503,
+    "question": "One-liner: What is “Cumulative Frequency” in a frequency distribution?",
+    "options": [
+      "The running total of frequencies up through each successive class/category in an ordered distribution",
+      "The highest single score minus the lowest",
+      "The square root of sample size",
+      "A confidence interval"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cumulative frequencies and cumulative percentages show how many observations fall at or below a given level.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29504,
+    "question": "Why should qualitative themes be illustrated with direct participant quotes while protecting confidentiality?",
+    "options": [
+      "Authentic quotes ground abstract themes in lived reality while stripping names/identifiers protects participant privacy",
+      "Quotes replace all analysis",
+      "Patient names must be printed next to sensitive quotes",
+      "Quotes are forbidden in qualitative papers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pairing analytical narrative with anonymized quotes strengthens credibility without breaching confidentiality.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29505,
+    "question": "One-liner: What is “Data Triangulation” during data analysis?",
+    "options": [
+      "Cross-checking findings across multiple data sources, methods, or researchers to deepen understanding and verify consistency",
+      "Calculating three means",
+      "Using three spreadsheets",
+      "Deleting two-thirds of data"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Triangulation enhances analytic rigor across complementary data streams.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29506,
+    "question": "In a 2×2 contingency table of “Hand-Hygiene Training (Yes/No)” vs. Occurrence (Yes/No)” , what do the marginal totals represent? “CAUTI",
+    "options": [
+      "Row totals and column totals showing overall group counts across each factor",
+      "The p-value",
+      "The standard deviation",
+      "The median age"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Marginal totals sum across rows and columns and equal the total sample size N at the bottom-right corner. NORCET & PGI Topic Bank — Analysis of Data Page 5 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29507,
+    "question": "One-liner: What is a “Bar Chart” best suited to display compared with a “Histogram”?",
+    "options": [
+      "A bar chart displays discrete/categorical groups with gaps between bars; a histogram displays continuous numerical data grouped into adjacent intervals without gaps",
+      "A histogram displays only blood groups",
+      "A bar chart cannot use numbers",
+      "They are always identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Matching chart type to categorical vs. continuous data prevents visual misinterpretation.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29508,
+    "question": "Why should researchers avoid fabricating or selectively deleting uncomfortable data points during analysis?",
+    "options": [
+      "Manipulating or inventing data violates scientific integrity, distorts clinical truth, and can endanger patient care",
+      "Deleting inconvenient rows makes research faster",
+      "Fabrication is allowed if p < 0.05",
+      "Honesty has no role in analysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate, honest reporting of both expected and unexpected results is fundamental to research ethics.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29509,
+    "question": "One-liner: What is “Transcription” in qualitative interview analysis?",
+    "options": [
+      "Converting recorded audio/video interviews (and accompanying field notes) into accurate written text for coding and analysis",
+      "Transplanting an organ",
+      "Drawing blood",
+      "Measuring temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate transcription (and checking transcripts against audio) preserves fidelity to what participants said.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29510,
+    "question": "If a researcher calculates the percentage of nurses who passed a medication-safety test out of 50 nurses, and 38 passed, what is the percentage?",
+    "options": [
+      "(38 / 50) × 100 = 76%",
+      "(50 / 38) × 100 = 131.6%",
+      "38%",
+      "50%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Percentage = (numerator / total denominator) × 100.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29511,
+    "question": "One-liner: What is a “Line Graph (Frequency Polygon / Trend Line)” particularly useful for?",
+    "options": [
+      "Showing trends or changes in a continuous variable across ordered time points or intervals",
+      "Showing religious categories",
+      "Showing blood types",
+      "Showing consent forms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Line graphs clearly depict longitudinal trajectories or sequential changes over time. NORCET & PGI Topic Bank — Analysis of Data Page 6 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29512,
+    "question": "Why is checking scale scoring rules (such as subscale totals vs. overall total score) important before analyzing a standard instrument?",
+    "options": [
+      "Using the instrument's validated scoring algorithm ensures comparability with prior studies and accurate interpretation",
+      "Scoring rules are optional",
+      "Every scale has no instructions",
+      "Adding random numbers is fine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Following established scoring rules prevents calculation mistakes.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29513,
+    "question": "One-liner: What is “Manifest Content” vs. “Latent Content” in qualitative content analysis?",
+    "options": [
+      "Manifest content is the visible, surface, literal meaning stated directly in text; latent content is the underlying/implicit meaning or subtext interpreted across context",
+      "Latent content means invisible ink",
+      "Manifest content means p-value",
+      "They are identical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Distinguishing literal surface content from deeper interpreted meaning clarifies qualitative analysis.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29514,
+    "question": "When a patient answers “Not Applicable” on a question about smoking history because they have never smoked, how should that be treated?",
+    "options": [
+      "Follow skip-logic/routing rules and a defined non-applicable/never-smoker code rather than forcing a contradictory answer",
+      "Force “Smokes 2 packs/day”",
+      "Delete the entire patient record",
+      "Ignore skip logic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Respecting skip patterns keeps data logically consistent.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29515,
+    "question": "One-liner: What is “Data Cleaning” designed to catch?",
+    "options": [
+      "Duplicate entries, out-of-range values, impossible combinations, inconsistent dates/codes, and formatting/entry errors",
+      "Patients with high fever",
+      "Hospital floor dust",
+      "Long paragraphs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Systematic data cleaning prevents errors from corrupting analysis.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29516,
+    "question": "Why should raw de-identified data and backup copies be stored securely during analysis?",
+    "options": [
+      "To safeguard participant confidentiality and prevent accidental loss or corruption of research records",
+      "To make it easier for unauthorized people to view",
+      "Because backups are useless",
+      "Security is optional"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Secure storage and backups protect both privacy and data integrity. NORCET & PGI Topic Bank — Analysis of Data Page 7 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29517,
+    "question": "One-liner: What is a “Scatter Plot (Scatter Diagram)” used to visualize?",
+    "options": [
+      "The relationship/pattern (linear, non-linear, positive, negative, or none) between two continuous variables plotted on the X and Y axes",
+      "Counts of blood groups",
+      "A consent form",
+      "A surgical incision"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Scatter plots visually reveal correlation direction, linearity, and outliers between two continuous measures.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29518,
+    "question": "If 12 out of 60 postoperative patients developed surgical-site infection, what is the proportion (as a decimal) and percentage?",
+    "options": [
+      "Proportion = 12 / 60 = 0.20; Percentage = 20%",
+      "Proportion = 0.80; Percentage = 80%",
+      "Proportion = 5.0; Percentage = 500%",
+      "Proportion = 0.12; Percentage = 12%"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proportion is part/total (12/60 = 0.20), and percentage is proportion × 100 (20%).",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29519,
+    "question": "One-liner: What is a “Pie Chart” generally best suited for?",
+    "options": [
+      "Showing parts of a whole (mutually exclusive percentages summing to 100%) across a small number of categories",
+      "Showing trends over 50 years",
+      "Showing continuous height distributions",
+      "Showing correlation between two continuous variables"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pie charts work best for simple part-to-whole category shares and can become cluttered with many slices.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29520,
+    "question": "Why is aligning data analysis plan with research objectives and hypotheses critical?",
+    "options": [
+      "Each objective/hypothesis specifies what variables and comparisons need to be summarized or tested, keeping analysis purposeful and focused",
+      "Objectives are ignored during analysis",
+      "Analysis happens before choosing objectives",
+      "Alignment is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Purpose-driven analysis directly answers the study questions cleanly.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29521,
+    "question": "One-liner: What is “Categorization / Theme Development” in qualitative analysis?",
+    "options": [
+      "Grouping related codes into coherent conceptual categories or overarching themes that capture meaningful patterns across participant data",
+      "Computing standard error",
+      "Drawing a histogram",
+      "Checking p-values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Themes synthesize coded excerpts into meaningful insights answering the qualitative research question. NORCET & PGI Topic Bank — Analysis of Data Page 8 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29522,
+    "question": "When a respondent circles TWO options on a single-choice question where only one option is allowed, what should happen during editing?",
+    "options": [
+      "Follow pre-established editing rules (e.g., code as ambiguous/missing or invalid multi-mark if unresolvable) rather than guessing arbitrarily",
+      "Count it as both answers twice",
+      "Guess randomly",
+      "Change the question"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pre-defined editing rules handle ambiguous marks consistently and transparently.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29523,
+    "question": "One-liner: What does “Data Tabulation” accomplish?",
+    "options": [
+      "Arranges summarized numerical data into orderly rows and columns for clear reading, comparison, and further statistical analysis",
+      "Draws blood",
+      "Sterilizes gauze",
+      "Writes a prescription"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tabulation condenses large raw datasets into readable summaries.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29524,
+    "question": "Why should decimal places in tables and text be kept consistent and clinically sensible (e.g., one decimal place for percentages like 24.5%)?",
+    "options": [
+      "Consistent rounding avoids false precision and makes tables cleaner and easier to read",
+      "Randomly mixing 0 and 7 decimal places looks better",
+      "Decimals are forbidden",
+      "Rounding changes sample size"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clean, consistent rounding supports readability and precision appropriate to sample size.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29525,
+    "question": "One-liner: What is “Bivariate Analysis”?",
+    "options": [
+      "Simultaneous analysis of the relationship or difference between TWO variables (such as two-way cross-tabulation, correlation, or two-group comparison)",
+      "Analysis of zero variables",
+      "Counting only one demographic item",
+      "A nursing shift note"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bivariate analysis examines how two variables relate or differ across groups.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29526,
+    "question": "Why is keeping an “Analytic Memo / Decision Log” helpful during both quantitative and qualitative analysis?",
+    "options": [
+      "It records why specific coding, recoding, outlier, missing-data, or theme decisions were made, supporting transparency and reproducibility",
+      "It replaces final results",
+      "It deletes raw data",
+      "It hides mistakes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Documenting analytic decisions keeps methodology transparent and defensible. NORCET & PGI Topic Bank — Analysis of Data Page 9 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29527,
+    "question": "One-liner: What is “Univariate Analysis”?",
+    "options": [
+      "Examining ONE variable at a time (e.g., frequency/percentage of sex, or mean/SD of age)",
+      "Comparing three treatment arms with multivariable regression",
+      "Drawing a scatter plot",
+      "Interviewing a family"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Univariate analysis describes individual variables before bivariate or multivariable relationships are examined.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29528,
+    "question": "What is a common pitfall when presenting percentages from a small sample (such as 3 out of 5 = 60%)?",
+    "options": [
+      "Reporting “60%” alone without “3/5” can make a tiny count look large; always report both raw counts and percentages",
+      "Percentages cannot be calculated for 5 subjects",
+      "60% of 5 is 4",
+      "Small samples have no limits"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Showing both n and % prevents over-interpreting small denominators.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29529,
+    "question": "One-liner: What is “Coding Reliability” in qualitative/content analysis?",
+    "options": [
+      "Consistency with which codes are applied across data segments by the same coder over time or across multiple coders",
+      "Blood sugar level",
+      "Pulse oximetry",
+      "Body weight"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear code definitions/codebooks help apply codes consistently across transcripts.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29530,
+    "question": "Why should statistical software output be inspected carefully rather than copied blindly into tables?",
+    "options": [
+      "Software runs whatever is specified—mis-specified variables, wrong reference codes, or missing- value settings can produce misleading numbers if not verified",
+      "Software never makes mistakes from human setup",
+      "Output cannot be read",
+      "Checking slows down learning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Researcher oversight of variable coding, sample counts (N), and test assumptions is essential.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29531,
+    "question": "One-liner: What is a “Contingency Table”?",
+    "options": [
+      "A cross-tabulation matrix displaying joint frequencies of two or more categorical variables",
+      "An emergency crash-cart checklist",
+      "A diet menu",
+      "A duty roster"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Contingency tables summarize categorical associations clearly. NORCET & PGI Topic Bank — Analysis of Data Page 10 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29532,
+    "question": "Which principle applies across all stages of data analysis?",
+    "options": [
+      "Clean data carefully, code consistently per a documented codebook, match analysis to objectives/data type, and report counts, missing data, and methods transparently",
+      "Skip cleaning to save time",
+      "Hide missing values",
+      "Change findings to match wishes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Disciplined preparation and transparent reporting underpin trustworthy analysis.",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 29533,
+    "question": "Which summary rule best guides NORCET/PGI questions on Analysis of Data?",
+    "options": [
+      "Data editing/cleaning & coding prepare raw data; univariate vs. bivariate vs. multivariate describe/test variables; frequency vs. cross-tabulation organize counts; thematic/content analysis organizes qualitative text into codes and themes",
+      "Confuse univariate with cross-tabulation",
+      "Code missing blanks as zero without note",
+      "Ignore data cleaning before testing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Clear mastery of quantitative data preparation/tabulation and qualitative coding/thematic analysis covers core exam items directly. NORCET & PGI Topic Bank — Analysis of Data Page 11 of 11",
+    "subject": "Analysis of Data",
+    "examTag": "Subject-NR-Analysis-Data",
+    "difficulty": "MODERATE"
+  }
+]

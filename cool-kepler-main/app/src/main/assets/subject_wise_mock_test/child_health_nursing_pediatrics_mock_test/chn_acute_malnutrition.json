@@ -1,0 +1,902 @@
+[
+  {
+    "id": 15287,
+    "text": "Which diagnostic criterion defines Severe Acute Malnutrition (SAM) in children aged 6 to 59 months according to WHO guidelines?",
+    "options": [
+      "Weight-for-height/length Z-score < −3 SD, MUAC < 115 mm (11.5 cm), or bilateral nutritional pitting edema",
+      "Weight-for-age between −1 SD and +1 SD",
+      "MUAC between 135 mm and 150 mm without edema",
+      "Height-for-age Z-score > +2 SD"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Weight-for-height/length Z-score < −3 SD, MUAC < 115 mm (11.5 cm), or bilateral nutritional pitting edema\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15288,
+    "text": "Which MUAC range in a child aged 6–59 months indicates Moderate Acute Malnutrition (MAM)?",
+    "options": [
+      "115 mm to < 125 mm (11.5 cm to 12.4 cm)",
+      "< 115 mm",
+      "≥ 135 mm",
+      "> 160 mm"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"115 mm to < 125 mm (11.5 cm to 12.4 cm)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15289,
+    "text": "What is the FIRST priority step in the WHO 10-step inpatient management protocol for a child admitted with complicated SAM?",
+    "options": [
+      "Treat and prevent hypoglycemia",
+      "Start high-protein catch-up feeding immediately on hour 1",
+      "Administer oral iron supplements on admission day",
+      "Give high-dose diuretics to remove edema"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Treat and prevent hypoglycemia\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15290,
+    "text": "In a child with SAM, what blood glucose threshold defines hypoglycemia requiring urgent treatment?",
+    "options": [
+      "Blood glucose < 54 mg/dL (< 3.0 mmol/L)",
+      "Blood glucose < 120 mg/dL",
+      "Blood glucose > 180 mg/dL",
+      "Blood glucose < 95 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Blood glucose < 54 mg/dL (< 3.0 mmol/L)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15291,
+    "text": "What is the initial oral treatment for a conscious child with SAM who has hypoglycemia and can drink?",
+    "options": [
+      "50 mL of 10% glucose or sucrose solution orally (or by NG tube), followed by immediate F-75 starter feed",
+      "500 mL of normal saline IV bolus over 10 minutes",
+      "Subcutaneous regular insulin",
+      "Plain distilled water only"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"50 mL of 10% glucose or sucrose solution orally (or by NG tube), followed by immediate F-75 starter feed\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15292,
+    "text": "Why are standard intravenous fluid boluses avoided in children with SAM unless the child is in decompensated shock?",
+    "options": [
+      "Severely malnourished children have reduced cardiac muscle mass and impaired sodium/fluid excretion, making them highly vulnerable to acute fluid overload and heart failure",
+      "IV fluids cause immediate hypercalcemia",
+      "Peripheral veins do not exist in SAM",
+      "Oral rehydration never works in SAM"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Severely malnourished children have reduced cardiac muscle mass and impaired sodium/fluid excretion, making them highly vulnerable to acute fluid overload and heart failure\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 15293,
+    "text": "Which oral rehydration fluid is specifically formulated for children with SAM and dehydration (without cholera)?",
+    "options": [
+      "ReSoMal (Rehydration Solution for Malnutrition), which has lower sodium and higher potassium than standard ORS",
+      "Hypertonic 3% saline",
+      "Standard adult sports drinks",
+      "Undiluted dextrose 25%"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"ReSoMal (Rehydration Solution for Malnutrition), which has lower sodium and higher potassium than standard ORS\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15294,
+    "text": "Why is iron supplementation withheld during the initial stabilization phase (first week) of SAM treatment?",
+    "options": [
+      "Free unbound iron promotes bacterial proliferation, increases oxidative free-radical damage, and worsens infection severity before metabolic stabilization",
+      "Iron causes immediate hypoglycemia",
+      "Iron turns F-75 into solid food",
+      "Iron causes severe dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Free unbound iron promotes bacterial proliferation, increases oxidative free-radical damage, and worsens infection severity before metabolic stabilization\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15295,
+    "text": "Which therapeutic milk formula is used during the initial stabilization phase of inpatient SAM management?",
+    "options": [
+      "F-75 (75 kcal and 0.9 g protein per 100 mL)",
+      "F-100 (100 kcal and 2.9 g protein per 100 mL)",
+      "Undiluted cow’s milk with added salt",
+      "High-protein adult enteral formula"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"F-75 (75 kcal and 0.9 g protein per 100 mL)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15296,
+    "text": "Which clinical feature best differentiates kwashiorkor from marasmus?",
+    "options": [
+      "Bilateral pitting edema, moon face, fatty hepatomegaly, apathy/irritability, and flaky-paint dermatosis",
+      "Severe muscle and subcutaneous fat wasting with \"old man/monkey\" facies and alert, hungry demeanor without edema",
+      "Tall stature and obesity",
+      "High serum albumin and excessive subcutaneous fat"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Bilateral pitting edema, moon face, fatty hepatomegaly, apathy/irritability, and flaky-paint dermatosis\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15297,
+    "text": "Which rectal/axillary temperature threshold defines hypothermia in a child with SAM?",
+    "options": [
+      "Rectal temperature < 35.5°C (or axillary temperature < 35.0°C)",
+      "Axillary temperature < 37.5°C",
+      "Rectal temperature < 38.0°C",
+      "Axillary temperature < 36.8°C"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Rectal temperature < 35.5°C (or axillary temperature < 35.0°C)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15298,
+    "text": "Why do children with SAM frequently fail to mount a high fever even when they have severe bacterial sepsis?",
+    "options": [
+      "Impaired inflammatory/hypothalamic thermogenic response and depleted energy stores blunt typical signs of infection",
+      "Bacteria cannot infect malnourished children",
+      "Their basal metabolic rate is doubled",
+      "Excess body fat traps all heat"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Impaired inflammatory/hypothalamic thermogenic response and depleted energy stores blunt typical signs of infection\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15299,
+    "text": "What is the primary purpose of the \"appetite test\" in the community/outpatient screening of a child with SAM?",
+    "options": [
+      "To determine whether the child has adequate metabolic/clinical stability for outpatient RUTF management versus needing inpatient stabilization",
+      "To measure hemoglobin level",
+      "To diagnose congenital heart disease",
+      "To calculate exact height velocity"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"To determine whether the child has adequate metabolic/clinical stability for outpatient RUTF management versus needing inpatient stabilization\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15300,
+    "text": "Which electrolyte abnormality is classically exacerbated if high-calorie feeding is started too rapidly in SAM (refeeding syndrome)?",
+    "options": [
+      "Severe hypophosphatemia (along with hypokalemia and hypomagnesemia)",
+      "Hypernatremia and hypercalcemia",
+      "Hyperkalemia with metabolic alkalosis",
+      "Hyperphosphatemia"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Severe hypophosphatemia (along with hypokalemia and hypomagnesemia)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15301,
+    "text": "How is bilateral pitting edema graded in nutritional assessment?",
+    "options": [
+      "Grade + (mild: both feet), Grade ++ (moderate: both feet plus lower legs/hands/lower arms), Grade +++ (severe: generalized including feet, legs, hands, arms, and face)",
+      "Grade + (face only), Grade ++ (scalp only), Grade +++ (fingernails only)",
+      "Unilateral swelling of one ankle after a sprain",
+      "Measured only by chest X-ray"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Grade + (mild: both feet), Grade ++ (moderate: both feet plus lower legs/hands/lower arms), Grade +++ (severe: generalized including feet, legs, hands, arms, and face)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15302,
+    "text": "What is \"wasting\" versus \"stunting\" in pediatric nutritional anthropometry?",
+    "options": [
+      "Wasting is low weight-for-height (acute malnutrition), whereas stunting is low height/length-for-age (chronic malnutrition)",
+      "Wasting is low height-for-age, whereas stunting is low weight-for-height",
+      "Both measure only head circumference",
+      "Wasting occurs only after puberty"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Wasting is low weight-for-height (acute malnutrition), whereas stunting is low height/length-for-age (chronic malnutrition)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15303,
+    "text": "When transitioning a stabilized SAM child from F-75 to F-100 during the rehabilitation phase, how should the change be made?",
+    "options": [
+      "Gradually over 2–3 days by replacing F-75 with equal volumes of F-100 before increasing feed volumes for catch-up growth",
+      "Abruptly doubling the volume of F-100 on day 1",
+      "Stopping all milk feeds and giving only plain water",
+      "Switching directly to spicy adult meals"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Gradually over 2–3 days by replacing F-75 with equal volumes of F-100 before increasing feed volumes for catch-up growth\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15304,
+    "text": "Which vitamin is routinely administered on Day 1 to all children with SAM (and repeated on Days 2 and 14 if ocular signs of deficiency exist)?",
+    "options": [
+      "High-dose Vitamin A (50,000 IU for < 6 months, 100,000 IU for 6–11 months, 200,000 IU for ≥ 12 months)",
+      "Vitamin K 50 mg IV",
+      "Vitamin D 600,000 IU daily",
+      "Vitamin B12 10 mg intrathecally"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"High-dose Vitamin A (50,000 IU for < 6 months, 100,000 IU for 6–11 months, 200,000 IU for ≥ 12 months)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15305,
+    "text": "In a child with SAM and diarrhea, why is standard WHO ORS (75 mmol/L sodium) replaced by ReSoMal (except in profuse cholera)?",
+    "options": [
+      "Standard ORS contains too much sodium and too little potassium for a severely malnourished child, risking sodium overload and heart failure",
+      "Standard ORS contains zero glucose",
+      "ReSoMal has 150 mmol/L of sodium",
+      "Standard ORS causes severe hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Standard ORS contains too much sodium and too little potassium for a severely malnourished child, risking sodium overload and heart failure\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15306,
+    "text": "What is the \"flag sign\" seen in children recovering from kwashiorkor?",
+    "options": [
+      "Alternating bands of pale/hypopigmented hair (formed during protein deficiency) and normal dark hair (formed during nutritional recovery)",
+      "Blue sclerae with recurrent fractures",
+      "Red-green color blindness",
+      "Horizontal white lines on the teeth"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Alternating bands of pale/hypopigmented hair (formed during protein deficiency) and normal dark hair (formed during nutritional recovery)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15307,
+    "text": "Which nursing intervention is critical to prevent hypothermia during bathing and nighttime care of a hospitalized SAM child?",
+    "options": [
+      "Avoid routine full bathing on admission (use gentle warm sponging only when needed), keep the child clothed/covered including head cap, and use kangaroo care or safe radiant warmth",
+      "Bathe the child in cool tap water every morning",
+      "Leave the child uncovered near an open window",
+      "Skip nighttime feeds so the child sleeps uninterrupted for 10 hours"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Avoid routine full bathing on admission (use gentle warm sponging only when needed), keep the child clothed/covered including head cap, and use kangaroo care or safe radiant warmth\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15308,
+    "text": "Which clinical sign during rehydration of a child with SAM indicates fluid overload and requires stopping rehydration fluids immediately?",
+    "options": [
+      "Rising respiratory rate (≥ 5 breaths/min increase) and rising pulse rate (≥ 15 bpm increase), jugular venous distension, or new basal lung crackles",
+      "Decreased thirst and improving alertness",
+      "Passage of clear urine",
+      "Gradual resolution of sunken eyes"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Rising respiratory rate (≥ 5 breaths/min increase) and rising pulse rate (≥ 15 bpm increase), jugular venous distension, or new basal lung crackles\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15309,
+    "text": "What is the target daily weight gain during the rehabilitation (catch-up growth) phase of SAM treatment?",
+    "options": [
+      "Good weight gain is ≥ 10 g/kg/day (moderate: 5–10 g/kg/day; poor: < 5 g/kg/day)",
+      "< 1 g/kg/day",
+      "100 g/kg/day",
+      "Zero weight gain until discharge"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Good weight gain is ≥ 10 g/kg/day (moderate: 5–10 g/kg/day; poor: < 5 g/kg/day)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15310,
+    "text": "Why is sensory stimulation and emotional play (Step 9 of WHO 10 steps) included as a formal medical/nursing treatment in SAM?",
+    "options": [
+      "Severe malnutrition causes neurodevelopmental delay and emotional apathy; structured play and maternal affection accelerate cognitive, motor, and physical recovery",
+      "Play therapy replaces antibiotic therapy",
+      "Toys prevent malaria",
+      "Exercise increases hypoglycemia risk"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Severe malnutrition causes neurodevelopmental delay and emotional apathy; structured play and maternal affection accelerate cognitive, motor, and physical recovery\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15311,
+    "text": "Which discharge criterion indicates recovery from SAM in a child aged 6– 59 months?",
+    "options": [
+      "Weight-for-height/length Z-score ≥ −2 SD (or MUAC ≥ 125 mm) and absence of bilateral pitting edema for at least 2 consecutive weeks, with good appetite and clinical wellness",
+      "Resolution of fever for 6 hours even with persistent Grade +++ edema",
+      "Weight gain of 50 g total",
+      "Completion of 2 days of F-75"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Weight-for-height/length Z-score ≥ −2 SD (or MUAC ≥ 125 mm) and absence of bilateral pitting edema for at least 2 consecutive weeks, with good appetite and clinical wellness\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15312,
+    "text": "In an infant under 6 months of age with SAM, what is the primary nutritional goal of inpatient management?",
+    "options": [
+      "Re-establish effective exclusive breastfeeding using the supplementary suckling technique alongside appropriate therapeutic milk (diluted F-100 or F-75 for edematous cases)",
+      "Start solid RUTF biscuits immediately",
+      "Discontinue maternal breast milk permanently",
+      "Give undiluted cow’s milk via bottle"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Re-establish effective exclusive breastfeeding using the supplementary suckling technique alongside appropriate therapeutic milk (diluted F-100 or F-75 for edematous cases)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15313,
+    "text": "Why should diuretics (such as furosemide) NEVER be given to treat nutritional edema in kwashiorkor?",
+    "options": [
+      "Edema in kwashiorkor is due to oncotic/metabolic derangement despite depleted intravascular volume; diuretics worsen hypovolemia, electrolyte loss, and mortality",
+      "Diuretics cause hypernatremia",
+      "Diuretics increase serum albumin",
+      "Diuretics trigger hyperglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Edema in kwashiorkor is due to oncotic/metabolic derangement despite depleted intravascular volume; diuretics worsen hypovolemia, electrolyte loss, and mortality\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15314,
+    "text": "Which micronutrient is included in the combined mineral-vitamin mix (CMV) for SAM to support immune function and mucosal healing?",
+    "options": [
+      "Zinc, copper, potassium, magnesium, folic acid, and B-complex vitamins",
+      "Elemental iron and high-dose sodium chloride",
+      "Lead and mercury",
+      "Extra table salt"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Zinc, copper, potassium, magnesium, folic acid, and B-complex vitamins\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15315,
+    "text": "A child with SAM has corneal clouding/ulceration on eye examination. Besides Vitamin A, what nursing intervention protects the eye?",
+    "options": [
+      "Instill prescribed atropine eye drops (to prevent iris prolapse) and antibiotic eye drops/ointment, and cover the eye gently with a saline-moistened sterile pad",
+      "Rub the cornea vigorously with dry cotton",
+      "Apply steroid eye drops",
+      "Keep the eye propped open under bright lamps"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Instill prescribed atropine eye drops (to prevent iris prolapse) and antibiotic eye drops/ointment, and cover the eye gently with a saline-moistened sterile pad\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15316,
+    "text": "How does Ready-to-Use Therapeutic Food (RUTF) differ from F-100 milk in community-based management of acute malnutrition (CMAM)?",
+    "options": [
+      "RUTF is an energy-dense lipid paste with the same nutrient profile as F-100 that requires no water addition or cooking and resists bacterial growth at home",
+      "RUTF must be boiled for 30 minutes before eating",
+      "RUTF is given intravenously",
+      "RUTF contains only water and salt"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"RUTF is an energy-dense lipid paste with the same nutrient profile as F-100 that requires no water addition or cooking and resists bacterial growth at home\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15317,
+    "text": "Which feeding schedule is used during the first 24–48 hours of stabilization with F-75 in a critically ill SAM child?",
+    "options": [
+      "Small, frequent feeds every 2 hours (12 feeds/day, including throughout the night)",
+      "Two large meals at 8 AM and 8 PM only",
+      "Continuous fasting for 24 hours",
+      "One feed every 6 hours"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Small, frequent feeds every 2 hours (12 feeds/day, including throughout the night)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15318,
+    "text": "When calculating F-75 volume for a child with severe (Grade +++) bilateral pitting edema, how is the daily feed volume adjusted?",
+    "options": [
+      "Reduced to 100 mL/kg/day (instead of the standard 130 mL/kg/day) because part of body weight is excess edema fluid",
+      "Increased to 250 mL/kg/day",
+      "Doubled every 4 hours",
+      "Replaced with normal saline"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Reduced to 100 mL/kg/day (instead of the standard 130 mL/kg/day) because part of body weight is excess edema fluid\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15319,
+    "text": "Which dermatological finding is classically associated with kwashiorkor?",
+    "options": [
+      "Hyperpigmented, desquamating \"flaky-paint\" dermatosis with underlying raw, easily infected skin",
+      "Target lesions on palms and soles",
+      "Silvery plaques on extensor elbows",
+      "Honey-colored crusts around nostrils only"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Hyperpigmented, desquamating \"flaky-paint\" dermatosis with underlying raw, easily infected skin\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15320,
+    "text": "What is \"reductive adaptation\" in severe acute malnutrition?",
+    "options": [
+      "Physiological slowing of cellular pump activity, metabolic rate, cardiac output, and organ function to conserve energy during prolonged starvation",
+      "Rapid overgrowth of skeletal muscle mass",
+      "Increased glomerular filtration rate",
+      "Hyperactivity of the thyroid gland"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Physiological slowing of cellular pump activity, metabolic rate, cardiac output, and organ function to conserve energy during prolonged starvation\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15321,
+    "text": "Which preventive strategy at the community level most effectively reduces the incidence of acute malnutrition in children under 2 years?",
+    "options": [
+      "Early initiation and exclusive breastfeeding for 6 months, timely nutrient-dense complementary feeding from 6 months, growth monitoring, immunization, and WASH",
+      "Introducing diluted animal milk at 1 month of age",
+      "Delaying complementary foods until 18 months",
+      "Avoiding routine vaccinations"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"Early initiation and exclusive breastfeeding for 6 months, timely nutrient-dense complementary feeding from 6 months, growth monitoring, immunization, and WASH\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15322,
+    "text": "WHO diagnostic criteria for Severe Acute Malnutrition (SAM) in children aged 6–59 months include: (A) Weight-for-height/length Z-score < −3 SD (B) Mid-upper arm circumference (MUAC) < 115 mm (C) Bilateral pitting edema of nutritional origin (D) Height-for-age Z-score < −1 SD alone (E) Head circumference > +2 SD",
+    "options": [
+      "A, B, C",
+      "A, B, D",
+      "A, C, D",
+      "B, C, D"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15323,
+    "text": "First-line stabilization steps in the WHO 10-step management of complicated SAM include: (A) Treating and preventing hypoglycemia (B) Treating and preventing hypothermia (C) Rehydrating cautiously with ReSoMal (D) Correcting electrolyte imbalances (potassium, magnesium) and treating infections (E) Starting oral iron therapy on Day 1",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15324,
+    "text": "Clinical features characteristic of Kwashiorkor include: (A) Bilateral pitting edema (B) Hypoalbuminemia and fatty liver (hepatomegaly) (C) Sparse, brittle, hypopigmented hair (flag sign) (D) Apathy, misery, and anorexia (E) Marked preservation of normal serum proteins",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15325,
+    "text": "Characteristics of Marasmus include: (A) Severe wasting of muscle and subcutaneous fat (B) Absence of bilateral pitting edema (C) Prominent ribs, baggy skin folds, and \"old man\" facies (D) Often alert and hungry if uncomplicated by severe infection (E) Generalized anasarca and moon face",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15326,
+    "text": "Indications for inpatient admission (Nutrition Rehabilitation Centre) in a child with SAM include: (A) Bilateral pitting edema Grade +++ (B) Failed RUTF appetite test (C) Medical complications (hypothermia, hypoglycemia, severe anemia, pneumonia, persistent vomiting, lethargy) (D) Infant under 6 months with SAM (E) Uncomplicated SAM with strong appetite and alert behavior",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15327,
+    "text": "Differences between F-75 and F-100 therapeutic milk formulas include: (A) F-75 provides 75 kcal/100 mL and lower protein (0.9 g/100 mL) for stabilization (B) F-100 provides 100 kcal/100 mL and higher protein (2.9 g/100 mL) for catch-up growth (C) F-75 is used first during stabilization before transitioning to F-100 (D) F-100 is never used as the initial feed in severely edematous SAM (E) Both formulas have identical protein and energy content",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15328,
+    "text": "Signs of fluid overload during rehydration of a child with SAM include: (A) Increase in respiratory rate by ≥ 5 breaths/min (B) Increase in pulse rate by ≥ 15 beats/min (C) Engorged jugular veins (D) Increasing edema or puffy eyelids (E) Gradual normalization of heart rate and urine output",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15329,
+    "text": "Electrolyte abnormalities in Severe Acute Malnutrition typically involve: (A) Total body potassium depletion (B) Total body magnesium deficiency (C) High intracellular sodium despite normal or low serum sodium (D) Risk of severe hypophosphatemia during refeeding (E) Severe hyperkalemia requiring potassium-binding resins routinely",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15330,
+    "text": "Components of Refeeding Syndrome include: (A) Hypophosphatemia (B) Hypokalemia (C) Hypomagnesemia (D) Thiamine (Vitamin B1) deficiency and fluid retention/heart failure (E) Hyperphosphatemia and dehydration",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15331,
+    "text": "Nursing measures to prevent hypoglycemia and hypothermia in SAM include: (A) Feeding every 2–3 hours day and night during initial stabilization (B) Keeping the child dry, warmly dressed, and covered with a hat/blanket (C) Checking blood glucose and temperature every 2–4 hours until stable (D) Encouraging skin-to-skin contact with the mother (E) Leaving the child wet after sponging in an air-conditioned room",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 15332,
+    "text": "Correct statements regarding ReSoMal include: (A) Contains less sodium (~45 mmol/L) than standard WHO ORS (B) Contains more potassium (~40 mmol/L) than standard WHO ORS (C) Contains magnesium, zinc, and copper (D) Used for rehydrating SAM children with dehydration (except profuse cholera) (E) Administered as a rapid IV bolus over 15 minutes",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 15333,
+    "text": "Ocular complications of Vitamin A deficiency (xerophthalmia) seen in SAM include: (A) Night blindness (XN) and conjunctival xerosis (X1A) (B) Bitot’s spots (X1B) (C) Corneal xerosis (X2) and corneal ulceration/keratomalacia (X3) (D) Xerophthalmic fundus (XF) and corneal scar (XS) (E) Congenital cataract",
+    "options": [
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D"
+    ],
+    "correctOptionIndex": 3,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15334,
+    "text": "Causes of secondary or underlying acute malnutrition in children include: (A) Inadequate dietary intake and poverty/food insecurity (B) Recurrent diarrhea, pneumonia, measles, or tuberculosis (C) Congenital heart disease or cleft lip/palate (D) Poor infant feeding practices (early cessation of breastfeeding, dilute formula) (E) Optimal exclusive breastfeeding for 6 months",
+    "options": [
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E",
+      "A, C, D, E"
+    ],
+    "correctOptionIndex": 0,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15335,
+    "text": "Essential components of discharge planning for a child recovering from SAM include: (A) Counseling caregivers on energy- and nutrient-dense home meals (5 times/day) (B) Updating all missed childhood immunizations (C) Scheduling regular follow-up growth monitoring visits (D) Teaching hand hygiene, safe water, and early care-seeking for illness (E) Advising caregivers to stop feeding solids once home",
+    "options": [
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E",
+      "A, B, D, E"
+    ],
+    "correctOptionIndex": 1,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 15336,
+    "text": "The 10 steps of WHO inpatient management of SAM are organized into two sequential phases: (A) Stabilization phase (Days 1–7): treating life-threatening problems and restoring metabolic balance (B) Rehabilitation phase (Weeks 2–6): intensive feeding for catch-up growth, iron, sensory stimulation, and discharge prep (C) Transition phase bridges F-75 to F-100 safely (D) Treating infection and correcting micronutrients span both phases (E) Catch-up feeding starts before treating shock or hypoglycemia",
+    "options": [
+      "A, B, D, E",
+      "A, C, D, E",
+      "A, B, C, D",
+      "A, B, C, E"
+    ],
+    "correctOptionIndex": 2,
+    "subject": "Child Health Nursing (Pediatrics)",
+    "examTags": [
+      "chn_acute_malnutrition",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "rationale": "Correct Answer: \"A, B, C, D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

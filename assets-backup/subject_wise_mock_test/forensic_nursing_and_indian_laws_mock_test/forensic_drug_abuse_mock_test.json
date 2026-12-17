@@ -1,0 +1,752 @@
+[
+  {
+    "id": 25333,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which mesolimbic pathway is most closely associated with reward, reinforcement, and drug-seeking behavior?",
+    "options": [
+      "Ventral tegmental area projecting to the nucleus accumbens",
+      "Substantia nigra pars compacta projecting to the striatum",
+      "Locus coeruleus projecting to the cerebellum",
+      "Raphe nuclei projecting to the pituitary gland"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dopaminergic projections from the ventral tegmental area to the nucleus accumbens mediate reward reinforcement."
+  },
+  {
+    "id": 25334,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Tolerance to a psychoactive substance is best defined as:",
+    "options": [
+      "A reduced effect with repeated administration of the same dose, or need for a higher dose to achieve the same effect",
+      "Appearance of physical symptoms upon abrupt cessation",
+      "A rash or allergic reaction to a therapeutic dose",
+      "Inability to metabolize a drug in the liver"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Tolerance reflects decreased responsiveness after repeated exposure, requiring larger doses for equivalent effect."
+  },
+  {
+    "id": 25335,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Opioid withdrawal typically presents with which constellation of clinical signs?",
+    "options": [
+      "Lacrimation, rhinorrhea, piloerection, mydriasis, diarrhea, myalgias, and yawning",
+      "Pinpoint pupils, profound bradypnea, and coma",
+      "Bradycardia, hypothermia, and hypotonia",
+      "Severe visual hallucinations with normal vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Opioid withdrawal produces autonomic hyperactivity and discomfort (\"cold turkey\"), opposite to acute opioid intoxication."
+  },
+  {
+    "id": 25336,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which medication is a long-acting mu-opioid receptor full agonist used in opioid maintenance therapy?",
+    "options": [
+      "Methadone",
+      "Flumazenil",
+      "Disulfiram",
+      "Bupropion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Methadone prevents withdrawal and reduces cravings with a long half-life in supervised opioid agonist treatment. Drug Abuse — 50 Multiple Choice Questions Page 1 of 11"
+  },
+  {
+    "id": 25337,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Buprenorphine acts at mu-opioid receptors as:",
+    "options": [
+      "A partial agonist with high receptor affinity and a ceiling effect on respiratory depression",
+      "A pure antagonist with no analgesic activity",
+      "A dopamine transporter blocker",
+      "A cholinesterase inhibitor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Buprenorphine binds tightly to mu receptors as a partial agonist, displacing full agonists and potentially precipitating withdrawal if given too soon."
+  },
+  {
+    "id": 25338,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Cocaine exerts its primary reinforcing effect in the central nervous system by:",
+    "options": [
+      "Inhibiting reuptake of dopamine, norepinephrine, and serotonin at monoamine transporters",
+      "Activating GABA-A chloride channels directly",
+      "Depleting acetylcholine in the neuromuscular junction",
+      "Blocking NMDA glutamate receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cocaine blocks dopamine, norepinephrine, and serotonin transporters, increasing synaptic monoamine concentrations."
+  },
+  {
+    "id": 25339,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Acute cocaine intoxication is classically characterized by:",
+    "options": [
+      "Tachycardia, hypertension, mydriasis, psychomotor agitation, and risk of myocardial ischemia",
+      "Miosis, hypotension, and respiratory depression",
+      "Hypothermia, bradycardia, and hypersomnia",
+      "Vertical nystagmus and cerebellar ataxia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sympathomimetic excess from cocaine causes hypertension, tachycardia, dilated pupils, agitation, and coronary vasospasm."
+  },
+  {
+    "id": 25340,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Amphetamines differ from cocaine mechanistically in that amphetamines:",
+    "options": [
+      "Enter monoamine terminals and reverse transporter flow to promote neurotransmitter release in addition to blocking reuptake",
+      "Act exclusively as opioid kappa agonists",
+      "Are non-psychoactive anticonvulsants",
+      "Inhibit monoamine oxidase irreversibly in all tissues"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Amphetamines are substrates for monoamine transporters and induce carrier-mediated efflux of dopamine and norepinephrine."
+  },
+  {
+    "id": 25341,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which feature is typical of acute alcohol (ethanol) intoxication?",
+    "options": [
+      "Slurred speech, motor incoordination, impaired judgment, and nystagmus",
+      "Pinpoint pupils and severe constipation",
+      "Marked hyperthermia with anhidrosis",
+      "Bilateral optic neuritis within 10 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethanol enhances GABA-A inhibition and inhibits NMDA receptors, producing CNS depression, ataxia, and dysarthria. Drug Abuse — 50 Multiple Choice Questions Page 2 of 11"
+  },
+  {
+    "id": 25342,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Delirium tremens in severe alcohol withdrawal typically emerges:",
+    "options": [
+      "About 48 to 96 hours after cessation, featuring fluctuating consciousness, agitation, hallucinations, and autonomic instability",
+      "Within 5 minutes of the last drink as mild insomnia",
+      "Only after years of abstinence",
+      "With absence of tremor or vital sign changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Delirium tremens is a medical emergency marked by altered sensorium, perceptual disturbances, and severe autonomic hyperarousal."
+  },
+  {
+    "id": 25343,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which vitamin must be administered prior to or alongside dextrose in patients with chronic alcohol misuse to prevent Wernicke encephalopathy?",
+    "options": [
+      "Thiamine (Vitamin B1)",
+      "Vitamin C",
+      "Vitamin D",
+      "Biotin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Glucose loads increase thiamine demand and can precipitate acute Wernicke encephalopathy in thiamine-depleted patients."
+  },
+  {
+    "id": 25344,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "The classic triad of Wernicke encephalopathy consists of:",
+    "options": [
+      "Encephalopathy (confusion), oculomotor dysfunction (ophthalmoplegia/nystagmus), and gait ataxia",
+      "Hepatosplenomegaly, jaundice, and ascites",
+      "Ptosis, diplopia worse at night, and proximal muscle weakness",
+      "Pinpoint pupils, bradypnea, and stupor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Wernicke encephalopathy is an acute neuropsychiatric syndrome due to thiamine deficiency, which may progress to Korsakoff syndrome."
+  },
+  {
+    "id": 25345,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which medication reduces alcohol relapse by blocking opioid receptors involved in alcohol reward?",
+    "options": [
+      "Naltrexone",
+      "Atropine",
+      "Naloxone",
+      "Succinylcholine heavy drinking days."
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Naltrexone attenuates alcohol-induced dopamine release in the reward pathway and reduces"
+  },
+  {
+    "id": 25346,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Acamprosate is used in maintaining abstinence in alcohol use disorder primarily by:",
+    "options": [
+      "Modulating glutamatergic and GABAergic signaling to reduce post-withdrawal craving and hyperexcitability",
+      "Causing severe reactions whenever alcohol is ingested",
+      "Blocking nicotinic acetylcholine receptors",
+      "Inducing emesis Drug Abuse — 50 Multiple Choice Questions Page 3 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Acamprosate helps stabilize neurochemical imbalances associated with protracted alcohol withdrawal."
+  },
+  {
+    "id": 25347,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which clinical finding is characteristic of cannabis intoxication?",
+    "options": [
+      "Conjunctival injection, increased appetite, dry mouth, and altered time perception",
+      "Severe pinpoint pupils and respiratory arrest",
+      "Profuse sweating with bradycardia",
+      "Loss of deep tendon reflexes with flaccid paralysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Delta-9-tetrahydrocannabinol acts on CB1 receptors, commonly producing bloodshot eyes, appetite stimulation, and perceptual shifts."
+  },
+  {
+    "id": 25348,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Long-term heavy cannabis use in predisposed individuals is associated with increased risk of:",
+    "options": [
+      "Psychotic episodes/relapse and cannabinoid hyperemesis syndrome",
+      "Phenylketonuria",
+      "Wilson disease",
+      "Hemophilia A"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heavy cannabis use can trigger or worsen psychosis in vulnerable individuals and cause cyclic vomiting relieved by hot baths/showers."
+  },
+  {
+    "id": 25349,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Phencyclidine (PCP) intoxication is classically distinguished from many other hallucinogens by:",
+    "options": [
+      "Vertical and horizontal nystagmus, dissociative analgesia, and marked agitation/violence",
+      "Complete absence of motor effects",
+      "Strict miotic pupils",
+      "Rapid onset of hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "PCP is an NMDA antagonist that frequently causes nystagmus, hypertension, analgesia, and severe behavioral agitation."
+  },
+  {
+    "id": 25350,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Lysergic acid diethylamide (LSD) produces perceptual alterations primarily via action on:",
+    "options": [
+      "Serotonin 5-HT2A receptors",
+      "Muscarinic M1 receptors",
+      "Nicotinic alpha-7 receptors",
+      "Delta-opioid receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Classic serotonergic hallucinogens such as LSD act as agonists or partial agonists at 5-HT2A receptors."
+  },
+  {
+    "id": 25351,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Volatile inhalant abuse (such as toluene, butane, or spray paints) poses a particular risk of: Drug Abuse — 50 Multiple Choice Questions Page 4 of 11",
+    "options": [
+      "\"Sudden sniffing death\" due to fatal cardiac arrhythmias and myocardial sensitization to catecholamines",
+      "Chronic megaloblastic anemia only",
+      "Congenital limb defects in the user",
+      "Permanent hair loss without systemic effects"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hydrocarbons can sensitize the myocardium to catecholamines, triggering ventricular fibrillation during exertion or startle."
+  },
+  {
+    "id": 25352,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Benzodiazepine withdrawal shares life-threatening potential with which other withdrawal syndrome?",
+    "options": [
+      "Alcohol withdrawal (risk of tonic-clonic seizures and delirium)",
+      "Caffeine withdrawal",
+      "Nicotine withdrawal",
+      "Cannabis withdrawal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sedative-hypnotic withdrawal (alcohol and benzodiazepines) can cause life-threatening seizures and autonomic instability."
+  },
+  {
+    "id": 25353,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Varenicline aids smoking cessation by acting as:",
+    "options": [
+      "A partial agonist at alpha-4 beta-2 nicotinic acetylcholine receptors",
+      "A direct dopamine D2 antagonist",
+      "A cannabinoid CB1 agonist",
+      "An opioid mu agonist"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Varenicline eases nicotine withdrawal through partial agonism and blunts reward from smoked nicotine."
+  },
+  {
+    "id": 25354,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Bupropion helps reduce nicotine craving and withdrawal primarily by:",
+    "options": [
+      "Inhibiting dopamine and norepinephrine reuptake (and acting as a nicotinic antagonist)",
+      "Activating GABA-B receptors",
+      "Blocking muscarinic receptors",
+      "Releasing endorphins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bupropion is a norepinephrine-dopamine reuptake inhibitor used for smoking cessation and major depression."
+  },
+  {
+    "id": 25355,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which pattern defines substance dependence / severe substance use disorder clinically?",
+    "options": [
+      "Compulsive use despite harmful consequences, loss of control, tolerance, and/or withdrawal symptoms",
+      "A single accidental exposure to a medication",
+      "Using a prescribed drug strictly as directed for acute pain",
+      "Having a positive screen without any behavioral or physiological criteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Substance use disorder involves impaired control, social/occupational impairment, risky use, and physiological adaptations. Drug Abuse — 50 Multiple Choice Questions Page 5 of 11"
+  },
+  {
+    "id": 25356,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "\"Craving\" in addiction medicine refers to:",
+    "options": [
+      "An intense urge or desire to use the substance, often triggered by cues, stress, or negative mood",
+      "A purely motor tic",
+      "An allergic skin eruption",
+      "Increased glomerular filtration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Craving is a subjective drive to consume a substance and is a key predictor of relapse risk."
+  },
+  {
+    "id": 25357,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Intravenous drug misuse increases the risk of which infectious complications?",
+    "options": [
+      "Infective endocarditis, HIV, hepatitis B and C, and skin/soft-tissue abscesses or cellulitis",
+      "Osteoarthritis of the knee alone",
+      "Seasonal allergic rhinitis",
+      "Celiac sprue"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-sterile injection practices transmit bloodborne pathogens and introduce bacteria into soft tissues and heart valves."
+  },
+  {
+    "id": 25358,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Tricyclic endocarditis in people who inject drugs most classically involves which heart valve?",
+    "options": [
+      "Tricuspid valve",
+      "Mitral valve only",
+      "Aortic valve only",
+      "Pulmonary valve exclusively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Right-sided (tricuspid) endocarditis, frequently caused by Staphylococcus aureus, is classic in injection drug use."
+  },
+  {
+    "id": 25359,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "In forensic toxicology, why is detection of a drug metabolite in urine insufficient by itself to prove impairment at a specific moment?",
+    "options": [
+      "Metabolites can persist in urine after acute behavioral effects have subsided and do not directly measure brain levels at the time of an event",
+      "Urine never contains drug metabolites",
+      "Metabolites are always more active than the parent drug",
+      "Urine tests cannot identify any drugs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Urinary metabolites indicate prior exposure or metabolism rather than real-time central nervous system impairment."
+  },
+  {
+    "id": 25360,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "\"Speedballing\" refers to the combined use of:",
+    "options": [
+      "An opioid (such as heroin) and a stimulant (such as cocaine)",
+      "Caffeine and chamomile tea",
+      "Aspirin and acetaminophen",
+      "Insulin and metformin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Combining a stimulant and an opioid masks sedative or stimulant warning signs and carries high overdose risk. Drug Abuse — 50 Multiple Choice Questions Page 6 of 11"
+  },
+  {
+    "id": 25361,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "MDMA (\"ecstasy\") primarily promotes release of which neurotransmitter, contributing to euphoria and thermoregulatory risk?",
+    "options": [
+      "Serotonin (along with dopamine and norepinephrine)",
+      "Acetylcholine at the neuromuscular junction",
+      "Gamma-aminobutyric acid exclusively",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "MDMA is a substituted amphetamine with prominent serotonergic release and risk of hyperthermia and hyponatremia."
+  },
+  {
+    "id": 25362,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Severe hyponatremia associated with MDMA use is often compounded by:",
+    "options": [
+      "Excessive water intake combined with inappropriate antidiuretic hormone (SIADH) secretion",
+      "Excessive salt ingestion",
+      "Severe polyuria from diabetes insipidus",
+      "Bilateral nephrectomy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dilutional hyponatremia from heavy fluid consumption and ADH release can cause cerebral edema and seizures."
+  },
+  {
+    "id": 25363,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Ketamine acts primarily as a non-competitive antagonist at which receptor?",
+    "options": [
+      "NMDA glutamate receptor",
+      "Nicotinic acetylcholine receptor",
+      "Beta-2 adrenergic receptor",
+      "Histamine H1 receptor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ketamine blocks NMDA receptors, producing dissociative anesthesia, analgesia, and perceptual distortion."
+  },
+  {
+    "id": 25364,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Gamma-hydroxybutyrate (GHB) misuse is notable in emergency and forensic settings for:",
+    "options": [
+      "Rapid onset of deep sedation/coma followed by rapid awakening and potential withdrawal agitation",
+      "Permanent blindness within hours",
+      "Chronic copper accumulation",
+      "Inhibition of platelet aggregation only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "GHB acts on GHB and GABA-B receptors, causing fluctuating coma and brisk recovery with withdrawal risk in frequent users."
+  },
+  {
+    "id": 25365,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Neonatal abstinence syndrome (NAS) / neonatal opioid withdrawal syndrome (NOWS) occurs when:",
+    "options": [
+      "A fetus exposed regularly to opioids in utero experiences withdrawal after birth",
+      "A newborn receives a single dose of vitamin K",
+      "A mother takes prenatal folic acid",
+      "A newborn has physiological jaundice"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Abrupt cessation of transplacental opioid delivery at birth causes irritability, high-pitched crying, tremors, and feeding difficulty. Drug Abuse — 50 Multiple Choice Questions Page 7 of 11"
+  },
+  {
+    "id": 25366,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Fetal alcohol spectrum disorder (FASD) is caused by:",
+    "options": [
+      "Prenatal alcohol exposure",
+      "Postnatal measles vaccination",
+      "Maternal iron deficiency alone",
+      "Rh incompatibility"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ethanol crosses the placenta and can impair fetal neurodevelopment, growth, and craniofacial morphogenesis."
+  },
+  {
+    "id": 25367,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which finding is part of the classic presentation of fetal alcohol syndrome (FAS)?",
+    "options": [
+      "Smooth philtrum, thin vermilion border of the upper lip, short palpebral fissures, and growth/CNS deficits",
+      "Macrocephaly with tall stature",
+      "Polydactyly and hypertrichosis",
+      "Pinpoint pupils and bradycardia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Characteristic facial features, growth restriction, and central nervous system dysfunction define fetal alcohol syndrome."
+  },
+  {
+    "id": 25368,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "In forensic examination, \"track marks\" along superficial veins suggest:",
+    "options": [
+      "Repeated intravenous injections (such as illicit drug use), though they must be distinguished from medical venipunctures",
+      "Thermal scald burns",
+      "Electrical entry wounds",
+      "Postmortem lividity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Linear hyperpigmented or scarred marks over veins can indicate repeated injection, requiring careful forensic correlation."
+  },
+  {
+    "id": 25369,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Why do overdoses often occur after a period of abstinence or incarceration in opioid use disorder?",
+    "options": [
+      "Loss of physiological tolerance leads to respiratory depression at doses previously tolerated",
+      "The drug becomes more potent in air",
+      "Liver enzymes stop working completely",
+      "Opioid receptors multiply tenfold with no effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Reduced tolerance after abstinence sharply increases overdose risk if the person returns to prior doses."
+  },
+  {
+    "id": 25370,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Cross-tolerance occurs when:",
+    "options": [
+      "Tolerance to one drug confers reduced responsiveness to another drug acting on a similar mechanism or pathway",
+      "A drug has no effect on any receptor",
+      "Two drugs have identical chemical formulas",
+      "Withdrawal occurs during intoxication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cross-tolerance is common among drugs sharing receptor systems, such as ethanol and benzodiazepines or different opioids. Drug Abuse — 50 Multiple Choice Questions Page 8 of 11"
+  },
+  {
+    "id": 25371,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which term describes a state of physiological adaptation where stopping a drug triggers a characteristic withdrawal syndrome?",
+    "options": [
+      "Physical dependence",
+      "Idiosyncrasy",
+      "Bioavailability",
+      "First-pass effect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Physical dependence reflects neuroadaptation to regular drug presence that manifests as withdrawal upon cessation or antagonism."
+  },
+  {
+    "id": 25372,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Caffeine exerts its stimulant effects primarily by antagonizing which receptors?",
+    "options": [
+      "Adenosine receptors (A1 and A2A)",
+      "Mu-opioid receptors",
+      "GABA-A receptors",
+      "Alpha-1 adrenergic receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Caffeine blocks adenosine receptors, promoting wakefulness and vigilance."
+  },
+  {
+    "id": 25373,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Synthetic cannabinoids (\"spice\" or \"K2\") often carry higher acute toxicity than natural cannabis because:",
+    "options": [
+      "Many are high-efficacy full agonists at CB1 receptors and have unpredictable potency and adulterants",
+      "They lack any central nervous system activity",
+      "They are water-soluble vitamins",
+      "They block CB1 receptors completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Full agonism at CB1 and variable chemical composition increase risks of severe agitation, psychosis, tachycardia, and seizures."
+  },
+  {
+    "id": 25374,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Synthetic cathinones (\"bath salts\") primarily mimic the effects of:",
+    "options": [
+      "Sympathomimetic stimulants such as amphetamines and cocaine",
+      "Opioid analgesics",
+      "Anticholinergic deliriants",
+      "Loop diuretics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Synthetic cathinones inhibit/reverse monoamine transporters, causing agitation, tachycardia, hypertension, and psychosis."
+  },
+  {
+    "id": 25375,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "In toxicology screening, why is a confirmatory method such as GC-MS or LC-MS/MS important after an immunoassay screen?",
+    "options": [
+      "Immunoassays can yield false positives due to cross-reactivity, whereas mass spectrometry provides specific molecular identification",
+      "Immunoassays measure exact blood alcohol concentration",
+      "Mass spectrometry cannot detect drugs",
+      "Confirmatory testing is only for plants"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Chromatographic-mass spectrometric techniques confirm specific compounds and reduce false- positive cross-reactivity. Drug Abuse — 50 Multiple Choice Questions Page 9 of 11"
+  },
+  {
+    "id": 25376,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "\"Body packing\" (concealing drug packets internally to smuggle substances) poses a life-threatening risk of:",
+    "options": [
+      "Packet rupture or leakage leading to massive, rapid systemic drug absorption and fatal overdose or bowel obstruction",
+      "Immediate vitamin deficiency",
+      "Slow painless weight gain",
+      "Chronic osteoarthritis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rupture of ingested or internally concealed drug packets can cause catastrophic toxicity or mechanical intestinal obstruction."
+  },
+  {
+    "id": 25377,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Which non-pharmacological intervention has strong evidence in treating substance use disorders?",
+    "options": [
+      "Cognitive-behavioral therapy (CBT) and contingency management / motivational interviewing",
+      "Solitary confinement without medical care",
+      "Encouraging intermittent heavy use",
+      "Withholding psychosocial support"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Structured psychotherapies and behavioral reinforcement significantly improve retention and recovery outcomes."
+  },
+  {
+    "id": 25378,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "\"Kindling\" in alcohol withdrawal refers to the phenomenon where:",
+    "options": [
+      "Repeated episodes of withdrawal increase the severity of subsequent withdrawal symptoms and seizure risk",
+      "Alcohol becomes non-toxic after ten years",
+      "Liver size shrinks permanently after one drink",
+      "Tolerance disappears permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Repeated withdrawal episodes sensitize neural excitability, making severe withdrawal and seizures more likely over time."
+  },
+  {
+    "id": 25379,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Prescription opioid misuse often begins or escalates through:",
+    "options": [
+      "Diversion, leftover prescriptions, multiple prescribers, or escalation from prescribed analgesia to non-medical use",
+      "Only accidental exposure to household bleach",
+      "Dietary intake of whole grains",
+      "Routine vaccination"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Non-medical use of prescription analgesics frequently involves diverted medication or escalated dosing beyond clinical indications."
+  },
+  {
+    "id": 25380,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Rhabdomyolysis in stimulant or alcohol intoxication can lead to acute kidney injury primarily via:",
+    "options": [
+      "Myoglobinuria, tubular injury, and volume depletion",
+      "Direct stone formation from calcium oxalate only",
+      "Renal artery stenosis from birth",
+      "Excessive urinary potassium retention alone Drug Abuse — 50 Multiple Choice Questions Page 10 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Muscle breakdown from agitation, seizures, hyperthermia, or prolonged immobilization releases myoglobin harmful to renal tubules."
+  },
+  {
+    "id": 25381,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Dual diagnosis (co-occurring disorder) in substance misuse means:",
+    "options": [
+      "Coexistence of a substance use disorder and one or more other psychiatric disorders in the same individual",
+      "Having two identical blood types",
+      "Taking two antibiotics simultaneously",
+      "A misread laboratory tube"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Co-occurring mental health and substance use disorders are common and require integrated management."
+  },
+  {
+    "id": 25382,
+    "examCategory": "subject_forensic_drug_abuse",
+    "subject": "Forensic Nursing & Indian Laws",
+    "topic": "Drug Abuse",
+    "question": "Harm reduction strategies in drug misuse aim primarily to:",
+    "options": [
+      "Reduce adverse health, social, and legal harms (such as overdose deaths and bloodborne infections) while supporting engagement in care",
+      "Eliminate all emergency medical services",
+      "Require complete abstinence before any health care is provided",
+      "Conceal clinical findings from medical records"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Harm reduction includes naloxone distribution, sterile syringe access, and linkage to treatment to save lives and reduce morbidity. Substance Class Overview Substance Class Key Acute Intoxication Features Opioids Miosis, respiratory depression, sedation/coma Stimulants (Cocaine / Amphetamines) Tachycardia, hypertension, mydriasis, agitation, ischemia Ethanol / Sedatives Ataxia, dysarthria, disinhibition, CNS depression Cannabinoids Conjunctival injection, increased appetite, altered perception Withdrawal / Clinical Note Rhinorrhea, piloerection, myalgias, GI distress; treatable with naloxone Fatigue, hypersomnia, dysphoria, increased appetite (\"crash\") Tremor, anxiety, seizures, delirium tremens; give thiamine before glucose Irritability, sleep disturbance, restlessness; cannabinoid hyperemesis risk Drug Abuse — 50 Multiple Choice Questions Page 11 of 11"
+  }
+]

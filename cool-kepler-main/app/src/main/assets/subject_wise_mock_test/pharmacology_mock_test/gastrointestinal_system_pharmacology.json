@@ -1,0 +1,902 @@
+[
+  {
+    "id": 12707,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Proton Pump Inhibitors (omeprazole, pantoprazole, esomeprazole) suppress gastric acid secretion by irreversibly inhibiting which parietal cell enzyme?",
+    "options": [
+      "H+/K+-ATPase proton pump on the luminal canalicular membrane",
+      "Histamine H2 receptor",
+      "Muscarinic M3 receptor",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"H+/K+-ATPase proton pump on the luminal canalicular membrane\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12708,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When should once-daily oral Proton Pump Inhibitors (PPIs) be administered for maximal acid suppression?",
+    "options": [
+      "30 to 60 minutes BEFORE the first meal of the day (so peak drug levels coincide with meal-activated parietal proton pumps)",
+      "At bedtime on an empty stomach",
+      "Immediately after dinner",
+      "Only when heartburn occurs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"30 to 60 minutes BEFORE the first meal of the day (so peak drug levels coincide with meal-activated parietal proton pumps)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12709,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Long-term daily PPI therapy increases the risk of which nutritional deficiencies and infectious complications?",
+    "options": [
+      "Vitamin B12, magnesium, and calcium malabsorption (osteoporotic fractures), plus Clostridioides difficile colitis and community-acquired pneumonia",
+      "Iron overload and hyperkalemia",
+      "Hypercalcemia and gout",
+      "Vitamin A toxicity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vitamin B12, magnesium, and calcium malabsorption (osteoporotic fractures), plus Clostridioides difficile colitis and community-acquired pneumonia\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12710,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Sucralfate (aluminum sucrose sulfate) heals peptic ulcers by forming a viscous protective barrier over ulcer craters in an acidic environment. How must it be timed relative to antacids and other drugs?",
+    "options": [
+      "Give on an empty stomach 1 hour before meals, and separate by at least 2 hours from antacids, PPIs, fluoroquinolones, and levothyroxine",
+      "Mix directly with liquid antacids",
+      "Take immediately after meals",
+      "Administer intravenously"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Give on an empty stomach 1 hour before meals, and separate by at least 2 hours from antacids, PPIs, fluoroquinolones, and levothyroxine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12711,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which gastrointestinal adverse effect is most commonly associated with aluminum-containing antacids (aluminum hydroxide) versus magnesium-containing antacids (milk of magnesia)?",
+    "options": [
+      "Aluminum causes constipation (and hypophosphatemia); Magnesium causes osmotic diarrhea (and hypermagnesemia in renal failure)",
+      "Aluminum causes diarrhea; Magnesium causes constipation",
+      "Both cause severe hypertension",
+      "Both cause hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aluminum causes constipation (and hypophosphatemia); Magnesium causes osmotic diarrhea (and hypermagnesemia in renal failure)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12712,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bismuth subsalicylate (Pepto-Bismol) is used in traveler's diarrhea and H. pylori quadruple therapy. What harmless cosmetic effect should patients be warned about?",
+    "options": [
+      "Harmless temporary blackening of the tongue and dark/black stools (from bismuth sulfide formation; distinguish from melena)",
+      "Red-orange urine",
+      "Blue skin",
+      "Yellow sclera"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Harmless temporary blackening of the tongue and dark/black stools (from bismuth sulfide formation; distinguish from melena)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12713,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which standard first-line 14-day \"Bismuth Quadruple Therapy\" regimen is recommended for Helicobacter pylori eradication in areas with high clarithromycin resistance?",
+    "options": [
+      "PPI + Bismuth subsalicylate + Metronidazole + Tetracycline",
+      "Omeprazole monotherapy",
+      "Amoxicillin + Sucralfate",
+      "Ciprofloxacin + Ranitidine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"PPI + Bismuth subsalicylate + Metronidazole + Tetracycline\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12714,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ondansetron and granisetron prevent postoperative and chemotherapy-induced nausea and vomiting by antagonizing which receptor?",
+    "options": [
+      "Serotonin 5-HT3 receptors in the vagal gut afferents and chemoreceptor trigger zone (CTZ)",
+      "Dopamine D2 receptors",
+      "Histamine H1 receptors",
+      "Neurokinin NK1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Serotonin 5-HT3 receptors in the vagal gut afferents and chemoreceptor trigger zone (CTZ)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12715,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Intravenous ondansetron carries an FDA warning for dose-dependent:",
+    "options": [
+      "QTc interval prolongation (avoid single IV doses > 16 mg) and headache/constipation",
+      "Severe extrapyramidal dystonia",
+      "Profound hypotension",
+      "Diarrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"QTc interval prolongation (avoid single IV doses > 16 mg) and headache/constipation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12716,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Metoclopramide is a prokinetic and antiemetic used for diabetic gastroparesis and GERD that acts by:",
+    "options": [
+      "Antagonizing central/peripheral dopamine D2 receptors and stimulating upper GI 5-HT4 receptors (enhancing acetylcholine release and gastric emptying)",
+      "Blocking serotonin 5-HT3 receptors exclusively",
+      "Inhibiting gastric acid pumps",
+      "Relaxing the lower esophageal sphincter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antagonizing central/peripheral dopamine D2 receptors and stimulating upper GI 5-HT4 receptors (enhancing acetylcholine release and gastric emptying)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12717,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Prolonged use (>12 weeks) of metoclopramide carries an FDA black box warning for:",
+    "options": [
+      "Irreversible Tardive Dyskinesia (and acute dystonic reactions/parkinsonism)",
+      "Pulmonary fibrosis",
+      "Hemorrhagic cystitis",
+      "Agranulocytosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Irreversible Tardive Dyskinesia (and acute dystonic reactions/parkinsonism)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12718,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Metoclopramide is strictly contraindicated in patients with:",
+    "options": [
+      "Mechanical bowel obstruction, GI perforation/hemorrhage, Parkinson's disease, and pheochromocytoma",
+      "Diabetic gastroparesis",
+      "Postoperative nausea",
+      "Migraine-associated nausea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Mechanical bowel obstruction, GI perforation/hemorrhage, Parkinson's disease, and pheochromocytoma\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12719,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Domperidone differs from metoclopramide as a prokinetic/antiemetic because domperidone:",
+    "options": [
+      "Does not cross the blood-brain barrier, resulting in minimal extrapyramidal symptoms (though it still causes hyperprolactinemia and QTc prolongation)",
+      "Causes severe central sedation",
+      "Is an opioid agonist",
+      "Blocks H2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Does not cross the blood-brain barrier, resulting in minimal extrapyramidal symptoms (though it still causes hyperprolactinemia and QTc prolongation)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12720,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Scopolamine transdermal patch prevents motion sickness and postoperative nausea by blocking muscarinic receptors. Where and how is it applied?",
+    "options": [
+      "Apply to hairless skin behind the ear (mastoid area) at least 4 hours before travel, replace every 72 hours, and wash hands immediately afterward to avoid accidental pupil dilation",
+      "Apply over the epigastrium",
+      "Cut in half for children",
+      "Apply to broken skin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Apply to hairless skin behind the ear (mastoid area) at least 4 hours before travel, replace every 72 hours, and wash hands immediately afterward to avoid accidental pupil dilation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12721,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "How does lactulose lower blood ammonia levels in patients with hepatic encephalopathy?",
+    "options": [
+      "Colonic bacteria ferment lactulose into lactic/acetic acids, acidifying colonic pH to convert absorbable ammonia (NH3) into non-absorbable ammonium (NH4+) trapped in stool",
+      "Directly binds ammonia in the bloodstream",
+      "Inhibits hepatic urea cycle",
+      "Kills all colonic bacteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Colonic bacteria ferment lactulose into lactic/acetic acids, acidifying colonic pH to convert absorbable ammonia (NH3) into non-absorbable ammonium (NH4+) trapped in stool\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12722,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "When titrating oral lactulose for a patient with hepatic encephalopathy, what is the clinical therapeutic endpoint?",
+    "options": [
+      "2 to 3 soft, formed/loose bowel movements per day and improved mental status/asterixis",
+      "10 watery stools per hour",
+      "Complete cessation of bowel movements",
+      "Serum sodium > 155 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"2 to 3 soft, formed/loose bowel movements per day and improved mental status/asterixis\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12723,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Rifaximin is added to lactulose in recurrent hepatic encephalopathy and also treats travelers' diarrhea and IBS-D because it is a:",
+    "options": [
+      "Non-absorbable (<0.4%) rifamycin antibiotic that reduces ammonia-producing enteric bacteria",
+      "Systemic macrolide",
+      "Osmotic laxative",
+      "Bile acid binder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Non-absorbable (<0.4%) rifamycin antibiotic that reduces ammonia-producing enteric bacteria\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12724,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Bulk-forming laxatives (psyllium, methylcellulose) must ALWAYS be administered with at least 8 oz (240 mL) of water followed by extra fluids to prevent:",
+    "options": [
+      "Esophageal or intestinal mechanical obstruction (bezoar/impaction)",
+      "Severe osmotic diarrhea",
+      "Hyperkalemia",
+      "Metabolic acidosis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Esophageal or intestinal mechanical obstruction (bezoar/impaction)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12725,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Polyethylene glycol (PEG 3350 / GoLYTELY) is an osmotic laxative and bowel-prep solution preferred before colonoscopy because it:",
+    "options": [
+      "Is iso-osmotic and non-absorbable, cleansing the bowel without causing significant fluid or electrolyte shifts",
+      "Causes severe hyperphosphatemia",
+      "Stimulates myenteric nerves aggressively",
+      "Is absorbed into the bloodstream"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Is iso-osmotic and non-absorbable, cleansing the bowel without causing significant fluid or electrolyte shifts\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12726,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why are sodium phosphate enemas/solutions (Fleet) avoided in elderly patients and those with chronic kidney disease or heart failure?",
+    "options": [
+      "Risk of acute phosphate nephropathy, severe hyperphosphatemia, hypocalcemia, and life-threatening electrolyte shifts",
+      "Cause severe hypoglycemia",
+      "Cause constipation",
+      "Induce hypertension"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Risk of acute phosphate nephropathy, severe hyperphosphatemia, hypocalcemia, and life-threatening electrolyte shifts\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12727,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Docusate sodium is classified as an emollient (stool softener) that acts by:",
+    "options": [
+      "Lowering surface tension of stool to allow water and lipids to penetrate, softening hard feces without stimulating peristalsis (ideal post-MI or post-hemorrhoidectomy to prevent straining)",
+      "Irritating colonic mucosa",
+      "Drawing water osmotically",
+      "Lubricating the rectum with mineral oil"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lowering surface tension of stool to allow water and lipids to penetrate, softening hard feces without stimulating peristalsis (ideal post-MI or post-hemorrhoidectomy to prevent straining)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12728,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is oral mineral oil (lubricant laxative) contraindicated in bedridden, dysphagic, or elderly patients?",
+    "options": [
+      "Aspiration of mineral oil causes severe exogenous lipoid pneumonia, and chronic use impairs absorption of fat-soluble vitamins (A, D, E, K)",
+      "Causes severe diarrhea",
+      "Causes hyperkalemia",
+      "Causes renal failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Aspiration of mineral oil causes severe exogenous lipoid pneumonia, and chronic use impairs absorption of fat-soluble vitamins (A, D, E, K)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12729,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Stimulant laxatives (senna, bisacodyl) increase peristalsis by directly stimulating the myenteric (Auerbach's) plexus. What instruction applies to enteric-coated bisacodyl tablets?",
+    "options": [
+      "Swallow whole; do NOT crush, chew, or take within 1 hour of milk or antacids (alkali dissolves the enteric coating prematurely, causing severe gastric cramping)",
+      "Crush and dissolve in warm milk",
+      "Chew before swallowing",
+      "Take with antacids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Swallow whole; do NOT crush, chew, or take within 1 hour of milk or antacids (alkali dissolves the enteric coating prematurely, causing severe gastric cramping)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12730,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Lubiprostone and linaclotide treat chronic idiopathic constipation and IBS with constipation (IBS-C) by:",
+    "options": [
+      "Activating intestinal ClC-2 chloride channels (lubiprostone) or guanylate cyclase-C (linaclotide) to increase chloride-rich intestinal fluid secretion",
+      "Blocking opioid receptors",
+      "Inhibiting peristalsis",
+      "Absorbing water from stool"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Activating intestinal ClC-2 chloride channels (lubiprostone) or guanylate cyclase-C (linaclotide) to increase chloride-rich intestinal fluid secretion\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12731,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Loperamide and diphenoxylate/atropine are antimotility antidiarrheal agents that should be AVOIDED in acute infectious diarrhea with high fever or bloody stools (dysentery) because:",
+    "options": [
+      "Slowing peristalsis prolongs mucosal contact with invasive pathogens (Shigella, Salmonella, E. coli O157:H7), risking toxic megacolon and hemolytic uremic syndrome",
+      "They cause severe constipation",
+      "They induce vomiting",
+      "They cause dehydration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Slowing peristalsis prolongs mucosal contact with invasive pathogens (Shigella, Salmonella, E. coli O157:H7), risking toxic megacolon and hemolytic uremic syndrome\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12732,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is the single most important cornerstone therapy for acute infectious gastroenteritis in children and adults?",
+    "options": [
+      "Oral Rehydration Salts (ORS — glucose-sodium cotransport solution) or intravenous fluid/electrolyte replacement (plus zinc supplementation in children)",
+      "High-dose loperamide",
+      "Broad-spectrum IV antibiotics for all viral diarrhea",
+      "Bismuth subsalicylate in toddlers"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oral Rehydration Salts (ORS — glucose-sodium cotransport solution) or intravenous fluid/electrolyte replacement (plus zinc supplementation in children)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12733,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Mesalamine (5-aminosalicylic acid / 5-ASA) is the mainstay anti-inflammatory therapy for mild-to-moderate Ulcerative Colitis and acts locally in the colon by:",
+    "options": [
+      "Inhibiting mucosal cyclooxygenase and lipoxygenase (decreasing prostaglandins and leukotrienes) and scavenging free radicals",
+      "Suppressing systemic bone marrow",
+      "Killing anaerobic bacteria",
+      "Blocking H2 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inhibiting mucosal cyclooxygenase and lipoxygenase (decreasing prostaglandins and leukotrienes) and scavenging free radicals\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12734,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Infliximab and adalimumab induce and maintain remission in moderate-to-severe Crohn's disease and Ulcerative Colitis by neutralizing:",
+    "options": [
+      "Tumor Necrosis Factor-alpha (TNF-α)",
+      "Interleukin-5",
+      "IgE",
+      "Gastrin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Tumor Necrosis Factor-alpha (TNF-α)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12735,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Vedolizumab is a gut-selective monoclonal antibody approved for Crohn's disease and Ulcerative Colitis that blocks leukocyte trafficking exclusively into GI mucosa by targeting:",
+    "options": [
+      "Alpha-4 beta-7 (α4β7) integrin (preventing binding to intestinal MAdCAM-1 without systemic immunosuppression or PML risk)",
+      "CD20",
+      "TNF-alpha",
+      "IL-17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Alpha-4 beta-7 (α4β7) integrin (preventing binding to intestinal MAdCAM-1 without systemic immunosuppression or PML risk)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12736,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pancrelipase (pancreatic enzyme replacement therapy — lipase, protease, amylase) is prescribed for exocrine pancreatic insufficiency in Cystic Fibrosis and chronic pancreatitis. How must it be administered?",
+    "options": [
+      "Immediately BEFORE or WITH every meal and snack; swallow capsules whole (or sprinkle enteric-coated microspheres onto acidic applesauce without chewing)",
+      "Once daily at bedtime on an empty stomach",
+      "Crush and mix into alkaline milk",
+      "Only when diarrhea occurs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Immediately BEFORE or WITH every meal and snack; swallow capsules whole (or sprinkle enteric-coated microspheres onto acidic applesauce without chewing)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12737,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Ursodeoxycholic acid (Ursodiol) is used to dissolve small radiolucent cholesterol gallstones and slow progression of Primary Biliary Cholangitis (PBC) by:",
+    "options": [
+      "Decreasing hepatic cholesterol secretion into bile and replacing toxic hydrophobic bile acids with hydrophilic bile acids",
+      "Contracting the gallbladder violently",
+      "Inhibiting pancreatic lipase",
+      "Increasing bilirubin conjugation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Decreasing hepatic cholesterol secretion into bile and replacing toxic hydrophobic bile acids with hydrophilic bile acids\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12738,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Orlistat is a weight-loss medication that inhibits gastric and pancreatic lipases, blocking dietary fat absorption by ~30%. Patients must be counseled to:",
+    "options": [
+      "Follow a reduced-fat diet (<30% calories) to prevent oily spotting/steatorrhea and take a daily fat-soluble multivitamin (A, D, E, K) at least 2 hours apart",
+      "Eat high-fat meals to activate the drug",
+      "Take with warfarin without monitoring INR",
+      "Expect rapid blood pressure spikes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow a reduced-fat diet (<30% calories) to prevent oily spotting/steatorrhea and take a daily fat-soluble multivitamin (A, D, E, K) at least 2 hours apart\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12739,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dicyclomine and hyoscyamine relieve abdominal cramping in Irritable Bowel Syndrome (IBS) through which mechanism?",
+    "options": [
+      "Antimuscarinic (anticholinergic) relaxation of gastrointestinal smooth muscle",
+      "Dopamine agonism",
+      "Serotonin 5-HT4 stimulation",
+      "Osmotic water retention"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Antimuscarinic (anticholinergic) relaxation of gastrointestinal smooth muscle\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12740,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Alosetron is a selective serotonin 5-HT3 antagonist restricted to women with severe diarrhea-predominant IBS (IBS-D) due to rare risks of:",
+    "options": [
+      "Ischemic colitis and severe complications of constipation",
+      "Hepatotoxicity",
+      "Pulmonary fibrosis",
+      "Nephrolithiasis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ischemic colitis and severe complications of constipation\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12741,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Simethicone relieves painful bloating and flatulence by:",
+    "options": [
+      "Acting as an antifoaming surfactant that lowers surface tension of gas bubbles in the GI tract, coalescing them for easier passage",
+      "Absorbing intestinal gas chemically",
+      "Stimulating colonic peristalsis",
+      "Neutralizing hydrochloric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acting as an antifoaming surfactant that lowers surface tension of gas bubbles in the GI tract, coalescing them for easier passage\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12742,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which prokinetic macrolide antibiotic is used off-label in hospitalized patients with refractory gastroparesis or before endoscopy for upper GI bleed because it stimulates motilin receptors?",
+    "options": [
+      "Erythromycin (low-dose IV/PO)",
+      "Vancomycin",
+      "Gentamicin",
+      "Doxycycline"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Erythromycin (low-dose IV/PO)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12743,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Aprepitant and fosaprepitant prevent delayed chemotherapy-induced nausea and vomiting by blocking:",
+    "options": [
+      "Substance P / Neurokinin-1 (NK1) receptors in the brainstem",
+      "Histamine H1 receptors",
+      "Muscarinic receptors",
+      "Cannabinoid CB1 receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Substance P / Neurokinin-1 (NK1) receptors in the brainstem\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12744,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Dronabinol (synthetic THC) is approved for refractory chemotherapy-induced nausea/vomiting and AIDS-related anorexia by acting as an agonist at:",
+    "options": [
+      "Cannabinoid CB1 receptors",
+      "Serotonin 5-HT3 receptors",
+      "Dopamine D2 receptors",
+      "Opioid mu receptors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cannabinoid CB1 receptors\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12745,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Why is calcium carbonate antacid associated with \"acid rebound\" and milk-alkali syndrome when taken in excessive quantities?",
+    "options": [
+      "Calcium ions directly stimulate antral G-cells to secrete gastrin, and excess calcium + absorbable alkali causes hypercalcemia, metabolic alkalosis, and renal injury",
+      "Calcium blocks parietal proton pumps permanently",
+      "Calcium causes severe diarrhea",
+      "Calcium lowers serum pH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Calcium ions directly stimulate antral G-cells to secrete gastrin, and excess calcium + absorbable alkali causes hypercalcemia, metabolic alkalosis, and renal injury\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12746,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which H2 blocker is preferred in elderly patients with renal impairment (with dose reduction) because it does NOT cause confusion or CYP450 interactions like cimetidine?",
+    "options": [
+      "Famotidine",
+      "Cimetidine",
+      "Sodium bicarbonate",
+      "Misoprostol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Famotidine\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12747,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Teduglutide is a glucagon-like peptide-2 (GLP-2) analog used in Short Bowel Syndrome to reduce parenteral nutrition dependence by:",
+    "options": [
+      "Promoting intestinal mucosal crypt proliferation, villus height growth, and fluid/nutrient absorption",
+      "Slowing gastric emptying via insulin",
+      "Blocking bile acid synthesis",
+      "Binding dietary fats"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Promoting intestinal mucosal crypt proliferation, villus height growth, and fluid/nutrient absorption\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12748,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Cholestyramine (bile acid sequestrant) relieves severe cholestatic pruritus and bile-acid diarrhea (e.g., post-cholecystectomy or ileal resection) by:",
+    "options": [
+      "Binding negatively charged bile acids in the intestinal lumen, forming an insoluble complex excreted in feces",
+      "Blocking H1 skin receptors",
+      "Inhibiting bilirubin synthesis",
+      "Stimulating hepatic bile flow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Binding negatively charged bile acids in the intestinal lumen, forming an insoluble complex excreted in feces\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12749,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Pyridoxine (Vitamin B6) combined with doxylamine is the first-line FDA-approved pharmacotherapy for:",
+    "options": [
+      "Nausea and vomiting of pregnancy (morning sickness)",
+      "Cisplatin-induced vomiting",
+      "Motion sickness",
+      "Hepatic encephalopathy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Nausea and vomiting of pregnancy (morning sickness)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12750,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which laxative agent is safe for chronic daily use in pregnancy because it is neither absorbed nor fermented by colonic bacteria?",
+    "options": [
+      "Psyllium (bulk-forming) or Polyethylene glycol (osmotic)",
+      "Castor oil (strictly contraindicated — stimulates uterine contractions)",
+      "Mineral oil",
+      "High-dose senna"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Psyllium (bulk-forming) or Polyethylene glycol (osmotic)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 12751,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "What is \"melanosis coli,\" a benign dark brown-black pigmentation of the colonic mucosa discovered on colonoscopy?",
+    "options": [
+      "Lipofuscin pigment deposition in macrophages caused by chronic overuse of anthraquinone stimulant laxatives (senna, cascara)",
+      "Colon cancer",
+      "Ischemic colitis",
+      "Crohn's disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lipofuscin pigment deposition in macrophages caused by chronic overuse of anthraquinone stimulant laxatives (senna, cascara)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12752,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Proton pump inhibitors require active acid secretion in parietal cell canaliculi to become protonated into their active sulfenamide form. Therefore, co-administering a PPI simultaneously with an H2 blocker or octreotide:",
+    "options": [
+      "Reduces PPI efficacy because shutting down basal acid secretion prevents acid-activation of the PPI prodrug",
+      "Doubles PPI potency",
+      "Causes immediate ulcer perforation",
+      "Causes severe diarrhea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduces PPI efficacy because shutting down basal acid secretion prevents acid-activation of the PPI prodrug\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12753,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which medication is a potassium-competitive acid blocker (PCAB) that reversibly inhibits H+/K+-ATPase WITHOUT requiring acid activation or pre-meal timing?",
+    "options": [
+      "Vonoprazan",
+      "Omeprazole",
+      "Sucralfate",
+      "Famotidine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Vonoprazan\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 12754,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Octreotide is administered continuously in acute variceal upper GI bleeding and post-ERCP/pancreatic fistulas because it:",
+    "options": [
+      "Reduces splanchnic blood flow, portal venous pressure, and exocrine pancreatic/gastric secretions",
+      "Increases portal blood flow",
+      "Stimulates gastric acid",
+      "Promotes platelet aggregation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reduces splanchnic blood flow, portal venous pressure, and exocrine pancreatic/gastric secretions\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12755,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Which adverse effect requires immediate discontinuation of sulfasalazine or mesalamine in a patient with Inflammatory Bowel Disease?",
+    "options": [
+      "Acute intolerance syndrome (paradoxical bloody diarrhea/cramping), acute pancreatitis, interstitial nephritis, or blood dyscrasias",
+      "Mild yellow urine",
+      "Increased appetite",
+      "Mild headache"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute intolerance syndrome (paradoxical bloody diarrhea/cramping), acute pancreatitis, interstitial nephritis, or blood dyscrasias\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 12756,
+    "examTags": [
+      "PHARM_GI_MOCK_1",
+      "PHARM_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Pharmacology",
+    "text": "Before administering any laxative or prokinetic agent to a hospitalized patient complaining of abdominal pain, what is the priority nursing assessment?",
+    "options": [
+      "Auscultate bowel sounds and assess for signs of acute abdomen/mechanical bowel obstruction (absent bowel sounds, severe rigid distension, bilious vomiting — laxatives are contraindicated in obstruction)",
+      "Check deep tendon reflexes",
+      "Measure pupillary diameter",
+      "Perform a Romberg test"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Auscultate bowel sounds and assess for signs of acute abdomen/mechanical bowel obstruction (absent bowel sounds, severe rigid distension, bilious vomiting — laxatives are contraindicated in obstruction)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

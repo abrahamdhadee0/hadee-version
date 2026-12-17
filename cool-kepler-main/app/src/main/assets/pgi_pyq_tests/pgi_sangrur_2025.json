@@ -1,0 +1,1024 @@
+[
+  {
+    "id": 19101,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Mantoux test is primarily used for the diagnosis of which condition?",
+    "options": [
+      "HIV infection",
+      "Tuberculosis infection",
+      "Malaria",
+      "Typhoid fever"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The Mantoux tuberculin skin test (TST) detects delayed-type hypersensitivity to purified protein derivative (PPD) from Mycobacterium tuberculosis."
+  },
+  {
+    "id": 19102,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Schick test is performed to assess:",
+    "options": [
+      "Susceptibility to Tuberculosis",
+      "Susceptibility to Diphtheria",
+      "Susceptibility to Malaria",
+      "Susceptibility to Typhoid"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Intradermal injection of diphtheria toxin determines whether a person lacks circulating antitoxin antibodies and is susceptible to diphtheria."
+  },
+  {
+    "id": 19103,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "In a 3rd-degree perineal tear, which structure is involved?",
+    "options": [
+      "Vaginal mucosa only",
+      "Perineal muscles (bulbocavernosus, transverse perineal) only",
+      "External and/or internal anal sphincter",
+      "Levator ani muscle and rectal mucosa"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "A 3rd-degree perineal laceration extends through the perineal skin and muscles into the anal sphincter complex (3a, 3b, 3c), without breaching the rectal mucosa (4th degree)."
+  },
+  {
+    "id": 19104,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient is prescribed IV Pantoprazole. Which nursing assessment/history should the nurse prioritize before administration?",
+    "options": [
+      "History of Clostridium difficile infection or persistent watery diarrhea",
+      "Need to flush IV line with dextrose 5% only",
+      "History of penicillin allergy",
+      "History of recent viral upper respiratory infection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Proton pump inhibitors reduce gastric acidity, increasing the risk of Clostridioides difficile-associated diarrhea (CDAD) and hypomagnesemia with prolonged therapy."
+  },
+  {
+    "id": 19105,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Presbycusis is best described as:",
+    "options": [
+      "Age-related progressive bilateral sensorineural hearing loss",
+      "Conductive hearing loss due to impacted cerumen",
+      "Sudden unilateral hearing loss due to viral labyrinthitis",
+      "Conductive hearing loss due to chronic otitis media"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Presbycusis is degenerative, age-related sensorineural hearing loss affecting high-frequency perception first."
+  },
+  {
+    "id": 19106,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient admitted with pneumonia develops a new infection after 72 hours of hospitalization. This is termed as:",
+    "options": [
+      "Opportunistic infection",
+      "Community-acquired infection",
+      "Nosocomial (hospital-acquired) infection",
+      "Latent infection"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Any infection acquired >= 48-72 hours after hospital admission that was neither present nor incubating at admission is a nosocomial / healthcare-associated infection (HAI)."
+  },
+  {
+    "id": 19107,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient develops heparin overdose and is treated with protamine sulfate. Which parameter should the nurse monitor most carefully?",
+    "options": [
+      "Blood glucose level",
+      "Serum potassium level",
+      "Liver function tests",
+      "Activated partial thromboplastin time (aPTT) and blood pressure"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Protamine sulfate neutralizes heparin; nurses must monitor aPTT/bleeding signs and watch for acute hypotension, bradycardia, and anaphylactoid reactions during IV administration."
+  },
+  {
+    "id": 19108,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient is prescribed 28 mg of medication IV. The available solution contains 20 mg in 5 mL. How many mL should the nurse administer?",
+    "options": [
+      "5 mL",
+      "6 mL",
+      "7 mL",
+      "8 mL"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Using (Desired / Have) x Volume = (28 mg / 20 mg) x 5 mL = 1.4 x 5 mL = 7 mL."
+  },
+  {
+    "id": 19109,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "In one year, there were 50,000 live births and 500 infant deaths (< 1 year). What is the Infant Mortality Rate (IMR)?",
+    "options": [
+      "5 per 1,000 live births",
+      "10 per 1,000 live births",
+      "15 per 1,000 live births",
+      "20 per 1,000 live births"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "IMR = (Infant deaths / Total live births) x 1,000 = (500 / 50,000) x 1,000 = 10 per 1,000 live births."
+  },
+  {
+    "id": 19110,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A newborn is diagnosed with congenital Cytomegalovirus (CMV) infection. Which of the following classic clinical features is most characteristic?",
+    "options": [
+      "Microcephaly with periventricular calcifications",
+      "Isolated neonatal colitis",
+      "Isolated viral myocarditis",
+      "Congenital cataracts with patent ductus arteriosus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Congenital CMV classically presents with microcephaly, periventricular intracranial calcifications, hepatosplenomegaly, petechiae, and progressive sensorineural hearing loss (SNHL)."
+  },
+  {
+    "id": 19111,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient has been endotracheally intubated. Which nursing action is most appropriate to prevent tracheal mucosal ischemia and dilation?",
+    "options": [
+      "Keep cuff over-inflated at maximum pressure",
+      "Use minimal leak / minimal occlusive volume technique and maintain cuff pressure < 25 cmH2O (20–25 cmH2O)",
+      "Avoid suctioning unless secretions are visible at the mouth",
+      "Routinely replace the endotracheal tube every 24 hours"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Keeping cuff pressure below 25 cmH2O (typically 20–25 cmH2O) prevents tracheal capillary compression, ischemia, necrosis, and tracheomalacia."
+  },
+  {
+    "id": 19112,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "How much physiological weight loss occurs in normal term newborns, and by how many days is birth weight usually regained?",
+    "options": [
+      "5–10% weight loss, regained by 10–14 days",
+      "15–20% weight loss, regained by 20–25 days",
+      "1–2% weight loss, regained by 2–3 days",
+      "12–15% weight loss, regained by 5–7 days"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Term newborns lose up to 5–10% of birth weight in the first few days due to extracellular fluid loss and regain it by 10–14 days of life."
+  },
+  {
+    "id": 19113,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A newborn has a lusty cry, minimal flexion of limbs, acrocyanosis, grimace on stimulation, and a heart rate of 120/min. What is the APGAR score?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Appearance (acrocyanosis = 1) + Pulse (120/min = 2) + Grimace (1) + Activity (minimal flexion = 1) + Respiration (lusty cry = 2) = 7 (standard PGI key = 7)."
+  },
+  {
+    "id": 19114,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Central Venous Pressure (CVP) measurement is primarily used to assess the pressure in which cardiac chamber or great vessel?",
+    "options": [
+      "Left atrium",
+      "Right atrium (and superior vena cava)",
+      "Left ventricle",
+      "Pulmonary artery"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "CVP reflects right atrial pressure and right ventricular preload (normal range: 2–8 mmHg or 5–10 cmH2O)."
+  },
+  {
+    "id": 19115,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient is suspected to have Deep Vein Thrombosis (DVT). Which classical clinical sign was historically checked during physical examination?",
+    "options": [
+      "Homan's sign",
+      "Babinski's sign",
+      "Chvostek's sign",
+      "Kernig's sign"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Calf pain on passive dorsiflexion of the foot is Homan's sign (note: venous duplex ultrasonography is the diagnostic standard; forceful elicitation is avoided clinically)."
+  },
+  {
+    "id": 19116,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following drugs is appropriate first-line pharmacologic therapy for stable monomorphic ventricular tachycardia (VT)?",
+    "options": [
+      "Adenosine",
+      "Digoxin",
+      "Amiodarone",
+      "Diltiazem"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "IV Amiodarone (or procainamide/lidocaine) is recommended by ACLS guidelines for stable VT; digoxin and diltiazem are contraindicated in wide-complex VT."
+  },
+  {
+    "id": 19117,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "The principle of autonomy in healthcare ethics is best reflected in which of the following patient actions?",
+    "options": [
+      "Acting in the best interest of the patient (beneficence)",
+      "A competent adult refusing blood products after informed explanation",
+      "Maintaining patient record confidentiality (fidelity/privacy)",
+      "Ensuring fair allocation of ICU beds (justice)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Autonomy upholds a competent patient's right to self-determination, including informed consent and informed refusal of treatment."
+  },
+  {
+    "id": 19118,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient says, \"I am not well, I feel like I am going to die.\" What should be the nurse's priority action?",
+    "options": [
+      "Reassure casually and continue routine documentation",
+      "Immediately administer an IV sedative",
+      "Stay with the patient, assess airway/breathing/circulation and vital signs, and provide calm support",
+      "Leave the bedside to call family members first"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "A sense of impending doom is a classic early warning sign of acute cardiopulmonary deterioration (e.g., MI, pulmonary embolism, anaphylaxis); immediate bedside assessment is essential."
+  },
+  {
+    "id": 19119,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following statements is true regarding punishment in behavioral learning theory?",
+    "options": [
+      "Punishment is effective only in young children",
+      "Punishment always produces permanent behavioral extinction",
+      "Punishment often suppresses behavior temporarily and produces undesirable emotional side effects",
+      "Punishment is synonymous with negative reinforcement"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Operant conditioning research demonstrates that punishment suppresses unwanted behavior temporarily while generating fear, avoidance, or aggression."
+  },
+  {
+    "id": 19120,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "According to India's Universal Immunization Programme (UIP), at what ages are the two doses of Measles-Rubella (MR) vaccine administered?",
+    "options": [
+      "First dose at birth, second dose at 6 weeks",
+      "First dose at 6 weeks, second dose at 9 months",
+      "First dose at 9 completed months (9–12 months), second dose at 16–24 months",
+      "First dose at 1 year, second dose at 5 years"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Under the national UIP schedule, MR-1 is given at 9–12 months and MR-2 at 16–24 months."
+  },
+  {
+    "id": 19121,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Chikungunya is an infection caused by which type of pathogen?",
+    "options": [
+      "Bacteria",
+      "Virus (Alphavirus transmitted by Aedes mosquitoes)",
+      "Protozoa",
+      "Fungus"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Chikungunya virus (CHIKV) is an RNA alphavirus transmitted primarily by Aedes aegypti and Aedes albopictus mosquitoes."
+  },
+  {
+    "id": 19122,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Bell's palsy is best defined as:",
+    "options": [
+      "Acute idiopathic lower motor neuron facial nerve (CN VII) paralysis",
+      "Paroxysmal trigeminal nerve (CN V) neuralgia",
+      "Upper motor neuron facial weakness from hemispheric stroke",
+      "Herpes zoster oticus with facial palsy (Ramsay Hunt syndrome)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bell's palsy is acute, unilateral, idiopathic peripheral facial paralysis involving cranial nerve VII."
+  },
+  {
+    "id": 19123,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "In Maslow's hierarchy of human needs, which level sits at the apex (highest level) of the original 5-tier model?",
+    "options": [
+      "Safety and security needs",
+      "Esteem needs",
+      "Self-actualization",
+      "Physiological needs"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Maslow's classic hierarchy progresses from physiological -> safety -> love/belonging -> esteem -> self-actualization."
+  },
+  {
+    "id": 19124,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A 35-week pregnant woman presents with severe symptomatic polyhydramnios causing maternal dyspnea. Which intervention provides immediate symptomatic relief?",
+    "options": [
+      "Oral furosemide (Lasix)",
+      "Therapeutic amnioreduction (amniocentesis to drain excess amniotic fluid)",
+      "Indomethacin therapy (contraindicated after 32 weeks due to premature ductus arteriosus closure)",
+      "Expectant management without fetal surveillance"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "After 32 weeks' gestation, indomethacin is avoided because of fetal ductus arteriosus constriction; amnioreduction is used for severe symptomatic relief."
+  },
+  {
+    "id": 19125,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient is on continuous nasogastric (NG) suction. Which electrolyte and acid-base imbalance is most commonly seen?",
+    "options": [
+      "Hyperkalemia and metabolic acidosis",
+      "Hypokalemia (and hypochloremic metabolic alkalosis)",
+      "Hypernatremia and hyperkalemia",
+      "Hyperchloremia and respiratory acidosis"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Gastric secretions are rich in H+, Cl-, and K+; prolonged NG suction causes hypokalemia and hypochloremic metabolic alkalosis."
+  },
+  {
+    "id": 19126,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which nursing theory was proposed by Hildegard E. Peplau?",
+    "options": [
+      "Self-Care Deficit Theory (Dorothea Orem)",
+      "Interpersonal Relations Theory",
+      "Adaptation Model (Sister Callista Roy)",
+      "Human Becoming Theory (Rosemarie Rizzo Parse)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Peplau's Interpersonal Relations Theory defines nursing as a therapeutic interpersonal process (orientation, identification, exploitation, resolution)."
+  },
+  {
+    "id": 19127,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "All of the following are classic anatomical features of Tetralogy of Fallot (TOF), EXCEPT:",
+    "options": [
+      "Ventricular Septal Defect (VSD)",
+      "Pulmonary Stenosis (right ventricular outflow tract obstruction)",
+      "Overriding of Aorta",
+      "Left Ventricular Hypertrophy"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Tetralogy of Fallot comprises VSD, pulmonary stenosis, overriding aorta, and Right Ventricular Hypertrophy (not left ventricular hypertrophy)."
+  },
+  {
+    "id": 19128,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Where is the primary thermoregulation center located in the human brain?",
+    "options": [
+      "Cerebral cortex",
+      "Hypothalamus",
+      "Medulla oblongata",
+      "Pituitary gland"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The preoptic area of the anterior hypothalamus acts as the body's central thermostat."
+  },
+  {
+    "id": 19129,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Congenital hypothyroidism (cretinism) is associated with a deficiency of which hormone?",
+    "options": [
+      "Excess thyroid hormone (hyperthyroidism)",
+      "Thyroid hormone deficiency (hypothyroidism)",
+      "Parathyroid hormone excess (hyperparathyroidism)",
+      "Parathyroid hormone deficiency (hypoparathyroidism)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Untreated congenital thyroid hormone deficiency leads to severe intellectual disability and stunted physical growth."
+  },
+  {
+    "id": 19130,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following is a hallmark neuromuscular manifestation seen in acute hypoparathyroidism?",
+    "options": [
+      "Flaccid paralysis",
+      "Tetany (carpopedal spasm, Chvostek's and Trousseau's signs)",
+      "Nephrolithiasis (renal calculi)",
+      "Pathological osteoporotic fractures"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hypoparathyroidism causes hypocalcemia, increasing neuromuscular excitability and producing paresthesias and tetany."
+  },
+  {
+    "id": 19131,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "In a patient with major burn injury, during resuscitation and after 48 hours, which parameter is the single most reliable indicator of end-organ perfusion and fluid balance?",
+    "options": [
+      "Daily body weight alone",
+      "Hourly urine output (target >= 0.5–1 mL/kg/hr)",
+      "Skin turgor over burned tissue",
+      "Serial serum albumin levels"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hourly urine output directly reflects renal perfusion and intravascular volume status across both the resuscitative and mobilization phases."
+  },
+  {
+    "id": 19132,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient undergoes a kidney transplant and develops graft thrombosis and failure within minutes to hours after vascular anastomosis. This is called:",
+    "options": [
+      "Acute cellular rejection",
+      "Chronic allograft nephropathy",
+      "Hyperacute rejection",
+      "Delayed graft function"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Hyperacute rejection is mediated by preformed recipient antibodies against donor ABO or HLA antigens, occurring within minutes to hours."
+  },
+  {
+    "id": 19133,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Purkinje fibers are specialized conducting fibers belonging to which organ?",
+    "options": [
+      "Kidney",
+      "Lungs",
+      "Heart",
+      "Liver"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Purkinje fibers rapidly conduct electrical impulses throughout the ventricular myocardium to coordinate ventricular contraction."
+  },
+  {
+    "id": 19134,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following is a major modifiable risk factor for cardiovascular disease?",
+    "options": [
+      "Advancing age",
+      "Family history of premature coronary artery disease",
+      "Cigarette smoking / tobacco use",
+      "Biological sex"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Age, sex, and family history are non-modifiable risk factors; tobacco smoking is the leading preventable/modifiable risk factor."
+  },
+  {
+    "id": 19135,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "After transurethral resection of the prostate (TURP), continuous bladder irrigation (CBI) is required to prevent clot retention. Which catheter is indicated?",
+    "options": [
+      "Single-lumen straight catheter",
+      "Double-lumen Foley catheter",
+      "Triple-lumen (3-way) Foley catheter",
+      "Suprapubic single-lumen tube"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "A 3-way catheter provides separate channels for balloon inflation, continuous irrigant inflow, and urine/blood outflow."
+  },
+  {
+    "id": 19136,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "An IV infusion of 1,000 mL is prescribed to run over 12 hours using a macrodrip set with a drop factor of 15 gtt/mL. What is the flow rate in drops per minute?",
+    "options": [
+      "15 gtt/min",
+      "21 gtt/min",
+      "30 gtt/min",
+      "45 gtt/min"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Flow rate = (1,000 mL x 15 gtt/mL) / (12 hr x 60 min) = 15,000 / 720 = 20.83 ≈ 21 gtt/min."
+  },
+  {
+    "id": 19137,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "In a patient with chronic rheumatoid arthritis experiencing morning joint stiffness, which non-pharmacological measure is most appropriate?",
+    "options": [
+      "Immobilize all joints permanently",
+      "Apply cold packs during chronic stiffness",
+      "Warm shower/moist heat application followed by gentle range-of-motion exercises",
+      "Enforce strict prolonged bed rest"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Moist heat relaxes muscles and relieves chronic joint stiffness prior to gentle ROM exercises, whereas cold is reserved for acute hot, inflamed flares."
+  },
+  {
+    "id": 19138,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient with long-standing uncontrolled hypertension is at high risk of developing which target-organ complication?",
+    "options": [
+      "Hypertensive retinopathy",
+      "Hypertensive cardiomyopathy / heart failure",
+      "Ischemic or hemorrhagic stroke",
+      "Chronic kidney disease (all of A–D are valid; CKD/stroke/retinopathy/LVH are classic sequelae)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "All four are recognized hypertensive target-organ complications; in PGI memory-based keys, Chronic Kidney Disease or Stroke is typically keyed."
+  },
+  {
+    "id": 19139,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which serous membrane layer directly adheres to and covers the outer surface of the lungs?",
+    "options": [
+      "Parietal pleura",
+      "Visceral pleura",
+      "Pericardium",
+      "Endothelium"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "The visceral pleura invests the lung parenchyma and fissures, while the parietal pleura lines the thoracic wall and diaphragm."
+  },
+  {
+    "id": 19140,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient develops vigorous coughing immediately upon insertion of a tracheostomy tube. This response most commonly indicates:",
+    "options": [
+      "Mechanical stimulation of the tracheal/carinal mucosa by the tube",
+      "Accidental esophageal placement",
+      "Vasovagal syncope",
+      "Established aspiration pneumonia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Direct contact of the tracheostomy tube tip or cuff with sensitive tracheal and carinal cough receptors triggers an immediate protective cough reflex."
+  },
+  {
+    "id": 19141,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "According to Freudian psychodynamic theory, impaired reality testing (difficulty distinguishing internal fantasy from external reality) reflects dysfunction of which structure?",
+    "options": [
+      "Role playing",
+      "Ego",
+      "Superego",
+      "Id"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "In psychoanalytic theory, reality testing is a core function of the Ego (the source paper listed 'Ego ideal', which is part of the superego rather than the reality-testing ego)."
+  },
+  {
+    "id": 19142,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient is on long-term systemic prednisolone therapy. Which laboratory parameter should be monitored regularly to detect steroid-induced diabetes?",
+    "options": [
+      "Serum amylase",
+      "Blood glucose",
+      "Serum uric acid",
+      "Serum bilirubin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Glucocorticoids promote hepatic gluconeogenesis and insulin resistance, causing hyperglycemia."
+  },
+  {
+    "id": 19143,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Pernicious anemia is caused by malabsorption and deficiency of which vitamin?",
+    "options": [
+      "Vitamin B6 (Pyridoxine)",
+      "Vitamin B12 (Cobalamin)",
+      "Vitamin C (Ascorbic acid)",
+      "Vitamin B9 (Folic acid)"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Autoimmune destruction of gastric parietal cells eliminates intrinsic factor, preventing ileal absorption of Vitamin B12."
+  },
+  {
+    "id": 19144,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following pairs consists exclusively of water-soluble vitamins?",
+    "options": [
+      "Vitamin A and Vitamin B",
+      "Vitamin B complex and Vitamin C",
+      "Vitamin D and Vitamin C",
+      "Vitamin E and Vitamin K"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Vitamins B and C are water-soluble; Vitamins A, D, E, and K are fat-soluble."
+  },
+  {
+    "id": 19145,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "What is the meaning of the medical term Xerostomia?",
+    "options": [
+      "Difficulty in swallowing (dysphagia)",
+      "Inflammation of the tongue (glossitis)",
+      "Foul breath (halitosis)",
+      "Dryness of the mouth due to reduced salivary flow"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Xerostomia refers to subjective and objective oral dryness."
+  },
+  {
+    "id": 19146,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Cystic fibrosis is best described as:",
+    "options": [
+      "An isolated pulmonary parenchymal infection",
+      "A purely gastrointestinal malabsorption syndrome",
+      "An autosomal recessive multisystem disorder affecting exocrine glands",
+      "A primary demyelinating neurological disorder"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "CFTR chloride channel mutations produce thick, viscid secretions across respiratory, pancreatic, hepatobiliary, sweat, and reproductive exocrine glands."
+  },
+  {
+    "id": 19147,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "After a tonsillectomy, which early clinical sign should the nurse observe closely as an indicator of postoperative hemorrhage?",
+    "options": [
+      "Mild sore throat",
+      "Blood-tinged mucus in small amounts",
+      "Frequent swallowing",
+      "Low-grade fever on day 1"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Frequent swallowing while awake or asleep indicates blood trickling down the posterior pharynx from the tonsillar bed."
+  },
+  {
+    "id": 19148,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "In early pregnancy, Palmer's sign refers to:",
+    "options": [
+      "Softening of the cervix (Goodell's sign)",
+      "Bluish-violet discoloration of the cervix and vagina (Chadwick's sign)",
+      "Regular, rhythmic uterine contractions palpable during bimanual examination (at 4–8 weeks)",
+      "Softening of the lower uterine segment/isthmus (Hegar's sign)"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Palmer's sign is the rhythmic contraction and relaxation of the uterus elicited during bimanual pelvic exam in early gestation."
+  },
+  {
+    "id": 19149,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "When sealed radioactive sources are placed inside or directly adjacent to a tumor for cancer treatment, the modality is called:",
+    "options": [
+      "Teletherapy (external beam radiation)",
+      "Systemic chemotherapy",
+      "Brachytherapy",
+      "Immunotherapy"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Brachytherapy ('short-distance' therapy) delivers localized high-dose radiation via internal intracavitary or interstitial implants."
+  },
+  {
+    "id": 19150,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "After knee surgery (such as total knee arthroplasty), what is the correct post-operative limb position to reduce edema and prevent flexion contracture?",
+    "options": [
+      "Knee forced into extreme hyperextension",
+      "Knee flexed over a pillow placed directly behind the popliteal fossa",
+      "Leg extended and elevated on pillows placed under the calf/ankle (avoiding pressure behind the knee)",
+      "Leg kept dependent below heart level"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Elevating the extended leg supports venous return while avoiding popliteal venous compression (DVT risk) and knee flexion contractures."
+  },
+  {
+    "id": 19151,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Atrophic vaginitis in postmenopausal women is primarily caused by diminished levels of which hormone?",
+    "options": [
+      "Progesterone",
+      "Estrogen",
+      "Testosterone",
+      "Prolactin"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Estrogen decline leads to thinning, dryness, and increased pH of the vaginal epithelium."
+  },
+  {
+    "id": 19152,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "What is the primary mechanism of action of Propranolol?",
+    "options": [
+      "Selective blockade of alpha-1 adrenergic receptors",
+      "Stimulation of beta-adrenergic receptors",
+      "Non-selective competitive blockade of both beta-1 and beta-2 adrenergic receptors",
+      "Direct positive inotropic stimulation of myocardium"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Propranolol blocks catecholamine binding at both cardiac beta-1 and bronchial/vascular beta-2 receptors."
+  },
+  {
+    "id": 19153,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Two days after ileostomy creation for ulcerative colitis, a patient has high-volume watery stoma output and reports weakness, dizziness, and dry mouth. Which complication is occurring?",
+    "options": [
+      "Mechanical bowel obstruction",
+      "Dehydration and electrolyte depletion due to excessive fluid loss",
+      "Post-anesthetic urinary retention",
+      "Fluid overload"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Because the colon is bypassed, newly created ileostomies can produce high-volume liquid effluent, rapidly causing hypovolemia and hyponatremia/hypokalemia."
+  },
+  {
+    "id": 19154,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following is a very common acute mucosal side effect of external beam radiation therapy to the head and neck region?",
+    "options": [
+      "Generalized alopecia of the lower extremities",
+      "Maculopapular drug eruption",
+      "Sore throat and oral mucositis (stomatitis)",
+      "Rapid weight gain"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Radiation damages rapidly dividing oropharyngeal mucosal cells, causing mucositis, odynophagia (sore throat), and xerostomia."
+  },
+  {
+    "id": 19155,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient receiving cytotoxic combination chemotherapy is at high risk of developing which hematologic toxicity?",
+    "options": [
+      "Secondary polycythemia",
+      "Leukopenia / neutropenia (bone marrow suppression)",
+      "Thrombocytosis",
+      "Hyperphagia and weight gain"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Myelosuppression reduces white blood cell counts (leukopenia/neutropenia), placing the patient at high risk for opportunistic infection."
+  },
+  {
+    "id": 19156,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "When assisting a patient during transfer or ambulation with a walker, how should the nurse position their body to prevent lumbar spine injury?",
+    "options": [
+      "Bend forward from the waist with knees locked",
+      "Bend from the knees and hips while keeping the back straight and core engaged",
+      "Flex forward from the cervical spine",
+      "Twist laterally from the trunk while lifting"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Using the strong quadriceps and gluteal muscles by flexing at the hips and knees protects the lumbar vertebrae."
+  },
+  {
+    "id": 19157,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Before and after administering parenteral opioid analgesics, which vital sign must the nurse assess first?",
+    "options": [
+      "Temperature",
+      "Respiratory rate (and depth)",
+      "Diastolic blood pressure alone",
+      "Capillary refill"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Opioids depress the medullary respiratory center; hold the dose and notify the provider if respiratory rate is < 12 breaths/min in an adult."
+  },
+  {
+    "id": 19158,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which of the following is an expected pharmacological effect of sedating antipsychotic medications (e.g., chlorpromazine, quetiapine) in acutely agitated patients?",
+    "options": [
+      "Worsening psychomotor agitation",
+      "Sedation and calming of acute agitation (alongside reduction of psychotic symptoms)",
+      "Heightened panic",
+      "Induction of auditory hallucinations"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Many antipsychotics exert H1-histamine receptor antagonism, producing sedation and calming acute agitation while treating psychosis."
+  },
+  {
+    "id": 19159,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which dietary advice is most appropriate for a patient during the initial postoperative period following an ileostomy?",
+    "options": [
+      "High-fiber diet rich in raw vegetables, nuts, and popcorn",
+      "Low-residue diet initially, chewing food thoroughly, with generous fluids and electrolytes",
+      "High-fat, heavily spiced diet",
+      "Unrestricted high-lactose dairy intake regardless of tolerance"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "A low-residue diet prevents stomal blockage from fibrous foods while adequate fluid and sodium intake compensates for colonic water loss."
+  },
+  {
+    "id": 19160,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient persistently repeats the same word, phrase, or motor response even after the stimulus has changed. This phenomenon is called:",
+    "options": [
+      "Echolalia (imitating another person's speech)",
+      "Echopraxia (imitating another person's movements)",
+      "Perseveration",
+      "Expressive aphasia"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Perseveration is the involuntary, persistent repetition of a word or thought beyond its appropriate context (distinct from echolalia, which is mimicking others)."
+  },
+  {
+    "id": 19161,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "During a home visit, an ASHA worker finds a child with acute diarrhea who is mildly dehydrated and thirsty, without danger signs. What is the immediate priority advice to the mother?",
+    "options": [
+      "Discuss long-term supplementary nutrition schemes first",
+      "Start Oral Rehydration Salts (ORS) solution and increased home fluids immediately (IMNCI Plan B/A)",
+      "Delay fluids until reaching a tertiary hospital",
+      "Organize a village health meeting first"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Immediate oral rehydration therapy with ORS and zinc supplementation prevents progression to severe dehydration and shock."
+  },
+  {
+    "id": 19162,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "According to WHO health financing definitions, out-of-pocket health expenditure is classified as \"catastrophic\" when it exceeds what threshold of a household's non-subsistence income (capacity to pay)?",
+    "options": [
+      "> 10%",
+      "> 20%",
+      "> 30%",
+      "> 40%"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "WHO defines catastrophic health expenditure as out-of-pocket spending exceeding 40% of household capacity to pay (non-food/subsistence income)."
+  },
+  {
+    "id": 19163,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Which gross motor milestone is typically achieved by a 2-year-old (24-month) child?",
+    "options": [
+      "Kicking a ball forward without losing balance",
+      "Cutting paper with scissors (3–4 years)",
+      "Pedaling a tricycle (3 years)",
+      "Copying letters (4–5 years)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "At 24 months, a toddler runs well, walks up/down stairs two feet per step, and kicks a ball forward."
+  },
+  {
+    "id": 19164,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "An oxidation (waste stabilization) pond is primarily used for the biological treatment of:",
+    "options": [
+      "Municipal solid waste",
+      "Domestic sewage / wastewater",
+      "Industrial air emissions",
+      "Radioactive medical waste"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Oxidation ponds rely on symbiotic algae and aerobic bacteria to purify domestic sewage."
+  },
+  {
+    "id": 19165,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A pregnant woman at term is diagnosed with complete placenta previa covering the internal cervical os. What is the safest mode of delivery?",
+    "options": [
+      "Spontaneous vaginal delivery",
+      "Labor induction with oxytocin",
+      "Cesarean section",
+      "Outlet forceps delivery"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Vaginal birth in complete placenta previa risks catastrophic maternal and fetal hemorrhage; cesarean delivery is mandatory."
+  },
+  {
+    "id": 19166,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "What is the immediate first-line drug of choice for a patient experiencing anaphylactic shock?",
+    "options": [
+      "Intravenous hydrocortisone",
+      "Intravenous diphenhydramine",
+      "Intramuscular adrenaline (epinephrine) into the mid-anterolateral thigh",
+      "Nebulized salbutamol alone"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "IM epinephrine (0.01 mg/kg up to 0.5 mg of 1:1,000) rapidly reverses bronchospasm, laryngeal edema, and vasodilation."
+  },
+  {
+    "id": 19167,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "What is the definition of cross-infection in clinical practice?",
+    "options": [
+      "Autoinfection from one anatomical site to another in the same host",
+      "Foodborne infection from contaminated water",
+      "Transmission of pathogenic microorganisms from one person (patient or staff) to another person",
+      "Endogenous overgrowth of normal flora"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Cross-infection occurs via direct contact, droplets, or contaminated fomites/hands between individuals."
+  },
+  {
+    "id": 19168,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "What is the correct aseptic technique for routine eye cleaning in nursing practice?",
+    "options": [
+      "Wipe from outer canthus to inner canthus",
+      "Wipe from inner canthus to outer canthus using a separate sterile swab for each stroke",
+      "Wipe in circular motions across the closed eyelid",
+      "Clean both eyes using the same moistened gauze"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Wiping from the inner to outer canthus prevents debris and microorganisms from entering the nasolacrimal duct."
+  },
+  {
+    "id": 19169,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A patient's arterial blood gas (ABG) shows: pH = 7.24, PCO2 = 34 mmHg, HCO3- = 12 mEq/L. What is the priority nursing/medical intervention?",
+    "options": [
+      "Coach the patient to hold their breath",
+      "Administer high-flow oxygen only",
+      "Treat the underlying cause of severe metabolic acidosis and administer IV sodium bicarbonate if prescribed",
+      "Restrict all IV fluids"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Low pH (7.24) and markedly low HCO3- (12 mEq/L) indicate severe metabolic acidosis with partial respiratory compensation."
+  },
+  {
+    "id": 19170,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "What is the standard unit used to measure the intensity (loudness) of sound?",
+    "options": [
+      "Hertz (Hz) — frequency",
+      "Decibel (dB)",
+      "Newton (N) — force",
+      "Pascal (Pa) — pressure"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Sound intensity is measured on a logarithmic scale in decibels (dB)."
+  },
+  {
+    "id": 19171,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Can Warfarin and Streptomycin be co-administered safely without monitoring?",
+    "options": [
+      "Yes, there is no drug interaction",
+      "Never under any circumstances",
+      "Only with caution and close INR/bleeding monitoring (aminoglycosides reduce vitamin K-producing gut flora and enhance warfarin's anticoagulant effect)",
+      "Only if given in the same syringe"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Broad-spectrum antibiotics like streptomycin suppress intestinal vitamin K synthesis, increasing bleeding risk and requiring closer INR surveillance."
+  },
+  {
+    "id": 19172,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "Total Parenteral Nutrition (TPN) is a hypertonic intravenous formulation whose primary clinical purpose is to:",
+    "options": [
+      "Induce cellular swelling via hypotonicity",
+      "Deliver complete macronutrients and micronutrients directly into the central bloodstream when the GI tract cannot be used",
+      "Maintain isotonic balance without caloric content",
+      "Act purely as a colloid plasma expander"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Hypertonic TPN (> 900 mOsm/L) supplies dextrose, amino acids, lipids, electrolytes, and vitamins via a central venous catheter."
+  },
+  {
+    "id": 19173,
+    "examTags": ["PGI_SANGRUR_2025", "PGI_CHD", "ALL_NO"],
+    "subject": "PGIMER Sangrur 2025",
+    "text": "A nurse sustains a percutaneous needle-stick injury while administering an injection, and a patient with status asthmaticus is admitted with severe dyspnea. What are the immediate priority actions for (i) the needle-stick injury and (ii) positioning the asthma patient?",
+    "options": [
+      "Squeeze the puncture site forcefully; place the asthma patient supine",
+      "Immediately wash the needle-stick site with soap and running water (without squeezing); place the asthma patient in High-Fowler's position",
+      "Apply bleach to the skin; place the asthma patient in Trendelenburg position",
+      "Wait for symptoms before reporting; place the asthma patient prone"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "First aid for sharps exposure is immediate washing with soap and water followed by PEP evaluation; High-Fowler's position maximizes diaphragmatic excursion in status asthmaticus."
+  }
+]

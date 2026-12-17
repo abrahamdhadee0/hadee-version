@@ -1,0 +1,902 @@
+[
+  {
+    "id": 18238,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which oxygen delivery device provides relatively precise/controlled inspired oxygen concentration (FiO2) using fixed-rate entrainment adapters—often chosen when controlled FiO2 is desired (such as in COPD at risk of hypercapnia per orders)?",
+    "options": [
+      "Venturi mask (air-entrainment mask)",
+      "Unhumidified nasal cannula at 15 L/min",
+      "Plastic food bag",
+      "Stethoscope"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Venturi mask (air-entrainment mask)\". Maternal-fetal nursing care prioritizes uteroplacental perfusion, fetal oxygenation, and early recognition of obstetric complications such as hemorrhage or hypertensive crisis."
+  },
+  {
+    "id": 18239,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the FIRST nursing action if a suspected hemolytic or acute transfusion reaction occurs during a blood transfusion?",
+    "options": [
+      "STOP the blood transfusion immediately, keep the IV line open with normal saline (0.9% NaCl) via new tubing/per protocol, assess vital signs and airway/breathing/circulation, and notify the provider and blood bank immediately",
+      "Speed up the blood infusion to finish the bag faster",
+      "Flush the suspected incompatible blood into the patient using hypotonic 5% dextrose in water",
+      "Leave the patient unattended for 30 minutes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"STOP the blood transfusion immediately, keep the IV line open with normal saline (0.9% NaCl) via new tubing/per protocol, assess vital signs and airway/breathing/circulation, and notify the provider and blood bank immediately\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18240,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In adult/adolescent cardiopulmonary resuscitation (CPR), what are the two classic \"shockable\" cardiac arrest rhythms?",
+    "options": [
+      "Ventricular Fibrillation (VF) and Pulseless Ventricular Tachycardia (pVT)",
+      "Normal sinus rhythm at 72/min with a strong pulse",
+      "Mild sinus tachycardia with normal blood pressure",
+      "Healthy respiratory sinus arrhythmia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ventricular Fibrillation (VF) and Pulseless Ventricular Tachycardia (pVT)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18241,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which position is used for vaginal/pelvic examination, childbirth, or certain urological/gynecological procedures?",
+    "options": [
+      "Lithotomy position (supine with hips and knees flexed and legs supported/stirrups)",
+      "Prone jackknife position",
+      "Trendelenburg head-down position",
+      "Knee-chest position for every routine ear check"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lithotomy position (supine with hips and knees flexed and legs supported/stirrups)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18242,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which position is commonly used for rectal/sigmoidoscopic examination, enema administration, or vaginal/rectal treatments?",
+    "options": [
+      "Sims' position (left lateral with right knee/hip flexed forward and left arm behind/back)",
+      "Standing on tiptoes",
+      "Trendelenburg with feet above head",
+      "Sitting upright in a chair with legs crossed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Sims' position (left lateral with right knee/hip flexed forward and left arm behind/back)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18243,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In abdominal physical examination, what is the standard sequence of examination techniques?",
+    "options": [
+      "Inspection → Auscultation → Percussion → Palpation (auscultating BEFORE percussion and palpation so bowel sounds/motility are not altered)",
+      "Deep palpation first, followed by auscultation last",
+      "Percussion before inspection",
+      "Auscultation is skipped on the abdomen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspection → Auscultation → Percussion → Palpation (auscultating BEFORE percussion and palpation so bowel sounds/motility are not altered)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18244,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In the Wallace Rule of Nines for estimating burn total body surface area (TBSA) in an adult, what percentage is assigned to each whole upper extremity (arm) and each whole lower extremity (leg)?",
+    "options": [
+      "Each whole arm = 9% (4.5% anterior + 4.5% posterior); each whole leg = 18% (9% anterior + 9% posterior); head/neck = 9%; anterior trunk = 18%; posterior trunk = 18%; perineum = 1%",
+      "Each whole leg = 50% and head = 60% in an adult",
+      "Every body part equals 2%",
+      "Burns never affect body surface area"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Each whole arm = 9% (4.5% anterior + 4.5% posterior); each whole leg = 18% (9% anterior + 9% posterior); head/neck = 9%; anterior trunk = 18%; posterior trunk = 18%; perineum = 1%\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18245,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is the formula for Body Mass Index (BMI) in metric units?",
+    "options": [
+      "BMI = weight in kilograms divided by height in meters squared (kg / m2)",
+      "BMI = height in meters divided by weight in kilograms",
+      "BMI = weight in kilograms multiplied by age in years",
+      "BMI = pulse rate divided by temperature"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"BMI = weight in kilograms divided by height in meters squared (kg / m2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18246,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When suctioning an endotracheal tube (ETT) or tracheostomy tube (TT), how long should each suction pass generally be limited to, and why?",
+    "options": [
+      "Keep suctioning brief (typically ≤10–15 seconds per pass per protocol) with pre-/post- oxygenation as indicated, because prolonged suctioning removes oxygen from the airways and can cause hypoxia, bradycardia, arrhythmias, or mucosal trauma",
+      "Suction continuously for 5 minutes at a time without breaks",
+      "Apply full suction while pushing the catheter down forcefully",
+      "Never pre-oxygenate or monitor SpO2/heart rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep suctioning brief (typically ≤10–15 seconds per pass per protocol) with pre-/post- oxygenation as indicated, because prolonged suctioning removes oxygen from the airways and can cause hypoxia, bradycardia, arrhythmias, or mucosal trauma\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18247,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What safety rule prevents catheter-associated urinary tract infection (CAUTI) in a patient with an indwelling urinary catheter?",
+    "options": [
+      "Maintain a closed sterile drainage system, keep the collection bag BELOW the level of the bladder (never above bladder level on the bed), avoid dependent kinks/loops, perform perineal/meatal care per protocol, and remove the catheter promptly when no longer clinically needed",
+      "Lift the urine bag above the patient's bladder so urine flows back up into the bladder",
+      "Disconnect the tubing routinely every 15 minutes to let air in",
+      "Leave an unnecessary catheter in place indefinitely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain a closed sterile drainage system, keep the collection bag BELOW the level of the bladder (never above bladder level on the bed), avoid dependent kinks/loops, perform perineal/meatal care per protocol, and remove the catheter promptly when no longer clinically needed\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18248,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a key nursing measure to prevent Pressure Ulcers (pressure injuries) in an immobile patient?",
+    "options": [
+      "Reposition/offload pressure points regularly per schedule/risk, use pressure-redistribution surfaces, keep skin clean/dry and moisturized appropriately, optimize nutrition/hydration, and inspect bony prominences (sacrum, heels, trochanters, occiput)",
+      "Massage reddened/non-blanchable skin over a bony prominence forcefully",
+      "Leave a patient lying in one unchanged position for 24 hours",
+      "Ignore wet/soiled linens under the patient"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Reposition/offload pressure points regularly per schedule/risk, use pressure-redistribution surfaces, keep skin clean/dry and moisturized appropriately, optimize nutrition/hydration, and inspect bony prominences (sacrum, heels, trochanters, occiput)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18249,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which preventive nursing measures help prevent Deep Vein Thrombosis (DVT) and hospital-acquired pneumonia?",
+    "options": [
+      "DVT prevention: early ambulation as ordered, leg exercises/ankle pumps, and mechanical/pharmacologic prophylaxis (such as IPC/compression or ordered anticoagulants); Pneumonia prevention: head-of-bed elevation/oral care/incentive spirometry/early mobility per protocol",
+      "Keep post-op patients completely immobile in bed with legs crossed",
+      "Avoid oral care and incentive spirometry",
+      "Place pillows tightly behind the knees that compress popliteal veins"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"DVT prevention: early ambulation as ordered, leg exercises/ankle pumps, and mechanical/pharmacologic prophylaxis (such as IPC/compression or ordered anticoagulants); Pneumonia prevention: head-of-bed elevation/oral care/incentive spirometry/early mobility per protocol\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 18250,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "In high-quality adult CPR, what are key characteristics of effective chest compressions?",
+    "options": [
+      "Push hard and fast in the center of the chest (lower half of sternum) at an adequate rate and depth with full chest recoil between compressions and minimal interruptions",
+      "Compress gently over the xiphoid tip without letting the chest recoil",
+      "Pause compressions for 60 seconds every 2 compressions",
+      "Perform CPR on a patient who is awake and breathing normally"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Push hard and fast in the center of the chest (lower half of sternum) at an adequate rate and depth with full chest recoil between compressions and minimal interruptions\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18251,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which position is typically used to promote drainage/comfort or ease breathing in dyspnea/orthopnea?",
+    "options": [
+      "Fowler's or semi-Fowler's position (sitting upright or semi-upright, such as 30°–90°) to allow fuller diaphragmatic and chest expansion",
+      "Flat supine with heavy weights on the chest",
+      "Prone with head turned sharply into a pillow",
+      "Trendelenburg for routine shortness of breath"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fowler's or semi-Fowler's position (sitting upright or semi-upright, such as 30°–90°) to allow fuller diaphragmatic and chest expansion\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18252,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What are the four core physical examination techniques in general assessment?",
+    "options": [
+      "Inspection, palpation, percussion, and auscultation",
+      "Boiling, freezing, grinding, and weighing",
+      "Guessing, ignoring, arguing, and waiting",
+      "X-ray, MRI, CT, and ultrasound alone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspection, palpation, percussion, and auscultation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18253,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When drawing venous blood samples from a patient who already has an IV infusion running in an arm, which site choice is preferred?",
+    "options": [
+      "Use the OPPOSITE arm whenever possible so IV fluids do not dilute or contaminate the blood specimen (or follow strict facility protocol if drawn from the same extremity, such as pausing infusion and discarding waste volume as ordered)",
+      "Draw blood directly from a vein actively infusing IV fluids without precautions",
+      "Squeeze the limb aggressively with a tourniquet for 10 minutes",
+      "Label the blood tube after walking away without verifying patient identity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Use the OPPOSITE arm whenever possible so IV fluids do not dilute or contaminate the blood specimen (or follow strict facility protocol if drawn from the same extremity, such as pausing infusion and discarding waste volume as ordered)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18254,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "When inserting or caring for a peripheral IV cannula, what are key nursing priorities?",
+    "options": [
+      "Follow aseptic technique, select an appropriate vein/gauge, secure the cannula properly, monitor the site regularly for infiltration/extravasation, phlebitis, or infection, and promptly discontinue/remove if complications occur or when no longer needed",
+      "Leave a red, swollen, painful, warm IV site infusing for 3 days",
+      "Use an unsterile needle from a trash can",
+      "Ignore leaking fluid around the puncture site"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Follow aseptic technique, select an appropriate vein/gauge, secure the cannula properly, monitor the site regularly for infiltration/extravasation, phlebitis, or infection, and promptly discontinue/remove if complications occur or when no longer needed\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18255,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What is a key nursing safety step in tracheostomy tube care?",
+    "options": [
+      "Maintain airway patency/cleanliness (inner cannula/stoma care per protocol), keep securing ties snug enough to prevent accidental dislodgement yet allowing about 1 finger-width slack, and keep spare tracheostomy tube/obturator and suction/resuscitation equipment at the bedside",
+      "Tie tracheostomy ties so tight they cut off circulation and airway",
+      "Leave a freshly dislodged tracheostomy unaddressed",
+      "Keep suction equipment locked in another building"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Maintain airway patency/cleanliness (inner cannula/stoma care per protocol), keep securing ties snug enough to prevent accidental dislodgement yet allowing about 1 finger-width slack, and keep spare tracheostomy tube/obturator and suction/resuscitation equipment at the bedside\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18256,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "How should an electronic/digital thermometer probe be cleaned between patients?",
+    "options": [
+      "Clean and disinfect according to manufacturer instructions and facility infection-control policy (such as using single-use probe covers where indicated and wiping/disinfecting the thermometer body/handle with approved hospital disinfectant—never submerging a non-immersion device in liquids)",
+      "Submerge the entire electronic battery compartment in a bucket of water",
+      "Reuse a soiled probe cover across 10 patients",
+      "Do not clean between patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Clean and disinfect according to manufacturer instructions and facility infection-control policy (such as using single-use probe covers where indicated and wiping/disinfecting the thermometer body/handle with approved hospital disinfectant—never submerging a non-immersion device in liquids)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18257,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What do the nursing terms \"orthopnea, \" \"oliguria, \" and \"apnea\" mean?",
+    "options": [
+      "Orthopnea = difficulty breathing when lying flat (relieved by sitting/propping up); Oliguria = low urine output; Apnea = temporary cessation/absence of breathing",
+      "Orthopnea = high blood sugar; Oliguria = fast pulse; Apnea = blue toenails",
+      "Orthopnea = normal sleep; Oliguria = excessive sweating; Apnea = strong knee jerk",
+      "All three mean normal vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Orthopnea = difficulty breathing when lying flat (relieved by sitting/propping up); Oliguria = low urine output; Apnea = temporary cessation/absence of breathing\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18258,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What do \"dysphagia, \" \"diplopia, \" and \"tachycardia\" mean?",
+    "options": [
+      "Dysphagia = difficulty swallowing; Diplopia = double vision; Tachycardia = abnormally fast heart rate",
+      "Dysphagia = fast breathing; Diplopia = loss of smell; Tachycardia = low body temperature",
+      "Dysphagia = leg cramp; Diplopia = ringing ear; Tachycardia = slow heart rate",
+      "All three mean normal lab values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Dysphagia = difficulty swallowing; Diplopia = double vision; Tachycardia = abnormally fast heart rate\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18259,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "What do \"hypoxia, \" \"cyanosis, \" and \"edema\" mean?",
+    "options": [
+      "Hypoxia = reduced/inadequate oxygen supply to tissues; Cyanosis = bluish/purplish discoloration of skin/mucous membranes; Edema = excess fluid accumulation in interstitial tissues causing swelling",
+      "Hypoxia = high blood pressure; Cyanosis = dry mouth; Edema = fast reflexes",
+      "Hypoxia = normal oxygen; Cyanosis = bright red nails; Edema = thin skin",
+      "All three mean normal blood count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypoxia = reduced/inadequate oxygen supply to tissues; Cyanosis = bluish/purplish discoloration of skin/mucous membranes; Edema = excess fluid accumulation in interstitial tissues causing swelling\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18260,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which position places a patient with head of bed raised 45°–60° (or ~30°–60° depending on exact classification), whereas high Fowler's is typically ~60°–90°?",
+    "options": [
+      "Fowler's position (semi-Fowler's ~30°–45° , standard/low Fowler's ~45°–60° , high Fowler's ~60°–90°)",
+      "Prone jackknife",
+      "Trendelenburg",
+      "Sims' position"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fowler's position (semi-Fowler's ~30°–45° , standard/low Fowler's ~45°–60° , high Fowler's ~60°–90°)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18261,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which percussion sound is normally heard over healthy lung tissue?",
+    "options": [
+      "Resonance (hollow/clear resonant sound over air-filled healthy lung tissue)",
+      "Tympany over the skull bone",
+      "Flatness over normal air-filled lung",
+      "Stony dullness over normal air"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Resonance (hollow/clear resonant sound over air-filled healthy lung tissue)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18262,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Before starting a blood transfusion, what must two qualified clinicians (per facility blood-administration policy) verify together at the bedside?",
+    "options": [
+      "Patient identity (using two identifiers), blood product label/unit number, ABO/Rh compatibility with the patient and requisition/order, expiration date, and visual inspection of the unit",
+      "Only the patient's room number on the wall",
+      "Only the color of the bag without checking ID or compatibility",
+      "Verification is skipped during busy shifts"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Patient identity (using two identifiers), blood product label/unit number, ABO/Rh compatibility with the patient and requisition/order, expiration date, and visual inspection of the unit\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18263,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient with COPD has a prescribed target oxygen saturation and a Venturi mask in place. Why is a Venturi mask helpful here?",
+    "options": [
+      "It delivers a more consistent, controlled oxygen concentration (FiO2) via fixed air-entrainment jets rather than wide swings caused by breathing pattern changes",
+      "It delivers 100% oxygen with zero air mixing at any setting",
+      "It is used to measure blood glucose",
+      "It replaces suctioning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It delivers a more consistent, controlled oxygen concentration (FiO2) via fixed air-entrainment jets rather than wide swings caused by breathing pattern changes\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 18264,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Ten minutes into a packed RBC transfusion, a patient develops fever, chills, chest/flank pain, and dark red urine. What is the nurse's FIRST action?",
+    "options": [
+      "STOP the transfusion immediately, keep IV access open with 0.9% normal saline (using new tubing/per protocol), assess vital signs, and notify the provider and blood bank immediately",
+      "Infuse the rest of the unit quickly",
+      "Give a cold bath",
+      "Wait until shift change to report"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"STOP the transfusion immediately, keep IV access open with 0.9% normal saline (using new tubing/per protocol), assess vital signs, and notify the provider and blood bank immediately\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18265,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During a cardiac arrest code, the rhythm monitor shows Ventricular Fibrillation (VF). Is VF a shockable rhythm?",
+    "options": [
+      "Yes—VF is a shockable rhythm (alongside pulseless VT), managed with prompt defibrillation and high-quality CPR/resuscitation algorithms",
+      "No—only normal sinus rhythm is shocked",
+      "Defibrillation is never used in VF",
+      "Check blood pressure for 10 minutes before starting CPR"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Yes—VF is a shockable rhythm (alongside pulseless VT), managed with prompt defibrillation and high-quality CPR/resuscitation algorithms\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18266,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is preparing to administer a cleansing enema to an adult patient. Which position is most appropriate?",
+    "options": [
+      "Left Sims' position (left lateral with right knee flexed forward)",
+      "Standing upright",
+      "Trendelenburg with feet on the wall",
+      "Prone with arms stretched overhead"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Left Sims' position (left lateral with right knee flexed forward)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18267,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is performing a pelvic/gynecological examination setup for a female patient. Which position is typically used?",
+    "options": [
+      "Lithotomy position (with draping for privacy and comfort)",
+      "Prone jackknife",
+      "Lateral recumbent with legs straight",
+      "Sitting on a stool backward"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lithotomy position (with draping for privacy and comfort)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18268,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is examining a patient's abdomen after inspecting the contour and skin. Which technique should she perform NEXT?",
+    "options": [
+      "Auscultation (listening to bowel sounds before percussing or palpating)",
+      "Deep painful palpation",
+      "Percussion",
+      "Walk away"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Auscultation (listening to bowel sounds before percussing or palpating)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18269,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult male patient sustains partial/full-thickness burns involving his entire right arm (9%) and anterior trunk (18%). Using the adult Rule of Nines, what is the estimated TBSA?",
+    "options": [
+      "27% TBSA (9% right arm + 18% anterior trunk)",
+      "9% TBSA",
+      "75% TBSA",
+      "2% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"27% TBSA (9% right arm + 18% anterior trunk)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18270,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "An adult patient weighs 72 kg and is 1.80 m tall. What is his Body Mass Index (BMI)?",
+    "options": [
+      "22.2 kg/m2 (72 ÷ [1.80 × 1.80] = 72 ÷ 3.24 = 22.2)",
+      "40.0 kg/m2",
+      "10.0 kg/m2",
+      "129.6 kg/m2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"22.2 kg/m2 (72 ÷ [1.80 × 1.80] = 72 ÷ 3.24 = 22.2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18271,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During tracheostomy suctioning, a patient's SpO2 drops from 95% to 86%. What should the nurse do?",
+    "options": [
+      "Stop suctioning immediately, provide supplemental oxygen/ventilation support per protocol, assess airway patency and vital signs, and keep suction passes brief",
+      "Keep suctioning for another 2 minutes",
+      "Pull out the tracheostomy tube and leave it out",
+      "Ignore the drop in SpO2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Stop suctioning immediately, provide supplemental oxygen/ventilation support per protocol, assess airway patency and vital signs, and keep suction passes brief\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18272,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse notices an indwelling urinary catheter drainage bag resting up on the bed next to the patient's hip. What is the priority action?",
+    "options": [
+      "Lower the drainage bag below the level of the bladder (off the floor) so urine drains freely by gravity and does not pool/reflux, while checking tubing for kinks",
+      "Hang the bag higher than the patient's chest",
+      "Tie a knot in the catheter tubing",
+      "Leave it on the bed"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Lower the drainage bag below the level of the bladder (off the floor) so urine drains freely by gravity and does not pool/reflux, while checking tubing for kinks\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18273,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Over the patient's sacrum, the nurse observes persistent redness that does not blanch when pressed lightly with a finger. What should the nurse do?",
+    "options": [
+      "Offload pressure from the sacrum immediately, document the finding/stage accurately, provide gentle skin care and pressure redistribution—and do NOT massage over the non-blanchable erythema",
+      "Rub/massage the reddened sacrum briskly with alcohol",
+      "Place the patient flat on their back on a hard board",
+      "Ignore it because redness is harmless"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Offload pressure from the sacrum immediately, document the finding/stage accurately, provide gentle skin care and pressure redistribution—and do NOT massage over the non-blanchable erythema\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18274,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A post-operative patient has orders for incentive spirometry and early ambulation. How do these preventive measures help?",
+    "options": [
+      "They promote lung expansion/atelectasis prevention and respiratory clearance, and support circulation/venous return to reduce DVT risk",
+      "They cause blood clots and lung collapse",
+      "They replace all medications",
+      "They are useful only in coma"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"They promote lung expansion/atelectasis prevention and respiratory clearance, and support circulation/venous return to reduce DVT risk\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18275,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient in bed has orthopnea (shortness of breath when lying flat) and wants to rest comfortably. Which position helps most?",
+    "options": [
+      "Fowler's or semi-Fowler's position (elevating the head/upper body)",
+      "Flat supine with no pillows",
+      "Trendelenburg head-down",
+      "Prone face-down"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fowler's or semi-Fowler's position (elevating the head/upper body)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18276,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse needs to draw a routine venous blood sample from a patient who has a peripheral IV infusing normal saline in his right forearm. Where should she draw blood?",
+    "options": [
+      "From the left arm (opposite the active IV infusion) per standard practice",
+      "From the right hand below the active IV line without following IV-draw protocol",
+      "From a dirty catheter tip",
+      "Without verifying patient identity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"From the left arm (opposite the active IV infusion) per standard practice\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18277,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "At a patient's peripheral IV site, the nurse observes redness, warmth, swelling, and a palpable cord/tenderness along the vein. What complication is likely?",
+    "options": [
+      "Phlebitis—discontinue/remove the IV cannula promptly per protocol, apply appropriate care (such as warm or cold compress per facility policy/order), inspect/document, and re-site elsewhere if IV access is still needed",
+      "Normal healthy vein with zero inflammation",
+      "Increase the IV drip rate to 500 mL/hr",
+      "Leave the cannula in place for another week"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Phlebitis—discontinue/remove the IV cannula promptly per protocol, apply appropriate care (such as warm or cold compress per facility policy/order), inspect/document, and re-site elsewhere if IV access is still needed\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18278,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient has a tracheostomy. Which emergency items should be immediately available at the bedside?",
+    "options": [
+      "Spare tracheostomy tube of the same size (and one size smaller) with obturator, suctioning equipment/catheters, and manual resuscitation bag/oxygen setup",
+      "A toothbrush and toothpaste only",
+      "A pair of sunglasses",
+      "A pillow"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Spare tracheostomy tube of the same size (and one size smaller) with obturator, suctioning equipment/catheters, and manual resuscitation bag/oxygen setup\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 18279,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is cleaning an electronic thermometer between patient temperatures. What is the safest practice?",
+    "options": [
+      "Discard the single-use probe cover and clean/disinfect the thermometer according to manufacturer directions and facility policy (avoiding unapproved immersion if non-submersible)",
+      "Reuse the same probe cover on the next patient",
+      "Submerge the whole electronic unit in water if prohibited by the manual",
+      "Skip cleaning"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Discard the single-use probe cover and clean/disinfect the thermometer according to manufacturer directions and facility policy (avoiding unapproved immersion if non-submersible)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18280,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient's chart notes \"oliguria\" and \"dysphagia. \" What do these terms mean?",
+    "options": [
+      "Oliguria = decreased/low urine output; Dysphagia = difficulty swallowing",
+      "Oliguria = fast pulse; Dysphagia = double vision",
+      "Oliguria = high blood sugar; Dysphagia = blue skin",
+      "Oliguria = normal breathing; Dysphagia = strong reflexes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oliguria = decreased/low urine output; Dysphagia = difficulty swallowing\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18281,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A patient's chart notes \"diplopia\" and \"cyanosis. \" What do these terms mean?",
+    "options": [
+      "Diplopia = double vision; Cyanosis = bluish/purplish discoloration of skin or mucous membranes",
+      "Diplopia = fast heart rate; Cyanosis = dry mouth",
+      "Diplopia = difficulty swallowing; Cyanosis = high blood sugar",
+      "Diplopia = normal vision; Cyanosis = normal skin color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diplopia = double vision; Cyanosis = bluish/purplish discoloration of skin or mucous membranes\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18282,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which physical examination technique involves using the hands/fingers to feel texture, temperature, moisture, tenderness, masses, or pulses?",
+    "options": [
+      "Palpation",
+      "Auscultation",
+      "Inspection",
+      "Charting"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Palpation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18283,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which physical examination technique involves listening to body sounds (such as heart, lung, or bowel sounds), usually with a stethoscope?",
+    "options": [
+      "Auscultation",
+      "Palpation",
+      "Inspection",
+      "Weight measurement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Auscultation\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18284,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is calculating adult burn TBSA using the Rule of Nines for a patient with burns on both whole legs (18% + 18%). What is the total from both legs?",
+    "options": [
+      "36% TBSA (18% per leg × 2)",
+      "9% TBSA",
+      "18% TBSA",
+      "90% TBSA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"36% TBSA (18% per leg × 2)\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18285,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "During CPR, a patient's rhythm is checked and shows Pulseless Ventricular Tachycardia (pVT). Which action applies?",
+    "options": [
+      "pVT is a shockable rhythm—deliver defibrillation promptly per resuscitation protocol while continuing high-quality chest compressions with minimal interruptions",
+      "pVT is never shocked",
+      "Stop CPR for 5 minutes",
+      "Give a meal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"pVT is a shockable rhythm—deliver defibrillation promptly per resuscitation protocol while continuing high-quality chest compressions with minimal interruptions\". Standard Nursing Foundation evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 18286,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "A nurse is teaching a patient with a new urinary catheter how to prevent infection at home. Which instruction is key?",
+    "options": [
+      "Keep the drainage bag below bladder level, avoid kinking/pulling the tubing, wash hands before and after touching catheter care supplies, and seek prompt care for fever, severe pain, or blocked/leaking drainage",
+      "Lift the bag above the waist",
+      "Disconnect the drainage tubing repeatedly",
+      "Ignore absence of urine for 12 hours"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep the drainage bag below bladder level, avoid kinking/pulling the tubing, wash hands before and after touching catheter care supplies, and seek prompt care for fever, severe pain, or blocked/leaking drainage\". Strict adherence to transmission-based precautions and aseptic technique interrupts the chain of infection and protects both patients and healthcare workers."
+  },
+  {
+    "id": 18287,
+    "examTags": [
+      "NF_PART_2_MOCK_1",
+      "NURSING_FOUNDATION_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Nursing Foundation",
+    "text": "Which principle summarizes safe Nursing Foundations care across oxygen/blood/airway/catheter/ulcer/CPR/positions/exam/burns/BMI/terms?",
+    "options": [
+      "Titrate/deliver oxygen safely; stop transfusions immediately upon suspected reaction; keep ETT/TT suctioning brief and airway equipment ready; maintain closed gravity drainage below bladder level; prevent pressure injuries/DVT/pneumonia; perform high-quality CPR and recognize shockable rhythms (VF/pVT); position patients appropriately (lithotomy, Sims' , Fowler's); examine systematically; apply Rule of Nines, BMI (kg/m2), thermometer care, and accurate clinical terminology",
+      "Continue transfusions during suspected hemolytic reactions",
+      "Place urinary drainage bags above the bladder",
+      "Massage non-blanchable erythema over bony prominences"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Titrate/deliver oxygen safely; stop transfusions immediately upon suspected reaction; keep ETT/TT suctioning brief and airway equipment ready; maintain closed gravity drainage below bladder level; prevent pressure injuries/DVT/pneumonia; perform high-quality CPR and recognize shockable rhythms (VF/pVT); position patients appropriately (lithotomy, Sims' , Fowler's); examine systematically; apply Rule of Nines, BMI (kg/m2), thermometer care, and accurate clinical terminology\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

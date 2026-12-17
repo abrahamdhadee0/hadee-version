@@ -1,0 +1,902 @@
+[
+  {
+    "id": 28552,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone maintains the corpus luteum to continue secreting progesterone during the first 7–10 weeks of pregnancy until the luteoplacental shift occurs?",
+    "options": [
+      "Human chorionic gonadotropin (hCG)",
+      "Oxytocin",
+      "Follicle-stimulating hormone (FSH)",
+      "Parathyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Syncytiotrophoblast-derived hCG rescues the corpus luteum so progesterone sustains decidualized endometrium until placental progesterone production takes over around 7–10 weeks.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28553,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "In a healthy early intrauterine pregnancy during the first 4–6 weeks, approximately how rapidly does quantitative serum β-hCG rise?",
+    "options": [
+      "Doubling approximately every 48 to 72 hours (peaking around 8–10 weeks and then declining to a plateau)",
+      "Halving every 24 hours",
+      "Remaining fixed at 5 mIU/mL until term",
+      "Doubling every 2 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Suboptimal rise or falling β-hCG in early pregnancy raises suspicion for ectopic pregnancy or impending miscarriage, whereas abnormally high levels occur in molar pregnancy or multifetal gestation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28554,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why can elevated first-trimester hCG cause transient biochemical hyperthyroidism (“gestational transient thyrotoxicosis”) with suppressed TSH and elevated free T4?",
+    "options": [
+      "The alpha subunit of hCG is shared with TSH, allowing high hCG levels to cross-stimulate thyroid TSH receptors",
+      "hCG directly destroys the pituitary gland",
+      "hCG is identical to thyroxine",
+      "hCG blocks iodine excretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "hCG, TSH, LH, and FSH share a common alpha subunit; markedly elevated hCG (as in hyperemesis gravidarum or hydatidiform mole) stimulates thyroid hormone release.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28555,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is the primary “hormone of pregnancy” responsible for maintaining uterine quiescence (inhibiting myometrial contractility), promoting decidualization, and elevating basal body temperature in early gestation? NORCET OBG Topic Bank — Hormones in Pregnancy Page 1 of 11",
+    "options": [
+      "Progesterone",
+      "Oxytocin",
+      "Aldosterone",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone relaxes smooth muscle (uterus, GI tract, ureters, blood vessels), stimulates thermogenesis, and supports endometrial/alveolar development.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28556,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which placental polypeptide hormone antagonizes maternal insulin action in peripheral tissues, increasing lipolysis and free fatty acids to ensure glucose availability for the fetus and predisposing to gestational diabetes?",
+    "options": [
+      "Human placental lactogen (hPL / chorionic somatomammotropin)",
+      "Antidiuretic hormone (ADH)",
+      "Melatonin",
+      "Gastrin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "hPL rises progressively in the second and third trimesters in proportion to placental mass, inducing maternal insulin resistance (“diabetogenic effect of pregnancy”).",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28557,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Synthesis of estriol (E3), the predominant estrogen of pregnancy, requires coordinated interaction between the fetus and placenta (“fetoplacental unit”). Which fetal organ provides the precursor DHEA-S that is converted to 16α-hydroxy-DHEA-S before placental aromatization to estriol?",
+    "options": [
+      "Fetal adrenal cortex and fetal liver",
+      "Fetal pancreas",
+      "Fetal spleen",
+      "Fetal thymus"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the placenta lacks 17α-hydroxylase and 16α-hydroxylase enzymes needed for de novo estriol synthesis, it relies on fetal adrenal DHEA-S and fetal liver 16α-hydroxylation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28558,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone secreted by the corpus luteum and decidua/placenta promotes remodeling of pelvic connective tissue and softening of pelvic ligaments/symphysis pubis?",
+    "options": [
+      "Relaxin",
+      "Growth hormone-releasing hormone",
+      "Glucagon",
+      "Erythropoietin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Relaxin contributes to connective tissue laxity and vascular/renal hemodynamic changes during pregnancy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28559,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why does total serum thyroxine (total T4) increase during pregnancy while free T4 (fT4) normally remains within the euthyroid reference range?",
+    "options": [
+      "Estrogen stimulates hepatic synthesis of thyroxine-binding globulin (TBG), increasing total bound hormone while free biologically active hormone stays balanced",
+      "The thyroid gland stops working in pregnancy",
+      "TSH drops to zero permanently",
+      "Iodine is absent from the diet NORCET OBG Topic Bank — Hormones in Pregnancy Page 2 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Estrogen-induced elevation of binding globulins (TBG, corticosteroid-binding globulin, sex hormone-binding globulin) raises total hormone levels, so free fractions are preferred to assess thyroid status.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28560,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which posterior pituitary hormone is synthesized in the supraoptic and paraventricular nuclei of the hypothalamus, stored in the neurohypophysis, and causes rhythmic uterine contractions and the milk ejection (“let-down”) reflex?",
+    "options": [
+      "Oxytocin",
+      "Prolactin",
+      "hCG",
+      "Cortisol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oxytocin contracts myometrial smooth muscle during labor/postpartum and contracts myoepithelial cells around mammary alveoli during suckling.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28561,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which anterior pituitary hormone rises up to 10-fold during pregnancy to stimulate mammary alveolar development and milk synthesis, yet milk secretion is suppressed until after birth due to high circulating progesterone and estrogen?",
+    "options": [
+      "Prolactin",
+      "Oxytocin",
+      "Calcitonin",
+      "Parathyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Withdrawal of placental progesterone after delivery allows prolactin to initiate copious milk production.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28562,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone system activates during pregnancy to promote sodium and water retention and expand plasma volume despite progesterone's natriuretic antagonism?",
+    "options": [
+      "Renin-Angiotensin-Aldosterone System (RAAS)",
+      "Hypothalamic-pituitary-gonadal suppression only",
+      "Calcitonin gene-related system",
+      "Insulin-like growth factor suppression"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Renin, angiotensin II, and aldosterone all increase during normal pregnancy, yet pregnant women remain refractory to the vasopressor effect of angiotensin II.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28563,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why does a pregnant woman with pre-existing Type 1 diabetes often require a LOWER insulin dose in the first trimester (around Weeks 6–14) and progressively HIGHER doses in the second and third trimesters?",
+    "options": [
+      "Early pregnancy increases insulin sensitivity and glucose utilization by the fetus/placenta, whereas rising hPL, cortisol, and progesterone in later trimesters cause marked insulin resistance",
+      "Insulin is absorbed through the skin in trimester 3",
+      "hCG destroys insulin receptors only in Week 1",
+      "Blood sugar disappears after Week 20"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Understanding trimester-specific insulin dynamics helps prevent first-trimester hypoglycemia and third-trimester hyperglycemia. NORCET OBG Topic Bank — Hormones in Pregnancy Page 3 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28564,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone stimulates melanocytes (alongside estrogen and progesterone) to produce linea nigra, areolar darkening, and chloasma?",
+    "options": [
+      "Melanocyte-stimulating hormone (MSH) / steroid hormone effects",
+      "Insulin",
+      "Calcitonin",
+      "Vasopressin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pregnancy hormone shifts increase melanin synthesis in hormonally sensitive skin regions.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28565,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "What effect does elevated progesterone have on the ureters and renal calyces/pelvis during pregnancy?",
+    "options": [
+      "Smooth muscle relaxation and ureteral dilation (physiological hydronephrosis/hydroureter, more marked on the right), slowing urine flow and increasing urinary tract infection risk",
+      "Ureteral constriction and stone dissolution",
+      "Complete cessation of urine production",
+      "Shrinkage of the kidneys"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone-induced smooth muscle relaxation plus dextrorotation of the gravid uterus over the right iliac vessels dilates the right collecting system.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28566,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone increases myometrial gap junctions and oxytocin receptor expression near term to prepare the uterus for labor?",
+    "options": [
+      "Estrogen (estradiol)",
+      "Secretin",
+      "Gastrin",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Rising estrogen-to-progesterone ratio near term enhances myometrial excitability, prostaglandin synthesis, and oxytocin responsiveness.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28567,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is secreted by ovarian granulosa cells and the placenta and inhibits FSH secretion?",
+    "options": [
+      "Inhibin A and Inhibin B",
+      "Ephedrine",
+      "Dopamine",
+      "Histamine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dimeric inhibin A is produced by the corpus luteum and placenta and is measured in second-trimester aneuploidy screening.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28568,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why do serum FSH and LH levels remain markedly suppressed during normal pregnancy?",
+    "options": [
+      "Negative feedback from high circulating estrogen and progesterone on the hypothalamic-pituitary axis",
+      "Absence of the pituitary gland",
+      "Destruction of FSH by hPL",
+      "Excessive exercise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "High gonadal steroid levels suppress GnRH pulsatility and gonadotropin (FSH/LH) release, preventing follicular maturation and ovulation during pregnancy. NORCET OBG Topic Bank — Hormones in Pregnancy Page 4 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28569,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone increases hepatic synthesis of fibrinogen and clotting factors VII, VIII, IX, and X during pregnancy?",
+    "options": [
+      "Estrogen",
+      "Insulin",
+      "Glucagon",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Estrogen stimulates hepatic production of several coagulation factors, contributing to the hypercoagulable state of pregnancy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28570,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone crosses the placenta in only minimal amounts (or is largely degraded/bound), meaning maternal insulin does NOT cross freely to the fetus while maternal glucose DOES?",
+    "options": [
+      "Maternal insulin does not cross the placenta in significant amounts, whereas maternal glucose crosses freely via GLUT1 facilitation",
+      "Maternal insulin crosses freely in large boluses while glucose is blocked",
+      "Neither insulin nor glucose crosses the placenta",
+      "Fetal insulin crosses into the mother to cure maternal diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Maternal hyperglycemia drives fetal hyperglycemia and fetal pancreatic beta-cell hyperplasia (fetal hyperinsulinemia), causing macrosomia and neonatal hypoglycemia after birth.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28571,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "At approximately what week of gestation does maternal serum hCG reach its peak level before declining to a steady plateau for the remainder of pregnancy?",
+    "options": [
+      "Around 8 to 10 weeks of gestation",
+      "At 2 weeks of gestation",
+      "At 28 weeks of gestation",
+      "At 40 weeks of gestation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "hCG peaks around Weeks 8–10 and then declines to a lower plateau from ~14–20 weeks until term.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28572,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone increases alveolar ventilation (hyperventilation of pregnancy) by acting directly on the medullary respiratory center and lowering arterial PaCO2 to ~28–32 mmHg?",
+    "options": [
+      "Progesterone",
+      "Oxytocin",
+      "Calcitonin",
+      "Parathyroid hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone increases tidal volume and minute ventilation, creating a mild compensated respiratory alkalosis that facilitates CO2 transfer from fetus to mother.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28573,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which placental glycoprotein measured in first-trimester combined screening (11– 13+6 weeks) is a metalloproteinase that cleaves insulin-like growth factor binding proteins, and is typically LOW in fetal Trisomy 21? NORCET OBG Topic Bank — Hormones in Pregnancy Page 5 of 11",
+    "options": [
+      "Pregnancy-associated plasma protein-A (PAPP-A)",
+      "Prolactin",
+      "Aldosterone",
+      "Gastrin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Low PAPP-A in the first trimester is associated with Trisomy 21/18/13 as well as increased risk of placental insufficiency, IUGR, and preeclampsia.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28574,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why is maternal iodine intake (~220–250 mcg/day) critical during pregnancy?",
+    "options": [
+      "Iodine is essential for maternal and fetal thyroid hormone (T3/T4) synthesis required for fetal neurodevelopment and brain maturation",
+      "Iodine prevents gestational diabetes",
+      "Iodine replaces folic acid",
+      "Iodine lowers blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Maternal T4 crosses the placenta to support early fetal neurodevelopment before the fetal thyroid matures.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28575,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is secreted by the trophoblast and plays an immunoregulatory role in protecting the semi-allogeneic fetus from maternal immune rejection?",
+    "options": [
+      "Progesterone and hCG (alongside local decidual/trophoblastic immunomodulators)",
+      "Adrenaline",
+      "Histamine",
+      "Billirubin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone and trophoblastic factors modulate local maternal immune tolerance at the maternal-fetal interface.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28576,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which statement accurately describes how thyroid hormone requirements change in a pregnant woman with pre-existing hypothyroidism treated with levothyroxine?",
+    "options": [
+      "Levothyroxine requirements typically increase early in pregnancy (often by ~25–50% starting in the first trimester) due to increased TBG and fetal/placental demands, requiring prompt TSH monitoring and dose adjustment",
+      "Levothyroxine must be stopped completely during pregnancy",
+      "Levothyroxine dosage is cut in half at 8 weeks",
+      "TSH is never checked during pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Untreated maternal hypothyroidism increases miscarriage, preterm birth, and impaired fetal neurocognitive development; TSH is monitored every ~4 weeks until dose stabilization.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28577,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone causes relaxation of gallbladder smooth muscle and delayed gallbladder emptying during pregnancy, predisposing to biliary sludge and cholesterol gallstones?",
+    "options": [
+      "Progesterone (and estrogen effects on bile composition)",
+      "Oxytocin",
+      "Vasopressin",
+      "Calcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone decreases gallbladder contractility and increases bile lithogenicity during pregnancy. NORCET OBG Topic Bank — Hormones in Pregnancy Page 6 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28578,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is measured in urine or serum for rapid bedside diagnosis of early pregnancy?",
+    "options": [
+      "Human chorionic gonadotropin (hCG)",
+      "Prolactin",
+      "hPL",
+      "Cortisol"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Qualitative urine and quantitative serum hCG assays detect pregnancy shortly after implantation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28579,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "What is the role of corticotropin-releasing hormone (CRH) produced by the placenta during pregnancy?",
+    "options": [
+      "Placental CRH rises exponentially toward term and stimulates the fetal pituitary-adrenal axis (ACTH and cortisol), linking fetal maturation to parturition timing",
+      "Placental CRH stops fetal growth",
+      "Placental CRH blocks milk let-down",
+      "Placental CRH lowers blood glucose to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unlike hypothalamic CRH (which is inhibited by cortisol), placental CRH is stimulated by cortisol in a positive feed-forward loop near term.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28580,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why does basal body temperature (BBT) remain elevated (~0.3–0.5°C higher) after ovulation and throughout early pregnancy?",
+    "options": [
+      "Thermogenic action of progesterone on the hypothalamic thermoregulatory center",
+      "Maternal fever from infection",
+      "Hyperthyroidism",
+      "Exercise"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sustained luteal and placental progesterone keeps BBT elevated during early gestation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28581,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone promotes ductal growth and branching in the mammary glands during pregnancy?",
+    "options": [
+      "Estrogen (while progesterone promotes lobuloalveolar development)",
+      "Insulin",
+      "Melatonin",
+      "Secretin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Estrogen stimulates mammary duct proliferation, and progesterone stimulates alveolar bud formation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28582,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone increases serum calcium absorption and bone turnover adaptations alongside parathyroid hormone-related peptide (PTHrP) during pregnancy and lactation?",
+    "options": [
+      "1,25-dihydroxyvitamin D (calcitriol) and PTHrP",
+      "Glucagon",
+      "Melatonin",
+      "Secretin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Intestinal calcium absorption nearly doubles during pregnancy to supply fetal skeletal mineralization (~25–30 g calcium by term). NORCET OBG Topic Bank — Hormones in Pregnancy Page 7 of 11",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28583,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is produced in large amounts by the placenta and is structurally related to growth hormone and prolactin?",
+    "options": [
+      "Human placental lactogen (hPL)",
+      "Oxytocin",
+      "Adrenaline",
+      "Angiotensinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "hPL shares amino acid sequence homology with growth hormone and prolactin and regulates maternal fuel metabolism.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28584,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "What happens to maternal serum hCG levels after a complete spontaneous miscarriage or molar evacuation when trophoblastic tissue is completely removed?",
+    "options": [
+      "hCG declines progressively toward non-pregnant baseline levels over days to weeks",
+      "hCG rises to 1,000,000 mIU/mL permanently",
+      "hCG converts into progesterone",
+      "hCG never changes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Serial hCG monitoring confirms complete trophoblastic clearance and rules out retained tissue or persistent trophoblastic disease.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28585,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which endocrine gland enlarges physiologically during pregnancy due to hyperplasia/hypertrophy and increased vascularity?",
+    "options": [
+      "Anterior pituitary gland (lactotroph hyperplasia) and thyroid gland",
+      "Adrenal medulla atrophy",
+      "Pineal gland calcification disappearance",
+      "Parathyroid removal"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Estrogen stimulates lactotroph hyperplasia in the anterior pituitary, increasing gland volume substantially during pregnancy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28586,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone relaxes vascular smooth muscle and lowers systemic vascular resistance in early pregnancy, contributing to the mid-pregnancy blood pressure nadir?",
+    "options": [
+      "Progesterone, prostacyclin (PGI2), nitric oxide, and relaxin",
+      "Norepinephrine surge",
+      "Antidiuretic hormone alone",
+      "Thromboxane A2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Vasodilators lower systemic vascular resistance and blood pressure during the first and second trimesters before gradual rise toward term.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28587,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which statement about “unconjugated estriol (uE3)” in second-trimester maternal serum screening is true?",
+    "options": [
+      "uE3 increases as pregnancy advances and is typically low in fetal Trisomy 21, Trisomy 18, fetal adrenal hypoplasia, or Smith-Lemli-Opitz syndrome",
+      "uE3 is produced solely by the maternal ovaries without fetal precursors",
+      "uE3 is absent in all normal pregnancies",
+      "uE3 diagnoses iron deficiency NORCET OBG Topic Bank — Hormones in Pregnancy Page 8 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because uE3 depends on fetoplacental steroidogenesis, low uE3 can reflect fetal chromosomal or endocrine/sterol disorders.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28588,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone triggers milk ejection (“let-down”) from mammary alveoli into lactiferous ducts in response to infant suckling?",
+    "options": [
+      "Oxytocin",
+      "Progesterone",
+      "Estriol",
+      "hCG"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Suckling impulses travel to the hypothalamus/posterior pituitary to release oxytocin, contracting myoepithelial cells.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28589,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why can stress or severe pain temporarily inhibit the milk let-down reflex in a breastfeeding mother?",
+    "options": [
+      "Catecholamines (adrenaline/cortisol) can inhibit oxytocin release or cause vasoconstriction around myoepithelial cells",
+      "Stress increases oxytocin tenfold",
+      "Stress turns foremilk into colostrum",
+      "Stress blocks prolactin synthesis permanently"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Comfort, warmth, calm environment, and confidence support oxytocin release and smooth milk flow.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28590,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is primarily responsible for maintaining decidualized endometrium after implantation?",
+    "options": [
+      "Progesterone",
+      "Oxytocin",
+      "Growth hormone",
+      "Thyrocalcitonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone prevents endometrial shedding and supports early embryonic nutrition.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28591,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "What happens to maternal serum progesterone levels if the corpus luteum is surgically removed at 5 weeks of gestation without exogenous progesterone replacement?",
+    "options": [
+      "Progesterone falls sharply and spontaneous miscarriage is likely because placental progesterone production is not yet sufficient before ~7–10 weeks",
+      "Progesterone rises to 500 ng/mL",
+      "Fetal heart rate doubles",
+      "Labor starts immediately at term"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prior to the luteoplacental shift, pregnancy depends on corpus luteum progesterone.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28592,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone increases during pregnancy and contributes to lower esophageal sphincter relaxation and heartburn?",
+    "options": [
+      "Progesterone",
+      "Insulin",
+      "Calcitonin",
+      "Aldosterone NORCET OBG Topic Bank — Hormones in Pregnancy Page 9 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Progesterone lowers lower esophageal sphincter tone and slows gastric emptying.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28593,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is synthesized in the placenta via aromatization of fetal/maternal androgens?",
+    "options": [
+      "Estrogens (estradiol, estrone, estriol)",
+      "Oxytocin",
+      "Prolactin",
+      "Vasopressin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Syncytiotrophoblast aromatase converts androgen precursors into estrogens.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28594,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why are antithyroid drugs (such as propylthiouracil [PTU] in the first trimester and methimazole thereafter) used cautiously in pregnant women with hyperthyroidism?",
+    "options": [
+      "Both cross the placenta and can cause fetal hypothyroidism/goiter if overdosed; methimazole is avoided in early first trimester due to teratogenic risk (aplastic cutis/choanal or esophageal atresia), while PTU carries hepatotoxicity risk",
+      "Antithyroid drugs never cross the placenta",
+      "Hyperthyroidism in pregnancy requires no monitoring",
+      "Radioactive iodine is first-line in pregnancy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Thyroid treatment in pregnancy aims to maintain maternal free T4 in the upper-normal range using the lowest effective antithyroid dose.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28595,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone stimulates uterine smooth muscle contraction during labor and involution?",
+    "options": [
+      "Oxytocin (alongside local prostaglandins)",
+      "Progesterone",
+      "hPL",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Oxytocin binds G-protein-coupled myometrial receptors to induce rhythmic contractions.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28596,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "What does a “plateauing” or “rising” quantitative serum β-hCG curve after molar evacuation indicate?",
+    "options": [
+      "Possible persistent gestational trophoblastic neoplasia (invasive mole or choriocarcinoma) requiring evaluation and chemotherapy",
+      "Normal resolution of pregnancy",
+      "Iron-deficiency anemia",
+      "Successful ovulation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Post-molar β-hCG must fall steadily; plateauing or rising values signal persistent trophoblastic proliferation.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28597,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone is a major driver of maternal peripheral insulin resistance in the second half of pregnancy?",
+    "options": [
+      "Human placental lactogen (hPL)",
+      "Oxytocin",
+      "Calcitonin",
+      "Secretin NORCET OBG Topic Bank — Hormones in Pregnancy Page 10 of 11"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "hPL promotes maternal lipolysis and insulin resistance so maternal glucose is spared for the growing fetus.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28598,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Why does hCG level in a twin pregnancy often appear higher than in a singleton pregnancy at the same gestational age?",
+    "options": [
+      "Greater total trophoblastic/placental mass produces more hCG",
+      "Twins have two pituitary glands in the mother",
+      "hCG doubles every 5 minutes in twins",
+      "hCG is produced by fetal kidneys"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Larger placental volume in multifetal gestation increases hCG production.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28599,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone regulates sodium reabsorption in the distal renal tubules and collecting ducts during pregnancy?",
+    "options": [
+      "Aldosterone",
+      "Oxytocin",
+      "Prolactin",
+      "Melatonin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Elevated aldosterone supports extracellular fluid volume expansion during pregnancy.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28600,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which hormone prepares mammary alveoli for milk secretion during pregnancy while high estrogen and progesterone inhibit milk release until postpartum?",
+    "options": [
+      "Prolactin",
+      "Adrenaline",
+      "Glucagon",
+      "Thyroxine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Prolactin drives lactogenesis once steroid inhibition falls after birth.",
+    "difficulty": "MODERATE"
+  },
+  {
+    "id": 28601,
+    "examTags": [
+      "Subject-OBG-Hormones",
+      "subject_obg_hormones"
+    ],
+    "subject": "Hormones in Pregnancy",
+    "text": "Which summary pair accurately matches hormone with primary pregnancy function?",
+    "options": [
+      "hCG → maintains corpus luteum in early pregnancy; Progesterone → maintains uterine quiescence & smooth muscle relaxation; hPL → induces maternal insulin resistance; Oxytocin → uterine contractions & milk let-down",
+      "Oxytocin → causes gestational diabetes; hPL → causes milk let-down; hCG → lowers body temperature; Progesterone → stimulates labor contractions",
+      "Progesterone → induces labor contractions; Oxytocin → maintains corpus luteum",
+      "hPL → closes ductus arteriosus; hCG → stimulates milk ejection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Accurate matching of these core reproductive hormones is foundational for obstetric clinical reasoning and NORCET exams. NORCET OBG Topic Bank — Hormones in Pregnancy Page 11 of 11",
+    "difficulty": "MODERATE"
+  }
+]

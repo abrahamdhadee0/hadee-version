@@ -1,0 +1,752 @@
+[
+  {
+    "id": 23101,
+    "question": "A nurse is counseling a client with hyperlipidemia and atherosclerotic cardiovascular risk. Which dietary fat pattern is recommended to lower LDL cholesterol and cardiovascular risk?",
+    "options": [
+      "Replace saturated fats and industrial trans fats with monounsaturated fats (e.g., olive oil, avocados) and polyunsaturated fats (e.g., fatty fish, walnuts, sunflower/canola oils)",
+      "Increase intake of partially hydrogenated vegetable oils (trans fats) and processed meats",
+      "Consume large amounts of butter, lard, and coconut oil while eliminating all plant oils",
+      "Avoid all dietary fats completely, including essential fatty acids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Saturated fatty acids and trans fatty acids raise LDL cholesterol (and trans fats also lower HDL and increase systemic inflammation). Replacing them with unsaturated fats—especially MUFAs and omega-3/omega-6 PUFAs—improves lipid profiles and reduces cardiovascular risk.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23102,
+    "question": "Which fatty acids are classified as essential fatty acids (EFAs) in humans because human cells lack the desaturase enzymes needed to insert double bonds beyond carbon-9 (Δ9)?",
+    "options": [
+      "Linoleic acid (an omega-6 polyunsaturated fatty acid) and alpha-linolenic acid (an omega-3 polyunsaturated fatty acid)",
+      "Oleic acid and palmitic acid",
+      "Stearic acid and butyric acid",
+      "Cholesterol and cholic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Humans cannot introduce double bonds at the omega-6 or omega-3 positions, so linoleic acid (18:2 ω-6) and alpha-linolenic acid (18:3 ω-3) must be obtained from the diet; from them, the body can synthesize arachidonic acid (ω-6) and EPA/DHA (ω-3), respectively (though direct dietary EPA/DHA from fatty fish is valuable).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23103,
+    "question": "A client with severe fat-free total parenteral nutrition (TPN) without lipid emulsion for several weeks develops dry, scaly dermatitis, alopecia, thrombocytopenia, and poor wound healing. Which condition is occurring?",
+    "options": [
+      "Essential fatty acid deficiency (EFAD)",
+      "Acute gouty arthritis",
+      "Phenylketonuria",
+      "Wilson disease Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 1 of 17"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Essential fatty acids are needed for skin barrier integrity (ceramides/acylceramides), membrane fluidity, and eicosanoid synthesis; prolonged lipid-free nutrition can cause scaly dermatitis, hair loss, and impaired healing, prevented by providing adequate lipid emulsions.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23104,
+    "question": "Which lipoprotein transports exogenous dietary triglycerides and cholesterol from intestinal enterocytes via lymphatics into the bloodstream?",
+    "options": [
+      "Chylomicrons",
+      "High-density lipoprotein (HDL)",
+      "Very-low-density lipoprotein (VLDL)",
+      "Lipoprotein(a)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Dietary fats are packaged into chylomicrons (containing ApoB-48) in intestinal mucosal cells and enter the thoracic duct via lacteals; chylomicron triglycerides are hydrolyzed by lipoprotein lipase on capillary endothelium of adipose and muscle tissue.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23105,
+    "question": "Which lipoprotein is the major carrier of endogenous triglycerides synthesized in the liver?",
+    "options": [
+      "Very-low-density lipoprotein (VLDL)",
+      "Chylomicron remnants",
+      "High-density lipoprotein (HDL)",
+      "Albumin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatocytes assemble VLDL (containing ApoB-100) to transport endogenously synthesized triglycerides to peripheral tissues; as VLDL loses triglycerides via lipoprotein lipase, it becomes IDL and then LDL.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23106,
+    "question": "Which lipoprotein is commonly referred to as \"bad cholesterol\" because elevated levels promote cholesterol deposition in arterial walls and atherosclerosis?",
+    "options": [
+      "Low-density lipoprotein (LDL)",
+      "High-density lipoprotein (HDL)",
+      "Chylomicron",
+      "Cholesterol ester transfer protein"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LDL is cholesterol-rich (carrying ApoB-100) and delivers cholesterol to peripheral tissues; oxidized LDL in the subendothelial space drives foam cell formation and atherosclerotic plaque development. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 2 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23107,
+    "question": "Which lipoprotein mediates \"reverse cholesterol transport\" by collecting excess cholesterol from peripheral tissues and foam cells and returning it to the liver?",
+    "options": [
+      "High-density lipoprotein (HDL)",
+      "Chylomicron",
+      "VLDL",
+      "LDL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Nascent HDL (containing ApoA-I) picks up free cholesterol via ABCA1 transporters and esterifies it via LCAT (lecithin-cholesterol acyltransferase), returning cholesterol to the liver directly or via transfer to VLDL/LDL.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23108,
+    "question": "A client with acute pancreatitis has a serum triglyceride level of 1,850 mg/dL. Why are markedly elevated triglycerides (> 1,000 mg/dL) a well-known trigger for acute pancreatitis?",
+    "options": [
+      "Hydrolysis of excess triglycerides by pancreatic lipase generates high local concentrations of free fatty acids that injure pancreatic acinar cells and capillary endothelium, causing ischemia and autodigestion",
+      "Triglycerides block bile ducts with calcium stones",
+      "High triglycerides lower serum amylase to zero",
+      "Triglycerides cause immediate hypokalemic paralysis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Severe hypertriglyceridemia increases blood viscosity and releases toxic free fatty acids upon lipolysis within pancreatic capillaries, triggering acinar cell injury, edema, and acute pancreatitis.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23109,
+    "question": "Which enzyme on the capillary endothelium of adipose tissue and skeletal/cardiac muscle hydrolyzes triglycerides in chylomicrons and VLDL into free fatty acids and glycerol?",
+    "options": [
+      "Lipoprotein lipase (LPL, activated by ApoC-II and stimulated by insulin)",
+      "Hormone-sensitive lipase (HSL, activated by epinephrine/glucagon during fasting)",
+      "Lingual lipase",
+      "Pancreatic amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lipoprotein lipase (LPL) acts on circulating chylomicrons and VLDL to release free fatty acids for uptake/storage. By contrast, hormone-sensitive lipase (HSL) hydrolyzes stored triglycerides inside adipocytes during fasting or stress. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 3 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23110,
+    "question": "Which metabolic pathway breaks down fatty acids two carbons at a time as acetyl- CoA inside the mitochondrial matrix?",
+    "options": [
+      "Beta-oxidation of fatty acids",
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Pentose phosphate pathway"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Each cycle of mitochondrial beta-oxidation shortens a fatty acyl chain by two carbons, generating 1 acetyl-CoA, 1 NADH, and 1 FADH2 (yielding abundant ATP via oxidative phosphorylation).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23111,
+    "question": "Which transport shuttle system is required to carry long-chain fatty acyl groups across the inner mitochondrial membrane into the mitochondrial matrix for beta- oxidation?",
+    "options": [
+      "Carnitine shuttle (carnitine palmitoyltransferase I and II / carnitine-acylcarnitine translocase)",
+      "GLUT4 transporter",
+      "Sodium-potassium pump",
+      "Urea cycle"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Long-chain fatty acyl-CoA cannot cross the inner mitochondrial membrane directly; CPT-I converts it to acylcarnitine for transport across the membrane, followed by CPT-II regeneration of acyl- CoA in the matrix. Carnitine deficiency causes hypoketotic hypoglycemia and muscle weakness.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23112,
+    "question": "Where does de novo fatty acid synthesis (lipogenesis) occur in human cells, and which cofactor is required?",
+    "options": [
+      "In the cytoplasm (cytosol), requiring NADPH and acetyl-CoA (with acetyl-CoA carboxylase as the rate-limiting enzyme producing malonyl-CoA)",
+      "In lysosomes, requiring pepsin",
+      "In the nucleus, requiring DNA polymerase",
+      "In rough endoplasmic reticulum, requiring pepsinogen"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fatty acid synthesis takes place in the cytosol using acetyl-CoA carboxylase (biotin-dependent) to form malonyl-CoA and fatty acid synthase using NADPH (largely from the pentose phosphate pathway) to build palmitate (16:0). Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 4 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23113,
+    "question": "Which enzyme is the rate-limiting regulatory step of cholesterol biosynthesis and is inhibited by statin medications (HMG-CoA reductase inhibitors)?",
+    "options": [
+      "HMG-CoA reductase (3-hydroxy-3-methylglutaryl-CoA reductase)",
+      "Lipoprotein lipase",
+      "Lactase",
+      "Creatine kinase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "HMG-CoA reductase catalyzes the conversion of HMG-CoA to mevalonate in the cholesterol synthesis pathway; statins inhibit this enzyme, lowering hepatic cholesterol synthesis and upregulating LDL receptors to reduce plasma LDL cholesterol.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23114,
+    "question": "What are the primary physiological functions of bile salts synthesized from cholesterol in the liver?",
+    "options": [
+      "Emulsify dietary lipids into fine micelles in the duodenum/jejunum to increase surface area for pancreatic lipase and facilitate absorption of fatty acids and fat-soluble vitamins (A, D, E, K)",
+      "Digest proteins into amino acids",
+      "Carry oxygen in red blood cells",
+      "Synthesize glycogen from glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Bile acids (cholic and chenodeoxycholic acids), conjugated with glycine or taurine to form bile salts, are amphipathic molecules that emulsify dietary fats and form mixed micelles essential for lipid and fat-soluble vitamin absorption; most are reabsorbed in the terminal ileum (enterohepatic circulation).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23115,
+    "question": "A client with obstructive jaundice or chronic biliary tract obstruction has pale/clay- colored stools and steatorrhea (fatty, foul-smelling stools). Why does steatorrhea occur?",
+    "options": [
+      "Insufficient bile salts enter the intestine to emulsify dietary fats and form micelles, impairing lipid digestion and absorption",
+      "Excessive insulin is secreted by the pancreas",
+      "The colon absorbs too much water",
+      "Dietary protein is completely absent"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Without adequate bile flow into the small intestine, dietary fat digestion and micellar absorption are impaired, resulting in unabsorbed lipids in the stool (steatorrhea) and risk of fat-soluble vitamin deficiencies. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 5 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23116,
+    "question": "Which lipid class is the major structural component of cell membranes and lung surfactant (dipalmitoylphosphatidylcholine)?",
+    "options": [
+      "Phospholipids (glycerophospholipids and sphingomyelin)",
+      "Cholesterol esters stored in plaques only",
+      "Free glycerol",
+      "Ketone bodies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phospholipids form the lipid bilayer of cellular membranes and are major constituents of pulmonary surfactant (especially dipalmitoylphosphatidylcholine, DPPC), which lowers alveolar surface tension and prevents alveolar collapse at end-expiration.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23117,
+    "question": "A premature infant born at 28 weeks gestation develops respiratory distress syndrome (RDS) due to surfactant deficiency. Which phospholipid is the principal surface-active component of mature lung surfactant?",
+    "options": [
+      "Dipalmitoylphosphatidylcholine (DPPC / lecithin)",
+      "Triglyceride",
+      "Cholic acid",
+      "Galactose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Type II alveolar pneumocytes produce pulmonary surfactant—composed predominantly of phospholipids (especially DPPC) along with surfactant proteins—which reduces surface tension in small alveoli according to Laplace's law (P = 2T/r).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23118,
+    "question": "What is the chemical structure of a triglyceride (triacylglycerol)?",
+    "options": [
+      "One glycerol molecule esterified to three fatty acid chains",
+      "Three glycerol molecules attached to one phosphate group",
+      "A four-ring steroid nucleus",
+      "A polymer of glucose molecules"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Triacylglycerols (triglycerides) consist of a glycerol backbone linked via ester bonds to three fatty acids and serve as the body's most concentrated energy storage depot in adipose tissue.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23119,
+    "question": "Why are fats more energy-dense than carbohydrates and proteins in human nutrition? Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 6 of 17",
+    "options": [
+      "Fats are more reduced and anhydrous (stored without associated water molecules in adipose tissue), yielding ~9 kcal/g compared with ~4 kcal/g for carbohydrates and proteins",
+      "Fats contain more oxygen atoms per carbon than glucose",
+      "Fats are stored with 10 grams of water per gram of fat",
+      "Fats cannot be oxidized by mitochondria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Fatty acids have a higher proportion of C−H bonds (more reduced) and are stored in lipid droplets without binding heavy hydration shells like glycogen does, making adipose tissue an efficient, lightweight energy reserve (~9 kcal/g).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23120,
+    "question": "Which statement accurately describes saturated versus unsaturated fatty acids?",
+    "options": [
+      "Saturated fatty acids have no carbon-carbon double bonds (saturated with hydrogens) and tend to pack tightly (often solid at room temperature), whereas unsaturated fatty acids contain one (monounsaturated) or more (polyunsaturated) double bonds, introducing kinks that lower melting point",
+      "Saturated fatty acids always contain three double bonds",
+      "Unsaturated fatty acids are always solid at room temperature",
+      "Cholesterol is a saturated fatty acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cis double bonds create bends/kinks in hydrocarbon chains that prevent tight packing, lowering melting points so many plant/fish unsaturated oils remain liquid at room temperature.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23121,
+    "question": "Why are industrial trans fatty acids considered particularly harmful to cardiovascular health?",
+    "options": [
+      "They raise LDL cholesterol, lower protective HDL cholesterol, increase lipoprotein(a), and promote endothelial dysfunction and systemic inflammation",
+      "They markedly raise HDL cholesterol and lower LDL cholesterol",
+      "They are essential vitamins required for blood clotting",
+      "They have no effect on blood lipids"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Trans fatty acids have straighter chains than cis-unsaturated fats and adversely affect both LDL and HDL cholesterol along with inflammatory markers, increasing coronary heart disease risk; public health guidelines advise avoiding trans fats. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 7 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23122,
+    "question": "Which fatty acids are omega-3 (n-3) fatty acids found abundantly in fatty fish such as salmon, mackerel, and sardines?",
+    "options": [
+      "Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA)",
+      "Palmitic acid and stearic acid",
+      "Arachidic acid",
+      "Butyric acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "EPA and DHA are long-chain omega-3 polyunsaturated fatty acids that help lower serum triglycerides, support membrane function in retina and brain (especially DHA), and exert anti- inflammatory effects.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23123,
+    "question": "Which lipid class serves as the precursor for steroid hormones (glucocorticoids, mineralocorticoids, androgens, estrogens, progesterone), bile acids, and Vitamin D3?",
+    "options": [
+      "Cholesterol (a 27-carbon sterol with a cyclopentanoperhydrophenanthrene four-ring nucleus)",
+      "Glycogen",
+      "Maltose",
+      "Urea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Cholesterol is a vital structural membrane component and the biosynthetic precursor of all steroid hormones, bile acids, and cutaneous Vitamin D3.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23124,
+    "question": "Which hormone stimulates lipolysis (breakdown of triglycerides into free fatty acids and glycerol) in adipose tissue during fasting or stress?",
+    "options": [
+      "Epinephrine and glucagon (via cAMP-dependent protein kinase A activating hormone-sensitive lipase), while insulin inhibits lipolysis",
+      "Insulin",
+      "Calcitonin",
+      "Oxytocin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Insulin is anti-lipolytic (inhibits hormone-sensitive lipase and promotes triglyceride storage), whereas catecholamines (epinephrine/norepinephrine), glucagon, and cortisol promote mobilization of free fatty acids from adipose stores. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 8 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23125,
+    "question": "Which three ketone bodies are produced primarily in the liver during ketogenesis?",
+    "options": [
+      "Acetoacetate, beta-hydroxybutyrate, and acetone",
+      "Pyruvate, lactate, and alanine",
+      "Urea, uric acid, and creatinine",
+      "Glucose, fructose, and galactose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Hepatic mitochondria condense acetyl-CoA molecules to form acetoacetate, which can be reduced to beta-hydroxybutyrate or spontaneously decarboxylated to acetone; peripheral tissues (such as heart, skeletal muscle, and fasting brain) oxidize acetoacetate and beta-hydroxybutyrate for ATP.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23126,
+    "question": "Why cannot the human liver use ketone bodies as an energy fuel itself?",
+    "options": [
+      "Hepatocytes lack the enzyme succinyl-CoA:3-ketoacid CoA transferase (thiophorase) required to reactivate acetoacetate to acetoacetyl-CoA",
+      "The liver has no mitochondria",
+      "Ketone bodies are toxic only to red blood cells",
+      "The liver converts ketone bodies directly into hemoglobin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because the liver lacks thiophorase (succinyl-CoA:3-ketoacid CoA transferase), it exports ketone bodies into the bloodstream for use by extrahepatic tissues rather than oxidizing them itself.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23127,
+    "question": "Which eicosanoids (20-carbon derivatives of arachidonic acid) are synthesized via the cyclooxygenase (COX-1 and COX-2) pathway and inhibited by nonsteroidal anti- inflammatory drugs (NSAIDs) or aspirin?",
+    "options": [
+      "Prostaglandins, prostacyclin (PGI2), and thromboxanes (TXA2)",
+      "Chylomicrons and VLDL",
+      "Bile salts and lecithin",
+      "Glycogen and starch"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Arachidonic acid released from membrane phospholipids by phospholipase A2 is metabolized by COX to prostaglandins, prostacyclin (vasodilator, inhibits platelet aggregation), and thromboxane A2 (vasoconstrictor, promotes platelet aggregation), or by lipoxygenase to leukotrienes.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23128,
+    "question": "How does low-dose aspirin exert its antiplatelet (cardioprotective) effect? Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 9 of 17",
+    "options": [
+      "Irreversibly acetylates platelet cyclooxygenase (COX-1), blocking thromboxane A2 synthesis for the lifespan of the anucleate platelet (~7–10 days)",
+      "Directly dissolves mature fibrin clots",
+      "Increases LDL cholesterol levels",
+      "Stimulates insulin secretion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Because platelets lack nuclei and cannot synthesize new COX-1 enzyme, irreversible inhibition of platelet COX-1 by aspirin suppresses thromboxane A2-mediated platelet aggregation until new platelets are produced by bone marrow.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23129,
+    "question": "Which lipoprotein is an independent risk factor for premature atherosclerosis and thrombosis and structurally resembles LDL with an additional apolipoprotein(a) attached via a disulfide bond to ApoB-100?",
+    "options": [
+      "Lipoprotein(a) [Lp(a)]",
+      "Chylomicron",
+      "HDL2",
+      "Albumin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lipoprotein(a) has an LDL-like core plus apolipoprotein(a), which shares structural homology with plasminogen and can impair fibrinolysis while promoting atherogenesis.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23130,
+    "question": "A client with familial hypercholesterolemia (typically an LDL receptor gene mutation) has markedly elevated LDL cholesterol and premature coronary artery disease. Which physical sign may be seen on examination?",
+    "options": [
+      "Tendon xanthomas (especially Achilles tendon) or xanthelasma (yellowish cholesterol plaques on eyelids) and corneal arcus at a young age",
+      "Bitot spots on the conjunctiva",
+      "Casal necklace rash",
+      "Spongy bleeding gums"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Impaired hepatic and cellular clearance of LDL via defective LDL receptors causes lifelong hypercholesterolemia with lipid deposition in tendons (tendon xanthomas), eyelids (xanthelasma), and cornea (corneal arcus). Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 10 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23131,
+    "question": "Which enzyme in the gastrointestinal tract initiates fat digestion in adults and is particularly important in neonates/infants or pancreatic insufficiency?",
+    "options": [
+      "Lingual lipase and gastric lipase (alongside pancreatic lipase in the small intestine with colipase and bile salts)",
+      "Salivary amylase",
+      "Pepsin",
+      "Lactase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Lingual and gastric lipases begin triglyceride hydrolysis in the mouth/stomach (especially helpful in neonates with immature pancreatic lipase or clients with cystic fibrosis/chronic pancreatitis), while pancreatic lipase (assisted by colipase) performs the bulk of intestinal fat digestion.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23132,
+    "question": "What are the primary breakdown products of dietary triacylglycerol digestion by pancreatic lipase?",
+    "options": [
+      "2-Monoacylglycerol (2-monoglyceride) and two free fatty acids",
+      "Free glucose and galactose",
+      "Individual amino acids",
+      "Purines and pyrimidines"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Pancreatic lipase preferentially cleaves ester bonds at the sn-1 and sn-3 positions of triacylglycerols, yielding 2-monoacylglycerol and free fatty acids, which are absorbed into enterocytes via micelles and re-esterified into triglycerides for chylomicron assembly.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23133,
+    "question": "Which glycolipid accumulates in Gaucher disease (glucocerebrosidase / beta- glucosidase deficiency)?",
+    "options": [
+      "Glucocerebroside (glucosylceramide) in macrophages (Gaucher cells), causing hepatosplenomegaly, pancytopenia, and bone pain/avascular necrosis",
+      "GM2 ganglioside",
+      "Phenylalanine",
+      "Homogentisic acid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gaucher disease is the most common lysosomal storage disorder and results from deficient glucocerebrosidase activity, leading to glucocerebroside accumulation in reticuloendothelial macrophages. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 11 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23134,
+    "question": "Which glycolipid accumulates in Fabry disease (X-linked alpha-galactosidase A deficiency)?",
+    "options": [
+      "Globotriaosylceramide (ceramide trihexoside), causing episodic neuropathic pain in hands/feet (acroparesthesias), angiokeratomas, hypohidrosis, and renal/cardiac disease",
+      "Glycogen",
+      "Urea",
+      "Biliverdin"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Alpha-galactosidase A deficiency causes globotriaosylceramide accumulation in vascular endothelial, renal, cardiac, and neural cells.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23135,
+    "question": "Which statement accurately describes the Acceptable Macronutrient Distribution Range (AMDR) for total dietary fat in adults?",
+    "options": [
+      "Approximately 20%–35% of total daily energy intake, prioritizing unsaturated fats and minimizing saturated and trans fats",
+      "75%–85% of total daily energy from saturated fat",
+      "0%–2% of total daily energy",
+      "Fat has no metabolic function in adults"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "An AMDR of 20%–35% of total calories from fat supports essential fatty acid intake, fat- soluble vitamin absorption, and energy balance while keeping saturated fat low (typically < 10% of energy, or ~5%–6% for individuals needing LDL reduction) and avoiding trans fats.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23136,
+    "question": "Which dietary oils or foods are rich in monounsaturated fatty acids (MUFAs, such as oleic acid)?",
+    "options": [
+      "Olive oil, avocados, almonds, and hazelnuts",
+      "Hydrogenated shortening and deep-fried fast foods",
+      "Pure cane sugar",
+      "Skim milk powder"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Olive oil, canola oil, avocados, and tree nuts like almonds and hazelnuts are rich in oleic acid (an omega-9 monounsaturated fatty acid). Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 12 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23137,
+    "question": "Which apolipoprotein is required as a cofactor to activate lipoprotein lipase (LPL) on capillary endothelial cells?",
+    "options": [
+      "ApoC-II",
+      "ApoB-48",
+      "ApoA-I",
+      "ApoE"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ApoC-II (transferred from HDL to chylomicrons and VLDL) activates lipoprotein lipase to hydrolyze core triglycerides; deficiency of LPL or ApoC-II causes severe hyperchylomicronemia and elevated triglycerides.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23138,
+    "question": "Which apolipoprotein mediates hepatic uptake of chylomicron remnants and IDL/VLDL remnants via remnant/LDL receptors?",
+    "options": [
+      "ApoE",
+      "ApoC-I",
+      "ApoD",
+      "ApoH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "ApoE on lipoprotein remnants is recognized by hepatic receptors (LDLR and LRP) for clearance from circulation; variants such as ApoE4 are associated with higher Alzheimer's disease risk and altered lipid handling.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23139,
+    "question": "Why does medium-chain triglyceride (MCT) oil sometimes benefit clients with bile salt deficiency or pancreatic insufficiency?",
+    "options": [
+      "Medium-chain fatty acids (6–12 carbons) are more water-soluble, require less micellar solubilization, and can enter the portal venous system directly bound to albumin rather than requiring chylomicron formation in lymphatics",
+      "MCT oil contains high amounts of trans fats",
+      "MCT oil stops intestinal peristalsis completely",
+      "MCT oil increases blood ammonia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Unlike long-chain fatty acids (≥ 14 carbons) that require bile micelles, re-esterification, and chylomicron transport via lacteals, medium-chain fatty acids are absorbed more readily and travel via the portal vein directly to the liver. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 13 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23140,
+    "question": "Which enzyme cleaves cholesterol esters in HDL particles to form mature spherical HDL?",
+    "options": [
+      "LCAT (lecithin-cholesterol acyltransferase, activated by ApoA-I)",
+      "Pancreatic amylase",
+      "Hexokinase",
+      "Carbonic anhydrase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "LCAT transfers a fatty acyl group from phosphatidylcholine (lecithin) to free cholesterol on HDL, creating hydrophobic cholesteryl esters that move into the core of the HDL particle, facilitating reverse cholesterol transport.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23141,
+    "question": "Which clinical condition is characterized by accumulation of lipid-laden macrophages (foam cells) in arterial intima leading to fibrous plaques, narrowing, and thrombosis?",
+    "options": [
+      "Atherosclerosis",
+      "Rickets",
+      "Scurvy",
+      "Beriberi"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Endothelial injury and subendothelial retention of LDL cholesterol lead to LDL oxidation, monocyte recruitment, macrophage foam cell formation, smooth muscle proliferation, and fibrous plaque formation that can cause myocardial infarction or ischemic stroke.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23142,
+    "question": "Which hormone promotes triglyceride storage in adipocytes by stimulating glucose uptake (via GLUT4) to provide glycerol-3-phosphate and activating lipoprotein lipase while inhibiting hormone-sensitive lipase?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Epinephrine",
+      "Growth hormone"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "In the fed state, insulin favors lipid storage (lipogenesis and esterification of free fatty acids with glycerol-3-phosphate) and suppresses intracellular lipolysis. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 14 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23143,
+    "question": "Which lipid class consists of a sphingosine backbone (instead of glycerol) attached to a fatty acid and a polar head group?",
+    "options": [
+      "Sphingolipids (such as sphingomyelin in myelin sheaths, cerebrosides, and gangliosides)",
+      "Triacylglycerols",
+      "Waxes",
+      "Terpenes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sphingolipids are built on the long-chain amino alcohol sphingosine; ceramide (sphingosine + fatty acid) is the parent structure of sphingomyelin (a phosphosphingolipid prominent in myelin) and glycosphingolipids (cerebrosides and gangliosides).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23144,
+    "question": "Which fatty acid is a saturated fatty acid commonly found in palm oil, butter, and animal fats?",
+    "options": [
+      "Palmitic acid (16:0) or stearic acid (18:0)",
+      "Linoleic acid (18:2 ω-6)",
+      "Alpha-linolenic acid (18:3 ω-3)",
+      "Docosahexaenoic acid (DHA, 22:6 ω-3)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Palmitic acid (16-carbon saturated fatty acid) is the major end product of de novo fatty acid synthesis and is abundant in palm oil and animal fats; stearic acid (18-carbon saturated) is found in cocoa butter, beef, and lamb.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23145,
+    "question": "Why can humans NOT synthesize glucose from fatty acids via beta-oxidation and the citric acid cycle?",
+    "options": [
+      "Beta-oxidation of even-chain fatty acids yields acetyl-CoA, and the pyruvate dehydrogenase reaction is irreversible—so there is no net conversion of acetyl-CoA into pyruvate or oxaloacetate for gluconeogenesis",
+      "Fatty acids cannot enter the liver",
+      "Gluconeogenesis uses only triglycerides",
+      "Acetyl-CoA is excreted unchanged in urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "For every two carbons of acetyl-CoA entering the TCA cycle, two carbons leave as CO2, so acetyl-CoA cannot provide net carbon gain to oxaloacetate or glucose (glycerol from triglyceride breakdown can contribute to gluconeogenesis, however). Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 15 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23146,
+    "question": "A nurse is teaching a client with dyslipidemia about dietary fiber and plant sterols/stanols. How do plant sterols/stanols (phytosterols) help lower LDL cholesterol?",
+    "options": [
+      "They structurally resemble cholesterol and compete with dietary and biliary cholesterol for incorporation into intestinal micelles, reducing cholesterol absorption",
+      "They directly break down arterial plaques in 24 hours",
+      "They increase hepatic VLDL overproduction",
+      "They inhibit insulin release"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Phytosterols and phytostanols displace cholesterol from mixed micelles in the small intestine, decreasing intestinal cholesterol absorption and lowering circulating LDL cholesterol.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23147,
+    "question": "Which laboratory test is used prenatally or via amniotic fluid/amniocentesis to assess fetal lung maturity by measuring surfactant phospholipids?",
+    "options": [
+      "Lecithin/sphingomyelin (L/S) ratio (an L/S ratio ≥ 2.0 generally indicates mature fetal lung surfactant production, along with presence of phosphatidylglycerol)",
+      "Serum amylase",
+      "Urine urea nitrogen",
+      "Prothrombin time"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Sphingomyelin remains relatively constant in amniotic fluid during late gestation while lecithin (dipalmitoylphosphatidylcholine) rises sharply as fetal surfactant matures; an L/S ratio ≥ 2.0 signals lower risk of neonatal respiratory distress syndrome (though infants of diabetic mothers may have delayed maturation).",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23148,
+    "question": "Which lipid-lowering drug class inhibits intestinal cholesterol absorption at the brush border via the NPC1L1 transporter?",
+    "options": [
+      "Ezetimibe (cholesterol absorption inhibitor)",
+      "Warfarin",
+      "Digoxin",
+      "Isoniazid"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Ezetimibe blocks Niemann-Pick C1-Like 1 (NPC1L1) protein in the small intestinal enterocyte brush border, decreasing intestinal absorption of dietary and biliary cholesterol and lowering LDL cholesterol. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 16 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23149,
+    "question": "Which fatty acid derivative acts as a second messenger in intracellular signaling pathways when membrane phosphatidylinositol 4,5-bisphosphate (PIP2) is cleaved by phospholipase C?",
+    "options": [
+      "Diacylglycerol (DAG, which activates protein kinase C) and inositol 1,4,5-trisphosphate (IP3, which releases Ca2+ from the endoplasmic reticulum)",
+      "Glycogen",
+      "Cellulose",
+      "Creatinine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Gq-coupled receptor activation stimulates phospholipase C to cleave PIP2 into membrane- bound diacylglycerol (DAG) and cytosolic IP3, coordinating calcium release and protein kinase C phosphorylation cascades.",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  },
+  {
+    "id": 23150,
+    "question": "Which dietary choice best supports heart-healthy lipid nutrition in a client with elevated LDL cholesterol?",
+    "options": [
+      "Baking or grilling skinless poultry or fatty fish, using olive or canola oil, eating legumes/oats/vegetables/fruits, and limiting fatty red meats, butter, and fried foods",
+      "Deep-frying foods in trans-fat-containing shortening",
+      "Eating bacon and butter with every meal",
+      "Replacing all fruits and vegetables with cream pastries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Heart-healthy eating patterns (such as the Mediterranean and DASH diets) emphasize unsaturated fats, soluble fiber, plant foods, and lean/fish proteins while reducing saturated and trans fats. Biochemistry & Nutrition — Fats (Lipids) (50 MCQs) Page 17 of 17",
+    "tags": [
+      "subject_biochem_fats_lipids"
+    ]
+  }
+]

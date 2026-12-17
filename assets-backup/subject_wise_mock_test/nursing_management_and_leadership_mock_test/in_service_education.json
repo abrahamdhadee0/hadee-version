@@ -1,0 +1,827 @@
+[
+  {
+    "id": 24642,
+    "question": "\"In-service education\" is best defined as:",
+    "options": [
+      "Planned, ongoing educational and training activities provided by an employing organization to enhance staff knowledge, clinical/technical skills, attitudes, and safe job performance",
+      "Pre-licensure undergraduate schooling before employment",
+      "Unrelated recreational club outings",
+      "One-time disciplinary lectures only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Planned, ongoing educational and training activities provided by an employing organization to enhance staff knowledge, clinical/technical skills, attitudes, and safe job performance",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24643,
+    "question": "The primary overarching goal of in-service education in nursing and health services is to:",
+    "options": [
+      "Maintain and advance professional competence, evidence-based practice, patient safety, and quality of care",
+      "Fill empty conference rooms",
+      "Replace clinical supervision permanently",
+      "Eliminate policies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Maintain and advance professional competence, evidence-based practice, patient safety, and quality of care",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24644,
+    "question": "Four major components commonly included under comprehensive in-service education programs are orientation, skill training, continuing education, and:",
+    "options": [
+      "Leadership and management development",
+      "Real estate speculation",
+      "Cafeteria menu printing",
+      "Parking enforcement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Leadership and management development",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24645,
+    "question": "4. \"Orientation\" within in-service education focuses on:",
+    "options": [
+      "Introducing newly hired or transferred staff to organizational mission, policies, safety protocols, unit workflows, equipment, and role expectations",
+      "Preparing senior executives for retirement",
+      "Teaching basic childhood reading",
+      "Auditing tax returns"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Introducing newly hired or transferred staff to organizational mission, policies, safety protocols, unit workflows, equipment, and role expectations",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24646,
+    "question": "5. \"Skill training\" in an in-service program is designed to:",
+    "options": [
+      "Build or refresh specific psychomotor, procedural, equipment, or clinical/technical competencies safely and accurately",
+      "Discuss abstract philosophy with no hands-on practice",
+      "Replace competency validation",
+      "Focus solely on theory"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Build or refresh specific psychomotor, procedural, equipment, or clinical/technical competencies safely and accurately",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24647,
+    "question": "6. \"Continuing education\" (CE / continuing professional development) differs slightly from narrow job-specific skill training because continuing education:",
+    "options": [
+      "Broadens professional knowledge, evidence-based inquiry, critical thinking, and lifelong career growth beyond immediate task mechanics",
+      "Applies only to unlicensed volunteers",
+      "Never updates clinical science",
+      "Ends after the first week of work"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Broadens professional knowledge, evidence-based inquiry, critical thinking, and lifelong career growth beyond immediate task mechanics",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24648,
+    "question": "7. \"Leadership and management development\" within staff development prepares current and emerging nurse leaders for:",
+    "options": [
+      "Charge nurse coordination, delegation, communication, conflict resolution, quality improvement, and resource stewardship",
+      "Avoiding all team responsibilities",
+      "Working in complete isolation",
+      "Ignoring budgets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Charge nurse coordination, delegation, communication, conflict resolution, quality improvement, and resource stewardship",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24649,
+    "question": "Malcolm Knowles' theory of \"andragogy\" (adult learning) emphasizes that adult learners learn best when:",
+    "options": [
+      "Learning is self-directed, relevant to real work problems, builds on prior experience, and involves active participation",
+      "Treated passively like small children memorizing unrelated lists",
+      "Practical relevance is hidden",
+      "Questions are forbidden"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Learning is self-directed, relevant to real work problems, builds on prior experience, and involves active participation",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24650,
+    "question": "According to adult learning principles, connecting a training session directly to real unit challenges increases:",
+    "options": [
+      "Readiness to learn, intrinsic motivation, retention, and transfer of learning to bedside or field practice",
+      "Boredom and resistance",
+      "Confusion",
+      "Absenteeism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Readiness to learn, intrinsic motivation, retention, and transfer of learning to bedside or field practice",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24651,
+    "question": "The ADDIE instructional design framework stands for Analysis, Design, Development, Implementation, and:",
+    "options": [
+      "Evaluation",
+      "Elimination",
+      "Exaggeration",
+      "Exemption"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Evaluation",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24652,
+    "question": "11. \"Training Needs Assessment\" (TNA) during the Analysis phase identifies:",
+    "options": [
+      "Gaps between desired performance/standards and current practice, clarifying which gaps stem from knowledge/skill deficits versus system/resource barriers",
+      "Random topics based solely on speaker hobbies",
+      "Only past budgets",
+      "Unrelated external news"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Gaps between desired performance/standards and current practice, clarifying which gaps stem from knowledge/skill deficits versus system/resource barriers",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24653,
+    "question": "Why is distinguishing a \"training gap\" from a \"system/resource gap\" crucial during needs assessment?",
+    "options": [
+      "Education alone cannot fix broken equipment, missing supplies, or severe understaffing—system barriers require operational action alongside training",
+      "Training fixes broken pumps automatically",
+      "Supplies do not matter",
+      "System design is irrelevant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Education alone cannot fix broken equipment, missing supplies, or severe understaffing—system barriers require operational action alongside training",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24654,
+    "question": "Good sources of data for an in-service Training Needs Assessment include:",
+    "options": [
+      "Incident/near-miss trends, quality/audit metrics, new equipment/policy rollouts, staff self- assessments, and supervisory observations",
+      "Guessing with zero input",
+      "Ignoring incident reports",
+      "Outdated 20-year-old brochures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Incident/near-miss trends, quality/audit metrics, new equipment/policy rollouts, staff self- assessments, and supervisory observations",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24655,
+    "question": "Bloom's Taxonomy categorizes learning objectives across three domains: Cognitive (knowledge/thinking), Psychomotor (manual/technical skills), and:",
+    "options": [
+      "Affective (attitudes, values, empathy, and professional dispositions)",
+      "Financial",
+      "Architectural",
+      "Clerical"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Affective (attitudes, values, empathy, and professional dispositions)",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24656,
+    "question": "Well-written behavioral learning objectives specify:",
+    "options": [
+      "Observable, measurable learner actions/performances, conditions, and criteria rather than vague verbs like \"understand\" alone",
+      "Only what the lecturer plans to talk about",
+      "Unmeasurable wishes",
+      "Secret criteria"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Observable, measurable learner actions/performances, conditions, and criteria rather than vague verbs like \"understand\" alone",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24657,
+    "question": "16. \"Simulation-based education\" in healthcare in-service training is especially valuable because it allows teams to:",
+    "options": [
+      "Practice high-risk, low-frequency emergencies and interprofessional communication safely without risking real patient harm",
+      "Skip debriefing completely",
+      "Replace real clinical judgment forever",
+      "Punish errors publicly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Practice high-risk, low-frequency emergencies and interprofessional communication safely without risking real patient harm",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24658,
+    "question": "17. \"Debriefing\" following a simulation or clinical drill is often considered the most important phase for learning because it:",
+    "options": [
+      "Facilitates structured reflection on clinical reasoning, teamwork, communication, and mental models in a psychologically safe environment",
+      "Grades participants with public shame",
+      "Repeats the lecture verbatim",
+      "Skips learner input"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Facilitates structured reflection on clinical reasoning, teamwork, communication, and mental models in a psychologically safe environment",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24659,
+    "question": "18. \"Competency-based education and validation\" focuses on verifying that staff can:",
+    "options": [
+      "Consistently demonstrate safe, accurate application of knowledge, skills, and clinical judgment in practice—not merely sit through a lecture",
+      "Sign an attendance sheet while asleep",
+      "Memorize page numbers",
+      "Guess procedures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Consistently demonstrate safe, accurate application of knowledge, skills, and clinical judgment in practice—not merely sit through a lecture",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24660,
+    "question": "19. \"Return demonstration\" is an effective method for evaluating:",
+    "options": [
+      "Psychomotor procedural skills and safe equipment operation",
+      "Cafeteria revenue",
+      "Building square footage",
+      "Vacation balances"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Psychomotor procedural skills and safe equipment operation",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24661,
+    "question": "20. \"Preceptorship\" in nursing orientation pairs a newly hired or transitioning nurse with:",
+    "options": [
+      "An experienced, trained clinical role model/coach for guided bedside integration, feedback, and competency validation",
+      "Another brand-new orientee on day one",
+      "Non-clinical accounting staff",
+      "Nobody"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: An experienced, trained clinical role model/coach for guided bedside integration, feedback, and competency validation",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24662,
+    "question": "To support preceptors effectively, nursing leadership should provide:",
+    "options": [
+      "Preceptor training, realistic patient workload adjustments while teaching, clear competency checklists, and educator backup",
+      "Double patient assignments with zero recognition",
+      "Zero guidance",
+      "Sudden last-minute pairings every hour"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Preceptor training, realistic patient workload adjustments while teaching, clear competency checklists, and educator backup",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24663,
+    "question": "22. \"Just-in-time training\" (brief, targeted micro-learning at the point of care) is particularly useful when:",
+    "options": [
+      "Staff need a rapid refresher right before performing an uncommon procedure, using updated equipment, or responding to an emerging protocol",
+      "Conducting a four-year degree program",
+      "Replacing all foundational onboarding",
+      "Ignoring safety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Staff need a rapid refresher right before performing an uncommon procedure, using updated equipment, or responding to an emerging protocol",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24664,
+    "question": "23. \"Interprofessional education\" (IPE) in hospital and community in-service programs brings together nurses, physicians, pharmacists, therapists, and support staff to:",
+    "options": [
+      "Learn with, from, and about each other to strengthen collaborative teamwork, communication, and coordinated care",
+      "Reinforce rigid professional silos",
+      "Argue over hierarchy",
+      "Ignore shared workflows"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Learn with, from, and about each other to strengthen collaborative teamwork, communication, and coordinated care",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24665,
+    "question": "24. \"Blended learning\" combines:",
+    "options": [
+      "Self-paced digital/e-learning modules for foundational concepts with interactive face-to-face workshops, simulation, or coaching",
+      "Only printed PDFs with zero practice",
+      "Only unrecorded lectures at midnight",
+      "Unverified social media videos"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Self-paced digital/e-learning modules for foundational concepts with interactive face-to-face workshops, simulation, or coaching",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24666,
+    "question": "Donald Kirkpatrick's four-level training evaluation model assesses Reaction, Learning, Behavior (transfer), and:",
+    "options": [
+      "Results (tangible organizational, safety, quality, or patient/community outcomes)",
+      "Room temperature",
+      "Refreshment cost alone",
+      "Speaker height"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Results (tangible organizational, safety, quality, or patient/community outcomes)",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24667,
+    "question": "Kirkpatrick Level 1 (Reaction) evaluates:",
+    "options": [
+      "Learners' immediate perception of relevance, engagement, clarity, and usefulness of the educational session",
+      "Five-year hospital mortality trends",
+      "Sterile technique at six months",
+      "Budget audits"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Learners' immediate perception of relevance, engagement, clarity, and usefulness of the educational session",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24668,
+    "question": "Kirkpatrick Level 2 (Learning) measures:",
+    "options": [
+      "Gains in knowledge, skill mastery, confidence, or attitude demonstrated by the end of training",
+      "Satisfaction with lunch sandwiches",
+      "Parking availability",
+      "Paper usage"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Gains in knowledge, skill mastery, confidence, or attitude demonstrated by the end of training",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24669,
+    "question": "Kirkpatrick Level 3 (Behavior / Transfer of Training) examines:",
+    "options": [
+      "Whether staff actually apply the learned behaviors and practices consistently back in the real clinical or community workplace",
+      "Post-test scores five minutes after class only",
+      "Classroom seating",
+      "Slide colors"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Whether staff actually apply the learned behaviors and practices consistently back in the real clinical or community workplace",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24670,
+    "question": "Kirkpatrick Level 4 (Results) evaluates whether the educational program contributed to:",
+    "options": [
+      "Measurable service outcomes such as lower infection or fall rates, fewer medication errors, improved patient satisfaction, or higher staff retention",
+      "Number of handouts printed",
+      "Length of slides",
+      "Attendance sign-in ink color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Measurable service outcomes such as lower infection or fall rates, fewer medication errors, improved patient satisfaction, or higher staff retention",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24671,
+    "question": "A major barrier to \"transfer of learning\" from classroom to unit practice is:",
+    "options": [
+      "Returning to a unit where workflows, peers, equipment, or supervisors do not reinforce or allow the new practice",
+      "Supportive coaching on the unit",
+      "Accessible job aids",
+      "Aligned protocols"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Returning to a unit where workflows, peers, equipment, or supervisors do not reinforce or allow the new practice",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24672,
+    "question": "31. \"Job aids and cognitive aids\" (such as bedside checklists, quick-reference cards, and emergency algorithms) support in-service education by:",
+    "options": [
+      "Reducing memory load during complex or high-stress tasks and reinforcing consistent execution",
+      "Replacing clinical education completely",
+      "Encouraging shortcuts",
+      "Creating clutter"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reducing memory load during complex or high-stress tasks and reinforcing consistent execution",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24673,
+    "question": "32. \"Spaced repetition / refresher training\" is superior to one-off \"once-a-year cramming\" because:",
+    "options": [
+      "Distributed practice over time counters the forgetting curve and strengthens durable skill retention",
+      "People never forget anything",
+      "Long marathon lectures maximize recall",
+      "Practice is unnecessary"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Distributed practice over time counters the forgetting curve and strengthens durable skill retention",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24674,
+    "question": "Scheduling in-service education for shift-working nurses (including night and weekend staff) requires:",
+    "options": [
+      "Protected paid learning time, flexible/repeated sessions or asynchronous options, and equitable access across all shifts",
+      "Offering sessions only at 2:00 PM on weekdays and blaming night staff for missing them",
+      "Requiring unpaid attendance after 12-hour night shifts",
+      "Excluding part-time staff"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Protected paid learning time, flexible/repeated sessions or asynchronous options, and equitable access across all shifts",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24675,
+    "question": "34. \"Case-based learning and clinical grand rounds\" promote critical thinking by:",
+    "options": [
+      "Engaging staff in analyzing real or realistic clinical scenarios, differential reasoning, ethical nuances, and evidence-based care decisions",
+      "Reading raw textbook tables aloud monotonously",
+      "Avoiding discussion",
+      "Ignoring patient outcomes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Engaging staff in analyzing real or realistic clinical scenarios, differential reasoning, ethical nuances, and evidence-based care decisions",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24676,
+    "question": "35. \"Journal clubs\" in nursing staff development build evidence-based practice skills by helping clinicians:",
+    "options": [
+      "Critically appraise current research studies, evaluate validity/applicability, and discuss translating evidence into unit protocols",
+      "Accept every headline uncritically",
+      "Avoid reading research",
+      "Focus only on gossip"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Critically appraise current research studies, evaluate validity/applicability, and discuss translating evidence into unit protocols",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24677,
+    "question": "36. \"Cross-training\" in nursing services prepares qualified staff to:",
+    "options": [
+      "Work safely across related clinical areas during surges or absences, provided structured orientation and competency validation are completed first",
+      "Float blindly into specialized units with zero preparation",
+      "Ignore scope of competence",
+      "Replace specialist expertise completely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Work safely across related clinical areas during surges or absences, provided structured orientation and competency validation are completed first",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24678,
+    "question": "37. \"Mandatory / statutory training\" in healthcare facilities typically covers essential safety topics such as:",
+    "options": [
+      "Infection prevention, fire/emergency evacuation, basic life support, hazardous materials, privacy/confidentiality, and workplace violence prevention",
+      "Gourmet cooking",
+      "Stock market day-trading",
+      "Gardening"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Infection prevention, fire/emergency evacuation, basic life support, hazardous materials, privacy/confidentiality, and workplace violence prevention",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24679,
+    "question": "How can nurse educators prevent \"mandatory training fatigue\"?",
+    "options": [
+      "Streamlining redundant modules, allowing competency test-outs for experienced staff where appropriate, and keeping content practical and up to date",
+      "Making staff click through the exact same outdated slides every month",
+      "Adding irrelevant trivia",
+      "Ignoring learner feedback"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Streamlining redundant modules, allowing competency test-outs for experienced staff where appropriate, and keeping content practical and up to date",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24680,
+    "question": "39. \"Documentation of staff training and competency records\" is vital for:",
+    "options": [
+      "Tracking due dates, verifying safe assignment eligibility, supporting accreditation/regulatory compliance, and planning succession",
+      "Violating staff privacy",
+      "Punishing learners",
+      "Decorative filing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Tracking due dates, verifying safe assignment eligibility, supporting accreditation/regulatory compliance, and planning succession",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24681,
+    "question": "40. \"Psychological safety\" in the learning environment encourages nurses to:",
+    "options": [
+      "Admit knowledge gaps honestly and ask clarifying questions before an error reaches a patient",
+      "Pretend they know everything when unsure",
+      "Hide uncertainty",
+      "Avoid asking for help"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Admit knowledge gaps honestly and ask clarifying questions before an error reaches a patient",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24682,
+    "question": "41. \"Cultural humility and health equity training\" in in-service education prepares staff to:",
+    "options": [
+      "Recognize implicit bias, communicate respectfully across cultures/languages, and address disparities in hospital and community care",
+      "Stereotype patient groups",
+      "Ignore language barriers",
+      "Treat equity as irrelevant"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Recognize implicit bias, communicate respectfully across cultures/languages, and address disparities in hospital and community care",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24683,
+    "question": "42. \"De-escalation and workplace safety training\" equips staff with skills to:",
+    "options": [
+      "Recognize early agitation cues, communicate calmly, set safe boundaries, and summon team/security support early",
+      "Escalate arguments aggressively",
+      "Ignore safety risks",
+      "Work alone in unsafe situations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Recognize early agitation cues, communicate calmly, set safe boundaries, and summon team/security support early",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24684,
+    "question": "43. \"Technology and informatics training\" (e.g., electronic health records, smart infusion pumps, telehealth tools) reduces errors best when:",
+    "options": [
+      "Learners practice realistic clinical workflows in a sandbox environment with super-user support at go-live",
+      "Staff receive only a 50-page manual emailed the night before launch",
+      "Human factors and workarounds are ignored",
+      "Training is skipped"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Learners practice realistic clinical workflows in a sandbox environment with super-user support at go-live",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24685,
+    "question": "44. \"Self-directed learning\" in adult in-service education is supported when organizations provide:",
+    "options": [
+      "Curated clinical libraries, micro-learning modules, reflection portfolios, study leave/support, and mentorship",
+      "Zero resources and zero time",
+      "Blocked access to clinical guidelines",
+      "Rigid one-size-fits-all lectures only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Curated clinical libraries, micro-learning modules, reflection portfolios, study leave/support, and mentorship",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24686,
+    "question": "45. \"Community nursing in-service education\" must additionally address field- specific competencies such as:",
+    "options": [
+      "Home environment assessment, lone-worker safety, cold-chain management, family teaching, and community resource navigation",
+      "Operating room scrub techniques exclusively",
+      "Inpatient ICU ventilator circuits alone",
+      "Hospital cafeteria logistics"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Home environment assessment, lone-worker safety, cold-chain management, family teaching, and community resource navigation",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24687,
+    "question": "46. \"Formative evaluation\" during an educational program differs from \"summative evaluation\" because formative evaluation:",
+    "options": [
+      "Occurs during learning to provide ongoing feedback and adjust instruction before final competency sign-off",
+      "Happens only years later",
+      "Never informs the learner",
+      "Is purely punitive"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Occurs during learning to provide ongoing feedback and adjust instruction before final competency sign-off",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24688,
+    "question": "47. \"Return on Investment (ROI) / Value of Investment\" in staff education can be demonstrated to executives by linking training to:",
+    "options": [
+      "Reduced adverse events, lower orientation turnover costs, improved throughput/quality metrics, and higher staff retention",
+      "Total number of markers used on whiteboards",
+      "Unmeasured anecdotes alone",
+      "Slide count"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reduced adverse events, lower orientation turnover costs, improved throughput/quality metrics, and higher staff retention",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24689,
+    "question": "48. \"Peer-led education and unit champions\" strengthen in-service initiatives because unit champions:",
+    "options": [
+      "Understand unit culture and daily workflows intimately, offering credible peer coaching right at the point of care",
+      "Replace professional nurse educators completely",
+      "Have no clinical credibility",
+      "Work in isolation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Understand unit culture and daily workflows intimately, offering credible peer coaching right at the point of care",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24690,
+    "question": "49. \"Kolb's Experiential Learning Cycle\" suggests effective adult learning moves through Concrete Experience, Reflective Observation, Abstract Conceptualization, and:",
+    "options": [
+      "Active Experimentation",
+      "Passive Sleeping",
+      "Rote Copying",
+      "Avoidance"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Active Experimentation",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24691,
+    "question": "When designing accessible educational materials for diverse staff, educators should apply Universal Design for Learning (UDL) by offering:",
+    "options": [
+      "Multiple ways to engage with content (visual, auditory, hands-on, concise summaries) and demonstrate mastery",
+      "Tiny walls of text only",
+      "No captions or visual aids",
+      "One rigid format"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Multiple ways to engage with content (visual, auditory, hands-on, concise summaries) and demonstrate mastery",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24692,
+    "question": "51. \"Remediation\" when a staff member struggles to meet a competency standard is most constructive when approached with:",
+    "options": [
+      "Clear diagnostic feedback, targeted coaching/practice plan, defined timeline, and supportive reassessment while protecting patient safety",
+      "Immediate humiliation without coaching",
+      "Ignoring unsafe practice",
+      "Vague criticism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear diagnostic feedback, targeted coaching/practice plan, defined timeline, and supportive reassessment while protecting patient safety",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24693,
+    "question": "52. \"Educational governance / staff development committee\" alignment ensures in- service priorities connect directly to:",
+    "options": [
+      "Organizational quality goals, patient safety trends, new clinical evidence, and frontline staff input",
+      "Unrelated personal interests",
+      "Outdated textbooks",
+      "Random scheduling"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Organizational quality goals, patient safety trends, new clinical evidence, and frontline staff input",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24694,
+    "question": "53. \"Micro-learning\" (focused 5–10 minute skill or safety bursts) works well in busy clinical units when:",
+    "options": [
+      "Focused on one clear takeaway, reinforced with visual cues/practice, and integrated smoothly into unit workflow",
+      "Attempting to cram an entire critical care curriculum into 3 minutes",
+      "Delivered during an active patient emergency",
+      "Lacking accuracy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Focused on one clear takeaway, reinforced with visual cues/practice, and integrated smoothly into unit workflow",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24695,
+    "question": "A learning organization treats in-service education not as an occasional compliance chore, but as:",
+    "options": [
+      "A continuous strategic investment in human capability, clinical excellence, adaptability, and safety culture",
+      "The first budget item cut whenever convenience calls",
+      "A punishment for making mistakes",
+      "Unnecessary overhead"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: A continuous strategic investment in human capability, clinical excellence, adaptability, and safety culture",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  },
+  {
+    "id": 24696,
+    "question": "Ultimately, well-managed in-service education bridges the gap between:",
+    "options": [
+      "Evolving evidence/standards and confident, safe, compassionate practice at the bedside and in the community",
+      "Attendance sheets and empty binders",
+      "Theory and zero action",
+      "Rules and confusion"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Evolving evidence/standards and confident, safe, compassionate practice at the bedside and in the community",
+    "tags": [
+      "subject_nml_in_service_education"
+    ]
+  }
+]

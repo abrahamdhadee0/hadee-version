@@ -1,0 +1,452 @@
+[
+  {
+    "id": 17301,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Under WHO IMNCI respiratory rate cutoffs for identifying fast breathing (tachypnea) in a calm child with cough/difficulty breathing, which thresholds apply by age?",
+    "options": [
+      "< 2 months: ≥ 20 breaths/min; 12–59 months: ≥ 90 breaths/min",
+      "All ages: ≥ 10 breaths/min",
+      "Tachypnea is never counted for 1 full minute",
+      "< 2 months: ≥ 60 breaths/min; 2 to < 12 months: ≥ 50 breaths/min; 12 to 59 months (1–5 years): ≥ 40 breaths/min"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"< 2 months: ≥ 60 breaths/min; 2 to < 12 months: ≥ 50 breaths/min; 12 to 59 months (1–5 years): ≥ 40 breaths/min\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17302,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which bacterial pathogen is the leading bacterial cause of severe community-acquired pneumonia in children worldwide?",
+    "options": [
+      "Streptococcus pneumoniae (pneumococcus), followed by Haemophilus influenzae type b (Hib) and Staphylococcus aureus",
+      "Vibrio cholerae",
+      "Borrelia burgdorferi",
+      "Treponema pallidum"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Streptococcus pneumoniae (pneumococcus), followed by Haemophilus influenzae type b (Hib) and Staphylococcus aureus\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17303,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Under WHO IMNCI classification, what does \"Severe Pneumonia or Very Severe Disease\" require?",
+    "options": [
+      "Avoiding oxygen even if cyanotic",
+      "Sending the child home with no treatment",
+      "Giving antihistamines alone",
+      "Urgent referral/admission to a hospital for oxygen therapy, parenteral/appropriate inpatient antibiotics, and supportive care when general danger signs or severe respiratory distress are present (e.g., inability to drink/breastfeed, persistent vomiting, convulsions, lethargy/unconsciousness, stridor in a calm child, or severe respiratory distress/hypoxemia)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Urgent referral/admission to a hospital for oxygen therapy, parenteral/appropriate inpatient antibiotics, and supportive care when general danger signs or severe respiratory distress are present (e.g., inability to drink/breastfeed, persistent vomiting, convulsions, lethargy/unconsciousness, stridor in a calm child, or severe respiratory distress/hypoxemia)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17304,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which first-line oral antibiotic is recommended for uncomplicated community-acquired pneumonia (e.g., fast breathing/chest indrawing without danger signs per updated WHO/national guidance) in an alert child being treated as an outpatient?",
+    "options": [
+      "Oral amoxicillin (typically twice daily for 3–5 days per WHO/national protocol)",
+      "Topical hydrocortisone cream",
+      "Oral iron tablets",
+      "Oral chloroquine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Oral amoxicillin (typically twice daily for 3–5 days per WHO/national protocol)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17305,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is \"lower chest indrawing\" and why is it assessed when the child is calm?",
+    "options": [
+      "Outward bulging of the abdomen during exhalation",
+      "Inward movement of the lower chest wall during inspiration (unlike normal mild rib retraction seen only when crying/agitated or mild intercostal tug)",
+      "Blinking of the eyes",
+      "Swelling of the ankle"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Inward movement of the lower chest wall during inspiration (unlike normal mild rib retraction seen only when crying/agitated or mild intercostal tug)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17306,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When should supplemental oxygen be administered to a child hospitalized with pneumonia?",
+    "options": [
+      "Only after the child stops breathing",
+      "Never in pneumonia",
+      "Only when SpO2 is 100%",
+      "Whenever pulse oximetry shows hypoxemia (typically SpO2 < 90% in general settings or < 92% per hospital threshold) or when severe respiratory distress/cyanosis is present"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Whenever pulse oximetry shows hypoxemia (typically SpO2 < 90% in general settings or < 92% per hospital threshold) or when severe respiratory distress/cyanosis is present\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17307,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which auscultatory and percussion findings over one lower lung base suggest a possible parapneumonic pleural effusion or empyema complicating pneumonia?",
+    "options": [
+      "Normal chest exam everywhere",
+      "Equal clear vesicular breath sounds bilaterally with no dullness",
+      "Dullness to percussion, decreased/absent breath sounds, and decreased tactile/vocal fremitus over the affected lung base (often with persistent fever despite antibiotics)",
+      "Hyperresonance with loud bounding heart murmur"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Dullness to percussion, decreased/absent breath sounds, and decreased tactile/vocal fremitus over the affected lung base (often with persistent fever despite antibiotics)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17308,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which two vaccines in childhood immunization programs directly prevent major bacterial causes of pediatric pneumonia?",
+    "options": [
+      "Rabies and Yellow Fever vaccines only",
+      "Tetanus toxoid alone",
+      "Pneumococcal Conjugate Vaccine (PCV) and Hib-containing vaccine (alongside measles/pertussis/influenza/COVID vaccines as applicable)",
+      "Typhoid oral capsule only"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Pneumococcal Conjugate Vaccine (PCV) and Hib-containing vaccine (alongside measles/pertussis/influenza/COVID vaccines as applicable)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17309,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should a nurse count respiratory rate for a full 60 seconds when the infant/child is calm and not crying or nursing?",
+    "options": [
+      "Counting for 5 seconds and multiplying by 12 is always exact",
+      "Breathing rate never changes when crying",
+      "Infant breathing is irregular and crying/activity transiently speeds up respirations, so a full-minute count when calm gives an accurate baseline",
+      "A 60-second count measures pulse instead"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Infant breathing is irregular and crying/activity transiently speeds up respirations, so a full-minute count when calm gives an accurate baseline\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17310,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing position generally helps optimize ventilation and comfort in an alert child with pneumonia?",
+    "options": [
+      "Tightly bound chest wrap",
+      "Semi-Fowler’s / Fowler’s upright position (or comfortable upright prop/caregiver lap) to allow maximal diaphragmatic descent and lung expansion",
+      "Flat supine with heavy blankets over the chest",
+      "Trendelenburg head-down tilt"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Semi-Fowler’s / Fowler’s upright position (or comfortable upright prop/caregiver lap) to allow maximal diaphragmatic descent and lung expansion\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17311,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical feature is more common in \"atypical\" pneumonia (such as Mycoplasma pneumoniae) in a school-age child?",
+    "options": [
+      "Sudden rust-colored sputum with acute cardiogenic shock in a newborn",
+      "Generalized pitting edema",
+      "Koplik spots on buccal mucosa",
+      "Gradual onset of headache, malaise, sore throat, and persistent dry/paroxysmal cough with diffuse crackles/wheezes (\"walking pneumonia\"), often less abruptly toxic than classic lobar pneumococcal pneumonia"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Gradual onset of headache, malaise, sore throat, and persistent dry/paroxysmal cough with diffuse crackles/wheezes (\"walking pneumonia\"), often less abruptly toxic than classic lobar pneumococcal pneumonia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17312,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why must hydration and nutrition be monitored carefully in a child with pneumonia?",
+    "options": [
+      "Fluids worsen lung consolidation",
+      "Children with pneumonia need zero calories for 2 weeks",
+      "Fever and rapid breathing increase insensible water loss and calorie expenditure while tachypnea/anorexia reduce oral intake, risking dehydration and malnutrition",
+      "Pneumonia causes fluid retention in the big toe only"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Fever and rapid breathing increase insensible water loss and calorie expenditure while tachypnea/anorexia reduce oral intake, risking dehydration and malnutrition\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17313,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child is treated at home for pneumonia with oral amoxicillin, when should follow-up evaluation occur?",
+    "options": [
+      "Never follow up",
+      "Only after finishing 3 months of treatment",
+      "After 2 years",
+      "Within 48 hours (around Day 2) to verify clinical improvement—and immediately earlier if danger signs, worsening breathing, or inability to drink appear"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Within 48 hours (around Day 2) to verify clinical improvement—and immediately earlier if danger signs, worsening breathing, or inability to drink appear\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17314,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which environmental and host factors increase a child’s risk of acquiring pneumonia and dying from it?",
+    "options": [
+      "Regular handwashing and good nutrition",
+      "Normal birth weight and healthy housing",
+      "Exclusive breastfeeding, clean air, and full immunization",
+      "Under-vaccination, malnutrition/zinc/Vitamin A deficiency, lack of exclusive breastfeeding, indoor air pollution/biomass smoke/tobacco smoke, and crowding"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Under-vaccination, malnutrition/zinc/Vitamin A deficiency, lack of exclusive breastfeeding, indoor air pollution/biomass smoke/tobacco smoke, and crowding\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17315,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In a young infant under 2 months of age who presents with fast breathing (≥ 60/min), chest indrawing, fever/hypothermia, or poor feeding, what is the standard IMNCI action?",
+    "options": [
+      "Send home with herbal tea",
+      "Give aspirin",
+      "Wait 10 days before assessing again",
+      "Classify as possible serious bacterial infection / severe pneumonia requiring urgent hospital admission and parenteral antibiotics/supportive care (giving a pre-referral antibiotic dose if referral is delayed)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Classify as possible serious bacterial infection / severe pneumonia requiring urgent hospital admission and parenteral antibiotics/supportive care (giving a pre-referral antibiotic dose if referral is delayed)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17316,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which chest X-ray pattern is classic for lobar pneumonia (often pneumococcal)?",
+    "options": [
+      "Boot-shaped heart",
+      "Thumbprint sign on lateral neck",
+      "Homogeneous lobar or segmental consolidation (often with air bronchograms)",
+      "Normal clear lungs in every case of severe lobar pneumonia"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Homogeneous lobar or segmental consolidation (often with air bronchograms)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17317,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should nurses avoid forcing large volumes of liquid by mouth into a child who is severely dyspneic or vomiting repeatedly from pneumonia?",
+    "options": [
+      "Fluids turn into solid bone in the stomach",
+      "Aspiration improves lung oxygenation",
+      "Dyspnea stops when the stomach is full",
+      "Forced oral intake during severe tachypnea/respiratory distress increases risk of aspiration into the lungs and vomiting"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Forced oral intake during severe tachypnea/respiratory distress increases risk of aspiration into the lungs and vomiting\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17318,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing intervention supports airway clearance and comfort in a child with pneumonia?",
+    "options": [
+      "Smoking indoors near the child",
+      "Stopping prescribed antibiotics early once fever drops",
+      "Ignoring low oxygen saturation",
+      "Gentle nasal saline/suctioning if congested, comfortable upright positioning, fever/pain relief as ordered, avoiding smoke exposure, and monitoring SpO2 and work of breathing"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Gentle nasal saline/suctioning if congested, comfortable upright positioning, fever/pain relief as ordered, avoiding smoke exposure, and monitoring SpO2 and work of breathing\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17319,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "WHO age-specific fast breathing (tachypnea) thresholds include: (A) ≥ 60 breaths/min in infants aged < 2 months (B) ≥ 50 breaths/min in infants aged 2 to < 12 months (C) ≥ 40 breaths/min in children aged 12 to 59 months (D) Counted for a full 60 seconds while the child is calm (E) ≥ 15 breaths/min in a 6-month-old infant",
+    "options": [
+      "A, B, C, and D",
+      "A, B, and C",
+      "A, B, C, D, and E",
+      "B, C, D, and E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17320,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "General danger signs in a sick child with cough/pneumonia requiring urgent hospital care include: (A) Inability to drink or breastfeed (B) Vomiting everything (C) Convulsions (D) Lethargy or unconsciousness (E) Good appetite with normal breathing and normal activity",
+    "options": [
+      "A, B, C, D, and E",
+      "B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17321,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Key pathogens involved in childhood pneumonia include: (A) Streptococcus pneumoniae (leading bacterial cause) (B) Respiratory Syncytial Virus (RSV) and other respiratory viruses (C) Haemophilus influenzae type b (Hib) and Staphylococcus aureus (D) Mycoplasma pneumoniae (especially in older/school-age children) (E) Plasmodium vivax as a primary lung parenchyma bacterium",
+    "options": [
+      "A, B, C, and D",
+      "B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, D, and E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17322,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Essential components of pneumonia treatment and nursing care include: (A) Appropriate antibiotic therapy (e.g., oral amoxicillin for uncomplicated outpatient pneumonia; parenteral antibiotics in hospitalized severe pneumonia) (B) Supplemental oxygen for hypoxemia (C) Monitoring respiratory rate, retractions, SpO2, and hydration/nutrition (D) Follow-up assessment (such as within 48 hours for home-treated cases) (E) Withholding oxygen when SpO2 is 82%",
+    "options": [
+      "A, B, C, and D",
+      "A, B, and C",
+      "A, B, C, D, and E",
+      "B, C, D, and E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17323,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Preventive measures against childhood pneumonia include: (A) Pneumococcal Conjugate Vaccine (PCV) and Hib vaccination (B) Measles and pertussis immunizations (C) Exclusive breastfeeding for 6 months and good child nutrition/zinc (D) Reducing indoor air pollution / biomass smoke and secondhand tobacco smoke (E) Exposure to indoor wood/coal smoke in unventilated rooms",
+    "options": [
+      "B, C, D, and E",
+      "A, B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17324,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Possible complications of severe or untreated pneumonia in children include: (A) Hypoxemia and respiratory failure (B) Pleural effusion or empyema (pus in the pleural space) (C) Bacteremia / sepsis (D) Lung abscess or pneumothorax (E) Increased height by 20 cm in 3 days",
+    "options": [
+      "A, B, C, and D",
+      "A, B, and C",
+      "B, C, D, and E",
+      "A, B, C, D, and E"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17325,
+    "examTags": [
+      "chn_pneumonia_in_children_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Caregiver counseling when discharging a child with pneumonia includes: (A) Completing the full prescribed antibiotic course (B) Recognizing danger signs (fast/hard breathing, chest indrawing, inability to drink, lethargy, cyanosis) and returning immediately (C) Attending scheduled follow-up (such as at 48 hours) (D) Offering small frequent fluids/meals and keeping smoke away from the child (E) Stopping antibiotics as soon as the child takes 2 doses",
+    "options": [
+      "A, B, C, D, and E",
+      "A, B, C, and D",
+      "B, C, D, and E",
+      "A, B, and C"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]

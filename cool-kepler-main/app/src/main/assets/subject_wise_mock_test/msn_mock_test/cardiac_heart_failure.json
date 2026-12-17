@@ -1,0 +1,902 @@
+[
+  {
+    "id": 7842,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A 62-year-old patient with left-sided heart failure wakes up 2 hours after falling asleep gasping for air, sits on the edge of the bed, and feels better after 15 minutes. What is this symptom called?",
+    "options": [
+      "Paroxysmal nocturnal dyspnea (PND)",
+      "Angina decubitus",
+      "Cheyne-Stokes apnea",
+      "Intermittent claudication"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Paroxysmal nocturnal dyspnea (PND)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7843,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which clinical finding is characteristic of right-sided heart failure?",
+    "options": [
+      "Jugular venous distension (JVD), peripheral edema, and hepatomegaly",
+      "Pink frothy sputum and bibasilar crackles only",
+      "Bradycardia with hypertension only",
+      "Dry skin without weight change"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Jugular venous distension (JVD), peripheral edema, and hepatomegaly\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7844,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute decompensated heart failure is sitting upright in bed, anxious, tachypneic (RR 32/min), with coarse crackles throughout both lung fields, SpO2 84% on room air, and frothy pink-tinged sputum. What is the nurse’s first priority?",
+    "options": [
+      "Keep the patient upright (high Fowler’s/legs dependent if safe per protocol), administer high-flow oxygen, and notify the physician/rapid response team immediately",
+      "Place the patient flat supine with legs elevated",
+      "Encourage oral fluids and ambulation",
+      "Wait 30 minutes before checking vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Keep the patient upright (high Fowler’s/legs dependent if safe per protocol), administer high-flow oxygen, and notify the physician/rapid response team immediately\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7845,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which biomarker is commonly elevated in heart failure due to myocardial wall stretch and volume overload?",
+    "options": [
+      "B-type natriuretic peptide (BNP) or NT-proBNP",
+      "Serum amylase",
+      "Prothrombin time (PT)",
+      "Bleeding time (BT)"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"B-type natriuretic peptide (BNP) or NT-proBNP\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7846,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Difficulty breathing when lying flat that is relieved by propping up with pillows is termed:",
+    "options": [
+      "Orthopnea",
+      "Apnea",
+      "Eupnea",
+      "Tachypnea"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Orthopnea\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7847,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with chronic heart failure reports gaining 2.2 kg over the past 3 days and notices tighter shoes. What does this most reliably indicate?",
+    "options": [
+      "Fluid retention / worsening volume overload",
+      "Increased skeletal muscle mass from a 3-day walk",
+      "Dehydration",
+      "Normal fat loss"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fluid retention / worsening volume overload\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7848,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which heart sound (gallop) is classically associated with ventricular volume overload and heart failure?",
+    "options": [
+      "S3 (ventricular gallop)",
+      "Normal S1 alone",
+      "Normal S2 alone",
+      "Pericardial friction rub only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"S3 (ventricular gallop)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7849,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is teaching a patient with heart failure how to weigh themselves each morning. Which instruction is correct?",
+    "options": [
+      "Weigh every morning after voiding and before eating/drinking, wearing similar light clothing, on the same calibrated scale",
+      "Weigh only once a month after dinner",
+      "Use a different scale each day",
+      "Weigh while wearing a heavy winter coat"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weigh every morning after voiding and before eating/drinking, wearing similar light clothing, on the same calibrated scale\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7850,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In NYHA Class III heart failure, the patient experiences:",
+    "options": [
+      "Marked limitation of physical activity; comfortable at rest, but less-than-ordinary activity causes fatigue, palpitations, or dyspnea",
+      "No limitation of ordinary physical activity",
+      "Symptoms at rest and inability to carry on any physical activity without discomfort",
+      "Complete absence of heart disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Marked limitation of physical activity; comfortable at rest, but less-than-ordinary activity causes fatigue, palpitations, or dyspnea\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7851,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure is prescribed IV furosemide. Which set of parameters is essential for the nurse to monitor?",
+    "options": [
+      "Blood pressure, urine output, daily weight, lung sounds, and serum electrolytes (especially potassium and sodium) and renal function",
+      "Pupillary reflexes and grip strength only",
+      "Serum amylase and lipase only",
+      "Bleeding time and clotting time only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood pressure, urine output, daily weight, lung sounds, and serum electrolytes (especially potassium and sodium) and renal function\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7852,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which diagnostic test provides the most direct visual assessment of left ventricular ejection fraction (LVEF) and cardiac chambers/valves?",
+    "options": [
+      "Transthoracic echocardiogram",
+      "Fasting blood glucose",
+      "Urinalysis",
+      "Sputum Gram stain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Transthoracic echocardiogram\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7853,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure has a serum potassium of 3.1 mEq/L while taking furosemide and digoxin. What is the nurse’s priority concern?",
+    "options": [
+      "Hypokalemia increases risk of cardiac arrhythmias and potentiates digoxin toxicity",
+      "Low potassium prevents fluid retention permanently",
+      "No action is needed until potassium is below 1.0 mEq/L",
+      "Low potassium stops all heart contractions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypokalemia increases risk of cardiac arrhythmias and potentiates digoxin toxicity\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 7854,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Heart failure with reduced ejection fraction (HFrEF) is typically defined by a left ventricular ejection fraction of:",
+    "options": [
+      "40% or less (≤ 40%)",
+      "75% to 85%",
+      "100%",
+      "0% in all patients"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"40% or less (≤ 40%)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7855,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with right-sided heart failure reports right upper quadrant fullness, poor appetite, and nausea. What contributes to these GI symptoms?",
+    "options": [
+      "Hepatic and gastrointestinal venous congestion from elevated right-sided pressures",
+      "Excessive hydrochloric acid secretion alone",
+      "Gallstone perforation only",
+      "Hyperthyroidism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hepatic and gastrointestinal venous congestion from elevated right-sided pressures\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7856,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lung sound is most commonly heard over congested alveoli/fluid-filled airways in left-sided heart failure?",
+    "options": [
+      "Crackles (rales), especially at the lung bases or diffusely in pulmonary edema",
+      "Absent bowel sounds",
+      "Vesicular sounds only over the trachea",
+      "Friction rub in the knee"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Crackles (rales), especially at the lung bases or diffusely in pulmonary edema\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7857,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse is reviewing a diet plan for a patient with chronic heart failure. Which food choice is best to limit/avoid due to high sodium content?",
+    "options": [
+      "Canned processed soups, cured meats, and salty snack foods",
+      "Fresh apples and bananas",
+      "Plain steamed rice with herbs",
+      "Fresh unsalted vegetables"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Canned processed soups, cured meats, and salty snack foods\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7858,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the most common underlying cause of right-sided heart failure?",
+    "options": [
+      "Left-sided heart failure (leading to elevated pulmonary pressures and right ventricular strain)",
+      "Left-sided hearing loss",
+      "Mild anemia alone",
+      "Vitamin C deficiency"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Left-sided heart failure (leading to elevated pulmonary pressures and right ventricular strain)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7859,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HFrEF is started on an ACE inhibitor (such as lisinopril or ramipril). Which adverse effects should the nurse teach the patient to report?",
+    "options": [
+      "Persistent dry cough, dizziness/hypotension, or any swelling of the lips/tongue/face (angioedema)",
+      "Yellow-green vision halos",
+      "Gingival hyperplasia",
+      "Pink frothy sputum from stopping cough"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistent dry cough, dizziness/hypotension, or any swelling of the lips/tongue/face (angioedema)\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7860,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Right ventricular failure secondary to chronic lung disease / pulmonary hypertension is known as:",
+    "options": [
+      "Cor pulmonale",
+      "Pericardial tamponade",
+      "Infective endocarditis",
+      "Atrial septal defect"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cor pulmonale\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7861,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure has severe pitting edema in both ankles, distended neck veins at 45 degrees, and a urine output of 20 mL/hr. Which nursing action is important?",
+    "options": [
+      "Assess hemodynamic stability and kidney function, track strict I&O and daily weight, elevate legs when seated if appropriate per order, and notify the provider",
+      "Encourage rapid intake of 3 liters of plain water",
+      "Place the patient flat for 24 hours",
+      "Discontinue all vital sign checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Assess hemodynamic stability and kidney function, track strict I&O and daily weight, elevate legs when seated if appropriate per order, and notify the provider\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7862,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which compensatory mechanism initially helps maintain cardiac output in heart failure but eventually worsens workload and remodeling?",
+    "options": [
+      "Neurohormonal activation (sympathetic nervous system and RAAS) and ventricular dilation/hypertrophy",
+      "Decreased renin secretion",
+      "Complete cessation of aldosterone",
+      "Reduction of blood volume to zero"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Neurohormonal activation (sympathetic nervous system and RAAS) and ventricular dilation/hypertrophy\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7863,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure is prescribed a beta-blocker (such as metoprolol succinate or carvedilol) once stabilized. What should the nurse emphasize?",
+    "options": [
+      "Take consistently as prescribed and do not stop abruptly, as sudden withdrawal can trigger rebound tachycardia, ischemia, or worsening HF",
+      "Stop taking it whenever heart rate is 72/min",
+      "Double the dose if feeling tired",
+      "Take only once every 2 weeks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Take consistently as prescribed and do not stop abruptly, as sudden withdrawal can trigger rebound tachycardia, ischemia, or worsening HF\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7864,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What is the hallmark sputum appearance in acute cardiogenic pulmonary edema?",
+    "options": [
+      "Frothy, blood-tinged or pink-colored sputum",
+      "Thick green purulent sputum only",
+      "Black tarry sputum",
+      "Hard dry pellets"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Frothy, blood-tinged or pink-colored sputum\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7865,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure is placed on a fluid restriction of 1,500 mL/24 hr. How should the nurse distribute fluids across shifts?",
+    "options": [
+      "Allocate/pace fluids thoughtfully across shifts (often slightly more during daytime hours when thirst/activity occur) while accounting for oral liquids, ice chips, and IV medications/flushes",
+      "Give all 1,500 mL at 11:00 PM",
+      "Count only plain water and ignore IV infusions",
+      "Force 3,000 mL if the patient asks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Allocate/pace fluids thoughtfully across shifts (often slightly more during daytime hours when thirst/activity occur) while accounting for oral liquids, ice chips, and IV medications/flushes\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7866,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which condition is characterized by preserved left ventricular ejection fraction (typically ≥ 50%) with impaired diastolic filling?",
+    "options": [
+      "HFpEF (Heart Failure with Preserved Ejection Fraction / diastolic dysfunction)",
+      "Complete cardiac arrest",
+      "Acute appendicitis",
+      "Pneumothorax"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HFpEF (Heart Failure with Preserved Ejection Fraction / diastolic dysfunction)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7867,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with chronic heart failure reports becoming short of breath while brushing teeth or walking across a small room, though comfortable at rest. Which NYHA class best fits?",
+    "options": [
+      "NYHA Class III",
+      "NYHA Class I",
+      "NYHA Class IV (if symptoms occur even at rest)",
+      "Not heart failure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"NYHA Class III\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7868,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which electrolyte imbalance is a risk when combining a potassium-sparing diuretic / mineralocorticoid receptor antagonist (such as spironolactone) with ACE inhibitors or renal impairment?",
+    "options": [
+      "Hyperkalemia",
+      "Severe hypokalemia always",
+      "Hypercalcemia only",
+      "Low serum chloride only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperkalemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 7869,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "During assessment of jugular venous pressure (JVP), the nurse observes the internal jugular vein pulsation 5 cm above the sternal angle with the head of the bed at 45 degrees. What does this suggest?",
+    "options": [
+      "Elevated central/right atrial venous pressure (consistent with right-sided congestion or volume overload)",
+      "Normal low venous pressure in all cases",
+      "Arterial pulse in the foot",
+      "Hypoglycemia"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Elevated central/right atrial venous pressure (consistent with right-sided congestion or volume overload)\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7870,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is pacing daily activities with rest periods important for a patient with heart failure?",
+    "options": [
+      "It reduces myocardial oxygen demand and prevents excessive fatigue and dyspnea",
+      "It stops blood flow to the brain",
+      "It increases sodium retention",
+      "It replaces prescribed medications"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It reduces myocardial oxygen demand and prevents excessive fatigue and dyspnea\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7871,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure has a BP of 84/50 mmHg, cool extremities, confusion, and urine output of 12 mL/hr despite pulmonary congestion treatment. What should the nurse suspect?",
+    "options": [
+      "Cardiogenic shock / low cardiac output state requiring urgent medical escalation",
+      "Complete recovery",
+      "Mild seasonal allergy",
+      "Normal resting state"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiogenic shock / low cardiac output state requiring urgent medical escalation\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7872,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which symptom reflects reduced forward cardiac output / tissue hypoperfusion in heart failure?",
+    "options": [
+      "Fatigue, weakness, exercise intolerance, dizziness, or oliguria",
+      "Bounding slow pulse only",
+      "Excessive sweating without cause",
+      "High urine output of 5 L/day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Fatigue, weakness, exercise intolerance, dizziness, or oliguria\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7873,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A nurse checks a patient’s apical pulse before administering digoxin for heart failure and counts 54 beats/min (regular). What is the appropriate action?",
+    "options": [
+      "Hold the digoxin dose and notify the physician per standard hold threshold (< 60/min in adults) and review recent digoxin/potassium labs",
+      "Give the dose and double the next dose",
+      "Administer IV potassium immediately without orders",
+      "Ignore the heart rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hold the digoxin dose and notify the physician per standard hold threshold (< 60/min in adults) and review recent digoxin/potassium labs\". Safe pharmacotherapy depends on understanding mechanism of action, therapeutic window, contraindications, adverse effects, and specific reversal agents."
+  },
+  {
+    "id": 7874,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which immunizations are commonly recommended for patients with chronic heart failure (unless contraindicated)?",
+    "options": [
+      "Annual influenza and pneumococcal vaccination (plus routine adult vaccines per guidelines)",
+      "No vaccines are ever allowed",
+      "Smallpox vaccine only",
+      "Rabies vaccine weekly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Annual influenza and pneumococcal vaccination (plus routine adult vaccines per guidelines)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7875,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure and ascites is weighed daily. Over 48 hours, weight increases by 1.8 kg. What should the nurse do?",
+    "options": [
+      "Report the weight gain to the physician, assess respiratory status/edema/I&O, and review diuretic/sodium adherence",
+      "Document as normal and take no action",
+      "Tell the patient to eat more salty snacks",
+      "Discharge home without review"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Report the weight gain to the physician, assess respiratory status/edema/I&O, and review diuretic/sodium adherence\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7876,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"preload\" refer to in cardiac physiology?",
+    "options": [
+      "The degree of myocardial stretch / volume filling the ventricle at the end of diastole",
+      "The resistance the heart pumps against in the aorta",
+      "The heart rate alone",
+      "The electrical impulse from the SA node"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The degree of myocardial stretch / volume filling the ventricle at the end of diastole\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7877,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "What does \"afterload\" refer to in cardiac physiology?",
+    "options": [
+      "The resistance/pressure (such as systemic or pulmonary vascular resistance) the ventricle must overcome to eject blood",
+      "Venous return to the right atrium",
+      "Serum potassium level",
+      "Respiratory rate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"The resistance/pressure (such as systemic or pulmonary vascular resistance) the ventricle must overcome to eject blood\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7878,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with left-sided heart failure asks why they need extra pillows at night to sleep comfortably. Which explanation is best?",
+    "options": [
+      "\"Propping your upper body up reduces fluid pooling in the lungs when lying flat and makes breathing easier.\"",
+      "\"Pillows cure blocked coronary arteries overnight.\"",
+      "\"Elevating your head lowers your heart rate to zero.\"",
+      "\"Pillows replace all heart medications.\""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"\"Propping your upper body up reduces fluid pooling in the lungs when lying flat and makes breathing easier.\"\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7879,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which finding is NOT a typical sign of left-sided heart failure?",
+    "options": [
+      "Isolated peripheral ankle edema without any pulmonary or low-output findings",
+      "Dyspnea on exertion",
+      "Orthopnea or PND",
+      "Lung crackles"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Isolated peripheral ankle edema without any pulmonary or low-output findings\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7880,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute heart failure is receiving IV nitroglycerin for preload/afterload reduction and pulmonary congestion. Which vital sign must be monitored closely?",
+    "options": [
+      "Blood pressure and heart rate (watching for hypotension and reflex tachycardia)",
+      "Pupil size only",
+      "Stool guaiac only",
+      "Hair growth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Blood pressure and heart rate (watching for hypotension and reflex tachycardia)\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7881,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which lifestyle measure helps prevent exacerbation in patients with heart failure?",
+    "options": [
+      "Adhering to prescribed medications, low-sodium diet, daily weight checks, fluid limits if ordered, and avoiding smoking/excess alcohol",
+      "Stopping diuretics when swelling improves",
+      "Ignoring sudden weight gain",
+      "Eating fast food daily"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Adhering to prescribed medications, low-sodium diet, daily weight checks, fluid limits if ordered, and avoiding smoking/excess alcohol\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7882,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with chronic heart failure develops new confusion and restlessness along with worsening dyspnea and hypoxia. What should the nurse consider?",
+    "options": [
+      "Cerebral hypoxia or reduced cerebral perfusion from worsening heart failure/respiratory compromise; assess oxygenation/vitals and notify the provider",
+      "Normal aging without assessment",
+      "Need to give a sleeping pill immediately",
+      "Improved brain oxygenation"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cerebral hypoxia or reduced cerebral perfusion from worsening heart failure/respiratory compromise; assess oxygenation/vitals and notify the provider\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7883,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which chest X-ray finding may be seen in decompensated heart failure?",
+    "options": [
+      "Cardiomegaly, pulmonary venous congestion, interstitial edema/Kerley B lines, or pleural effusion",
+      "Normal clear lungs with no cardiomegaly in all severe cases",
+      "Greenstick fracture of the tibia",
+      "Gallstones in the common duct"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cardiomegaly, pulmonary venous congestion, interstitial edema/Kerley B lines, or pleural effusion\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7884,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with HFrEF is prescribed an ARNI (sacubitril/valsartan). What key safety rule applies when switching from an ACE inhibitor to sacubitril/valsartan?",
+    "options": [
+      "Observe the required washout period (typically at least 36 hours after stopping the ACE inhibitor) to reduce angioedema risk",
+      "Give both at the exact same time",
+      "No washout is ever needed after an ACE inhibitor",
+      "Stop all blood pressure checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Observe the required washout period (typically at least 36 hours after stopping the ACE inhibitor) to reduce angioedema risk\". Standard Medical-Surgical Nursing evidence-based nursing guidelines and clinical judgment principles directly support this response over the remaining distractors."
+  },
+  {
+    "id": 7885,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "In NYHA Class I heart failure, the patient has:",
+    "options": [
+      "No limitation of physical activity; ordinary physical activity does not cause undue fatigue, palpitation, or dyspnea",
+      "Symptoms at rest",
+      "Severe shortness of breath when sitting",
+      "Inability to walk 5 steps"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"No limitation of physical activity; ordinary physical activity does not cause undue fatigue, palpitation, or dyspnea\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7886,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with severe heart failure is in NYHA Class IV. Which description best matches Class IV?",
+    "options": [
+      "Unable to carry on any physical activity without discomfort; symptoms of heart failure may be present even at rest, and any activity increases discomfort",
+      "Comfortable at rest and during brisk jogging",
+      "Shortness of breath only once a year",
+      "Normal ejection fraction with zero symptoms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Unable to carry on any physical activity without discomfort; symptoms of heart failure may be present even at rest, and any activity increases discomfort\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7887,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Why is checking serum creatinine and BUN important when titrating diuretics or RAAS inhibitors in heart failure?",
+    "options": [
+      "To monitor renal perfusion and kidney function as volume and intraglomerular pressures change",
+      "To measure red blood cell size",
+      "To check platelet count",
+      "To measure serum amylase"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"To monitor renal perfusion and kidney function as volume and intraglomerular pressures change\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7888,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with heart failure has bilateral pitting edema (+3) in the lower legs and sacrum. How should the nurse assess/document pitting edema?",
+    "options": [
+      "Press firmly for several seconds over a bony prominence (such as medial malleolus or pretibial area), note depth and rebound time, and document location/grade",
+      "Pinch the skin lightly for 0.1 seconds",
+      "Measure only pupil size",
+      "Skip documenting location"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Press firmly for several seconds over a bony prominence (such as medial malleolus or pretibial area), note depth and rebound time, and document location/grade\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7889,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "Which cardiac valve condition or ischemic event frequently precipitates left-sided heart failure?",
+    "options": [
+      "Myocardial infarction/coronary artery disease or chronic hypertension",
+      "Ingrown toenail",
+      "Mild rhinitis",
+      "Conjunctivitis"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Myocardial infarction/coronary artery disease or chronic hypertension\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  },
+  {
+    "id": 7890,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "A patient with acute pulmonary edema is receiving oxygen and IV furosemide. Twenty minutes later, urine output is 150 mL, respiratory rate improves from 34 to 22/min, and crackles decrease. What does this indicate?",
+    "options": [
+      "Favorable diuretic response with reduced pulmonary fluid overload and improved ventilation",
+      "Worsening cardiac arrest",
+      "Complete kidney failure",
+      "Need to stop monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Favorable diuretic response with reduced pulmonary fluid overload and improved ventilation\". Renal and gastrointestinal care emphasizes monitoring organ perfusion, fluid balance, toxin clearance, and preventing metabolic or obstructive complications."
+  },
+  {
+    "id": 7891,
+    "examTags": [
+      "MSN_CHF_MOCK_1",
+      "MSN_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Medical-Surgical Nursing",
+    "text": "When a patient with heart failure has both left- and right-sided failure symptoms, this is termed:",
+    "options": [
+      "Biventricular heart failure",
+      "Isolated sinus bradycardia",
+      "Benign essential tremor",
+      "Normal sinus rhythm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Biventricular heart failure\". Cardiopulmonary nursing management focuses on optimizing cardiac output, gas exchange, tissue perfusion, and early detection of hemodynamic decompensation."
+  }
+]

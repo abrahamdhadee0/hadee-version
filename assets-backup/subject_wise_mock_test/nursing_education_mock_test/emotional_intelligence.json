@@ -1,0 +1,827 @@
+[
+  {
+    "id": 24048,
+    "question": "Emotional intelligence (EI) broadly involves the ability to perceive, understand, use, and:",
+    "options": [
+      "Manage emotions in oneself and recognize and respond effectively to emotions in others",
+      "Suppress or eliminate all human emotions permanently",
+      "Guess others' thoughts magically",
+      "Avoid all feelings in decision-making"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Manage emotions in oneself and recognize and respond effectively to emotions in others",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24049,
+    "question": "In the Salovey-Mayer four-branch ability model of emotional intelligence, the branches include perceiving emotion, facilitating thought (using emotion), understanding emotion, and:",
+    "options": [
+      "Managing emotion",
+      "Ignoring emotion",
+      "Faking emotion",
+      "Measuring IQ"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Managing emotion",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24050,
+    "question": "Emotional self-awareness is best demonstrated by:",
+    "options": [
+      "Recognizing one's own emotions, bodily/cognitive cues, triggers, and how feelings influence thoughts and actions",
+      "Acting impulsively whenever upset",
+      "Denying stress completely",
+      "Blaming external events for every mood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Recognizing one's own emotions, bodily/cognitive cues, triggers, and how feelings influence thoughts and actions",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24051,
+    "question": "Emotional granularity (differentiation) refers to the ability to:",
+    "options": [
+      "Distinguish nuanced emotional states (such as frustration vs. disappointment vs. anxiety) rather than using a single broad label like \"bad\" or \"stressed\"",
+      "Feel only one emotion ever",
+      "Memorize emotion definitions",
+      "Hide all reactions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Distinguish nuanced emotional states (such as frustration vs. disappointment vs. anxiety) rather than using a single broad label like \"bad\" or \"stressed\"",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24052,
+    "question": "5. \"Affect labeling\" (putting specific words to an emotion) often helps emotion regulation by:",
+    "options": [
+      "Creating slight psychological distance and clarity that can dampen overwhelming emotional reactivity",
+      "Erasing the situation",
+      "Making anger permanent",
+      "Replacing action"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Creating slight psychological distance and clarity that can dampen overwhelming emotional reactivity",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24053,
+    "question": "Cognitive reappraisal as an emotion regulation strategy involves:",
+    "options": [
+      "Reframing or reinterpreting the meaning of a situation to alter its emotional impact constructively",
+      "Pretending a real problem does not exist",
+      "Ruminating endlessly on worst-case scenarios",
+      "Lashing out at bystanders"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reframing or reinterpreting the meaning of a situation to alter its emotional impact constructively",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24054,
+    "question": "Expressive suppression (hiding outward signs of emotion while feeling it internally) differs from cognitive reappraisal because suppression:",
+    "options": [
+      "Often leaves internal physiological arousal elevated and can tax memory or social connection when overused",
+      "Always lowers internal stress automatically",
+      "Changes the meaning of the event",
+      "Requires zero effort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Often leaves internal physiological arousal elevated and can tax memory or social connection when overused",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24055,
+    "question": "Situation selection and situation modification in emotion regulation refer to:",
+    "options": [
+      "Choosing or altering environments/circumstances proactively to manage emotional triggers and demands",
+      "Ignoring deadlines",
+      "Controlling other people's feelings",
+      "Avoiding all challenges forever"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Choosing or altering environments/circumstances proactively to manage emotional triggers and demands",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24056,
+    "question": "Attentional deployment in emotion regulation involves:",
+    "options": [
+      "Deliberately directing or shifting attention (such as grounding or refocusing) rather than getting locked onto distressing cues",
+      "Staring at triggers endlessly",
+      "Never noticing feelings",
+      "Multitasking recklessly"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Deliberately directing or shifting attention (such as grounding or refocusing) rather than getting locked onto distressing cues",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24057,
+    "question": "An \"amygdala hijack\" or emotional flood describes moments when:",
+    "options": [
+      "Intense emotional arousal temporarily overrides calm, deliberate prefrontal reasoning and impulse control",
+      "Calm analytical thinking is effortless",
+      "Sleep occurs",
+      "Memory improves automatically"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Intense emotional arousal temporarily overrides calm, deliberate prefrontal reasoning and impulse control",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24058,
+    "question": "When emotionally flooded during a stressful conversation, an effective first step is often:",
+    "options": [
+      "Pausing, breathing/grounding, and allowing arousal to settle before making major decisions or sending a sharp reply",
+      "Sending an immediate reactive message",
+      "Escalating blame",
+      "Making irreversible commitments"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Pausing, breathing/grounding, and allowing arousal to settle before making major decisions or sending a sharp reply",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24059,
+    "question": "Self-regulation in emotional intelligence is best understood as:",
+    "options": [
+      "Managing disruptive impulses and moods constructively while staying aligned with values and goals",
+      "Never feeling anger, fear, or sadness",
+      "Suppressing every feeling at all costs",
+      "Pleasing everyone regardless of harm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Managing disruptive impulses and moods constructively while staying aligned with values and goals",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24060,
+    "question": "Empathy in emotional intelligence encompasses:",
+    "options": [
+      "Sensing others' emotions and perspectives accurately and responding with care/compassion",
+      "Sympathizing only with people identical to oneself",
+      "Offering quick dismissals",
+      "Mind-reading claims"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sensing others' emotions and perspectives accurately and responding with care/compassion",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24061,
+    "question": "14. \"Compassion\" differs slightly from raw emotional contagion/empathic distress because compassion includes:",
+    "options": [
+      "Warmth, care, and a constructive orientation to help or support without becoming paralyzed by distress",
+      "Becoming completely overwhelmed and unable to function",
+      "Feeling superior",
+      "Indifference"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Warmth, care, and a constructive orientation to help or support without becoming paralyzed by distress",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24062,
+    "question": "15. \"Empathic accuracy\" refers to:",
+    "options": [
+      "How accurately a person infers or reads another person's actual thoughts and feelings",
+      "Speaking loudly",
+      "Agreeing with every opinion",
+      "Memorizing faces"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: How accurately a person infers or reads another person's actual thoughts and feelings",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24063,
+    "question": "Social awareness in Daniel Goleman's emotional intelligence framework includes empathy, organizational awareness, and:",
+    "options": [
+      "Service/stakeholder orientation (recognizing and meeting others' needs)",
+      "Micromanagement",
+      "Favoritism",
+      "Secrecy"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Service/stakeholder orientation (recognizing and meeting others' needs)",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24064,
+    "question": "17. \"Organizational awareness\" in emotional intelligence means:",
+    "options": [
+      "Reading group dynamics, unspoken norms, decision pathways, and power/relationship currents in a system",
+      "Reading only company bylaws",
+      "Ignoring team morale",
+      "Avoiding collaboration"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reading group dynamics, unspoken norms, decision pathways, and power/relationship currents in a system",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24065,
+    "question": "Relationship management (social skills) in emotional intelligence involves:",
+    "options": [
+      "Clear influence, coaching/developing others, conflict management, teamwork, and inspiring shared direction",
+      "Manipulating people covertly",
+      "Avoiding difficult conversations",
+      "Dominating meetings"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Clear influence, coaching/developing others, conflict management, teamwork, and inspiring shared direction",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24066,
+    "question": "19. \"Mood facilitation\" (using emotion to facilitate thought) recognizes that:",
+    "options": [
+      "Different emotional states can support different cognitive tasks—such as broad/creative ideation vs. careful detail checking",
+      "One mood is best for every task",
+      "Emotions never shape attention",
+      "Logic and emotion never interact"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Different emotional states can support different cognitive tasks—such as broad/creative ideation vs. careful detail checking",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24067,
+    "question": "Rumination differs from productive reflection because rumination tends to:",
+    "options": [
+      "Replay distress or perceived wrongs repetitively without generating insight, problem-solving, or forward movement",
+      "Lead to calm action plans",
+      "Build gratitude",
+      "Lower anxiety"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Replay distress or perceived wrongs repetitively without generating insight, problem-solving, or forward movement",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24068,
+    "question": "21. \"Emotional agility\" (Susan David) emphasizes:",
+    "options": [
+      "Navigating thoughts and emotions with curiosity, openness, and values-aligned action rather than rigid scripts or avoidance",
+      "Hooking onto every thought as absolute truth",
+      "Faking positivity constantly",
+      "Ignoring values"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Navigating thoughts and emotions with curiosity, openness, and values-aligned action rather than rigid scripts or avoidance",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24069,
+    "question": "22. \"Toxic positivity\" in interpersonal or educational settings occurs when someone:",
+    "options": [
+      "Forces cheerful optimism and dismisses genuine pain, grief, or valid concerns",
+      "Encourages realistic hope alongside honest acknowledgment of difficulty",
+      "Listens empathetically",
+      "Offers practical help"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Forces cheerful optimism and dismisses genuine pain, grief, or valid concerns",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24070,
+    "question": "Self-compassion (Kristin Neff) comprises self-kindness, common humanity, and:",
+    "options": [
+      "Mindfulness (balanced awareness of painful feelings without over-identifying or suppressing them)",
+      "Self-criticism",
+      "Isolation",
+      "Perfectionism"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Mindfulness (balanced awareness of painful feelings without over-identifying or suppressing them)",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24071,
+    "question": "24. \"Common humanity\" in self-compassion reminds a person after a mistake that:",
+    "options": [
+      "Imperfection, struggle, and learning from errors are shared parts of being human rather than proof of personal defectiveness",
+      "Nobody else ever struggles",
+      "Standards do not matter",
+      "Mistakes should be hidden"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Imperfection, struggle, and learning from errors are shared parts of being human rather than proof of personal defectiveness",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24072,
+    "question": "Self-compassion differs from self-indulgence because self-compassion:",
+    "options": [
+      "Cares for well-being and supports accountability and healthy growth rather than rationalizing harm or laziness",
+      "Encourages reckless behavior",
+      "Avoids effort",
+      "Blames others"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Cares for well-being and supports accountability and healthy growth rather than rationalizing harm or laziness",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24073,
+    "question": "26. \"Imposter feelings\" (imposter phenomenon) often involve:",
+    "options": [
+      "Persistent fear of being exposed as a fraud despite objective evidence of competence and achievement",
+      "Objective incompetence in every area",
+      "Arrogant overconfidence",
+      "Lack of effort"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Persistent fear of being exposed as a fraud despite objective evidence of competence and achievement",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24074,
+    "question": "In teaching and learning, a teacher with high emotional intelligence can support students by:",
+    "options": [
+      "Reading signs of anxiety, confusion, or disengagement and responding with clear structure, warmth, and encouragement",
+      "Taking student confusion as a personal insult",
+      "Ignoring emotional barriers to learning",
+      "Lowering clarity"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reading signs of anxiety, confusion, or disengagement and responding with clear structure, warmth, and encouragement",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24075,
+    "question": "28. \"Emotional labor\" in teaching, healthcare, or service roles refers to:",
+    "options": [
+      "Managing and displaying required emotions as part of one's professional role and interactions",
+      "Physical lifting only",
+      "Grading papers silently",
+      "Scheduling rooms"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Managing and displaying required emotions as part of one's professional role and interactions",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24076,
+    "question": "29. \"Surface acting\" in emotional labor involves:",
+    "options": [
+      "Faking an outward expression while feeling a different internal emotion, which can increase strain over time",
+      "Genuinely aligning inner feelings with outer expression",
+      "Feeling no emotion",
+      "Expressing hostility"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Faking an outward expression while feeling a different internal emotion, which can increase strain over time",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24077,
+    "question": "30. \"Deep acting\" in emotional labor involves:",
+    "options": [
+      "Intentionally cultivating or reframing internal feelings (such as empathy or patience) to align authentically with the role",
+      "Lying on timesheets",
+      "Screaming at students",
+      "Ignoring boundaries"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Intentionally cultivating or reframing internal feelings (such as empathy or patience) to align authentically with the role",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24078,
+    "question": "Emotional intelligence is generally distinct from general cognitive intelligence (IQ) because EI focuses on:",
+    "options": [
+      "Processing and regulating emotional information and navigating interpersonal dynamics rather than purely abstract/verbal/spatial reasoning",
+      "Solving math equations faster",
+      "Vocabulary size alone",
+      "Memory span"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Processing and regulating emotional information and navigating interpersonal dynamics rather than purely abstract/verbal/spatial reasoning",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24079,
+    "question": "When measuring emotional intelligence, ability tests differ from self-report questionnaires because ability tests:",
+    "options": [
+      "Ask respondents to solve emotion-related tasks/scenarios rather than merely rating how emotionally intelligent they think they are",
+      "Are always more accurate without limits",
+      "Require no scoring criteria",
+      "Measure personality traits only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Ask respondents to solve emotion-related tasks/scenarios rather than merely rating how emotionally intelligent they think they are",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24080,
+    "question": "A limitation of relying solely on self-report emotional intelligence scales is:",
+    "options": [
+      "Social desirability bias and limited self-insight into one's own blind spots",
+      "Excessive length",
+      "High cost of ink",
+      "Lack of questions"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Social desirability bias and limited self-insight into one's own blind spots",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24081,
+    "question": "34. \"Stress mindset\" (Alia Crum) distinguishes between viewing stress primarily as:",
+    "options": [
+      "Debilitating and purely harmful versus potentially enhancing or usable when paired with resources and recovery",
+      "A permanent illness",
+      "Non-existent",
+      "A measure of intelligence"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Debilitating and purely harmful versus potentially enhancing or usable when paired with resources and recovery",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24082,
+    "question": "35. \"Resilience\" in emotional and psychological terms is best described as:",
+    "options": [
+      "Adapting and recovering constructively in the face of adversity, stress, or change using internal and external resources",
+      "Never feeling sadness or stress",
+      "Rigid invulnerability",
+      "Avoiding all change"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Adapting and recovering constructively in the face of adversity, stress, or change using internal and external resources",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24083,
+    "question": "36. \"Burnout\" in demanding professions or study typically involves emotional exhaustion, cynicism/depersonalization, and:",
+    "options": [
+      "Reduced sense of personal accomplishment or efficacy",
+      "Endless energy",
+      "Deep fulfillment",
+      "High enthusiasm"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Reduced sense of personal accomplishment or efficacy",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24084,
+    "question": "In emotionally charged feedback sessions, starting with calm observation and shared purpose helps because it:",
+    "options": [
+      "Lowers threat responses so the receiver can process information rather than defend against an attack",
+      "Makes feedback unclear",
+      "Avoids accountability",
+      "Guarantees instant agreement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Lowers threat responses so the receiver can process information rather than defend against an attack",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24085,
+    "question": "38. \"Projection\" as a defense/unconscious mechanism occurs when someone:",
+    "options": [
+      "Attributes their own unacceptable feelings, motives, or impulses onto another person",
+      "Owns their feelings openly",
+      "Uses humor",
+      "Listens attentively"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Attributes their own unacceptable feelings, motives, or impulses onto another person",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24086,
+    "question": "39. \"Rationalization\" occurs when a person:",
+    "options": [
+      "Creates seemingly logical or socially acceptable excuses to justify behavior or avoid uncomfortable emotions",
+      "Admits an error plainly",
+      "Checks evidence",
+      "Asks for help"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Creates seemingly logical or socially acceptable excuses to justify behavior or avoid uncomfortable emotions",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24087,
+    "question": "Recognizing one's own \"triggers\" (situations, tones, or topics that spark strong emotional reactions) enables a person to:",
+    "options": [
+      "Prepare regulation strategies in advance and respond intentionally rather than on autopilot",
+      "Blame others forever",
+      "Never experience emotion",
+      "Avoid all people"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Prepare regulation strategies in advance and respond intentionally rather than on autopilot",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24088,
+    "question": "41. \"Mindfulness\" in emotional intelligence involves paying attention to present- moment experience:",
+    "options": [
+      "Purposefully and non-judgmentally, noticing thoughts and feelings as passing mental events",
+      "By judging every thought harshly",
+      "By spacing out completely",
+      "By forcing blankness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Purposefully and non-judgmentally, noticing thoughts and feelings as passing mental events",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24089,
+    "question": "42. \"Emotional intelligence\" in leaders supports team performance primarily when paired with:",
+    "options": [
+      "Sound domain competence, clear direction, fair accountability, and ethical judgment",
+      "Incompetence",
+      "Dishonesty",
+      "Lack of standards"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Sound domain competence, clear direction, fair accountability, and ethical judgment",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24090,
+    "question": "When a colleague is angry or upset, responding with \"curiosity before judgment\" might sound like:",
+    "options": [
+      "",
+      "",
+      "",
+      "\"I can see this really matters to you—help me understand what's most frustrating right now. \" \"You're acting crazy for no reason. \" \"Calm down immediately. \" \"That's your problem. \""
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: ",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24091,
+    "question": "Cultural norms shape emotional intelligence because cultures vary in:",
+    "options": [
+      "Which emotions are encouraged or discouraged, how openly feelings are displayed, and how harmony is weighed against directness",
+      "Having identical display rules everywhere",
+      "Never experiencing anger or joy",
+      "Ignoring social context"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Which emotions are encouraged or discouraged, how openly feelings are displayed, and how harmony is weighed against directness",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24092,
+    "question": "45. \"Psychological detachment\" (mentally switching off from work or study demands during off-hours) supports emotional recovery by:",
+    "options": [
+      "Giving cognitive and emotional systems time to unwind and replenish energy",
+      "Never thinking about responsibilities again",
+      "Ignoring emergencies",
+      "Working 24 hours a day"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Giving cognitive and emotional systems time to unwind and replenish energy",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24093,
+    "question": "46. \"Frustration tolerance\" in learning and problem-solving helps individuals:",
+    "options": [
+      "Stay engaged with difficult material or setbacks long enough to test strategies and learn",
+      "Quit whenever a task isn't easy immediately",
+      "Blame the instructor",
+      "Panic"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Stay engaged with difficult material or setbacks long enough to test strategies and learn",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24094,
+    "question": "47. \"Alexithymia\" refers to difficulty:",
+    "options": [
+      "Identifying, describing, and distinguishing one's own emotions and bodily feelings",
+      "Reading printed text",
+      "Doing arithmetic",
+      "Speaking politely"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Identifying, describing, and distinguishing one's own emotions and bodily feelings",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24095,
+    "question": "Using humor constructively in tense moments can ease tension, whereas sarcasm used as a shield can:",
+    "options": [
+      "Mask underlying anger or hurt and leave others feeling mocked or uncertain of real intent",
+      "Always clarify feelings",
+      "Build instant trust",
+      "Solve every conflict"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Mask underlying anger or hurt and leave others feeling mocked or uncertain of real intent",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24096,
+    "question": "49. \"Gratitude practices\" can support emotional well-being when they:",
+    "options": [
+      "Notice genuine positives, support, or effort thoughtfully without denying real hardships",
+      "Deny grief or danger",
+      "Become forced checklists",
+      "Replace action"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Notice genuine positives, support, or effort thoughtfully without denying real hardships",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24097,
+    "question": "A common misconception about emotional intelligence is that emotionally intelligent people:",
+    "options": [
+      "Never experience negative emotions or conflict",
+      "Notice emotional cues",
+      "Practice self-reflection",
+      "Care about relationships"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Never experience negative emotions or conflict",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24098,
+    "question": "Developing emotional intelligence over time relies heavily on:",
+    "options": [
+      "Deliberate reflection, feedback from trusted others, skill practice, and willingness to learn from missteps",
+      "Reading one definition once",
+      "Avoiding all emotional situations",
+      "Assuming perfection"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Deliberate reflection, feedback from trusted others, skill practice, and willingness to learn from missteps",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24099,
+    "question": "When coaching someone through anxiety before a presentation or exam, a supportive approach often includes:",
+    "options": [
+      "Normalizing nerves, using calming breathing/grounding, reframing threats as challenges, and rehearsing concrete steps",
+      "Telling them they are going to fail",
+      "Adding extra panic",
+      "Ignoring their worry"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Normalizing nerves, using calming breathing/grounding, reframing threats as challenges, and rehearsing concrete steps",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24100,
+    "question": "53. \"Values alignment\" aids emotional self-regulation because knowing what matters most helps a person:",
+    "options": [
+      "Choose responses that honor long-term principles rather than short-term anger or impulse",
+      "Act randomly",
+      "Abandon commitments",
+      "React purely to mood"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Choose responses that honor long-term principles rather than short-term anger or impulse",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24101,
+    "question": "Recognizing \"emotional contagion\" in a meeting helps a facilitator or participant:",
+    "options": [
+      "Notice when collective anxiety or frustration is rising and intentionally model calm, clarity, and constructive focus",
+      "Join the panic automatically",
+      "Ignore group mood",
+      "End the meeting without words"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Notice when collective anxiety or frustration is rising and intentionally model calm, clarity, and constructive focus",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  },
+  {
+    "id": 24102,
+    "question": "Ultimately, emotional intelligence equips individuals to:",
+    "options": [
+      "Understand emotions wisely, regulate responses thoughtfully, empathize with others, and build healthier relationships and decisions",
+      "Manipulate people without conscience",
+      "Suppress all feelings",
+      "Avoid responsibility"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct answer: Understand emotions wisely, regulate responses thoughtfully, empathize with others, and build healthier relationships and decisions",
+    "tags": [
+      "subject_nedu_emotional_intelligence"
+    ]
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 16401,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the most common form of diabetes in children and adolescents, and which classic symptoms prompt initial diagnosis?",
+    "options": [
+      "Type 1 Diabetes Mellitus (autoimmune destruction of pancreatic beta cells causing insulin deficiency), presenting with polyuria (including new enuresis/wetting), polydipsia (excessive thirst), polyphagia, weight loss/fatigue, and sometimes DKA at onset",
+      "Type 1 diabetes is caused by excess insulin secretion",
+      "Polyuria and polydipsia never occur in pediatric diabetes",
+      "Insulin is not required for survival in Type 1 diabetes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Type 1 Diabetes Mellitus (autoimmune destruction of pancreatic beta cells causing insulin deficiency), presenting with polyuria (including new enuresis/wetting), polydipsia (excessive thirst), polyphagia, weight loss/fatigue, and sometimes DKA at onset\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16402,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical signs and laboratory abnormalities characterize Diabetic Ketoacidosis (DKA) in a child?",
+    "options": [
+      "Hyperglycemia (typically >200 mg/dL / >11 mmol/L), metabolic acidosis (venous/arterial pH <7.3 and/or serum HCO3 − <15–18 mEq/L), ketonemia/ketonuria, dehydration, deep rapid sighing respirations (Kussmaul breathing compensating for acidosis), fruity/acetone breath, nausea/vomiting, abdominal pain, and lethargy/confusion",
+      "Hypoglycemia of 35 mg/dL with metabolic alkalosis and slow shallow breathing",
+      "Normal blood glucose and normal pH without ketones",
+      "Hypertension with peripheral edema and normal breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyperglycemia (typically >200 mg/dL / >11 mmol/L), metabolic acidosis (venous/arterial pH <7.3 and/or serum HCO3 − <15–18 mEq/L), ketonemia/ketonuria, dehydration, deep rapid sighing respirations (Kussmaul breathing compensating for acidosis), fruity/acetone breath, nausea/vomiting, abdominal pain, and lethargy/confusion\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16403,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is gradual rehydration (rather than overly rapid/excessive fluid boluses or overly rapid glucose drop) emphasized in pediatric DKA management?",
+    "options": [
+      "Because children with DKA are at high risk for cerebral edema—a life-threatening complication of DKA—and cautious isotonic fluid replacement, potassium monitoring/replacement, and continuous IV regular insulin infusion help prevent cerebral edema and hypokalemia",
+      "Cerebral edema is caused by giving insulin too slowly",
+      "Potassium levels always rise dangerously high during insulin therapy in DKA",
+      "Cerebral edema never occurs in children with DKA"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because children with DKA are at high risk for cerebral edema—a life-threatening complication of DKA—and cautious isotonic fluid replacement, potassium monitoring/replacement, and continuous IV regular insulin infusion help prevent cerebral edema and hypokalemia\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16404,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which neurological signs in a child being treated for DKA warn of possible Cerebral Edema?",
+    "options": [
+      "New or worsening headache, recurrence of vomiting, sudden change in mental status (restlessness, irritability, lethargy, confusion, obtundation), inappropriate slowing of heart rate (bradycardia), rising blood pressure, pupillary changes, or cranial nerve deficits/seizures",
+      "Smiling, eating snacks eagerly, and playing quietly",
+      "Mild dry skin on fingers",
+      "Normal alertness and stable vital signs"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"New or worsening headache, recurrence of vomiting, sudden change in mental status (restlessness, irritability, lethargy, confusion, obtundation), inappropriate slowing of heart rate (bradycardia), rising blood pressure, pupillary changes, or cranial nerve deficits/seizures\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16405,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which adrenergic and neuroglycopenic signs indicate Hypoglycemia in a child or adolescent with diabetes?",
+    "options": [
+      "Shaking/tremors, sweating/diaphoresis, pallor, palpitations/tachycardia, hunger, irritability/anxiety, dizziness, headache, blurred vision, confusion/slurred speech, drowsiness, or seizures/coma",
+      "Kussmaul deep sighing respirations with fruity breath and blood glucose 480 mg/dL",
+      "High fever with stiff neck",
+      "Bilateral periorbital edema"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Shaking/tremors, sweating/diaphoresis, pallor, palpitations/tachycardia, hunger, irritability/anxiety, dizziness, headache, blurred vision, confusion/slurred speech, drowsiness, or seizures/coma\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16406,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the \"Rule of 15\" (or standard fast-acting carbohydrate correction) for a conscious child with hypoglycemia who can swallow safely?",
+    "options": [
+      "Give ~15 grams of fast-acting simple carbohydrate (such as ~4 oz / 120 mL of fruit juice or regular non-diet soda, 3–4 glucose tablets, or ~1 tablespoon of sugar/honey per protocol), wait ~15 minutes, recheck blood glucose, repeat if still low, and follow with a snack/meal containing complex carbohydrate and protein once glucose recovers to sustain levels",
+      "Give diet soda or a large steak/butter sandwich as the first rescue step",
+      "Give an extra dose of rapid-acting insulin immediately",
+      "Pour juice into the mouth of an unconscious seizing child"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Give ~15 grams of fast-acting simple carbohydrate (such as ~4 oz / 120 mL of fruit juice or regular non-diet soda, 3–4 glucose tablets, or ~1 tablespoon of sugar/honey per protocol), wait ~15 minutes, recheck blood glucose, repeat if still low, and follow with a snack/meal containing complex carbohydrate and protein once glucose recovers to sustain levels\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16407,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why must a child with Type 1 Diabetes still take insulin during \"sick days\" (such as fever, vomiting, or viral illness) even if eating less than usual?",
+    "options": [
+      "Illness stress hormones (cortisol, epinephrine, glucagon) raise blood glucose and promote lipolysis/ketone production; basal/prescribed insulin must be continued with sick-day rules (frequent blood glucose and urine/blood ketone checks, hydration, and calling the diabetes care team) to prevent DKA",
+      "Sick days cure Type 1 diabetes so insulin is no longer needed",
+      "Ketones never form when a child eats less",
+      "Sick-day rules eliminate the need to check blood glucose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Illness stress hormones (cortisol, epinephrine, glucagon) raise blood glucose and promote lipolysis/ketone production; basal/prescribed insulin must be continued with sick-day rules (frequent blood glucose and urine/blood ketone checks, hydration, and calling the diabetes care team) to prevent DKA\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16408,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should insulin injection sites be rotated systematically across areas (such as abdomen, outer thighs, upper outer arms, buttocks)?",
+    "options": [
+      "Repeatedly injecting into the exact same spot causes lipohypertrophy (thickened rubbery subcutaneous fat pads), where insulin absorption is erratic and delayed—risking unpredictable blood glucose swings",
+      "Rotating sites prevents insulin from working",
+      "Lipohypertrophy makes insulin absorb ten times faster",
+      "Rotation is needed only once a year"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Repeatedly injecting into the exact same spot causes lipohypertrophy (thickened rubbery subcutaneous fat pads), where insulin absorption is erratic and delayed—risking unpredictable blood glucose swings\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16409,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is early diagnosis and lifelong levothyroxine treatment critical in Congenital Hypothyroidism?",
+    "options": [
+      "Thyroid hormone is essential for rapid brain growth and myelination in infancy and somatic growth; untreated congenital hypothyroidism causes irreversible intellectual disability (cretinism) and growth stunting, whereas prompt newborn screening and daily levothyroxine support normal neurodevelopment",
+      "Thyroid hormone is unnecessary for brain development in infants",
+      "Congenital hypothyroidism resolves spontaneously without treatment in every infant",
+      "Levothyroxine is given only once a month"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Thyroid hormone is essential for rapid brain growth and myelination in infancy and somatic growth; untreated congenital hypothyroidism causes irreversible intellectual disability (cretinism) and growth stunting, whereas prompt newborn screening and daily levothyroxine support normal neurodevelopment\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16410,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical signs in an infant or child suggest untreated Hypothyroidism?",
+    "options": [
+      "Prolonged neonatal jaundice, lethargy/sleepiness, poor feeding, constipation, hypotonia, large fontanelles, macroglossia (large protruding tongue), dry/cool skin, coarse cry, bradycardia, and delayed growth/development",
+      "Tachycardia, weight loss, heat intolerance, diarrhea, and tremors (hyperthyroidism)",
+      "Excessive thirst and polyuria of 6 L/day",
+      "High blood pressure with cola-colored urine"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Prolonged neonatal jaundice, lethargy/sleepiness, poor feeding, constipation, hypotonia, large fontanelles, macroglossia (large protruding tongue), dry/cool skin, coarse cry, bradycardia, and delayed growth/development\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16411,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which administration instruction applies to levothyroxine in infants and children?",
+    "options": [
+      "Give consistently at the same time each morning (typically ~30–60 minutes before breakfast on an empty stomach with water or per pediatric/infant guidance), avoid giving simultaneously with calcium, iron, soy formula, or fiber supplements (which impair absorption), and do not stop abruptly",
+      "Give levothyroxine mixed with high-dose calcium and iron tablets",
+      "Stop levothyroxine whenever the child seems energetic",
+      "Store tablets in a hot wet bathroom"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Give consistently at the same time each morning (typically ~30–60 minutes before breakfast on an empty stomach with water or per pediatric/infant guidance), avoid giving simultaneously with calcium, iron, soy formula, or fiber supplements (which impair absorption), and do not stop abruptly\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16412,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is Congenital Adrenal Hyperplasia (CAH—most commonly 21-hydroxylase deficiency), and why is \"salt-wasting\" crisis an emergency in newborns?",
+    "options": [
+      "Enzymatic block in adrenal steroid synthesis causing cortisol deficiency and, in classic salt- wasting CAH, aldosterone deficiency—leading to hyponatremia, hyperkalemia, metabolic acidosis, dehydration, vomiting, hypotension/shock, and ambiguous genitalia in genetic females (46,XX) from excess adrenal androgens",
+      "Excess aldosterone causing severe hypernatremia and hypokalemia",
+      "Thyroid gland overactivity",
+      "Pancreatic beta-cell tumor"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enzymatic block in adrenal steroid synthesis causing cortisol deficiency and, in classic salt- wasting CAH, aldosterone deficiency—leading to hyponatremia, hyperkalemia, metabolic acidosis, dehydration, vomiting, hypotension/shock, and ambiguous genitalia in genetic females (46,XX) from excess adrenal androgens\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16413,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why do children with adrenal insufficiency or CAH on daily hydrocortisone need \"stress dosing\" during fever, illness, trauma, or surgery?",
+    "options": [
+      "Because their adrenal glands cannot mount a normal surge of cortisol during physiological stress, risking acute adrenal crisis (shock, hypoglycemia, hyponatremia) unless stress doses of hydrocortisone are given as instructed",
+      "Illness lowers the body's need for cortisol to zero",
+      "Stress dosing causes permanent cure of CAH",
+      "Hydrocortisone is used only to cause weight gain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Because their adrenal glands cannot mount a normal surge of cortisol during physiological stress, risking acute adrenal crisis (shock, hypoglycemia, hyponatremia) unless stress doses of hydrocortisone are given as instructed\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16414,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How do Diabetes Insipidus (DI) and Syndrome of Inappropriate Antidiuretic Hormone (SIADH) contrast in fluid balance, urine output, and serum sodium?",
+    "options": [
+      "Diabetes Insipidus (lack of ADH / central DI or renal insensitivity / nephrogenic DI) causes massive polyuria of very dilute urine (low urine specific gravity/osmolality), intense thirst, dehydration, and hypernatremia; SIADH causes excess ADH leading to water retention, oliguria with concentrated urine (high urine osmolality/specific gravity), dilutional hyponatremia, and fluid overload without edema/dehydration",
+      "DI causes hyponatremia and oliguria; SIADH causes hypernatremia and 10 L/day urine output",
+      "Both cause high blood glucose and ketoacidosis",
+      "Neither condition affects urine concentration or serum sodium"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Diabetes Insipidus (lack of ADH / central DI or renal insensitivity / nephrogenic DI) causes massive polyuria of very dilute urine (low urine specific gravity/osmolality), intense thirst, dehydration, and hypernatremia; SIADH causes excess ADH leading to water retention, oliguria with concentrated urine (high urine osmolality/specific gravity), dilutional hyponatremia, and fluid overload without edema/dehydration\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16415,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing interventions are appropriate for a child with SIADH?",
+    "options": [
+      "Enforce ordered fluid restriction carefully, monitor strict I&O, daily weight, serum sodium, and neurological status (for hyponatremic cerebral edema/seizures), and administer hypertonic saline or ADH antagonists only as specifically ordered",
+      "Encourage large volumes of plain free water",
+      "Give hypotonic IV fluids",
+      "Ignore confusion or seizures"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Enforce ordered fluid restriction carefully, monitor strict I&O, daily weight, serum sodium, and neurological status (for hyponatremic cerebral edema/seizures), and administer hypertonic saline or ADH antagonists only as specifically ordered\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16416,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing interventions are appropriate for a child with Diabetes Insipidus (DI)?",
+    "options": [
+      "Monitor strict I&O, urine output and urine specific gravity/osmolality, daily weight, serum sodium/electrolytes, and hydration status; provide free access to water (if alert and not restricted for a specific test) or prescribed fluids/desmopressin (DDAVP)",
+      "Restrict all fluids while the child is severely hypernatremic and thirsty without medical order",
+      "Ignore urine output of 8 mL/kg/hr",
+      "Give high-dose insulin for DI"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Monitor strict I&O, urine output and urine specific gravity/osmolality, daily weight, serum sodium/electrolytes, and hydration status; provide free access to water (if alert and not restricted for a specific test) or prescribed fluids/desmopressin (DDAVP)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16417,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical manifestations suggest Hyperthyroidism (such as Graves disease) in a child or adolescent?",
+    "options": [
+      "Weight loss despite good/increased appetite, heat intolerance/sweating, tachycardia/palpitations, nervousness/irritability/poor school concentration, fine tremor, frequent stools/diarrhea, goiter, or exophthalmos/lid lag",
+      "Bradycardia, cold intolerance, constipation, and dry skin",
+      "Generalized pitting edema with 4+ proteinuria",
+      "Currant jelly stools"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Weight loss despite good/increased appetite, heat intolerance/sweating, tachycardia/palpitations, nervousness/irritability/poor school concentration, fine tremor, frequent stools/diarrhea, goiter, or exophthalmos/lid lag\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16418,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is checking HbA1c every ~3 months (alongside daily blood glucose monitoring) useful in managing pediatric Type 1 Diabetes?",
+    "options": [
+      "HbA1c reflects average blood glucose over roughly the past 2–3 months, helping evaluate overall glycemic control alongside daily glucose patterns and hypoglycemia/ketone trends",
+      "HbA1c measures hemoglobin in stool",
+      "Daily blood glucose checks are unnecessary if HbA1c is checked once a year",
+      "HbA1c replaces ketone checks during illness"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"HbA1c reflects average blood glucose over roughly the past 2–3 months, helping evaluate overall glycemic control alongside daily glucose patterns and hypoglycemia/ketone trends\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16419,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the \"honeymoon period\" (partial clinical remission) that sometimes occurs shortly after starting insulin in newly diagnosed Type 1 Diabetes?",
+    "options": [
+      "A temporary phase after starting insulin therapy when residual beta-cell function briefly improves, lowering insulin requirements—requiring continued insulin and family education because full endogenous insulin production eventually declines and insulin needs rise again",
+      "Permanent cure of Type 1 diabetes",
+      "A sign that the child never had diabetes",
+      "A reason to stop all blood glucose monitoring"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A temporary phase after starting insulin therapy when residual beta-cell function briefly improves, lowering insulin requirements—requiring continued insulin and family education because full endogenous insulin production eventually declines and insulin needs rise again\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16420,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding in a newborn with suspected hypoglycemia requires prompt glucose check and feeding/IV dextrose support?",
+    "options": [
+      "Jitteriness/tremors, poor feeding/lethargy, hypotonia, high-pitched or weak cry, apnea/tachypnea, cyanosis, or seizures",
+      "Calm alert feeding with normal tone and glucose 65 mg/dL",
+      "Smiling and cooing at 3 months",
+      "Normal temperature and brisk reflexes"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Jitteriness/tremors, poor feeding/lethargy, hypotonia, high-pitched or weak cry, apnea/tachypnea, cyanosis, or seizures\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16421,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is checking urine or blood ketones recommended whenever a child with Type 1 Diabetes is ill or has persistent elevated blood glucose (e.g., >240–250 mg/dL per care plan)?",
+    "options": [
+      "Ketones signal insulin deficiency and fat breakdown toward ketoacidosis—enabling early sick- day intervention before severe DKA develops",
+      "Ketones mean blood glucose is 20 mg/dL",
+      "Ketones occur only in healthy people after drinking water",
+      "Ketone testing is harmful"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Ketones signal insulin deficiency and fat breakdown toward ketoacidosis—enabling early sick- day intervention before severe DKA develops\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16422,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which safety item is recommended for children and adolescents with Type 1 Diabetes, adrenal insufficiency, or severe allergies/seizures?",
+    "options": [
+      "Medical identification (such as a medical alert bracelet/necklace/card) and a written school/care emergency action plan",
+      "Hiding the diagnosis from all caregivers and school staff",
+      "Keeping emergency rescue supplies locked away off-site",
+      "Skipping blood glucose checks before sports"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Medical identification (such as a medical alert bracelet/necklace/card) and a written school/care emergency action plan\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16423,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How should a nurse store opened versus unopened insulin?",
+    "options": [
+      "Store unopened insulin refrigerated (typically 2°C–8°C / 36°F–46°F) without freezing (freezing destroys insulin), and keep in-use vials/pens at room temperature or per manufacturer instructions—never leaving insulin in hot cars or direct sunlight and discarding past expiration/in- use beyond-use dates",
+      "Freeze insulin vials in the freezer compartment",
+      "Leave insulin on a sunny windowsill or hot car dashboard",
+      "Use expired insulin from 2 years ago"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Store unopened insulin refrigerated (typically 2°C–8°C / 36°F–46°F) without freezing (freezing destroys insulin), and keep in-use vials/pens at room temperature or per manufacturer instructions—never leaving insulin in hot cars or direct sunlight and discarding past expiration/in- use beyond-use dates\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16424,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sign suggests a child with SIADH is developing worsening water intoxication/hyponatremia?",
+    "options": [
+      "Headache, nausea/vomiting, irritability/lethargy/confusion, muscle cramps/weakness, or seizures",
+      "Severe dehydration with sunken eyes and dry tongue",
+      "Dilute urine output of 10 mL/kg/hr",
+      "Hypernatremia of 162 mEq/L"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Headache, nausea/vomiting, irritability/lethargy/confusion, muscle cramps/weakness, or seizures\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16425,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is growth monitoring (height/length, weight, head circumference in infants, and pubertal staging) essential in pediatric endocrine disorders?",
+    "options": [
+      "Growth velocity and curve tracking reflect thyroid, growth, adrenal, and metabolic health and reveal early hormone deficiency, excess, or treatment response",
+      "Growth curves are unrelated to endocrine function",
+      "Height never changes in childhood endocrine disease",
+      "Growth is measured only once at birth"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Growth velocity and curve tracking reflect thyroid, growth, adrenal, and metabolic health and reveal early hormone deficiency, excess, or treatment response\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16426,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which type of insulin has the fastest onset and is typically given right before/with meals to cover postprandial glucose rises?",
+    "options": [
+      "Rapid-acting insulin analogs (such as insulin lispro, aspart, or glulisine—onset ~10–20 minutes, peak ~1–3 hours, duration ~3–5 hours)",
+      "Long-acting basal insulin given only once every 2 weeks",
+      "Oral metformin alone in Type 1 diabetes",
+      "Subcutaneous glucagon"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Rapid-acting insulin analogs (such as insulin lispro, aspart, or glulisine—onset ~10–20 minutes, peak ~1–3 hours, duration ~3–5 hours)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16427,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When is hypoglycemia most likely to occur after an injection of NPH (intermediate-acting) insulin?",
+    "options": [
+      "Around its peak action window (typically ~4–8 or ~4–12 hours after injection depending on dose/individual), especially if a meal/snack is delayed or physical activity increases",
+      "Zero minutes after injection",
+      "72 hours after a single dose",
+      "Only when blood glucose is 400 mg/dL"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Around its peak action window (typically ~4–8 or ~4–12 hours after injection depending on dose/individual), especially if a meal/snack is delayed or physical activity increases\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16428,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which finding in an infant with Congenital Hypothyroidism is seen on physical examination?",
+    "options": [
+      "Hypotonia, lethargy, poor feeding, constipation, prolonged jaundice, large anterior/posterior fontanelles, coarse features/macroglossia, and dry skin",
+      "Rapid weight loss with exophthalmos and sweating",
+      "Currant jelly stools",
+      "Petechial rash with joint pain"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hypotonia, lethargy, poor feeding, constipation, prolonged jaundice, large anterior/posterior fontanelles, coarse features/macroglossia, and dry skin\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16429,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which electrolyte pattern is classic in an infant with salt-wasting Congenital Adrenal Hyperplasia (CAH) in adrenal crisis?",
+    "options": [
+      "Hyponatremia, hyperkalemia, metabolic acidosis, and volume depletion/hypotension",
+      "Hypernatremia and hypokalemia",
+      "Normal sodium and potassium with high blood glucose",
+      "High calcium and low phosphate"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Hyponatremia, hyperkalemia, metabolic acidosis, and volume depletion/hypotension\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16430,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is it important to avoid abrupt discontinuation of hydrocortisone or prednisone in a child with adrenal insufficiency?",
+    "options": [
+      "Abrupt cessation can precipitate life-threatening acute adrenal crisis with shock and hypoglycemia",
+      "Stopping steroids causes mild thirst only",
+      "Adrenal glands recover instantaneously",
+      "Cortisol is not needed for blood pressure"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Abrupt cessation can precipitate life-threatening acute adrenal crisis with shock and hypoglycemia\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16431,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding suggests a child with Diabetes Insipidus is becoming dehydrated?",
+    "options": [
+      "High urine output of low specific gravity despite thirst/inadequate intake, dry mucous membranes, sunken eyes, poor skin turgor, tachycardia, or rising serum sodium",
+      "Generalized pitting edema with high serum albumin loss",
+      "Low urine output with hyponatremia",
+      "Normal vital signs and moist tongue with zero thirst"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High urine output of low specific gravity despite thirst/inadequate intake, dry mucous membranes, sunken eyes, poor skin turgor, tachycardia, or rising serum sodium\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16432,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is checking blood glucose before vigorous exercise important in a child with Type 1 Diabetes?",
+    "options": [
+      "Exercise increases glucose uptake by skeletal muscles and can lower blood glucose during or hours after activity—requiring pre-exercise glucose checks, carbohydrate snacks/insulin adjustments per care plan, and ketone checks if glucose is high with ketones",
+      "Exercise always raises blood glucose to 500 mg/dL safely",
+      "Children with Type 1 diabetes can never exercise",
+      "Hypoglycemia cannot occur hours after sports"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Exercise increases glucose uptake by skeletal muscles and can lower blood glucose during or hours after activity—requiring pre-exercise glucose checks, carbohydrate snacks/insulin adjustments per care plan, and ketone checks if glucose is high with ketones\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16433,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which breathing pattern is Kussmaul respiration in Diabetic Ketoacidosis?",
+    "options": [
+      "Deep, rapid, labored/sighing respirations as the lungs blow off CO2 to compensate for metabolic acidosis",
+      "Slow shallow apnea of 4 breaths/min",
+      "High-pitched inspiratory stridor with drooling",
+      "Normal quiet breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Deep, rapid, labored/sighing respirations as the lungs blow off CO2 to compensate for metabolic acidosis\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16434,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which action is appropriate when a child with Type 1 Diabetes has a blood glucose of 48 mg/dL and is awake, alert, and able to swallow safely?",
+    "options": [
+      "Give ~15 grams of fast-acting carbohydrate (e.g., 4 oz juice or glucose tablets), recheck blood glucose in ~15 minutes, repeat if still <70 mg/dL (per protocol), and provide a protein/complex- carb snack once levels recover",
+      "Give 10 units of rapid-acting insulin",
+      "Wait 3 hours without treating",
+      "Give diet soda with zero sugar"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Give ~15 grams of fast-acting carbohydrate (e.g., 4 oz juice or glucose tablets), recheck blood glucose in ~15 minutes, repeat if still <70 mg/dL (per protocol), and provide a protein/complex- carb snack once levels recover\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16435,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sign in a child with SIADH indicates effective response to fluid restriction and treatment?",
+    "options": [
+      "Gradual rise in serum sodium toward normal, improved alertness/neurological status, stabilization of weight/fluid balance, and normal urine dilution/output as SIADH resolves",
+      "Falling serum sodium to 116 mEq/L with new seizures",
+      "Worsening lethargy and confusion",
+      "Rapid weight gain from excess free water"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Gradual rise in serum sodium toward normal, improved alertness/neurological status, stabilization of weight/fluid balance, and normal urine dilution/output as SIADH resolves\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16436,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is involving the child/adolescent in age-appropriate diabetes self-care tasks (such as site rotation, glucose checks, carb awareness under supervision) beneficial?",
+    "options": [
+      "It builds competence, autonomy, and confidence while keeping appropriate parent/adult supervision for safety, dosing, and sick days",
+      "Leaving a 6-year-old completely alone with insulin dosing is ideal",
+      "Children should never learn about their condition",
+      "Supervision is unnecessary until age 21"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It builds competence, autonomy, and confidence while keeping appropriate parent/adult supervision for safety, dosing, and sick days\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16437,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which endocrine condition can present after pituitary/hypothalamic surgery or CNS tumor/injury with polyuria and hypernatremia?",
+    "options": [
+      "Central Diabetes Insipidus (from reduced antidiuretic hormone / vasopressin secretion)",
+      "Hyperthyroidism",
+      "Iron-deficiency anemia",
+      "Celiac disease"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Central Diabetes Insipidus (from reduced antidiuretic hormone / vasopressin secretion)\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16438,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which finding suggests a child on thyroid hormone replacement or antithyroid therapy needs dose review?",
+    "options": [
+      "Persistent signs of hypothyroidism (fatigue, constipation, poor growth, high TSH) or hyperthyroidism (tachycardia, weight loss, jitteriness, suppressed TSH)",
+      "Normal growth and normal thyroid labs",
+      "Clear normal urine",
+      "Mild dry skin in winter only"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Persistent signs of hypothyroidism (fatigue, constipation, poor growth, high TSH) or hyperthyroidism (tachycardia, weight loss, jitteriness, suppressed TSH)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16439,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is family-centered counseling important when a newborn is diagnosed with ambiguous genitalia / CAH?",
+    "options": [
+      "Provide clear, respectful, non-judgmental information, coordinate urgent endocrinology/genetics/urology evaluation and electrolyte/steroid care, and support parents emotionally",
+      "Use stigmatizing language or rush irreversible decisions without multidisciplinary evaluation",
+      "Ignore salt-wasting electrolytes",
+      "Exclude parents from updates"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Provide clear, respectful, non-judgmental information, coordinate urgent endocrinology/genetics/urology evaluation and electrolyte/steroid care, and support parents emotionally\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16440,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical finding in a child with Type 1 Diabetes requires immediate ketone testing?",
+    "options": [
+      "Illness/fever/vomiting/abdominal pain or persistent elevated blood glucose (per diabetes sick- day/ketone plan)",
+      "Normal blood glucose of 105 mg/dL with complete wellness",
+      "Mild hunger right before lunch with normal glucose",
+      "Normal play after a balanced snack"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Illness/fever/vomiting/abdominal pain or persistent elevated blood glucose (per diabetes sick- day/ketone plan)\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16441,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 9-year-old boy with newly diagnosed Type 1 Diabetes is on continuous IV insulin and IV fluids for DKA. Two hours into treatment, he complains of a worsening headache, vomits once, and becomes drowsy and confused with a heart rate dropping from 118 to 68 bpm. What should the nurse suspect and do FIRST?",
+    "options": [
+      "Suspect acute cerebral edema—notify the physician immediately, stay with the child and protect airway/breathing, slow/adjust fluids per DKA cerebral-edema protocol, and prepare for urgent hyperosmolar therapy (mannitol or hypertonic saline) as ordered",
+      "Give a large bolus of plain hypotonic water",
+      "Leave the room for 20 minutes and recheck later",
+      "Tell him to walk around the hallway"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Suspect acute cerebral edema—notify the physician immediately, stay with the child and protect airway/breathing, slow/adjust fluids per DKA cerebral-edema protocol, and prepare for urgent hyperosmolar therapy (mannitol or hypertonic saline) as ordered\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16442,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "An 11-year-old with Type 1 Diabetes is shaky, sweaty, pale, and confused with a blood glucose of 42 mg/dL, and is unable to swallow safely. What is the appropriate action?",
+    "options": [
+      "Do NOT give oral fluids/food (aspiration risk); administer IV dextrose (or prescribed glucagon) per protocol, position safely on their side, monitor airway and blood glucose closely, and recheck glucose as directed",
+      "Force a full cup of orange juice into the mouth",
+      "Administer rapid-acting insulin",
+      "Ignore the glucose reading"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Do NOT give oral fluids/food (aspiration risk); administer IV dextrose (or prescribed glucagon) per protocol, position safely on their side, monitor airway and blood glucose closely, and recheck glucose as directed\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16443,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 3-week-old female infant with salt-wasting Congenital Adrenal Hyperplasia presents with lethargy, poor feeding, vomiting, dehydration, serum sodium 124 mEq/L, and serum potassium 6.8 mEq/L. What is occurring?",
+    "options": [
+      "Acute adrenal (salt-wasting) crisis with hyponatremia and hyperkalemia—requiring urgent fluid/glucose resuscitation, hydrocortisone replacement per protocol, and cardiac/electrolyte monitoring",
+      "Simple physiological breastmilk jaundice",
+      "Normal newborn hydration",
+      "Mild seasonal allergies"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Acute adrenal (salt-wasting) crisis with hyponatremia and hyperkalemia—requiring urgent fluid/glucose resuscitation, hydrocortisone replacement per protocol, and cardiac/electrolyte monitoring\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 16444,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which set of findings is characteristic of Diabetes Insipidus rather than SIADH?",
+    "options": [
+      "High urine output of very low specific gravity, intense thirst/dehydration, and hypernatremia",
+      "Low urine output with concentrated urine, water retention, and hyponatremia",
+      "Normal urine output and normal serum sodium",
+      "High blood glucose of 520 mg/dL with Kussmaul breathing"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High urine output of very low specific gravity, intense thirst/dehydration, and hypernatremia\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16445,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is early treatment of Congenital Hypothyroidism within the first weeks of life so vital?",
+    "options": [
+      "It prevents irreversible intellectual disability and supports normal brain and physical growth",
+      "It prevents sunburn",
+      "It cures type 1 diabetes",
+      "It eliminates the need for immunizations"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"It prevents irreversible intellectual disability and supports normal brain and physical growth\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16446,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which intervention is priority for a child with SIADH and serum sodium 120 mEq/L?",
+    "options": [
+      "Strict fluid restriction, close neurological/seizure and vital sign monitoring, and ordered sodium/hypertonic saline therapy per protocol",
+      "Encourage drinking 2 liters of plain water quickly",
+      "Infuse hypotonic 5% dextrose in water",
+      "Omit neurological checks"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Strict fluid restriction, close neurological/seizure and vital sign monitoring, and ordered sodium/hypertonic saline therapy per protocol\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 16447,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What should parents of a child with Type 1 Diabetes do if the child has vomiting and moderate/large ketones during a viral illness?",
+    "options": [
+      "Contact the pediatric diabetes care team/seek urgent medical evaluation promptly (as persistent vomiting with ketones/illness increases DKA risk), check blood glucose and ketones frequently, and follow individualized sick-day/insulin/hydration instructions",
+      "Never call the diabetes team and omit all insulin without guidance",
+      "Give solid heavy meals while the child is actively vomiting",
+      "Ignore ketones"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Contact the pediatric diabetes care team/seek urgent medical evaluation promptly (as persistent vomiting with ketones/illness increases DKA risk), check blood glucose and ketones frequently, and follow individualized sick-day/insulin/hydration instructions\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16448,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should insulin syringes/pens and blood glucose meters be checked carefully for accurate dosing and calibration?",
+    "options": [
+      "Insulin dosing errors (such as confusing units or insulin concentrations) can cause severe life- threatening hypoglycemia, and accurate glucose readings guide safe insulin/carb decisions",
+      "Insulin dose accuracy does not affect blood glucose",
+      "Meters never need proper strips or care",
+      "Guessing doses is acceptable in children"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Insulin dosing errors (such as confusing units or insulin concentrations) can cause severe life- threatening hypoglycemia, and accurate glucose readings guide safe insulin/carb decisions\". Glycemic management requires balancing insulin, fluid resuscitation, and electrolyte monitoring (especially potassium) to prevent cerebral edema and hypoglycemia."
+  },
+  {
+    "id": 16449,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sign suggests a child with hyperthyroidism may be experiencing worsening thyrotoxicosis/thyroid storm?",
+    "options": [
+      "High fever, marked tachycardia/arrhythmias, severe agitation/delirium/confusion, vomiting/diarrhea, or hypertension/heart failure",
+      "Bradycardia of 52 bpm with hypothermia and sleepiness",
+      "Soft normal stools and calm sleep",
+      "Mild hunger"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"High fever, marked tachycardia/arrhythmias, severe agitation/delirium/confusion, vomiting/diarrhea, or hypertension/heart failure\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 16450,
+    "examTags": [
+      "chn_pediatric_endocrine_metabolic_2",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which principle summarizes safe nursing care for pediatric endocrine and metabolic disorders? (Pediatric Endocrine & Metabolic Disorders (Set 2))",
+    "options": [
+      "Recognize DKA and monitor for cerebral edema during rehydration/insulin therapy; treat conscious hypoglycemia with fast-acting carbs + recheck (and IV dextrose/glucagon if unable to swallow); maintain sick-day insulin/ketone rules and site rotation; start congenital hypothyroidism therapy early; provide stress-dose steroids in CAH/adrenal insufficiency; and differentiate DI (dilute polyuria, hypernatremia) from SIADH (concentrated oliguria, hyponatremia)",
+      "Give oral juice to an unconscious hypoglycemic child",
+      "Stop all insulin during sick days with ketones without medical guidance",
+      "Give large free-water loads in SIADH"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Recognize DKA and monitor for cerebral edema during rehydration/insulin therapy; treat conscious hypoglycemia with fast-acting carbs + recheck (and IV dextrose/glucagon if unable to swallow); maintain sick-day insulin/ketone rules and site rotation; start congenital hypothyroidism therapy early; provide stress-dose steroids in CAH/adrenal insufficiency; and differentiate DI (dilute polyuria, hypernatremia) from SIADH (concentrated oliguria, hyponatremia)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  }
+]

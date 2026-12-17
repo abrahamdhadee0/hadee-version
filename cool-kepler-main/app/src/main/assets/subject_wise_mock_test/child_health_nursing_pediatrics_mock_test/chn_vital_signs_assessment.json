@@ -1,0 +1,902 @@
+[
+  {
+    "id": 17201,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In an infant or young child (typically under 2 years of age), how is the heart rate most accurately assessed?",
+    "options": [
+      "Palpating the temporal pulse for 10 seconds",
+      "Counting only when the infant is crying",
+      "Auscultating the apical pulse for a full 60 seconds (1 minute)",
+      "Palpating the radial pulse for 15 seconds and multiplying by 4"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Auscultating the apical pulse for a full 60 seconds (1 minute)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17202,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "How does normal heart rate change with age from infancy through adolescence?",
+    "options": [
+      "It drops below 40 bpm in normal toddlers",
+      "It remains fixed at 60–70 bpm from birth to 18 years",
+      "It gradually increases every year until adulthood",
+      "It gradually decreases as the child grows older"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"It gradually decreases as the child grows older\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17203,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When assessing respiration in an infant or young child, why is counting for a full 60 seconds important?",
+    "options": [
+      "Chest movement never occurs in infants",
+      "A 15-second count always overestimates apnea",
+      "Infants often have irregular respiratory rhythms and shallow breaths that can be miscounted over brief intervals",
+      "Infants breathe only once every 30 seconds"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Infants often have irregular respiratory rhythms and shallow breaths that can be miscounted over brief intervals\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17204,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which breathing pattern in an infant is predominantly abdominal (diaphragmatic)?",
+    "options": [
+      "Strict Cheyne-Stokes respiration in every healthy newborn",
+      "Normal infant breathing (diaphragmatic movement is more prominent than intercostal chest expansion)",
+      "Kussmaul deep sighing respirations",
+      "Agonal gasping"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Normal infant breathing (diaphragmatic movement is more prominent than intercostal chest expansion)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17205,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which temperature route is generally preferred for routine screening in infants and young children in clinical practice when non-invasive accuracy is desired?",
+    "options": [
+      "Forehead touch with back of hand as a diagnostic measurement",
+      "Ear canal without checking age guidelines",
+      "Oral glass mercury thermometer held under the tongue of a 1-year-old",
+      "Axillary route (using an appropriate thermometer held snugly against skin) or rectal/temporal as indicated by clinical policy"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Axillary route (using an appropriate thermometer held snugly against skin) or rectal/temporal as indicated by clinical policy\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17206,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is the oral route generally avoided for temperature measurement in infants and toddlers?",
+    "options": [
+      "Young children may bite, move, or fail to hold the thermometer under the tongue accurately, risking injury or inaccurate readings",
+      "The tongue has no blood supply",
+      "Oral temperature always reads 5°C higher than core",
+      "Toddlers cannot breathe through their nose"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Young children may bite, move, or fail to hold the thermometer under the tongue accurately, risking injury or inaccurate readings\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17207,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the most critical error when selecting a blood pressure (BP) cuff for a child?",
+    "options": [
+      "Using a cuff whose bladder is too narrow or too short for the upper arm, which falsely elevates the BP reading",
+      "Checking that the child is resting quietly",
+      "Ensuring the bladder covers roughly 80%–100% of arm circumference and ~40% of arm length",
+      "Supporting the arm at heart level"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Using a cuff whose bladder is too narrow or too short for the upper arm, which falsely elevates the BP reading\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17208,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which sequence of vital sign assessment is classically recommended for a calm infant or toddler?",
+    "options": [
+      "Check blood pressure immediately after vigorous crying",
+      "Measure blood pressure and rectal temperature first to wake the child up",
+      "Measure only after administering pain medication",
+      "Assess respirations and heart/apical rate first (while calm/sleeping), then measure temperature and blood pressure (which may cause crying or distress)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Assess respirations and heart/apical rate first (while calm/sleeping), then measure temperature and blood pressure (which may cause crying or distress)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17209,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What does a pulse deficit (difference between apical heart rate and radial pulse rate) indicate?",
+    "options": [
+      "The patient has hyperkalemia",
+      "Normal sinus arrhythmia in every healthy child",
+      "The thermometer is calibrated incorrectly",
+      "Some cardiac contractions are too weak or premature to transmit a palpable pulse wave to the radial artery"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Some cardiac contractions are too weak or premature to transmit a palpable pulse wave to the radial artery\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17210,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which clinical sign is an early indicator of respiratory distress in a child rather than a late sign?",
+    "options": [
+      "Fixed dilated pupils",
+      "Agonal gasping and complete apnea",
+      "Absence of heart sounds",
+      "Tachypnea (increased respiratory rate), nasal flaring, or mild retractions"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Tachypnea (increased respiratory rate), nasal flaring, or mild retractions\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17211,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why is hypotension considered a late sign of decompensated shock in children?",
+    "options": [
+      "Hypotension always appears before tachycardia",
+      "Vasodilation occurs first in early pediatric shock",
+      "Children do not have blood pressure until age 12",
+      "Children maintain normal BP for a period via strong compensatory mechanisms (tachycardia, vasoconstriction) before sudden decompensation occurs"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Children maintain normal BP for a period via strong compensatory mechanisms (tachycardia, vasoconstriction) before sudden decompensation occurs\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17212,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which pulse site is commonly palpated during emergency assessment of an unresponsive infant (under 1 year)?",
+    "options": [
+      "Radial pulse only",
+      "Popliteal pulse only",
+      "Dorsalis pedis only",
+      "Brachial pulse (inner aspect of upper arm)"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Brachial pulse (inner aspect of upper arm)\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17213,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When taking a rectal temperature in an infant, what is a key safety precaution?",
+    "options": [
+      "Use the same probe tip for oral temperature afterward",
+      "Push the thermometer forcefully against resistance",
+      "Insert it 10 cm deep into the rectum",
+      "Lubricate the bulb tip, insert only a short shallow distance per policy (avoiding force or excessive depth), hold the infant securely, and never leave the child unattended"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Lubricate the bulb tip, insert only a short shallow distance per policy (avoiding force or excessive depth), hold the infant securely, and never leave the child unattended\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17214,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which physiological factor normally increases heart rate and respiratory rate temporarily?",
+    "options": [
+      "Deep restful sleep",
+      "Fever, crying, pain, anxiety, or physical activity",
+      "Normal room temperature",
+      "Calm resting state"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Fever, crying, pain, anxiety, or physical activity\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17215,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is tachycardia defined as?",
+    "options": [
+      "A heart rate below 50 bpm in a newborn",
+      "A heart rate above the upper limit of normal for the patient’s age",
+      "A systolic BP below 70 mmHg",
+      "A respiratory rate above 40 breaths/min"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A heart rate above the upper limit of normal for the patient’s age\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17216,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which nursing action is essential if a patient’s vital signs show a sudden significant change (e.g., marked tachypnea, tachycardia, hypotension, or fever)?",
+    "options": [
+      "Turn off the bedside monitor",
+      "Reassess airway, breathing, and circulation/perfusion, check equipment accuracy, stay with/monitor the patient, and promptly notify the clinician/provider",
+      "Wait until the next shift change 8 hours later",
+      "Ignore the change and chart normal values"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Reassess airway, breathing, and circulation/perfusion, check equipment accuracy, stay with/monitor the patient, and promptly notify the clinician/provider\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17217,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Where is the apical impulse (point of maximal impulse) typically auscultated in a child under 7 years of age?",
+    "options": [
+      "At or slightly lateral to the 4th intercostal space (left midclavicular line) in young children, moving toward the 5th intercostal space around age 7+",
+      "At the right sternal border in the 2nd intercostal space",
+      "Over the umbilicus",
+      "At the posterior scapula"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"At or slightly lateral to the 4th intercostal space (left midclavicular line) in young children, moving toward the 5th intercostal space around age 7+\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17218,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which factor can cause a falsely low blood pressure reading when using a manual sphygmomanometer?",
+    "options": [
+      "Cuff placed too loosely, arm held above heart level, cuff too large, or deflating the cuff too rapidly",
+      "Cuff too narrow",
+      "Crossing legs tightly",
+      "Crying or pain during measurement"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Cuff placed too loosely, arm held above heart level, cuff too large, or deflating the cuff too rapidly\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17219,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is the approximate lower limit of normal systolic blood pressure in children aged 1 to 10 years (for quick screening)?",
+    "options": [
+      "30 mmHg",
+      "Always 140 mmHg",
+      "120 + (10 × age in years) mmHg",
+      "70 + (2 × age in years) mmHg"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"70 + (2 × age in years) mmHg\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17220,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which non-pharmacological nursing measure helps reduce discomfort associated with fever in a child?",
+    "options": [
+      "Rubbing skin with rubbing alcohol",
+      "Light comfortable clothing, comfortable room temperature, encouraging fluids, and tepid sponging per protocol if indicated (avoiding cold water/alcohol rubs and shivering)",
+      "Ice-water immersion causing violent shivering",
+      "Wrapping the child in heavy wool blankets during high fever"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Light comfortable clothing, comfortable room temperature, encouraging fluids, and tepid sponging per protocol if indicated (avoiding cold water/alcohol rubs and shivering)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17221,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should shivering be avoided when attempting to lower body temperature?",
+    "options": [
+      "Shivering dries out sweat glands permanently",
+      "Shivering involves involuntary muscle contraction that generates heat and raises oxygen consumption",
+      "Shivering decreases blood glucose",
+      "Shivering lowers heart rate to zero"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Shivering involves involuntary muscle contraction that generates heat and raises oxygen consumption\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17222,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which pulse character is described as \"bounding\"?",
+    "options": [
+      "A barely perceptible, weak, thready pulse",
+      "An absent pulse",
+      "A forceful, full, easily palpable pulse (which may be seen with fever, anxiety, anemia, or hyperdynamic states)",
+      "A pulse that alternates strong and weak beats"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A forceful, full, easily palpable pulse (which may be seen with fever, anxiety, anemia, or hyperdynamic states)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17223,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is bradycardia?",
+    "options": [
+      "A fast, shallow breathing rate",
+      "Elevated body temperature",
+      "High blood pressure",
+      "A heart rate slower than the lower limit of normal for age"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A heart rate slower than the lower limit of normal for age\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17224,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "In a child with acute hypoxemia, what heart rate change is typically seen early?",
+    "options": [
+      "Immediate asystole without any rate change",
+      "Tachycardia (followed by bradycardia if severe/worsening hypoxia persists)",
+      "Drop in temperature to 32°C",
+      "Normal resting heart rate with zero compensation"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"Tachycardia (followed by bradycardia if severe/worsening hypoxia persists)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17225,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When assessing respiratory rate, why is it helpful to observe the child without drawing attention to their breathing?",
+    "options": [
+      "Awareness of being watched can cause a child or older patient to consciously alter their breathing rate or depth",
+      "Breathing stops when a nurse looks at the chest",
+      "It changes the thermometer reading",
+      "It prevents counting for a full minute"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Awareness of being watched can cause a child or older patient to consciously alter their breathing rate or depth\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17226,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which site is commonly used for peripheral pulse check in an older child or adolescent?",
+    "options": [
+      "Radial artery at the wrist",
+      "Fontanelle",
+      "Ear lobe",
+      "Fingernail"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Radial artery at the wrist\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17227,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What does \"pulse pressure\" represent?",
+    "options": [
+      "The sum of heart rate and respiratory rate",
+      "Capillary refill time in seconds",
+      "The difference between systolic blood pressure and diastolic blood pressure (SBP − DBP)",
+      "Body temperature in Fahrenheit"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"The difference between systolic blood pressure and diastolic blood pressure (SBP − DBP)\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17228,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Why should a nurse clean/disinfect the stethoscope earpieces and diaphragm between patients?",
+    "options": [
+      "Because alcohol makes the metal heavier",
+      "To change the acoustic pitch",
+      "Only when blood is visibly dripping",
+      "To prevent cross-transmission of microorganisms between patients"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"To prevent cross-transmission of microorganisms between patients\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17229,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "A 3-year-old child has a heart rate of 110 bpm, respiratory rate of 24 breaths/min, and axillary temperature of 36.8°C while calm. How should the nurse interpret these findings?",
+    "options": [
+      "Apnea",
+      "Severe hypothermia",
+      "Immediate cardiac arrest",
+      "Within expected normal ranges for a calm preschool child"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Within expected normal ranges for a calm preschool child\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17230,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which formula converts Celsius (°C) to Fahrenheit (°F)?",
+    "options": [
+      "°F = (°C × 9/5) + 32",
+      "°F = (°C − 32) × 5/9",
+      "°F = °C + 273.15",
+      "°F = °C × 2"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"°F = (°C × 9/5) + 32\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17231,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "What is 38.0°C equivalent to in Fahrenheit?",
+    "options": [
+      "100.4°F",
+      "96.8°F",
+      "104.0°F",
+      "98.6°F"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"100.4°F\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17232,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which assessment is helpful alongside vital signs to evaluate peripheral perfusion in a child?",
+    "options": [
+      "Capillary refill time, skin temperature/color of extremities, mental alertness/responsiveness, and urine output",
+      "Hair color alone",
+      "Eyelash length",
+      "Nail polish color"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Capillary refill time, skin temperature/color of extremities, mental alertness/responsiveness, and urine output\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17233,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When documenting vital signs, what should always be recorded along with the numeric values?",
+    "options": [
+      "Speculative diagnosis",
+      "Nothing if within normal limits",
+      "Date/time, measurement site/route (e.g., axillary vs. rectal, apical vs. radial, cuff size/extremity), and patient activity/state if relevant",
+      "Only the numbers without units or site"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"Date/time, measurement site/route (e.g., axillary vs. rectal, apical vs. radial, cuff size/extremity), and patient activity/state if relevant\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17234,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Which respiratory sound or sign suggests upper airway obstruction in a child?",
+    "options": [
+      "Inspiratory stridor, hoarseness, drooling, or difficulty handling secretions",
+      "Clear lung fields with normal effort",
+      "Soft rhythmic snoring during normal sleep only",
+      "Normal quiet vesicular breath sounds"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"Inspiratory stridor, hoarseness, drooling, or difficulty handling secretions\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17235,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "If an automated BP cuff gives an unexpectedly high or low reading that does not match the child’s clinical appearance, what is the best nursing action?",
+    "options": [
+      "Administer antihypertensive medication immediately without verifying",
+      "Ignore the child’s condition",
+      "Disconnect all monitoring",
+      "Reassess the child clinically, check cuff size/placement and limb position, and verify with a properly sized manual sphygmomanometer if indicated"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"Reassess the child clinically, check cuff size/placement and limb position, and verify with a properly sized manual sphygmomanometer if indicated\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17236,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Accurate assessment of heart/pulse rate in children involves: (A) Counting the apical rate for a full 60 seconds in infants and young children (B) Assessing rate, rhythm, and pulse strength/quality (C) Recognizing that normal resting heart rate decreases gradually with age from infancy to adolescence (D) Comparing apical and peripheral pulses when a deficit or arrhythmia is suspected (E) Counting for 5 seconds and multiplying by 12 in every neonate",
+    "options": [
+      "B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, and D",
+      "A, B, C, D, and E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17237,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Signs of increased work of breathing / respiratory distress in a child include: (A) Tachypnea (B) Nasal flaring (C) Chest wall retractions (subcostal, intercostal, or suprasternal) (D) Expiratory grunting or inspiratory stridor (E) Calm, effortless, unlabored breathing at rest",
+    "options": [
+      "A, B, and C",
+      "A, B, C, D, and E",
+      "A, B, C, and D",
+      "B, C, D, and E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17238,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Blood pressure measurement in children requires attention to: (A) Proper cuff bladder width and length relative to the upper arm (B) Supporting the arm at heart level (C) Having the child rest quietly prior to measurement (D) Interpreting values against age- , sex- , and height-specific pediatric norms (E) Using an adult thigh cuff on a 2-year-old’s arm",
+    "options": [
+      "A, B, C, and D",
+      "B, C, D, and E",
+      "A, B, C, D, and E",
+      "A, B, and C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17239,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Factors that can temporarily elevate heart rate or blood pressure include: (A) Fever (B) Crying, pain, or fear/anxiety (C) Recent physical exertion/activity (D) Using a blood pressure cuff that is too narrow (E) Deep calm sleep",
+    "options": [
+      "A, B, and C",
+      "A, B, C, D, and E",
+      "A, B, C, and D",
+      "B, C, D, and E"
+    ],
+    "correctOptionIndex": 2,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17240,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Temperature assessment principles in pediatric nursing include: (A) Selecting a safe, age-appropriate route and device (B) Avoiding oral glass mercury thermometers in young children (C) Avoiding alcohol rubs for fever reduction (D) Documenting the exact route used (e.g., axillary, rectal, tympanic, temporal) (E) Ignoring fever if a child looks lethargic or ill",
+    "options": [
+      "A, B, C, and D",
+      "A, B, C, D, and E",
+      "B, C, D, and E",
+      "A, B, and C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17241,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When measuring vital signs in a calm infant or toddler: (A) Counting respirations first while the child is quiet/asleep is helpful (B) Counting apical heart rate for 1 full minute gives accurate baseline data (C) Procedures likely to cause crying/discomfort (like BP or rectal temperature) are often done later in the sequence (D) Observing chest/abdominal rise unobtrusively avoids altering breathing pattern (E) Shouting loudly at the infant improves accuracy",
+    "options": [
+      "A, B, and C",
+      "A, B, C, D, and E",
+      "B, C, D, and E",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17242,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Late or ominous signs of respiratory or circulatory deterioration in a child include: (A) Hypotension (decompensated shock) (B) Bradypnea or apnea / agonal breathing (C) Marked lethargy, unresponsiveness, or cyanosis (D) Bradycardia in a hypoxic child (E) Normal alertness and pink mucous membranes",
+    "options": [
+      "A, B, C, D, and E",
+      "B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  },
+  {
+    "id": 17243,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Pulse assessment parameters include: (A) Rate (beats per minute) (B) Rhythm (regular vs. irregular) (C) Amplitude/strength (e.g., bounding, normal, weak/thready, absent) (D) Equality/symmetry between corresponding pulses (E) Serum hemoglobin concentration",
+    "options": [
+      "A, B, and C",
+      "A, B, C, and D",
+      "A, B, C, D, and E",
+      "B, C, D, and E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17244,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Supportive care for a febrile child includes: (A) Maintaining hydration with age-appropriate fluids (B) Dressing in light, comfortable clothing (C) Administering antipyretics accurately per weight/order when indicated for discomfort (D) Monitoring vital signs and neurological/hydration status (E) Bundling tightly in heavy blankets",
+    "options": [
+      "A, B, C, D, and E",
+      "B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17245,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Accurate documentation of vital signs should include: (A) Exact time of assessment (B) Specific site/route and units (C) Relevant context (e.g., sleeping, crying, post-exercise, post-medication) (D) Prompt reporting and documentation of abnormal findings and actions taken (E) Retroactively guessing missed readings",
+    "options": [
+      "B, C, D, and E",
+      "A, B, and C",
+      "A, B, C, D, and E",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17246,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Anatomical landmarks for cardiac and respiratory assessment in children include: (A) Apical impulse around 4th ICS left MCL in young children and ~5th ICS left MCL in older children (B) Brachial artery in the antecubital/inner upper arm (C) Radial artery at the lateral/volar wrist (D) Posterior and anterior lung fields for symmetry and breath sounds (E) Big toe for apical heart rate",
+    "options": [
+      "A, B, and C",
+      "A, B, C, and D",
+      "B, C, D, and E",
+      "A, B, C, D, and E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Accurate acid-base and arterial perfusion assessment guides safe oxygenation, ventilation, and collateral circulation verification before invasive sampling."
+  },
+  {
+    "id": 17247,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Causes of a falsely inaccurate blood pressure reading include: (A) Cuff bladder too narrow or too short (B) Cuff bladder too wide or too long (C) Arm positioned significantly above or below heart level (D) Child crying, struggling, or having a full bladder (E) Using a properly sized cuff on a calm child at heart level",
+    "options": [
+      "A, B, C, and D",
+      "B, C, D, and E",
+      "A, B, C, D, and E",
+      "A, B, and C"
+    ],
+    "correctOptionIndex": 0,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17248,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "When a child has fever, potential associated clinical signs to assess include: (A) Tachycardia and tachypnea (B) Flushed skin or chills/rigors (C) Irritability, lethargy, or poor oral intake (D) Signs of underlying infection (e.g., ear pain, cough, rash, dysuria) (E) Complete immunity to dehydration",
+    "options": [
+      "A, B, and C",
+      "B, C, D, and E",
+      "A, B, C, D, and E",
+      "A, B, C, and D"
+    ],
+    "correctOptionIndex": 3,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Maintaining fluid and electrolyte homeostasis prevents fatal cardiac arrhythmias, neuromuscular dysfunction, and cellular osmotic shifts."
+  },
+  {
+    "id": 17249,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Infection control during vital signs assessment includes: (A) Hand hygiene before and after patient contact (B) Cleaning/disinfecting reusable equipment (such as stethoscopes and non-disposable probes) between patients (C) Using single-use probe covers where indicated (D) Wearing gloves when contact with blood, body fluids, or mucous membranes is anticipated (E) Sharing uncleaned rectal probes between patients",
+    "options": [
+      "A, B, and C",
+      "A, B, C, and D",
+      "B, C, D, and E",
+      "A, B, C, D, and E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, and D\". Pediatric nursing interventions account for age-specific anatomy, developmental milestones, airway vulnerability, and weight-based clinical thresholds."
+  },
+  {
+    "id": 17250,
+    "examTags": [
+      "chn_vital_signs_assessment",
+      "CHN_PEDS_MOCK",
+      "ALL_NO"
+    ],
+    "subject": "Child Health Nursing (Pediatrics)",
+    "text": "Core nursing priorities when abnormal vital signs are detected include: (A) Rapidly assessing the child’s clinical status and airway/breathing/circulation (B) Rechecking/verifying the measurement if technical error is possible (C) Notifying the physician/care team promptly for concerning or deteriorating trends (D) Initiating ordered supportive interventions and close re-evaluation (E) Delaying notification until the end of the week",
+    "options": [
+      "A, B, C, D, and E",
+      "A, B, C, and D",
+      "A, B, and C",
+      "B, C, D, and E"
+    ],
+    "correctOptionIndex": 1,
+    "rationale": "Correct Answer: \"A, B, C, and D\". In acute and emergency nursing care, life-threatening physiological needs (Airway, Breathing, Circulation) and immediate patient safety take top priority over secondary assessments or routine interventions."
+  }
+]
